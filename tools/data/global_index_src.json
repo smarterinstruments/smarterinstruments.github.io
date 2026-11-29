@@ -286,25 +286,36 @@
     "de": "Slowakei"
    },
    "host": {
-    "cs": "dávky Gemini 01–02 (CNSC rešerše)",
-    "en": "Gemini batches 01–02 (CNSC research)",
-    "de": "Gemini-Lieferungen 01–02 (CNSC-Recherche)"
+    "cs": "Slovensko (CNSC rešerše, před validací partnera)",
+    "en": "Slovakia (CNSC research, before partner validation)",
+    "de": "Slowakei (CNSC-Recherche, vor Partnerprüfung)"
    },
-   "status": "collecting",
-   "public": false,
-   "edition": "intake 2026-11-17",
-   "updated": "2026-11-17",
-   "orgs": 20,
-   "active31": 16,
-   "news": 20,
-   "events": null,
-   "ipcei": null,
-   "batches": 2,
+   "status": "preview",
+   "public": true,
+   "edition": "preview 1",
+   "updated": "2026-11-29",
+   "orgs": 50,
+   "active31": 9,
+   "news": 28,
+   "events": 0,
+   "ipcei": 2,
+   "batches": 6,
    "group": null,
-   "workbook": "Slovakia_Radar_batches_2026-11-17.xlsx",
-   "seg": {},
-   "url": "https://claude.ai/artifact/JBzoVNdjb1xcVBJepXVPkQ",
-   "preview": "hub"
+   "workbook": "Slovakia_Radar_komplet_v2.xlsx",
+   "seg": {
+    "design": 3,
+    "fab": 6,
+    "ecosystem": 15,
+    "distribution": 5,
+    "subsystems": 10,
+    "materials": 3,
+    "downstream": 5,
+    "software": 3
+   },
+   "url": "https://smarterinstruments.github.io/sk/",
+   "preview": "hub",
+   "verified": 50,
+   "repo": "https://github.com/smarterinstruments/smarterinstruments.github.io"
   },
   {
    "id": "CA",
