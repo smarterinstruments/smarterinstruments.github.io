@@ -53,6 +53,67 @@ gr = json.loads((DATA / 'gr_data.json').read_text(encoding='utf-8'))
 gr['atlas'] = json.loads((DATA / 'atlas.json').read_text(encoding='utf-8'))   # Silicon Atlas critical nodes, routes, scenarios (tools/make_atlas.py)
 gr['ipcei'] = json.loads((DATA / 'ipcei.json').read_text(encoding='utf-8'))   # IPCEI participants from public lists (tools/make_ipcei.py)
 js = seg('GR_JS'); assert js.count('/*__GR__*/') == 1; js = js.replace('/*__GR__*/', J(gr))
+
+# "How to read" – newest data per layer (period / source / date read), generated from the data files so the table cannot drift from the page
+def _rd(f, k='read'):
+    return json.loads((DATA / f).read_text(encoding='utf-8')).get(k)
+pts = json.loads((DATA / 'points.json').read_text(encoding='utf-8'))
+nP = {}
+for q in pts['points']: nP[q['l']] = nP.get(q['l'], 0) + 1
+regs = [r for r in idx['regions'] if r.get('status') in ('live', 'preview', 'pilot')]
+eds = sorted({r.get('edition') for r in regs if r.get('edition')}); latest_reg = max(r.get('updated', '') for r in regs)
+coll = [r for r in idx['regions'] if r.get('status') == 'collecting']
+ipc = gr['ipcei']; nIp = len({q['id'] for q in ipc.get('participants', [])}); nSites = len(ipc.get('participants', [])); nAst = len(ipc.get('astNoSite', []))
+su = gr['startups']; nEic = sum(1 for s in su if s.get('eic'))
+evs = gr['events']; evMax = max(e.get('d', '') for e in evs)[:4]
+L3 = lambda cs, en, de=None: {'cs': cs, 'en': en, 'de': de or en}
+HOWTO = [
+ {'layer': L3('Regionální radary – karty a KPI lišta', 'Regional radars – cards and KPI strip', 'Regionale Radare – Karten und KPI-Leiste'),
+  'period': L3(f"edice {' · '.join(eds)}; {len(coll)} zemí ve sběru dat", f"editions {' · '.join(eds)}; {len(coll)} countries in data collection", f"Ausgaben {' · '.join(eds)}; {len(coll)} Länder in der Datenerhebung"),
+  'src': L3('Regionální radary CNSC (Sasko, Bavorsko, pilot ČR; náhledy NL, SE, FR) – veřejné kanály organizací', 'CNSC regional radars (Saxony, Bavaria, Czech pilot; NL, SE, FR previews) – organisations\' public channels', 'CNSC-Regionalradare (Sachsen, Bayern, Pilot CZ; Vorschauen NL, SE, FR) – öffentliche Kanäle der Organisationen'),
+  'read': latest_reg},
+ {'layer': L3(f"Chips Act pilíř I: {nP.get('ccc',0)} kompetenčních center, {nP.get('pl',0)} pilotních linek, {nP.get('det',0)} DET, {nP.get('foak',0)} FOAK fabriky, {nP.get('sea',0)} klastrů Silicon Europe", f"Chips Act Pillar I: {nP.get('ccc',0)} competence centres, {nP.get('pl',0)} pilot lines, {nP.get('det',0)} DETs, {nP.get('foak',0)} first-of-a-kind fabs, {nP.get('sea',0)} Silicon Europe clusters", f"Chips Act Säule I: {nP.get('ccc',0)} Kompetenzzentren, {nP.get('pl',0)} Pilotlinien, {nP.get('det',0)} DETs, {nP.get('foak',0)} First-of-a-kind-Fabs, {nP.get('sea',0)} Silicon-Europe-Cluster"),
+  'period': L3('stav 2026 (FOAK: statusy IPF/OEF z 16. 10. 2025)', 'status 2026 (FOAK: IPF/OEF status grants of 16 Oct 2025)', 'Stand 2026 (FOAK: IPF/OEF-Status vom 16.10.2025)'),
+  'src': L3('acccess.eu/network, weby institucí, eurocdp.eu, rozhodnutí Komise, silicon-europe.eu', 'acccess.eu/network, institute websites, eurocdp.eu, Commission decisions, silicon-europe.eu', 'acccess.eu/network, Institutswebsites, eurocdp.eu, Kommissionsbeschlüsse, silicon-europe.eu'),
+  'read': _rd('pillar_src.json')},
+ {'layer': L3('Účastníci pilotních linek (po rozkliknutí linky)', 'Pilot-line participants (expanded on click)', 'Teilnehmer der Pilotlinien (per Klick ausgeklappt)'),
+  'period': L3('grantové dohody Chips JU 2024–2025', 'Chips JU grant agreements 2024–2025', 'Chips-JU-Finanzhilfevereinbarungen 2024–2025'),
+  'src': L3('CORDIS – karty projektů (právní sídla účastníků)', 'CORDIS project fact sheets (participants\' legal seats)', 'CORDIS-Projektdatenblätter (Rechtssitze der Teilnehmer)'),
+  'read': _rd('pl_sites_src.json')},
+ {'layer': L3(f"IPCEI – {nIp} organizací / {nSites} míst, ME 2018 · ME/CT 2023 · AST", f"IPCEI – {nIp} organisations / {nSites} sites, ME 2018 · ME/CT 2023 · AST", f"IPCEI – {nIp} Organisationen / {nSites} Standorte, ME 2018 · ME/KT 2023 · AST"),
+  'period': L3(f"ME schváleno 12/2018, ME/CT 6/2023, AST: národní výběry 2026 ({nAst} bez uvedeného místa)", f"ME approved Dec 2018, ME/CT Jun 2023, AST: national selections 2026 ({nAst} without a published site)", f"ME genehmigt 12/2018, ME/KT 6/2023, AST: nationale Auswahl 2026 ({nAst} ohne veröffentlichten Standort)"),
+  'src': L3('Tiskové zprávy Komise, seznamy BMWK/BMWE a národní seznamy; neveřejná matchmakingová data se nepoužívají', 'Commission press releases, BMWK/BMWE and national lists; non-public matchmaking data are not used', 'Pressemitteilungen der Kommission, BMWK/BMWE- und nationale Listen; nicht-öffentliche Matchmaking-Daten werden nicht genutzt'),
+  'read': ipc.get('read')},
+ {'layer': L3('Regiony ESRA (šrafovaná vrstva)', 'ESRA regions (hatched layer)', 'ESRA-Regionen (schraffierte Ebene)'),
+  'period': L3(f"{idx['esra']['total']} členských regionů, 2026", f"{idx['esra']['total']} member regions, 2026", f"{idx['esra']['total']} Mitgliedsregionen, 2026"),
+  'src': L3('esra-org.eu; hranice NUTS (Eurostat GISCO)', 'esra-org.eu; NUTS boundaries (Eurostat GISCO)', 'esra-org.eu; NUTS-Grenzen (Eurostat GISCO)'),
+  'read': _rd('esra.json')},
+ {'layer': L3(f"Pobočky non‑EU korporací v EU ({nP.get('corp',0)}) a startupy EU ({nP.get('su',0)}) – volitelné vrstvy", f"Non-EU corporation sites in the EU ({nP.get('corp',0)}) and EU start-ups ({nP.get('su',0)}) – optional layers", f"Standorte außereuropäischer Konzerne in der EU ({nP.get('corp',0)}) und EU-Start-ups ({nP.get('su',0)}) – optionale Ebenen"),
+  'period': L3('stav 2026', 'status 2026', 'Stand 2026'),
+  'src': L3('Stránky firem (lokality), tiskové zprávy o investicích a kolech financování', 'Company location pages, investment and funding-round press releases', 'Standortseiten der Unternehmen, Pressemitteilungen zu Investitionen und Finanzierungsrunden'),
+  'read': pts.get('read')},
+ {'layer': L3(f"Kritické uzly globálního řetězce ({nP.get('cn',0)}) a scénáře „Co kdyby?“", f"Critical nodes of the global chain ({nP.get('cn',0)}) and what-if scenarios", f"Kritische Knoten der globalen Kette ({nP.get('cn',0)}) und Was-wäre-wenn-Szenarien"),
+  'period': L3('model 2026', 'model 2026', 'Modell 2026'),
+  'src': L3('Silicon Atlas (CNSC) – sešit kritických uzlů a tras', 'Silicon Atlas (CNSC) – critical nodes & routes workbook', 'Silicon Atlas (CNSC) – Arbeitsmappe kritische Knoten und Routen'),
+  'read': _rd('atlas.json')},
+ {'layer': L3('Přehled trhu a investice EU (záložka Přehled)', 'Market overview and EU investment (Overview tab)', 'Marktüberblick und EU-Investitionen (Tab Überblick)'),
+  'period': L3('trh 2025 (finální) + výhled 2026; Chips Act 1.0, Chips JU, IPCEI', 'market 2025 (final) + 2026 outlook; Chips Act 1.0, Chips JU, IPCEI', 'Markt 2025 (final) + Ausblick 2026; Chips Act 1.0, Chips JU, IPCEI'),
+  'src': L3('WSTS, Gartner, SEMI; Komise a Chips JU (u každé dlaždice odkaz)', 'WSTS, Gartner, SEMI; Commission and Chips JU (link on every tile)', 'WSTS, Gartner, SEMI; Kommission und Chips JU (Link auf jeder Kachel)'),
+  'read': gr['meta']['updated']},
+ {'layer': L3(f"Hlavní hráči ({len(gr['players'])}) – ekonomika a lokality", f"Main players ({len(gr['players'])}) – economics and sites", f"Hauptakteure ({len(gr['players'])}) – Wirtschaftsdaten und Standorte"),
+  'period': L3('tržby FY2025, kroky 2025–2026', 'FY2025 revenue, moves 2025–2026', 'Umsatz GJ2025, Schritte 2025–2026'),
+  'src': L3('Výroční zprávy a newsroomy firem, Gartner 2025; souřadnice sídel OSM', 'Company annual reports and newsrooms, Gartner 2025; HQ coordinates from OSM', 'Geschäftsberichte und Newsrooms der Unternehmen, Gartner 2025; Sitzkoordinaten aus OSM'),
+  'read': gr['meta']['updated']},
+ {'layer': L3(f"Startupy SVC ({len(su)}), z toho {nEic} s podporou EIC", f"SVC start-ups ({len(su)}), {nEic} of them EIC-backed", f"SVC-Start-ups ({len(su)}), davon {nEic} EIC-gefördert"),
+  'period': L3('kola financování do 11/2026; EIC Accelerator / Transition / STEP Scale Up 2021–2026', 'funding rounds to Nov 2026; EIC Accelerator / Transition / STEP Scale Up 2021–2026', 'Finanzierungsrunden bis 11/2026; EIC Accelerator / Transition / STEP Scale Up 2021–2026'),
+  'src': L3('Tiskové zprávy o kolech, eic.ec.europa.eu, CORDIS (u každé položky odkaz)', 'Funding-round press releases, eic.ec.europa.eu, CORDIS (link on every item)', 'Pressemitteilungen zu Runden, eic.ec.europa.eu, CORDIS (Link bei jedem Eintrag)'),
+  'read': gr['meta']['updated']},
+ {'layer': L3('Top movers (regiony podle investic) a kalendář akcí', 'Top movers (regions by investment) and event calendar', 'Top Movers (Regionen nach Investitionen) und Veranstaltungskalender'),
+  'period': L3(f"oznámené investice 2020–2026; akce do {evMax}", f"announced investment 2020–2026; events to {evMax}", f"angekündigte Investitionen 2020–2026; Veranstaltungen bis {evMax}"),
+  'src': L3('Vládní a firemní oznámení, SEMI; weby pořadatelů', 'Government and company announcements, SEMI; organisers\' websites', 'Regierungs- und Unternehmensankündigungen, SEMI; Websites der Veranstalter'),
+  'read': gr['meta']['updated']},
+]
+assert T.count('/*__HOWTO__*/') == 1; T = T.replace('/*__HOWTO__*/', J(HOWTO))
 for anchor, ins, before in [('</head>', seg('GR_CSS'), True), ('</header>', seg('GR_NAV'), False),
                             ('<section class="strip" id="strip"></section>', '<div class="gtab on" id="gt-map">\n', True),
                             ('<footer id="foot"></footer>', '</div>\n' + seg('GR_SECTIONS'), True), ('</body>', js, True)]:

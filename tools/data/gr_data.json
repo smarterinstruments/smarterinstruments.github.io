@@ -6,7 +6,7 @@
    "cs": "Global and EU Semiconductor Value Chain Radar",
    "en": "Global and EU Semiconductor Value Chain Radar"
   },
-  "tag": "Alpha demo · GR 0.3",
+  "tag": "Alpha demo · GR 0.4",
   "hub": "https://smarterinstruments.github.io/"
  },
  "kpi": [
@@ -1672,8 +1672,6 @@
     }
    },
    "eu": [
-    "EIC Accelerator",
-    "EIC STEP Scale Up",
     "EuroHPC grant",
     {
      "cs": "IPCEI (žádost)",
@@ -1688,7 +1686,33 @@
    "rel": "verified",
    "scope": "EU",
    "lat": 51.4416,
-   "lon": 5.4697
+   "lon": 5.4697,
+   "eic": [
+    {
+     "p": {
+      "cs": "EIC Accelerator (projekt Axelera Europa)",
+      "en": "EIC Accelerator (Axelera Europa project)"
+     },
+     "y": 2023,
+     "u": "https://cordis.europa.eu/project/id/101145440"
+    },
+    {
+     "p": {
+      "cs": "EIC STEP Scale Up – 1. kohorta, €25 M",
+      "en": "EIC STEP Scale Up – first cohort, €25 M"
+     },
+     "y": 2025,
+     "u": "https://eic.ec.europa.eu/news/first-companies-put-forward-major-investments-under-eic-step-scale-scheme-2025-04-03_en"
+    },
+    {
+     "p": {
+      "cs": "EIC Fund spoluinvestor v kole $250 M",
+      "en": "EIC Fund co-investor in the $250 M round"
+     },
+     "y": 2026,
+     "u": "https://eic.ec.europa.eu/news/congratulations-axelera-ai-securing-more-eur200-million-funding-global-commercial-growth-2026-02-24_en"
+    }
+   ]
   },
   {
    "n": "Euclyd",
@@ -1742,7 +1766,6 @@
    },
    "eu": [
     "European Processor Initiative",
-    "EIC Fund",
     "France 2030"
    ],
    "traction": {
@@ -1753,7 +1776,25 @@
    "rel": "verified",
    "scope": "EU",
    "lat": 48.947,
-   "lon": 2.146
+   "lon": 2.146,
+   "eic": [
+    {
+     "p": {
+      "cs": "EIC Fund – první přímá investice (€15 M equity + €2,5 M grant, po EIC Accelerator 2021)",
+      "en": "EIC Fund – first direct investment (€15 M equity + €2.5 M grant, after EIC Accelerator 2021)"
+     },
+     "y": 2022,
+     "u": "https://eic.ec.europa.eu/news/european-innovation-council-eic-first-major-equity-investment-eic-fund-strategic-technology-europes-2022-06-14_en"
+    },
+    {
+     "p": {
+      "cs": "EIC STEP Scale Up – vybrán (podléhá due diligence)",
+      "en": "EIC STEP Scale Up – selected (subject to due diligence)"
+     },
+     "y": 2026,
+     "u": "https://eic.ec.europa.eu/news/eic-selects-new-european-scale-ups-step-scale-investments-2026-07-28_en"
+    }
+   ]
   },
   {
    "n": "Openchip",
@@ -1805,9 +1846,7 @@
      "en": "Ardian (Jul 2026); 2025: $46 M – Otium, EIC Fund"
     }
    },
-   "eu": [
-    "EIC Fund"
-   ],
+   "eu": [],
    "traction": {
     "cs": "Výroba J8",
     "en": "J8 production"
@@ -1816,7 +1855,25 @@
    "rel": "estimated",
    "scope": "EU",
    "lat": 48.813,
-   "lon": 2.236
+   "lon": 2.236,
+   "eic": [
+    {
+     "p": {
+      "cs": "EIC Accelerator (€12 M)",
+      "en": "EIC Accelerator (€12 M)"
+     },
+     "y": 2023,
+     "u": "https://design-reuse.com/news/55146/vsora-funding-european-innovation-council-accelerator-program.html"
+    },
+    {
+     "p": {
+      "cs": "EIC STEP Scale Up – vybrán (podléhá due diligence)",
+      "en": "EIC STEP Scale Up – selected (subject to due diligence)"
+     },
+     "y": 2026,
+     "u": "https://eic.ec.europa.eu/news/eic-selects-new-european-scale-ups-step-scale-investments-2026-07-28_en"
+    }
+   ]
   },
   {
    "n": "Semron",
@@ -1875,7 +1932,25 @@
    "rel": "estimated",
    "scope": "EU",
    "lat": 52.0365,
-   "lon": 4.325
+   "lon": 4.325,
+   "eic": [
+    {
+     "p": {
+      "cs": "EIC Accelerator (Spiking Neural Processor, €15 M grant + equity)",
+      "en": "EIC Accelerator (Spiking Neural Processor, €15 M grant + equity)"
+     },
+     "y": 2023,
+     "u": "https://cordis.europa.eu/project/id/190123060"
+    },
+    {
+     "p": {
+      "cs": "Portfolio EIC Fund",
+      "en": "EIC Fund portfolio"
+     },
+     "y": 2023,
+     "u": "https://eic.ec.europa.eu/eic-fund/eic-fund-portfolio/innatera-nanosystems-bv_en"
+    }
+   ]
   },
   {
    "n": "Fortaegis",
@@ -1956,9 +2031,7 @@
     "stage": "Series B",
     "lead": "–"
    },
-   "eu": [
-    "EIC Transition"
-   ],
+   "eu": [],
    "traction": {
     "cs": "Nová fabrika Delft",
     "en": "New Delft facility"
@@ -1967,7 +2040,33 @@
    "rel": "estimated",
    "scope": "EU",
    "lat": 52.0116,
-   "lon": 4.3571
+   "lon": 4.3571,
+   "eic": [
+    {
+     "p": {
+      "cs": "EIC Accelerator (DEMOQC, €7,5 M)",
+      "en": "EIC Accelerator (DEMOQC, €7.5 M)"
+     },
+     "y": 2022,
+     "u": "https://cordis.europa.eu/project/id/190163802"
+    },
+    {
+     "p": {
+      "cs": "EIC Transition (RE-CLIQS, €2,5 M)",
+      "en": "EIC Transition (RE-CLIQS, €2.5 M)"
+     },
+     "y": 2026,
+     "u": "https://cordis.europa.eu/project/id/101290564"
+    },
+    {
+     "p": {
+      "cs": "EIC STEP Scale Up – vybrán (kohorta duben 2026)",
+      "en": "EIC STEP Scale Up – selected (April 2026 cohort)"
+     },
+     "y": 2026,
+     "u": "https://eic.ec.europa.eu/news/eight-european-startups-set-receive-scale-funding-eic-under-step-scale-scheme-2026-04-27_en"
+    }
+   ]
   },
   {
    "n": "Codasip",
@@ -1995,7 +2094,17 @@
    "rel": "check",
    "scope": "EU",
    "lat": 49.1951,
-   "lon": 16.6068
+   "lon": 16.6068,
+   "eic": [
+    {
+     "p": {
+      "cs": "EIC Accelerator (Codasip GmbH, grant €2,5 M, blended finance)",
+      "en": "EIC Accelerator (Codasip GmbH, €2.5 M grant, blended finance)"
+     },
+     "y": 2022,
+     "u": "https://cordis.europa.eu/project/id/190101116"
+    }
+   ]
   },
   {
    "n": "Tropic Square",
@@ -2954,6 +3063,14 @@
   [
    "FFG – IPCEI AST Austria, stage 1 (decision Nov 2026)",
    "https://www.ffg.at/en/IPCEI-AST-1"
+  ],
+  [
+   "EIC – European Innovation Council: news, EIC Fund portfolio (Accelerator, Transition, STEP Scale Up selections)",
+   "https://eic.ec.europa.eu/"
+  ],
+  [
+   "CORDIS – EU research results (EIC project fact sheets)",
+   "https://cordis.europa.eu/"
   ]
  ],
  "eufund": [
