@@ -1,0 +1,1037 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}:root{--seg-software:var(--seg-apps);--seg-metrology:var(--seg-test);--seg-subsystems:var(--seg-eco);--seg-distribution:var(--seg-research);--seg-downstream:#64748B;--seg-ecosystem:#0891B2}
+.ssm{margin:0 0 2px}.chip.mem{color:var(--muted)}.chip.nonmem{border:1px dashed var(--muted);color:var(--muted);background:transparent}.vc-chip.nonmem{border-style:dashed}.chip.unv{color:var(--muted);border:1px dotted var(--muted);background:transparent;margin-left:4px}.chip.cf{margin-left:4px;background:var(--warn-bg);color:var(--warn);border:1px solid var(--warn)}.chip.cf.lo{background:var(--bad-bg,#fde8e8);color:var(--bad,#b42318);border-color:var(--bad,#b42318)}.vc-chip .unvm{opacity:.6;font-weight:700;margin-left:3px}
+.eco{margin:4px 0 6px;font-size:12.5px}.eco summary{cursor:pointer;color:var(--accent);font-weight:600;list-style:none}.eco summary::before{content:'+ ';}.eco[open] summary::before{content:'– ';}.eco dl{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:3px 8px;margin:6px 0 0;align-items:start}.eco dt{color:var(--muted);line-height:1.3}.eco dd{margin:0;min-width:0;overflow-wrap:anywhere;line-height:1.3;font-variant-numeric:tabular-nums}.eco-src{margin:6px 0 0;color:var(--muted);font-size:11.5px;line-height:1.35}.eco-src span{font-weight:600}.chip.eco-rel{margin-left:6px;font-weight:500}.chip.eco-rel.verified{color:var(--ok,#1a7f37);border:1px solid var(--ok,#1a7f37);background:transparent}.chip.eco-rel.estimated,.chip.eco-rel.mixed{color:var(--warn);border:1px solid var(--warn);background:transparent}
+.ipc{display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 4px}.chip.ipc{background:var(--warn-bg);color:var(--warn);border:1px solid var(--warn);font-weight:600}.chip.ipc:hover{text-decoration:underline}
+.rk .w a.wk{color:inherit;text-decoration:none;border-bottom:1px dotted var(--line2)}.rk .w a.wk:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.chip.src[href]{cursor:pointer}.chip.src[href]:hover{text-decoration:underline}
+.vcmap{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;align-items:start}
+.vc-stage{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px 12px;min-width:0}
+.vc-stage.wide{grid-column:1/-1}
+.vc-stage h3{margin:0 0 2px;font-size:14px;letter-spacing:.01em}
+.vc-stage .vc-n{font:11px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);margin-bottom:8px}
+.vc-seg{border-top:1px solid var(--line);padding:8px 0 4px}
+.vc-seg:first-of-type{border-top:0}
+.vc-seg h4{margin:0 0 6px;font-size:12px;font-weight:600;color:var(--muted);display:flex;justify-content:space-between;gap:8px}
+.vc-seg h4 code{font:11px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--accent);margin-right:6px}
+.vc-chips{display:flex;flex-wrap:wrap;gap:4px}
+.vc-chip{font:12px/1.1 inherit;padding:4px 7px 4px 6px;border:1px solid var(--line);border-left:3px solid var(--c,var(--accent));border-radius:7px;background:transparent;color:inherit;cursor:pointer;max-width:100%;text-align:left}
+.vc-chip:hover{background:var(--line)}
+.vc-chip.r1{box-shadow:inset 0 0 0 1px var(--ring1);font-weight:600}
+.vc-chip.r2{box-shadow:inset 0 0 0 1px var(--ring2)}
+.vc-chip .d{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px;vertical-align:1px;background:var(--ring4)}
+.vc-chip.r1 .d{background:var(--ring1)}.vc-chip.r2 .d{background:var(--ring2)}
+.vc-chip .ipcm{font:600 9px/1 inherit;color:var(--warn);border:1px solid var(--warn);border-radius:4px;padding:1px 3px;margin-left:4px;vertical-align:1px}
+.vc-stages{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.vc-stbtn{font:600 12px/1 inherit;padding:7px 11px;border-radius:999px;border:1px solid var(--line);background:transparent;color:inherit;cursor:pointer}
+.vc-stbtn:hover{background:var(--line)}
+.vc-stbtn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.vc-stbtn .n{opacity:.7;margin-left:5px;font-weight:500}
+#vcmap .vc-chip.qdim{opacity:.12}
+#vcmap .vc-seg.qhide,#vcmap .vc-stage.qhide{display:none}
+.vc-flow{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:0 0 12px;color:var(--muted);font-size:12px}
+.vc-flow b{color:inherit;font-weight:600}
+.vc-legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--muted);margin:12px 0 0}
+.card.hl{outline:2px solid var(--accent);outline-offset:2px}
+@media (min-width:1100px){.vcmap{grid-template-columns:repeat(4,1fr)}}
+.chip.bca-partner{color:var(--text);border:1px solid var(--accent,#2563eb);background:transparent}.chip.bca-listed{color:var(--muted);border:1px solid var(--muted);background:transparent}.chip.bca-operator{color:var(--text);border:1px solid var(--accent,#2563eb);background:var(--accent-bg,rgba(37,99,235,.08))}
+.radarwrap.full{display:block}.key.keyfull{margin:12px 0 26px}.key.keyfull .rk.legend{padding:10px 16px 12px}.key.keyfull .rk.legend .lis{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2px 22px}.key.keyfull .rk.legend .seglist{display:flex;flex-wrap:wrap;gap:4px 16px}
+.cafoot{margin:6px 0 18px}.cafoot h2{margin:18px 0 8px}.cagrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.ca{background:var(--card,var(--panel));border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}.ca .v{font-size:26px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}.ca .v small{font-size:13px;color:var(--muted);font-weight:500}.ca .l{font-weight:600;margin-top:2px}.ca .s{font-size:12px;color:var(--muted);line-height:1.35;margin-top:4px;overflow-wrap:anywhere}.ca .s a{color:var(--accent);text-decoration:none}.ca .s a:hover{text-decoration:underline}.canote{font-size:12px;color:var(--muted);margin:8px 0 0;line-height:1.4}
+</style></head><body>
+<title>Semiconductor Value Chain Radar – Sweden preview</title>
+<meta name="description" content="Weekly radar of what the members of the Czech National Semiconductor Cluster publish: products, investments, projects, events, partnerships and awards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* CNSC brand: cleanroom light, brand blue #0066B5 (from the member catalogue); dark theme is its own set of steps */
+:root{
+  --bg:#EEF1F4; --panel:#FFFFFF; --panel2:#F6F8FA; --ink:#10161D; --muted:#5A6672; --faint:#8A96A3; --line:#D6DCE2; --line2:#E6EAEE;
+  --blue:#0066B5; --blue-deep:#004C86; --blue-soft:#E3EEF8; --chip:#101820; --chip-ink:#E8EDF2; --chip-line:rgba(255,255,255,.16);
+  --ring1:#0066B5; --ring2:#4A86C5; --ring3:#9DB7D3; --ring4:#C9D1D9; --warn:#B45309; --warn-bg:#FFF4E0;
+  --seg-design:#0066B5; --seg-materials:#D97706; --seg-fab:#0D9488; --seg-equipment:#7C3AED; --seg-test:#DB2777; --seg-apps:#65A30D; --seg-research:#B91C1C; --seg-eco:#16A34A;
+  --shadow:0 12px 30px -18px rgba(20,80,143,.35);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0E131A; --panel:#161D27; --panel2:#1B2330; --ink:#E8EDF2; --muted:#A5AFBC; --faint:#6F7A89; --line:#2A3441; --line2:#222B37;
+  --blue:#3B8FD9; --blue-deep:#6FAEE8; --blue-soft:#1A2A3D; --chip:#0B1017; --chip-ink:#E8EDF2; --chip-line:rgba(255,255,255,.14);
+  --ring1:#3B8FD9; --ring2:#2F6AA3; --ring3:#2A4866; --ring4:#273140; --warn:#F2B35A; --warn-bg:#2A2110;
+  --seg-design:#3B8FD9; --seg-materials:#D97706; --seg-fab:#0D9488; --seg-equipment:#8B5CF6; --seg-test:#EC4899; --seg-apps:#65A30D; --seg-research:#C2410C; --seg-eco:#16A34A;
+  --shadow:0 12px 30px -18px rgba(0,0,0,.6); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0E131A; --panel:#161D27; --panel2:#1B2330; --ink:#E8EDF2; --muted:#A5AFBC; --faint:#6F7A89; --line:#2A3441; --line2:#222B37;
+  --blue:#3B8FD9; --blue-deep:#6FAEE8; --blue-soft:#1A2A3D; --chip:#0B1017; --chip-ink:#E8EDF2; --chip-line:rgba(255,255,255,.14);
+  --ring1:#3B8FD9; --ring2:#2F6AA3; --ring3:#2A4866; --ring4:#273140; --warn:#F2B35A; --warn-bg:#2A2110;
+  --seg-design:#3B8FD9; --seg-materials:#D97706; --seg-fab:#0D9488; --seg-equipment:#8B5CF6; --seg-test:#EC4899; --seg-apps:#65A30D; --seg-research:#C2410C; --seg-eco:#16A34A;
+  --shadow:0 12px 30px -18px rgba(0,0,0,.6); color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.4;-webkit-font-smoothing:antialiased;font-size:15px}
+.mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:20px}
+a{color:var(--blue)}
+h1,h2,h3,h4{font-family:"Space Grotesk",Inter,sans-serif;text-wrap:balance;letter-spacing:-.01em}
+.strip{display:flex;flex-wrap:wrap;gap:6px 18px;padding:14px 0 10px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line);align-items:center}
+.strip b{color:var(--ink);font-weight:600}
+.strip .sp{flex:1}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--panel)}
+.lang button{font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;letter-spacing:.08em;padding:5px 11px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.lang button.on{background:var(--blue);color:#fff}
+.hero{padding:18px 0 4px;display:grid;grid-template-columns:1fr auto;gap:12px 32px;align-items:end}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.eyebrow::before{content:"";width:30px;height:2px;background:var(--blue)}
+h1{font-weight:700;font-size:clamp(24px,3.4vw,38px);line-height:1.1;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+h1 #h1t{white-space:nowrap}
+h1 .alpha{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--warn);border:1px solid var(--warn);border-radius:6px;padding:4px 8px;font-weight:600;line-height:1.2}
+h1 .fb{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);border:1px solid var(--blue);border-radius:6px;padding:4px 10px;font-weight:600;text-decoration:none;white-space:nowrap;line-height:1.2}
+h1 .fb:hover{background:var(--blue);color:#fff}
+.lede{max-width:none;margin-top:8px;font-size:16px;color:var(--muted)}
+.logo{height:64px;width:auto;display:block;justify-self:end}
+.banner{margin:18px 0 6px;background:var(--warn-bg);border:1px solid color-mix(in srgb,var(--warn) 45%,transparent);border-radius:10px;padding:10px 14px;font-size:13.5px;color:var(--ink)}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;margin:14px 0 0;border-bottom:1px solid var(--line)}
+.tabs button{font:inherit;font-weight:600;font-size:14px;padding:10px 14px;border:0;border-bottom:2px solid transparent;background:transparent;color:var(--muted);cursor:pointer;margin-bottom:-1px}
+.tabs button[aria-selected="true"]{color:var(--blue);border-bottom-color:var(--blue)}
+.tabs a.ext{font:inherit;font-weight:600;font-size:14px;padding:10px 14px;border-bottom:2px solid transparent;color:var(--muted);text-decoration:none;margin-bottom:-1px;margin-left:auto}
+.tabs a.ext:hover{color:var(--blue)}
+.panel{display:none;padding:16px 0 28px}
+.panel.on{display:block}
+h2{font-size:22px;font-weight:600;margin:0 0 6px}
+.sub{color:var(--muted);max-width:none;margin-bottom:12px}
+.fine{font-size:12.5px;color:var(--muted);max-width:80ch}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:2px 0 14px}
+.st{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px 9px;min-width:0}
+.st .v{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:34px;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.st .l{margin-top:6px;font-weight:600;font-size:14px;line-height:1.3}
+.st .s{margin-top:4px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted);line-height:1.4}
+/* radar */
+.radarwrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(250px,.7fr);gap:16px;align-items:start}
+.radar{background:var(--chip);border-radius:16px;padding:12px;position:relative;box-shadow:0 24px 60px -28px rgba(12,24,38,.45)}
+.radar svg{display:block;width:100%;height:auto}
+.key{display:flex;flex-direction:column;gap:7px}
+.rk{border-left:3px solid var(--c);padding:6px 0 6px 12px;background:var(--panel);border-radius:0 8px 8px 0}
+.rk .n{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.rk .t{font-weight:600;font-size:15px}
+.rk .w{font-size:12.5px;color:var(--muted);margin-top:2px}
+.seglist{display:flex;flex-wrap:wrap;gap:6px 14px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted);margin-top:4px}
+.centre{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:10px;padding:12px 16px 11px;margin-bottom:10px}
+.centre .ch{display:flex;justify-content:space-between;gap:12px 20px;align-items:flex-start;flex-wrap:wrap}
+.centre h3{font-family:"Space Grotesk",sans-serif;font-size:19px;font-weight:700;margin:0;letter-spacing:-.01em}
+.centre .kind{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-top:3px}
+.centre .links{display:flex;gap:14px;flex-wrap:wrap;font-family:"IBM Plex Mono",monospace;font-size:12px}
+.centre .lead{font-size:13.5px;margin-top:10px}
+.centre .lead .ln{color:var(--muted)}
+.centre p{font-size:14px;color:var(--ink);margin:8px 0 0;max-width:78ch}
+.centre .facts{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.5}
+.centre h4{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:10px 0 4px;display:flex;gap:10px;align-items:baseline}
+.centre h4 .cnt{font-weight:400;letter-spacing:0;text-transform:none;color:var(--faint)}
+.centre .parts{display:flex;flex-wrap:wrap;gap:6px 8px}
+.centre .cp{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;background:var(--bg)}
+.centre .cp i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--muted);background:transparent;flex:0 0 auto}
+.centre .cp.m{border-color:var(--c);color:var(--ink)}
+.centre .cp.m i{background:var(--c);border-color:var(--c)}
+.centre .cp em{font-style:normal;color:var(--muted);font-size:11.5px}
+.centre .item{padding-top:6px}
+.centre .csrc{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--faint);margin-top:10px;line-height:1.5}
+.centre .csrc a{color:var(--muted)}
+.rk.legend{border-left-style:dashed}
+.rk.legend .li{font-size:12.5px;color:var(--muted);margin-top:5px;line-height:1.4}
+.rk.legend .li b{color:var(--ink);font-weight:600}
+.rk.legend .seglist{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line2)}
+.seglist i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:-1px;background:var(--c)}
+.tip{position:absolute;pointer-events:none;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12.5px;line-height:1.35;box-shadow:var(--shadow);max-width:260px;display:none;z-index:5}
+.tip b{display:block;font-family:"Space Grotesk",sans-serif;font-size:14px}
+.tip .m{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted)}
+/* top list */
+.top{margin-top:26px}
+.item{display:grid;grid-template-columns:92px 1fr;gap:2px 16px;padding:7px 0;border-bottom:1px solid var(--line2)}
+.item .d{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted);padding-top:3px;font-variant-numeric:tabular-nums}
+.item .t{font-size:14.5px}
+.item .meta{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:6px;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.03em;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--ink);background:var(--panel);text-decoration:none}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--c);display:inline-block}
+.chip.ty{background:var(--blue-soft);border-color:transparent;color:var(--ink)}
+.chip.src{color:var(--muted)}
+.item .t a{color:var(--blue)}
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;align-items:center}
+.filters button{font:inherit;font-size:12.5px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.filters button:disabled{opacity:.45;cursor:not-allowed}
+.filters button .n{font-size:11px;opacity:.75;margin-left:3px;font-variant-numeric:tabular-nums}
+.filters .lb{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 2px 0 4px}
+.filters .sep{width:1px;height:20px;background:var(--line);margin:0 4px}
+.count{font-size:13px;color:var(--muted);margin:-4px 0 12px}
+.count b{color:var(--ink);font-weight:600}
+.count a{color:var(--blue)}
+.empty{padding:16px 0;color:var(--muted)}
+/* members */
+.stage{margin:16px 0 4px}
+.stage-head{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--ink);padding-bottom:5px;margin-bottom:10px}
+.stage-head .code{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--c)}
+.stage-head h3{font-size:19px;font-weight:600}
+.stage-head .sc{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;align-items:start}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:11px 13px 10px;display:flex;flex-direction:column;gap:6px;min-width:0;border-top:3px solid var(--c)}
+.card .hd{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.card h4{font-size:15.5px;font-weight:600;line-height:1.25}
+.card .city{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.05em;color:var(--muted);white-space:nowrap;padding-top:3px}
+.card p{font-size:13px;color:var(--muted);flex:1}
+.card .last{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted);display:flex;align-items:center;gap:7px}
+.card .last i{width:9px;height:9px;border-radius:50%;background:var(--rc);display:inline-block;flex:none}
+.card .links{display:flex;gap:12px;flex-wrap:wrap;font-family:"IBM Plex Mono",monospace;font-size:11.5px}
+.card .links a{text-decoration:none;border-bottom:1px solid transparent}
+.card .links a:hover{border-bottom-color:var(--blue)}
+.card .note{font-size:11.5px;color:var(--warn)}
+.card .tr{display:inline-flex;align-items:center;gap:5px;font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.04em;color:var(--blue);background:var(--blue-soft);border-radius:999px;padding:2px 8px;align-self:flex-start}
+.offer{border-top:1px dashed var(--line);padding-top:8px;margin-top:2px}
+.offer summary{cursor:pointer;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--blue);list-style:none;display:flex;align-items:center;gap:6px}
+.offer summary::-webkit-details-marker{display:none}
+.offer summary::before{content:"+";display:inline-block;width:14px;height:14px;border:1px solid var(--blue);border-radius:4px;font-size:11px;line-height:12px;text-align:center}
+.offer[open] summary::before{content:"\2013"}
+.offer .ob{margin-top:8px;display:flex;flex-direction:column;gap:8px}
+.offer h5{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 3px}
+.offer ul{padding-left:16px;margin:0;font-size:12.5px;color:var(--ink)}
+.offer li{margin:2px 0}
+.offer .oi{font-size:12.5px;padding:3px 0;border-bottom:1px dashed var(--line2)}
+.offer .oi:last-child{border-bottom:0}
+.offer .oi b{font-weight:600;display:block;font-size:12.5px}
+.offer .oi span{color:var(--muted);white-space:pre-line}
+.offer .train{font-size:12.5px;background:var(--blue-soft);border-radius:8px;padding:6px 9px}
+.offer .osrc{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--faint)}
+/* events */
+.ev{display:grid;grid-template-columns:130px 1fr;gap:2px 16px;padding:7px 0;border-bottom:1px solid var(--line2)}
+.ev .w{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--ink);font-weight:600}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.about h3{font-size:16px;margin:0 0 6px}
+.about p,.about li{font-size:14px;color:var(--muted)}
+.about ul{padding-left:18px;margin:4px 0 14px}
+.about .box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:10px}
+.about code{font-family:"IBM Plex Mono",monospace;font-size:12.5px;background:var(--panel2);padding:1px 5px;border-radius:4px}
+footer{border-top:1px solid var(--line);padding:12px 0 28px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 22px}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.radarwrap{grid-template-columns:1fr}.about{grid-template-columns:1fr}.hero{grid-template-columns:1fr}.logo{justify-self:start;height:52px}}
+@media(max-width:560px){.item,.ev{grid-template-columns:1fr}.st .v{font-size:28px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+/* search across tabs */
+.tabs .qwrap{display:flex;align-items:center;gap:6px;padding:5px 0;margin-left:10px}
+.tabs .qwrap input{width:190px;max-width:44vw;border:1.5px solid var(--blue);border-radius:999px;color:var(--ink);font:600 13px Inter,sans-serif;padding:6px 12px 6px 30px;background-color:var(--blue-soft);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230066B5' stroke-width='3' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m21 21-4.5-4.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:9px center;background-size:14px;transition:width .15s}
+.tabs .qwrap input:focus{width:260px;outline:2px solid var(--blue);outline-offset:1px}
+.tabs .qwrap input::placeholder{color:var(--muted);opacity:1}
+.tabs .qwrap .cnt{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;color:var(--blue);white-space:nowrap}
+.tabs .qwrap .clr{background:none;border:1px solid var(--line);color:var(--muted);border-radius:50%;width:22px;height:22px;line-height:1;font:600 12px Inter,sans-serif;cursor:pointer;padding:0}
+.tabs .qwrap .clr:hover{color:var(--ink);border-color:var(--blue)}
+.qhit-badge{font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:600;color:#fff;background:var(--blue);border-radius:999px;padding:1px 6px;margin-left:6px;vertical-align:1px}
+.item.qhide,.card.qhide,.centre.qhide,.ev.qhide,.about .box.qhide{display:none!important}
+#radarSvg g.dot.qdim{opacity:.15}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .tabs .qwrap input{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233B8FD9' stroke-width='3' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m21 21-4.5-4.5'/%3E%3C/svg%3E")}}
+:root[data-theme="dark"] .tabs .qwrap input{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233B8FD9' stroke-width='3' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m21 21-4.5-4.5'/%3E%3C/svg%3E")}
+</style>
+
+<div class="wrap">
+  <div class="strip" id="strip"></div>
+  <div class="hero">
+    <div>
+      <div class="eyebrow" id="eyebrow"></div>
+      <h1><span id="h1t"></span><span class="alpha" id="alphaTag"></span><a class="fb" id="fbBtn" href="mailto:cerny@semicz.eu?subject=Radar%20hodnotov%C3%A9ho%20%C5%99et%C4%9Bzce%20%E2%80%93%20zp%C4%9Btn%C3%A1%20vazba"></a></h1>
+    </div>
+    <img class="logo" alt="Czech National Semiconductor Cluster" src="https://www.semicz.cz/wp-content/uploads/2024/12/Cropped_Czech-National-Main-Logo-800x600-1.png" onerror="this.style.display='none'">
+  </div>
+  <p class="lede" id="lede"></p>
+
+  <nav class="tabs" role="tablist" id="tabs"></nav>
+
+  <section class="panel on" id="p-overview" role="tabpanel">
+    <div class="stats" id="stats"></div>
+    <div class="cafoot" id="cafoot"></div>
+    <h2 id="radarH"></h2>
+    <p class="sub" id="radarSub"></p>
+    <div class="radarwrap full">
+      <div class="radar"><div id="radarSvg"></div><div class="tip" id="tip"></div></div>
+    </div>
+    <div class="key keyfull" id="key"></div><div class="seglist" id="seglist" hidden></div>
+    <div class="top">
+      <h2 id="topH"></h2>
+      <p class="sub" id="topSub"></p>
+      <div id="topList"></div>
+    </div>
+  </section>
+
+  <section class="panel" id="p-map" role="tabpanel">
+    <h2 id="mapH"></h2>
+    <p class="sub" id="mapSub"></p>
+    <div class="vc-stages" id="vcstages" role="group"></div>
+    <div class="vcmap" id="vcmap"></div>
+    <div class="vc-legend" id="vclegend"></div>
+  </section>
+  <section class="panel" id="p-news" role="tabpanel">
+    <h2 id="newsH"></h2>
+    <p class="sub" id="newsSub"></p>
+    <div class="filters" id="filters"></div>
+    <p class="count" id="newsCount"></p>
+    <div id="newsList"></div>
+  </section>
+
+  <section class="panel" id="p-members" role="tabpanel">
+    <h2 id="memH"></h2>
+    <p class="sub" id="memSub"></p>
+    <div id="memberList"></div>
+  </section>
+
+  <section class="panel" id="p-centres" role="tabpanel">
+    <h2 id="cenH"></h2>
+    <p class="sub" id="cenSub"></p>
+    <div id="centreList"></div>
+  </section>
+
+  <section class="panel" id="p-events" role="tabpanel">
+    <h2 id="evH"></h2>
+    <p class="sub" id="evSub"></p>
+    <div id="evList"></div>
+  </section>
+
+  <section class="panel" id="p-about" role="tabpanel">
+    <h2 id="abH"></h2>
+    <div class="about" id="about"></div>
+  </section>
+
+  <footer id="foot"></footer>
+</div>
+
+<script type="application/json" id="radar-data">
+{
+  "meta": {"edition": "preview 2", "updated": "2026-11-17", "built": "2026-11-29", "status": "alpha", "chipsact": {"foak": 0, "ccc": {"n": "SCCC – Swedish Chips Competence Centre", "host": "Lund University, KTH, Chalmers", "u": "https://acccess.eu/network"}, "pl": [{"n": "WBG", "sites": "KTH, Linköping University, Lund University, Chalmers", "u": "https://cordis.europa.eu/project/id/101183211"}, {"n": "Q-PLANET", "sites": "Svenska Laserfabriken (Rimbo)", "u": "https://cordis.europa.eu/project/id/101291743"}], "det": [], "ipcei": {"n": 0, "prog": "", "names": "", "note": "Sweden is not a participating state of IPCEI ME 2018 or ME/CT 2023", "u": "https://competition-policy.ec.europa.eu/state-aid/ipcei_en"}, "esra": {"n": 2, "regions": "Östergötland, Skåne", "u": "https://www.esra-org.eu/"}, "sea": {"t": "OpenTech, Lund (member)", "u": "https://www.silicon-europe.eu/"}}, "hub": "https://smarterinstruments.github.io/", "org": "Czech National Semiconductor Cluster, z.s.", "contact": "info@semicz.cz", "web": "https://www.semicz.cz", "linkedin": "https://www.linkedin.com/company/cz_semi_cluster/", "region": "SE", "batches": 2, "events_total": 23, "events_sourced": 0, "title": {"cs": "Radar polovodičového hodnotového řetězce – Švédsko (náhled)", "en": "Semiconductor Value Chain Radar – Sweden (preview)", "de": "Radar der Halbleiter-Wertschöpfungskette – Schweden (Vorschau)"}, "lede": {"cs": "Co firmy a instituce švédského polovodičového ekosystému zveřejňují, od návrhu čipů přes zařízení, subsystémy a materiály po výrobu, výzkum a politiku – doplněno o základní ekonomické údaje. Seznam organizací a jejich zařazení do taxonomie CNSC vychází z rešerše CNSC ve veřejných zdrojích (2 dávek) a je pracovní; anglické texty jsou překladem CNSC, český text rešerše zůstává v CZ pohledu.", "en": "What companies and institutes in the Swedish semiconductor ecosystem publish, from chip design through equipment, subsystems and materials to fabrication, research and policy – with basic economic data. The organisation list and its classification into the CNSC taxonomy come from CNSC research in public sources (2 batches) and are provisional; English texts are CNSC translations of the research notes, the Czech original stays in the CZ view. Google Maps and Google Earth links lead to each organisation's site.", "de": "Was Unternehmen und Institute des schwedischen Halbleiter-Ökosystems veröffentlichen, vom Chipdesign über Anlagen, Subsysteme und Materialien bis zu Fertigung, Forschung und Politik – ergänzt um wirtschaftliche Eckdaten. Die Liste der Organisationen und ihre Zuordnung zur CNSC-Taxonomie stammen aus CNSC-Recherchen in öffentlichen Quellen (2 Lieferungen) und sind vorläufig; die Texte liegen noch in der Recherchesprache vor."}},
+  "segments": [
+    {"id": "design", "code": "01", "cs": "Návrh čipů a IP", "en": "Chip design & IP", "c": {"l": "#0066B5", "d": "#3B8FD9"}, "de": "Chipdesign & IP"},
+    {"id": "software", "code": "02", "cs": "Software pro čipy", "en": "Software for chips", "c": {"l": "#65A30D", "d": "#65A30D"}, "de": "Software für Chips"},
+    {"id": "equipment", "code": "03", "cs": "Zařízení", "en": "Equipment", "c": {"l": "#7C3AED", "d": "#8B5CF6"}, "de": "Anlagen"},
+    {"id": "metrology", "code": "04", "cs": "Metrologie", "en": "Metrology", "c": {"l": "#DB2777", "d": "#EC4899"}, "de": "Messtechnik"},
+    {"id": "subsystems", "code": "05", "cs": "Subsystémy a služby", "en": "Subsystems & services", "c": {"l": "#D97706", "d": "#D97706"}, "de": "Subsysteme & Dienstleistungen"},
+    {"id": "materials", "code": "06", "cs": "Materiály", "en": "Materials", "c": {"l": "#0D9488", "d": "#0D9488"}, "de": "Materialien"},
+    {"id": "fab", "code": "07", "cs": "Výroba a pouzdření", "en": "Fab & packaging", "c": {"l": "#B91C1C", "d": "#C2410C"}, "de": "Fertigung & Packaging"},
+    {"id": "distribution", "code": "08", "cs": "Distribuce", "en": "Distribution", "c": {"l": "#16A34A", "d": "#16A34A"}, "de": "Distribution"},
+    {"id": "downstream", "code": "09", "cs": "Aplikace a systémy", "en": "Applications & systems", "c": {"l": "#64748B", "d": "#94A3B8"}, "de": "Anwendungen & Systeme"},
+    {"id": "ecosystem", "code": "10", "cs": "Výzkum, vzdělávání, klastry", "en": "Research, skills & clusters", "c": {"l": "#0891B2", "d": "#22D3EE"}, "de": "Forschung, Bildung, Cluster"}
+  ],
+  "rings": [
+    {"n": 1, "days": 7, "cs": "Tento týden", "en": "This week", "desc_cs": "veřejná aktivita za posledních 7 dní", "desc_en": "public activity in the last 7 days", "de": "Diese Woche", "zh": "本週", "desc_de": "öffentliche Aktivität in den letzten 7 Tagen", "nl": "Deze week", "desc_nl": "openbare activiteit in de laatste 7 dagen", "desc_zh": "過去7天內的公開動態"},
+    {"n": 2, "days": 31, "cs": "Tento měsíc", "en": "This month", "desc_cs": "poslední aktivita před 8–31 dny", "desc_en": "last activity 8–31 days ago", "de": "Diesen Monat", "zh": "本月", "desc_de": "letzte Aktivität vor 8–31 Tagen", "nl": "Deze maand", "desc_nl": "laatste activiteit 8–31 dagen geleden", "desc_zh": "最近動態在8–31天前"},
+    {"n": 3, "days": 92, "cs": "Toto čtvrtletí", "en": "This quarter", "desc_cs": "poslední aktivita před 32–92 dny", "desc_en": "last activity 32–92 days ago", "de": "Dieses Quartal", "zh": "本季", "desc_de": "letzte Aktivität vor 32–92 Tagen", "nl": "Dit kwartaal", "desc_nl": "laatste activiteit 32–92 dagen geleden", "desc_zh": "最近動態在32–92天前"},
+    {"n": 4, "days": null, "cs": "Bez sledované aktivity", "en": "No tracked activity", "desc_cs": "déle než čtvrtletí nic, nebo sledování teprve začíná", "desc_en": "nothing for more than a quarter, or tracking has just begun", "de": "Keine erfasste Aktivität", "zh": "無紀錄動態", "desc_de": "seit über einem Quartal nichts, oder die Beobachtung beginnt gerade", "nl": "Geen geregistreerde activiteit", "desc_nl": "meer dan een kwartaal niets, of het volgen is net begonnen", "desc_zh": "超過一季無動態，或剛開始追蹤"}
+  ],
+  "types": [
+    {"id": "launch", "cs": "Produkt / technologie", "en": "Product / technology", "de": "Produkt / Technologie", "nl": "Product / technologie", "zh": "產品/技術"},
+    {"id": "invest", "cs": "Investice a expanze", "en": "Investment & expansion", "de": "Investition & Expansion", "nl": "Investering & uitbreiding", "zh": "投資與擴張"},
+    {"id": "project", "cs": "Projekt / grant", "en": "Project / grant", "de": "Projekt / Förderung", "nl": "Project / subsidie", "zh": "專案/補助"},
+    {"id": "event", "cs": "Akce a vystoupení", "en": "Event / talk", "de": "Veranstaltung / Vortrag", "nl": "Evenement / lezing", "zh": "活動/報告"},
+    {"id": "partner", "cs": "Partnerství / MoU", "en": "Partnership / MoU", "de": "Partnerschaft / MoU", "nl": "Partnerschap / MoU", "zh": "合作/備忘錄"},
+    {"id": "award", "cs": "Ocenění", "en": "Award", "de": "Auszeichnung", "nl": "Prijs", "zh": "獎項"},
+    {"id": "people", "cs": "Lidé a vedení", "en": "People & leadership", "de": "Personen & Führung", "nl": "Mensen & leiderschap", "zh": "人事與管理層"},
+    {"id": "media", "cs": "Podcast / video", "en": "Podcast / video", "de": "Podcast / Video"},
+    {"id": "finance", "cs": "Finanční výsledky", "en": "Financial results", "de": "Finanzergebnisse"}
+  ],
+  "sourcesKinds": [
+    {"id": "linkedin", "cs": "LinkedIn stránka firmy", "en": "Company LinkedIn page"},
+    {"id": "web", "cs": "Web firmy nebo instituce", "en": "Company or institute website", "de": "Website des Unternehmens oder Instituts"},
+    {"id": "press", "cs": "Tisková zpráva / newsroom firmy", "en": "Company newsroom / press release", "de": "Pressemitteilung / Newsroom des Unternehmens"},
+    {"id": "member", "cs": "Zasláno firmou", "en": "Sent by the company"},
+    {"id": "cnsc", "cs": "Kanály CNSC", "en": "CNSC channels"},
+    {"id": "youtube", "cs": "YouTube kanál firmy", "en": "Company YouTube channel", "de": "YouTube-Kanal des Unternehmens"},
+    {"id": "fair", "cs": "Veletrh / konference", "en": "Trade fair / conference", "de": "Messe / Konferenz"}
+  ],
+  "members": [
+    {"id": "mycronic-ab", "n": "Mycronic AB", "nn": null, "short": "Mycronic", "city": "Täby (SE)", "cc": "SE", "url": "https://www.mycronic.com", "s": "equipment", "acadChip": false, "partnerIn": [], "cs": "2.1 Zařízení pro výrobu waferů. Mask writers (laserová litografie pro fotomasky) & SMT montážní systémy. Produkty a služby: SLX laserové mask writery pro polovodiče a displeje, SMT pick-and-place, dispense systémy", "en": "2.1 Wafer-fab equipment. Mask writers (laser lithography for photomasks) and SMT assembly systems. Products and services: SLX laser mask writers for semiconductors and displays, SMT pick-and-place, dispensing systems", "de": "2.1 Waferfertigungsanlagen. Mask writers (laser lithography for photomasks) and SMT assembly systems. Products and services: SLX laser mask writers for semiconductors and displays, SMT pick-and-place, dispensing systems", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@MycronicAB", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "2.1", "raw": "2.1 / 2.3", "gm": "https://www.google.com/maps/search/?api=1&query=Mycronic%20AB%2C%20T%C3%A4by%2C%20Sweden", "ge": "https://earth.google.com/web/search/Mycronic+AB%2C+T%C3%A4by/", "codes2": "2.3", "eco": {"legal": {"cs": "Veřejně obchodovaná (Nasdaq Stockholm: MYCR)", "en": "Listed (Nasdaq Stockholm: MYCR)", "de": "Listed (Nasdaq Stockholm: MYCR)"}, "emp_by": {"cs": "~950", "en": "~950", "de": "~950"}, "emp_g": {"cs": "~2 300", "en": "~2,300", "de": "~2,300"}, "rev": {"cs": "9,75 mld. SEK (~860 mil. EUR, výhled FY26)", "en": "SEK 9.75 bn (~EUR 860 m, FY26 outlook)", "de": "SEK 9.75 bn (~EUR 860 m, FY26 outlook)"}, "rel": "verified"}, "oid": "SE-01", "batch": "davka_01", "verif": "", "dconf": "verified"},
+    {"id": "hexagon-ab-manufacturing-intelligence", "n": "Hexagon AB (Manufacturing Intelligence)", "nn": null, "short": "Hexagon", "city": "Stockholm (SE)", "cc": "SE", "url": "https://hexagon.com", "s": "metrology", "acadChip": false, "partnerIn": [], "cs": "2.2 Metrologie, inspekce, mikroskopie. 3D metrologie, NDT inspekce, CAD/CAM a digitální dvojčata výroby. Produkty a služby: 3D optická a CT metrologie, Volume Graphics software, průmyslová radiografie a AI inspekce", "en": "2.2 Metrology, inspection, microscopy. 3D optical and CT metrology, Volume Graphics software, industrial radiography and AI inspection. Products and services: 3D optical and CT metrology, Volume Graphics software, industrial radiography and AI inspection", "de": "2.2 Messtechnik, Inspektion, Mikroskopie. 3D optical and CT metrology, Volume Graphics software, industrial radiography and AI inspection. Products and services: 3D optical and CT metrology, Volume Graphics software, industrial radiography and AI inspection", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@HexagonMI", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "2.2", "raw": "2.2 / 1.4", "gm": "https://www.google.com/maps/search/?api=1&query=Hexagon%20AB%2C%20Stockholm%2C%20Sweden", "ge": "https://earth.google.com/web/search/Hexagon+AB%2C+Stockholm/", "codes2": "1.4", "eco": {"legal": {"cs": "Veřejně obchodovaná (Nasdaq Stockholm: HEXA B)", "en": "Listed (Nasdaq Stockholm: HEXA B)", "de": "Listed (Nasdaq Stockholm: HEXA B)"}, "emp_by": {"cs": "~1 200", "en": "~1,200", "de": "~1,200"}, "emp_g": {"cs": "~16 000", "en": "~16,000", "de": "~16,000"}, "rev": {"cs": "~3,7 mld. EUR (skupina, ~5,4 mld. EUR vč. akvizic)", "en": "~EUR 3.7 bn (group, ~EUR 5.4 bn incl. acquisitions)", "de": "~EUR 3.7 bn (group, ~EUR 5.4 bn incl. acquisitions)"}, "rel": "verified"}, "oid": "SE-02", "batch": "davka_01", "verif": "", "dconf": "verified"},
+    {"id": "alixlabs-ab", "n": "AlixLabs AB", "nn": null, "short": "AlixLabs", "city": "Lund (SE)", "cc": "SE", "url": "https://alixlabs.com", "s": "equipment", "acadChip": false, "partnerIn": [], "cs": "2.1 Zařízení pro výrobu waferů. Zařízení pro Atomic Layer Etching Pitch Splitting (APS™) pro sub-2nm uzly. Produkty a služby: APS™ (Atomic Pitch Splitting) a platforma Sax Forma snižující náklady a spotřebu energie litografie", "en": "2.1 Wafer-fab equipment. APS (Atomic Pitch Splitting) and the Sax Forma platform, cutting the cost and energy consumption of lithography. Products and services: APS (Atomic Pitch Splitting) and the Sax Forma platform reducing lithography cost and energy consumption", "de": "2.1 Waferfertigungsanlagen. APS (Atomic Pitch Splitting) and the Sax Forma platform, cutting the cost and energy consumption of lithography. Products and services: APS (Atomic Pitch Splitting) and the Sax Forma platform reducing lithography cost and energy consumption", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@alixlabsab8775", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "2.1", "raw": "2.1", "gm": "https://www.google.com/maps/search/?api=1&query=AlixLabs%20AB%2C%20Lund%2C%20Sweden", "ge": "https://earth.google.com/web/search/AlixLabs+AB%2C+Lund/", "codes2": "", "eco": {"legal": {"cs": "Soukromá AB (spin-off z Lund University, VC-backed)", "en": "Private AB (Lund University spin-off, VC-backed)", "de": "Private AB (Lund University spin-off, VC-backed)"}, "emp_by": {"cs": "~35", "en": "~35", "de": "~35"}, "emp_g": {"cs": "~35", "en": "~35", "de": "~35"}, "rev": {"cs": "~8 mil. EUR (odhad po Series A 14,1 mil. EUR)", "en": "~EUR 8 m (estimate after the EUR 14.1 m Series A)", "de": "~EUR 8 m (estimate after the EUR 14.1 m Series A)"}, "rel": "estimated"}, "oid": "SE-03", "batch": "davka_01", "verif": "", "dconf": "estimated"},
+    {"id": "excillum-ab", "n": "Excillum AB", "nn": null, "short": "Excillum", "city": "Kista (SE)", "cc": "SE", "url": "https://www.excillum.com", "s": "metrology", "acadChip": false, "partnerIn": [], "cs": "2.2 Metrologie, inspekce, mikroskopie. Vysoce jasné mikrofokusní rentgenové zdroje MetalJet pro 3D inspekci čipů. Produkty a služby: Tekutokovové rentgenové zdroje MetalJet a NanoTube pro inline X-ray / CT kontrolu advanced packagingu", "en": "2.2 Metrology, inspection, microscopy. MetalJet and NanoTube liquid-metal-jet X-ray sources for inline X-ray / CT inspection of advanced packaging. Products and services: MetalJet and NanoTube liquid-metal-jet X-ray sources for inline X-ray / CT inspection of advanced packaging", "de": "2.2 Messtechnik, Inspektion, Mikroskopie. MetalJet and NanoTube liquid-metal-jet X-ray sources for inline X-ray / CT inspection of advanced packaging. Products and services: MetalJet and NanoTube liquid-metal-jet X-ray sources for inline X-ray / CT inspection of advanced packaging", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@ExcillumAB", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "2.2", "raw": "2.2", "gm": "https://www.google.com/maps/search/?api=1&query=Excillum%20AB%2C%20Kista%2C%20Sweden", "ge": "https://earth.google.com/web/search/Excillum+AB%2C+Kista/", "codes2": "", "eco": {"legal": {"cs": "Soukromá AB (VC / strategičtí investoři)", "en": "Private AB (VC / strategic investors)", "de": "Private AB (VC / strategic investors)"}, "emp_by": {"cs": "~110", "en": "~110", "de": "~110"}, "emp_g": {"cs": "~125", "en": "~125", "de": "~125"}, "rev": {"cs": "~32 mil. EUR (odhad FY25/26)", "en": "~EUR 32 m (FY25/26 estimate)", "de": "~EUR 32 m (FY25/26 estimate)"}, "rel": "estimated"}, "oid": "SE-04", "batch": "davka_01", "verif": "", "dconf": "estimated"},
+    {"id": "sivers-semiconductors-ab", "n": "Sivers Semiconductors AB", "nn": null, "short": "Sivers Semiconductors", "city": "Kista (SE)", "cc": "SE", "url": "https://www.sivers-semiconductors.com", "s": "fab", "acadChip": false, "partnerIn": [], "cs": "4.5 Senzory, MEMS, optoelektronika. Integrovaná fotonika (InP laserová pole pro AI datacentra) & mmWave RFIC. Produkty a služby: CW-WDM DFB laserová pole pro Co-Packaged Optics (CPO) v AI datacentrech a 5G/6G/SATCOM RF čipy", "en": "4.5 Sensors, MEMS, optoelectronics. CW-WDM DFB laser arrays for co-packaged optics (CPO) in AI data centres and 5G/6G/SATCOM RF chips. Products and services: CW-WDM DFB laser arrays for co-packaged optics (CPO) in AI data centres and 5G/6G/SATCOM RF chips", "de": "4.5 Sensoren, MEMS, Optoelektronik. CW-WDM DFB laser arrays for co-packaged optics (CPO) in AI data centres and 5G/6G/SATCOM RF chips. Products and services: CW-WDM DFB laser arrays for co-packaged optics (CPO) in AI data centres and 5G/6G/SATCOM RF chips", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@SiversSemiconductors", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "4.5", "raw": "4.5 / 1.3", "gm": "https://www.google.com/maps/search/?api=1&query=Sivers%20Semiconductors%20AB%2C%20Kista%2C%20Sweden", "ge": "https://earth.google.com/web/search/Sivers+Semiconductors+AB%2C+Kista/", "codes2": "1.3", "eco": {"legal": {"cs": "Veřejně obchodovaná (Nasdaq Stockholm: SIVE)", "en": "Listed (Nasdaq Stockholm: SIVE)", "de": "Listed (Nasdaq Stockholm: SIVE)"}, "emp_by": {"cs": "~65", "en": "~65", "de": "~65"}, "emp_g": {"cs": "~130", "en": "~130", "de": "~130"}, "rev": {"cs": "~260 mil. SEK (~23 mil. EUR, běhový průměr 2026)", "en": "~SEK 260 m (~EUR 23 m, 2026 run rate)", "de": "~SEK 260 m (~EUR 23 m, 2026 run rate)"}, "rel": "verified"}, "oid": "SE-05", "batch": "davka_01", "verif": "", "dconf": "verified"},
+    {"id": "swegan-ab", "n": "SweGaN AB", "nn": null, "short": "SweGaN", "city": "Linköping (SE)", "cc": "SE", "url": "https://swegan.se", "s": "materials", "acadChip": false, "partnerIn": [], "cs": "3.1 Wafery a substráty. Výrobce epitaxních GaN-on-SiC waferů (QuanFINE®) pro RF a výkonovou elektroniku. Produkty a služby: Epitaxní 150mm/200mm GaN-on-SiC wafery QuanFINE® bez bufferové vrstvy pro 5G/6G, obranu a EV", "en": "3.1 Wafers and substrates. QuanFINE buffer-free epitaxial 150 mm/200 mm GaN-on-SiC wafers for 5G/6G, defence and EVs. Products and services: QuanFINE buffer-free epitaxial 150 mm/200 mm GaN-on-SiC wafers for 5G/6G, defence and EVs", "de": "3.1 Wafer und Substrate. QuanFINE buffer-free epitaxial 150 mm/200 mm GaN-on-SiC wafers for 5G/6G, defence and EVs. Products and services: QuanFINE buffer-free epitaxial 150 mm/200 mm GaN-on-SiC wafers for 5G/6G, defence and EVs", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@sweganab6745", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "3.1", "raw": "3.1", "gm": "https://www.google.com/maps/search/?api=1&query=SweGaN%20AB%2C%20Link%C3%B6ping%2C%20Sweden", "ge": "https://earth.google.com/web/search/SweGaN+AB%2C+Link%C3%B6ping/", "codes2": "", "eco": {"legal": {"cs": "Soukromá AB (spin-off z Linköping University)", "en": "Private AB (Linköping University spin-off)", "de": "Private AB (Linköping University spin-off)"}, "emp_by": {"cs": "~45", "en": "~45", "de": "~45"}, "emp_g": {"cs": "~45", "en": "~45", "de": "~45"}, "rev": {"cs": "~12 mil. EUR (odhad při náběhu nového závodu)", "en": "~EUR 12 m (estimate during the ramp-up of the new plant)", "de": "~EUR 12 m (estimate during the ramp-up of the new plant)"}, "rel": "estimated"}, "oid": "SE-06", "batch": "davka_01", "verif": "", "dconf": "estimated"},
+    {"id": "ericsson-semiconductor-asic-r-d", "n": "Ericsson (Semiconductor & ASIC R&D)", "nn": null, "short": "Ericsson", "city": "Kista (SE)", "cc": "SE", "url": "https://www.ericsson.com", "s": "design", "acadChip": false, "partnerIn": [], "cs": "1.3 Návrh čipů. Vývoj vlastních 5G/6G baseband & RF ASIC (Ericsson Silicon) a Silicon Photonics. Produkty a služby: Zakázkové SoC Ericsson Silicon (Many-Core architektura), mmWave transceivery a optické propojení pro 6G", "en": "1.3 Chip design. Custom Ericsson Silicon SoCs (many-core architecture), mmWave transceivers and optical interconnects for 6G. Products and services: Custom Ericsson Silicon SoCs (many-core architecture), mmWave transceivers and optical interconnects for 6G", "de": "1.3 Chipdesign. Custom Ericsson Silicon SoCs (many-core architecture), mmWave transceivers and optical interconnects for 6G. Products and services: Custom Ericsson Silicon SoCs (many-core architecture), mmWave transceivers and optical interconnects for 6G", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@ericsson", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "1.3", "raw": "1.3 / 4.5", "gm": "https://www.google.com/maps/search/?api=1&query=Ericsson%2C%20Kista%2C%20Sweden", "ge": "https://earth.google.com/web/search/Ericsson%2C+Kista/", "codes2": "4.5", "eco": {"legal": {"cs": "Veřejně obchodovaná (Nasdaq Stockholm: ERIC B)", "en": "Listed (Nasdaq Stockholm: ERIC B)", "de": "Listed (Nasdaq Stockholm: ERIC B)"}, "emp_by": {"cs": "~14 000", "en": "~14,000", "de": "~14,000"}, "emp_g": {"cs": "~99 000", "en": "~99,000", "de": "~99,000"}, "rev": {"cs": "~248 mld. SEK (~21,8 mld. EUR, skupina)", "en": "~SEK 248 bn (~EUR 21.8 bn, group)", "de": "~SEK 248 bn (~EUR 21.8 bn, group)"}, "rel": "verified"}, "oid": "SE-07", "batch": "davka_01", "verif": "", "dconf": "verified"},
+    {"id": "nordic-semiconductor-sweden-r-d", "n": "Nordic Semiconductor (Sweden R&D)", "nn": null, "short": "Nordic Semiconductor", "city": "Stockholm (SE)", "cc": "SE", "url": "https://www.nordicsemi.com", "s": "design", "acadChip": false, "partnerIn": [], "cs": "1.3 Návrh čipů. Fabless lídr v ultra-nízkoenergetické bezdrátové konektivitě (BLE, Thread, Matter, Cellular IoT). Produkty a služby: SoC řady nRF54, nRF53, celulární IoT modemy nRF91/nRF93M1 a čipy pro Edge AI", "en": "1.3 Chip design. nRF54 and nRF53 SoC series, nRF91/nRF93M1 cellular IoT modems and edge-AI chips. Products and services: nRF54 and nRF53 SoC series, nRF91/nRF93M1 cellular IoT modems and edge-AI chips", "de": "1.3 Chipdesign. nRF54 and nRF53 SoC series, nRF91/nRF93M1 cellular IoT modems and edge-AI chips. Products and services: nRF54 and nRF53 SoC series, nRF91/nRF93M1 cellular IoT modems and edge-AI chips", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@NordicSemiconductor", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "1.3", "raw": "1.3", "gm": "https://www.google.com/maps/search/?api=1&query=Nordic%20Semiconductor%2C%20Stockholm%2C%20Sweden", "ge": "https://earth.google.com/web/search/Nordic+Semiconductor%2C+Stockholm/", "codes2": "", "eco": {"legal": {"cs": "Veřejně obchodovaná (Oslo Børs: NOD; klíčové R&D ve Švédsku)", "en": "Listed (Oslo Børs: NOD; key R&D in Sweden)", "de": "Listed (Oslo Børs: NOD; key R&D in Sweden)"}, "emp_by": {"cs": "~180", "en": "~180", "de": "~180"}, "emp_g": {"cs": "~1 450", "en": "~1,450", "de": "~1,450"}, "rev": {"cs": "~880 mil. USD (běhový průměr 2026)", "en": "~USD 880 m (2026 run rate)", "de": "~USD 880 m (2026 run rate)"}, "rel": "verified"}, "oid": "SE-08", "batch": "davka_01", "verif": "", "dconf": "verified"},
+    {"id": "rise-research-institutes-of-sweden-elect", "n": "RISE Research Institutes of Sweden (Electrum Lab)", "nn": null, "short": "RISE Research", "city": "Kista (SE)", "cc": "SE", "url": "https://www.ri.se", "s": "ecosystem", "acadChip": false, "partnerIn": [], "cs": "7.1 Výzkum a pilotní linky. Státní výzkumný ústav a největší švédský polovodičový testbed / pilotní čistý prostor. Produkty a služby: 1 300 m² ISO 5 čisté prostory Electrum Lab (spolu s KTH): SiC, GaN, III-V fotonika, MEMS a senzory", "en": "7.1 Research and pilot lines. 1,300 m² ISO 5 cleanrooms of the Electrum Lab (with KTH): SiC, GaN, III-V photonics, MEMS and sensors. Products and services: 1,300 m² ISO 5 cleanrooms of the Electrum Lab (with KTH): SiC, GaN, III-V photonics, MEMS and sensors", "de": "7.1 Forschung und Pilotlinien. 1,300 m² ISO 5 cleanrooms of the Electrum Lab (with KTH): SiC, GaN, III-V photonics, MEMS and sensors. Products and services: 1,300 m² ISO 5 cleanrooms of the Electrum Lab (with KTH): SiC, GaN, III-V photonics, MEMS and sensors", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@RISEResearchInstitutesofSweden", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "7.1", "raw": "7.1", "gm": "https://www.google.com/maps/search/?api=1&query=RISE%20Research%20Institutes%20of%20Sweden%2C%20Kista%2C%20Sweden", "ge": "https://earth.google.com/web/search/RISE+Research+Institutes+of+Sweden%2C+Kista/", "codes2": "", "eco": {"legal": {"cs": "Státní výzkumný ústav (100 % vlastněný Švédskem)", "en": "State research institute (100% owned by Sweden)", "de": "State research institute (100% owned by Sweden)"}, "emp_by": {"cs": "~3 300", "en": "~3,300", "de": "~3,300"}, "emp_g": {"cs": "~3 300", "en": "~3,300", "de": "~3,300"}, "rev": {"cs": "~4,3 mld. SEK (~380 mil. EUR, rozpočet RISE)", "en": "~SEK 4.3 bn (~EUR 380 m, RISE budget)", "de": "~SEK 4.3 bn (~EUR 380 m, RISE budget)"}, "rel": "verified"}, "oid": "SE-09", "batch": "davka_01", "verif": "", "dconf": "verified"},
+    {"id": "semiconductor-sweden-sccc-svensk-elektro", "n": "Semiconductor Sweden & SCCC (Svensk Elektronik)", "nn": null, "short": "Semiconductor Sweden", "city": "Stockholm (SE)", "cc": "SE", "url": "https://semiconductorsweden.com", "s": "ecosystem", "acadChip": false, "partnerIn": [], "cs": "7.3 Politika, financování, klastry. Národní polovodičový klastr a kompetenční centrum EU Chips Act (Swedish Chips Competence Centre). Produkty a služby: Koordinace národní strategie 2035, přístup firem k pilotním linkám EU Chips Act, MPW a EDA platformám", "en": "7.3 Policy, funding and clusters. Coordination of the national strategy 2035, access of companies to the EU Chips Act pilot lines, MPW and EDA platforms. Products and services: Coordination of the national strategy 2035, access of companies to the EU Chips Act pilot lines, MPW and EDA platforms", "de": "7.3 Politik, Förderung, Cluster. Coordination of the national strategy 2035, access of companies to the EU Chips Act pilot lines, MPW and EDA platforms. Products and services: Coordination of the national strategy 2035, access of companies to the EU Chips Act pilot lines, MPW and EDA platforms", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@svenskelektronik6375", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "7.3", "raw": "7.3", "gm": "https://www.google.com/maps/search/?api=1&query=Semiconductor%20Sweden%20%26%20SCCC%2C%20Stockholm%2C%20Sweden", "ge": "https://earth.google.com/web/search/Semiconductor+Sweden+%26+SCCC%2C+Stockholm/", "codes2": "", "eco": {"legal": {"cs": "Oborová asociace & veřejně-soukromé konsorcium (Vinnova / EU Chips JU)", "en": "Industry association & public-private consortium (Vinnova / EU Chips JU)", "de": "Industry association & public-private consortium (Vinnova / EU Chips JU)"}, "emp_by": {"cs": "~25", "en": "~25", "de": "~25"}, "emp_g": {"cs": "~25", "en": "~25", "de": "~25"}, "rev": {"cs": "~6 mil. EUR (rozpočet programu SCCC & iniciativy)", "en": "~EUR 6 m (SCCC programme and initiative budget)", "de": "~EUR 6 m (SCCC programme and initiative budget)"}, "rel": "verified"}, "oid": "SE-10", "batch": "davka_01", "verif": "", "dconf": "verified"},
+    {"id": "polar-light-technologies-ab", "n": "Polar Light Technologies AB", "nn": null, "short": "Polar Light", "city": "Linköping (SE)", "cc": "SE", "url": "https://www.polar-light-technologies.com/", "s": "fab", "acadChip": false, "partnerIn": [], "cs": "4.5 Senzory, MEMS, optoelektronika. Optoelectronics / MicroLED & Optical Interconnects.", "en": "4.5 Sensors, MEMS, optoelectronics. Optoelectronics / microLED and optical interconnects; VC-backed spin-off from Linköping University.", "de": "4.5 Sensoren, MEMS, Optoelektronik. Optoelectronics / microLED and optical interconnects; VC-backed spin-off from Linköping University.", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@PolarLightTechnologies", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "4.5", "raw": "4.5", "gm": "https://www.google.com/maps/search/?api=1&query=Polar%20Light%20Technologies%20AB%2C%20Link%C3%B6ping%2C%20Sweden", "ge": "https://earth.google.com/web/search/Polar+Light+Technologies+AB%2C+Link%C3%B6ping/", "codes2": "", "eco": {"legal": {"cs": "Private AB (VC-backed spin-off from Linköping University)", "en": "Private AB (VC-backed spin-off from Linköping University)", "de": "Private AB (VC-backed spin-off from Linköping University)"}, "emp_by": {"cs": "~35", "en": "~35", "de": "~35"}, "emp_g": {"cs": "~35", "en": "~35", "de": "~35"}, "rev": {"cs": "~1.5M EUR (R&D / grant-funded)", "en": "~EUR 1.5 m (R&D / grant-funded)", "de": "~EUR 1.5 m (R&D / grant-funded)"}, "rel": "estimated"}, "oid": "SE-11", "batch": "davka_02", "verif": "", "dconf": "estimated"},
+    {"id": "frontgrade-gaisler-ab", "n": "Frontgrade Gaisler AB", "nn": null, "short": "Frontgrade Gaisler", "city": "Gothenburg (SE)", "cc": "SE", "url": "https://www.gaisler.com/", "s": "design", "acadChip": false, "partnerIn": [], "cs": "1.2 IP bloky. Processor IP Cores & Rad-Hard Space Microprocessors.", "en": "1.2 IP cores. Processor IP cores and radiation-hardened space microprocessors; subsidiary of Frontgrade Technologies (US).", "de": "1.2 IP-Blöcke. Processor IP cores and radiation-hardened space microprocessors; subsidiary of Frontgrade Technologies (US).", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@frontgradetechnologies", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "1.2", "raw": "1.2 / 1.3", "gm": "https://www.google.com/maps/search/?api=1&query=Frontgrade%20Gaisler%20AB%2C%20Gothenburg%2C%20Sweden", "ge": "https://earth.google.com/web/search/Frontgrade+Gaisler+AB%2C+Gothenburg/", "codes2": "1.3", "eco": {"legal": {"cs": "Private AB (Subsidiary of Frontgrade Technologies, US)", "en": "Private AB (subsidiary of Frontgrade Technologies, US)", "de": "Private AB (subsidiary of Frontgrade Technologies, US)"}, "emp_by": {"cs": "~65", "en": "~65", "de": "~65"}, "emp_g": {"cs": "~3,000 (Frontgrade Group)", "en": "~3,000 (Frontgrade Group)", "de": "~3,000 (Frontgrade Group)"}, "rev": {"cs": "~18M EUR", "en": "~EUR 18 m", "de": "~EUR 18 m"}, "rel": "estimated"}, "oid": "SE-12", "batch": "davka_02", "verif": "", "dconf": "estimated"},
+    {"id": "zeropoint-technologies-ab", "n": "ZeroPoint Technologies AB", "nn": null, "short": "ZeroPoint Technologies", "city": "Gothenburg (SE)", "cc": "SE", "url": "https://www.zeropoint-tech.com/", "s": "design", "acadChip": false, "partnerIn": [], "cs": "1.2 IP bloky. Hardware Memory Compression Silicon IP.", "en": "1.2 IP cores. Hardware memory-compression silicon IP; VC-backed Chalmers spin-off.", "de": "1.2 IP-Blöcke. Hardware memory-compression silicon IP; VC-backed Chalmers spin-off.", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@zeropointtechnologies", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "1.2", "raw": "1.2", "gm": "https://www.google.com/maps/search/?api=1&query=ZeroPoint%20Technologies%20AB%2C%20Gothenburg%2C%20Sweden", "ge": "https://earth.google.com/web/search/ZeroPoint+Technologies+AB%2C+Gothenburg/", "codes2": "", "eco": {"legal": {"cs": "Private AB (VC-backed Chalmers spin-off)", "en": "Private AB (VC-backed Chalmers spin-off)", "de": "Private AB (VC-backed Chalmers spin-off)"}, "emp_by": {"cs": "~40", "en": "~40", "de": "~40"}, "emp_g": {"cs": "~40", "en": "~40", "de": "~40"}, "rev": {"cs": "~3M EUR", "en": "~EUR 3 m", "de": "~EUR 3 m"}, "rel": "estimated"}, "oid": "SE-13", "batch": "davka_02", "verif": "", "dconf": "estimated"},
+    {"id": "acconeer-ab", "n": "Acconeer AB", "nn": null, "short": "Acconeer", "city": "Malmö (SE)", "cc": "SE", "url": "https://acconeer.com/", "s": "fab", "acadChip": false, "partnerIn": [], "cs": "4.5 Senzory, MEMS, optoelektronika. 60 GHz Pulsed Coherent Radar Sensors.", "en": "4.5 Sensors, MEMS, optoelectronics. Pulsed coherent radar sensors; listed on Nasdaq First North.", "de": "4.5 Sensoren, MEMS, Optoelektronik. Pulsed coherent radar sensors; listed on Nasdaq First North.", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@AcconeerAB", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "4.5", "raw": "4.5", "gm": "https://www.google.com/maps/search/?api=1&query=Acconeer%20AB%2C%20Malm%C3%B6%2C%20Sweden", "ge": "https://earth.google.com/web/search/Acconeer+AB%2C+Malm%C3%B6/", "codes2": "", "eco": {"legal": {"cs": "Public AB (Nasdaq First North: ACCON)", "en": "Public AB (Nasdaq First North: ACCON)", "de": "Public AB (Nasdaq First North: ACCON)"}, "emp_by": {"cs": "~55", "en": "~55", "de": "~55"}, "emp_g": {"cs": "~55", "en": "~55", "de": "~55"}, "rev": {"cs": "57.9M SEK (~5.1M EUR, FY25); Q3 2026: 23.5M SEK", "en": "SEK 57.9 m (~EUR 5.1 m, FY25); Q3 2026: SEK 23.5 m", "de": "SEK 57.9 m (~EUR 5.1 m, FY25); Q3 2026: SEK 23.5 m"}, "rel": "verified"}, "oid": "SE-14", "batch": "davka_02", "verif": "", "dconf": "verified"},
+    {"id": "silex-microsystems-ab", "n": "Silex Microsystems AB", "nn": null, "short": "Silex Microsystems", "city": "Järfälla (SE)", "cc": "SE", "url": "https://silexmicrosystems.com/", "s": "fab", "acadChip": false, "partnerIn": [], "cs": "4.2 Výroba čipů – foundry a IDM. Pure-Play MEMS Foundry.", "en": "4.2 Mature and specialty manufacturing. Pure-play MEMS foundry (200 mm) in Järfälla; subsidiary of Sai MicroElectronics (Swedish–Chinese JV).", "de": "4.2 Chipfertigung – Foundry und IDM. Pure-play MEMS foundry (200 mm) in Järfälla; subsidiary of Sai MicroElectronics (Swedish–Chinese JV).", "conf": "to verify", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@silexmicrosystems", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "4.2", "raw": "4.1", "gm": "https://www.google.com/maps/search/?api=1&query=Silex%20Microsystems%20AB%2C%20J%C3%A4rf%C3%A4lla%2C%20Sweden", "ge": "https://earth.google.com/web/search/Silex+Microsystems+AB%2C+J%C3%A4rf%C3%A4lla/", "codes2": "", "eco": {"legal": {"cs": "Private AB (Subsidiary of Sai MicroElectronics / Swedish-Chinese JV)", "en": "Private AB (subsidiary of Sai MicroElectronics / Swedish–Chinese JV)", "de": "Private AB (subsidiary of Sai MicroElectronics / Swedish–Chinese JV)"}, "emp_by": {"cs": "~430", "en": "~430", "de": "~430"}, "emp_g": {"cs": "~450", "en": "~450", "de": "~450"}, "rev": {"cs": "~145M EUR", "en": "~EUR 145 m", "de": "~EUR 145 m"}, "rel": "estimated"}, "oid": "SE-15", "batch": "davka_02", "verif": "", "dconf": "estimated"},
+    {"id": "teledyne-flir-taby", "n": "Teledyne FLIR (Täby)", "nn": null, "short": "Teledyne FLIR", "city": "Täby (SE)", "cc": "SE", "url": "https://www.flir.com/", "s": "fab", "acadChip": false, "partnerIn": [], "cs": "4.5 Senzory, MEMS, optoelektronika. Thermal Imaging & Infrared Sensor Cores.", "en": "4.5 Sensors, MEMS, optoelectronics. Infrared detector cores and thermal imaging (uncooled microbolometers, cooled IR detectors) in Täby; part of Teledyne Technologies.", "de": "4.5 Sensoren, MEMS, Optoelektronik. Infrared detector cores and thermal imaging (uncooled microbolometers, cooled IR detectors) in Täby; part of Teledyne Technologies.", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@flir", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "4.5", "raw": "4.5", "gm": "https://www.google.com/maps/search/?api=1&query=Teledyne%20FLIR%2C%20T%C3%A4by%2C%20Sweden", "ge": "https://earth.google.com/web/search/Teledyne+FLIR%2C+T%C3%A4by/", "codes2": "", "eco": {"legal": {"cs": "Subsidiary of Teledyne Technologies Inc. (NYSE: TDY)", "en": "Subsidiary of Teledyne Technologies Inc. (NYSE: TDY)", "de": "Subsidiary of Teledyne Technologies Inc. (NYSE: TDY)"}, "emp_by": {"cs": "~350", "en": "~350", "de": "~350"}, "emp_g": {"cs": "~14,500 (Teledyne Group)", "en": "~14,500 (Teledyne group)", "de": "~14,500 (Teledyne group)"}, "rev": {"cs": "~140M EUR (Sweden unit)", "en": "~EUR 140 m (Sweden unit)", "de": "~EUR 140 m (Sweden unit)"}, "rel": "estimated"}, "oid": "SE-16", "batch": "davka_02", "verif": "", "dconf": "estimated"},
+    {"id": "kanthal-alleima-ab", "n": "Kanthal (Alleima AB)", "nn": null, "short": "Kanthal", "city": "Hallstahammar (SE)", "cc": "SE", "url": "https://www.kanthal.com/", "s": "subsystems", "acadChip": false, "partnerIn": [], "cs": "2.4.5 Přesné díly a materiály pro nástroje. High-Temperature Diffusion Furnace Heating Elements.", "en": "2.4.5 Precision parts and tool materials. Ultra-pure Kanthal heating systems and materials for semiconductor diffusion and SiC crystal-growth furnaces; division of Alleima AB.", "de": "2.4.5 Präzisionsteile und Werkstoffe für Anlagen. Ultra-pure Kanthal heating systems and materials for semiconductor diffusion and SiC crystal-growth furnaces; division of Alleima AB.", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@KanthalOfficial", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "2.4.5", "raw": "2.4.5", "gm": "https://www.google.com/maps/search/?api=1&query=Kanthal%2C%20Hallstahammar%2C%20Sweden", "ge": "https://earth.google.com/web/search/Kanthal%2C+Hallstahammar/", "codes2": "", "eco": {"legal": {"cs": "Division of Alleima AB (Nasdaq Stockholm: ALLEI)", "en": "Division of Alleima AB (Nasdaq Stockholm: ALLEI)", "de": "Division of Alleima AB (Nasdaq Stockholm: ALLEI)"}, "emp_by": {"cs": "~1,100 (Alleima Sweden)", "en": "~1,100 (Alleima Sweden)", "de": "~1,100 (Alleima Sweden)"}, "emp_g": {"cs": "~6,500 (Alleima Group)", "en": "~6,500 (Alleima group)", "de": "~6,500 (Alleima group)"}, "rev": {"cs": "18.8B SEK (~1.65B EUR, Alleima Group)", "en": "SEK 18.8 bn (~EUR 1.65 bn, Alleima group)", "de": "SEK 18.8 bn (~EUR 1.65 bn, Alleima group)"}, "rel": "verified"}, "oid": "SE-17", "batch": "davka_02", "verif": "", "dconf": "verified"},
+    {"id": "kth-royal-institute-of-technology", "n": "KTH Royal Institute of Technology", "nn": null, "short": "KTH Royal Institute", "city": "Kista (SE)", "cc": "SE", "url": "https://www.kth.se/", "s": "ecosystem", "acadChip": false, "partnerIn": [], "cs": "7.1 Výzkum a pilotní linky. University Microelectronics & Photonics Research (Electrum Lab).", "en": "7.1 Research and pilot lines. Public research university in Kista; co-leads the Swedish Chips Competence Centre (SCCC) with SiC/photonics R&D.", "de": "7.1 Forschung und Pilotlinien. Public research university in Kista; co-leads the Swedish Chips Competence Centre (SCCC) with SiC/photonics R&D.", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@kth", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "7.1", "raw": "7.1 / 7.2", "gm": "https://www.google.com/maps/search/?api=1&query=KTH%20Royal%20Institute%20of%20Technology%2C%20Kista%2C%20Sweden", "ge": "https://earth.google.com/web/search/KTH+Royal+Institute+of+Technology%2C+Kista/", "codes2": "7.2", "eco": {"legal": {"cs": "Public Research University", "en": "Public research university", "de": "Public research university"}, "emp_by": {"cs": "~5,100", "en": "~5,100", "de": "~5,100"}, "emp_g": {"cs": "~5,100", "en": "~5,100", "de": "~5,100"}, "rev": {"cs": "~620M EUR (Total budget)", "en": "~EUR 620 m (total budget)", "de": "~EUR 620 m (total budget)"}, "rel": "verified"}, "oid": "SE-18", "batch": "davka_02", "verif": "", "dconf": "verified"},
+    {"id": "chalmers-university-of-technology", "n": "Chalmers University of Technology", "nn": null, "short": "Chalmers University", "city": "Gothenburg (SE)", "cc": "SE", "url": "https://www.chalmers.se/", "s": "ecosystem", "acadChip": false, "partnerIn": [], "cs": "7.1 Výzkum a pilotní linky. University Quantum & Terahertz Semiconductor Research (MC2).", "en": "7.1 Research and pilot lines. Foundation university in Gothenburg; superconducting quantum processors (WACQT) and THz/GaN electronics at the MC2 Nanofabrication Laboratory.", "de": "7.1 Forschung und Pilotlinien. Foundation university in Gothenburg; superconducting quantum processors (WACQT) and THz/GaN electronics at the MC2 Nanofabrication Laboratory.", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@chalmersuniversity", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "7.1", "raw": "7.1 / 7.2", "gm": "https://www.google.com/maps/search/?api=1&query=Chalmers%20University%20of%20Technology%2C%20Gothenburg%2C%20Sweden", "ge": "https://earth.google.com/web/search/Chalmers+University+of+Technology%2C+Gothenburg/", "codes2": "7.2", "eco": {"legal": {"cs": "Private Foundation University", "en": "Private foundation university", "de": "Private foundation university"}, "emp_by": {"cs": "~3,400", "en": "~3,400", "de": "~3,400"}, "emp_g": {"cs": "~3,400", "en": "~3,400", "de": "~3,400"}, "rev": {"cs": "~420M EUR (Total budget)", "en": "~EUR 420 m (total budget)", "de": "~EUR 420 m (total budget)"}, "rel": "verified"}, "oid": "SE-19", "batch": "davka_02", "verif": "", "dconf": "verified"},
+    {"id": "lund-university-nanolund", "n": "Lund University – NanoLund", "nn": null, "short": "Lund University", "city": "Lund (SE)", "cc": "SE", "url": "https://www.nano.lu.se/", "s": "ecosystem", "acadChip": false, "partnerIn": [], "cs": "7.1 Výzkum a pilotní linky. Nanoscience, III-V Nanowires & Semiconductor R&D.", "en": "7.1 Research and pilot lines. Public research university; NanoLund centre for III-V nanowire optoelectronics, neuromorphic hardware and synchrotron characterisation at MAX IV.", "de": "7.1 Forschung und Pilotlinien. Public research university; NanoLund centre for III-V nanowire optoelectronics, neuromorphic hardware and synchrotron characterisation at MAX IV.", "conf": "high", "logo": "", "li": "", "yt": "", "ytUrl": "https://www.youtube.com/@LundUniversity", "ipcei": [], "note": "", "noteEn": "", "verified": true, "liScope": "", "liFilter": "", "offer": {}, "ver": 1, "code": "7.1", "raw": "7.1 / 7.2", "gm": "https://www.google.com/maps/search/?api=1&query=Lund%20University%20%E2%80%93%20NanoLund%2C%20Lund%2C%20Sweden", "ge": "https://earth.google.com/web/search/Lund+University+%E2%80%93+NanoLund%2C+Lund/", "codes2": "7.2", "eco": {"legal": {"cs": "Public Research University", "en": "Public research university", "de": "Public research university"}, "emp_by": {"cs": "~8,800 (University) / ~400 (NanoLund)", "en": "~8,800 (university) / ~400 (NanoLund)", "de": "~8,800 (university) / ~400 (NanoLund)"}, "emp_g": {"cs": "~8,800", "en": "~8,800", "de": "~8,800"}, "rev": {"cs": "~980M EUR (University total)", "en": "~EUR 980 m (university total)", "de": "~EUR 980 m (university total)"}, "rel": "verified"}, "oid": "SE-20", "batch": "davka_02", "verif": "", "dconf": "verified"}
+  ],
+  "centres": [
+
+  ],
+  "news": [
+    {"d": "2026-11-15", "a": true, "m": ["kth-royal-institute-of-technology"], "ty": "event", "src": "web", "top": false, "cs": "Nov 2026: Co-leading the Swedish Chips Competence Centre (SCCC) backed by Vinnova's new Semiconductor Acceleration Programme and advancing SiC/photonics R&D in Kista.", "en": "November 2026: co-leading the Swedish Chips Competence Centre (SCCC), backed by Vinnova's new Semiconductor Acceleration Programme, and advancing SiC/photonics R&D in Kista", "de": "November 2026: co-leading the Swedish Chips Competence Centre (SCCC), backed by Vinnova's new Semiconductor Acceleration Programme, and advancing SiC/photonics R&D in Kista", "u": "", "sn": "", "prec": "month", "tyg": ""},
+    {"d": "2026-11-15", "a": true, "m": ["chalmers-university-of-technology"], "ty": "project", "src": "web", "top": false, "cs": "Nov 2026: Advancing superconducting quantum processors (WACQT) and THz/GaN electronics at Nanofabrication Laboratory (MC2) alongside Chalmers Industriteknik in SCCC.", "en": "November 2026: advancing superconducting quantum processors (WACQT) and THz/GaN electronics at the MC2 Nanofabrication Laboratory, alongside Chalmers Industriteknik in the SCCC", "de": "November 2026: advancing superconducting quantum processors (WACQT) and THz/GaN electronics at the MC2 Nanofabrication Laboratory, alongside Chalmers Industriteknik in the SCCC", "u": "", "sn": "", "prec": "month", "tyg": ""},
+    {"d": "2026-11-15", "a": true, "m": ["lund-university-nanolund"], "ty": "project", "src": "web", "top": false, "cs": "Nov 2026: Coordinating national SCCC initiatives and pioneering III-V nanowire optoelectronics, neuromorphic hardware, and synchrotron characterization at MAX IV.", "en": "November 2026: coordinating national SCCC initiatives and pioneering III-V nanowire optoelectronics, neuromorphic hardware and synchrotron characterisation at MAX IV", "de": "November 2026: coordinating national SCCC initiatives and pioneering III-V nanowire optoelectronics, neuromorphic hardware and synchrotron characterisation at MAX IV", "u": "", "sn": "", "prec": "month", "tyg": ""},
+    {"d": "2026-11-12", "a": false, "m": ["polar-light-technologies-ab"], "ty": "partner", "src": "web", "top": true, "cs": "12 Nov 2026: Signed first optical interconnect cooperation agreement with Foxconn Technology Co. leveraging 5 µm green pyramidal MicroLEDs produced on VTT pilot line for AI data centers.", "en": "12 Nov 2026: signed its first optical-interconnect cooperation agreement with Foxconn Technology Co., using 5 µm green pyramidal microLEDs produced on the VTT pilot line for AI data centres", "de": "12 Nov 2026: signed its first optical-interconnect cooperation agreement with Foxconn Technology Co., using 5 µm green pyramidal microLEDs produced on the VTT pilot line for AI data centres", "u": "", "sn": "", "prec": "day", "tyg": ""},
+    {"d": "2026-11-11", "a": false, "m": ["sivers-semiconductors-ab"], "ty": "partner", "src": "web", "top": true, "cs": "11. 11. 2026: Strategická globální distribuční dohoda s WT Microelectronics.", "en": "11 Nov 2026: strategic global distribution agreement with WT Microelectronics", "de": "11 Nov 2026: strategic global distribution agreement with WT Microelectronics", "u": "", "sn": "", "prec": "day", "tyg": ""},
+    {"d": "2026-11-10", "a": true, "m": ["alixlabs-ab"], "ty": "event", "src": "web", "top": false, "cs": "10.–13. 11.: Prezentace Sax Forma na SEMICON Europa 2026.", "en": "10–13 Nov: Sax Forma presented at SEMICON Europa 2026", "de": "10–13 Nov: Sax Forma presented at SEMICON Europa 2026", "u": "", "sn": "", "prec": "day (year assumed 2026)", "tyg": ""},
+    {"d": "2026-11-06", "a": false, "m": ["semiconductor-sweden-sccc-svensk-elektro"], "ty": "project", "src": "web", "top": false, "cs": "6. 11. 2026: Zařazení polovodičů mezi 7 strategických akceleračních programů švédské inovační agentury Vinnova.", "en": "6 Nov 2026: semiconductors included among the seven strategic acceleration programmes of the Swedish innovation agency Vinnova", "de": "6 Nov 2026: semiconductors included among the seven strategic acceleration programmes of the Swedish innovation agency Vinnova", "u": "", "sn": "", "prec": "day", "tyg": ""},
+    {"d": "2026-11-02", "a": false, "m": ["hexagon-ab-manufacturing-intelligence"], "ty": "partner", "src": "web", "top": true, "cs": "2. 11. 2026: Dokončení akvizice Waygate Technologies za 1,45 mld. USD.", "en": "2 Nov 2026: completed the acquisition of Waygate Technologies for USD 1.45 bn", "de": "2 Nov 2026: completed the acquisition of Waygate Technologies for USD 1.45 bn", "u": "", "sn": "", "prec": "day", "tyg": ""},
+    {"d": "2026-11-01", "a": true, "m": ["excillum-ab"], "ty": "event", "src": "web", "top": false, "cs": "Podzim 2026: Nasazování zdrojů MetalJet do inline 3D X-ray metrologie pro HBM a hybrid bonding; účast na SEMICON Europa 2026.", "en": "Autumn 2026: deploying MetalJet sources in inline 3D X-ray metrology for HBM and hybrid bonding; present at SEMICON Europa 2026", "de": "Autumn 2026: deploying MetalJet sources in inline 3D X-ray metrology for HBM and hybrid bonding; present at SEMICON Europa 2026", "u": "", "sn": "", "prec": "season", "tyg": ""},
+    {"d": "2026-11-01", "a": true, "m": ["swegan-ab"], "ty": "project", "src": "web", "top": false, "cs": "Podzim 2026: Škálování velkosériové výroby v novém závodě v Linköpingu a výzkum 6G GaN komponent v konsorciu s Ericssonem a Saabem.", "en": "Autumn 2026: scaling high-volume production in the new plant in Linköping and researching 6G GaN components in a consortium with Ericsson and Saab", "de": "Autumn 2026: scaling high-volume production in the new plant in Linköping and researching 6G GaN components in a consortium with Ericsson and Saab", "u": "", "sn": "", "prec": "season", "tyg": ""},
+    {"d": "2026-11-01", "a": true, "m": ["ericsson-semiconductor-asic-r-d"], "ty": "finance", "src": "web", "top": false, "cs": "Říjen–listopad 2026: Výsledky Q3 2026 a rozvoj 6G hardwarového ekosystému ve Švédsku ve spolupráci s SweGaN a RISE.", "en": "October–November 2026: Q3 2026 results and development of the 6G hardware ecosystem in Sweden together with SweGaN and RISE", "de": "October–November 2026: Q3 2026 results and development of the 6G hardware ecosystem in Sweden together with SweGaN and RISE", "u": "", "sn": "", "prec": "month range", "tyg": ""},
+    {"d": "2026-11-01", "a": true, "m": ["rise-research-institutes-of-sweden-elect"], "ty": "project", "src": "web", "top": false, "cs": "Podzim 2026: Provoz pilotních linek SiC/GaN v Electrum Labu a zapojení do národní polovodičové strategie 2035.", "en": "Autumn 2026: operating the SiC/GaN pilot lines in the Electrum Lab and taking part in the national semiconductor strategy 2035", "de": "Autumn 2026: operating the SiC/GaN pilot lines in the Electrum Lab and taking part in the national semiconductor strategy 2035", "u": "", "sn": "", "prec": "season", "tyg": ""},
+    {"d": "2026-11-01", "a": true, "m": ["zeropoint-technologies-ab"], "ty": "launch", "src": "web", "top": false, "cs": "H2 2026: Commercializing newly launched ZeroStream™ hardware memory compression IP block to expand effective HBM/DRAM bandwidth and tokens/sec in AI accelerators.", "en": "H2 2026: commercialising the newly launched ZeroStream hardware memory-compression IP block to expand effective HBM/DRAM bandwidth and tokens per second in AI accelerators", "de": "H2 2026: commercialising the newly launched ZeroStream hardware memory-compression IP block to expand effective HBM/DRAM bandwidth and tokens per second in AI accelerators", "u": "", "sn": "", "prec": "season", "tyg": ""},
+    {"d": "2026-11-01", "a": true, "m": ["silex-microsystems-ab"], "ty": "project", "src": "web", "top": false, "cs": "Oct–Nov 2026: Ramping 200mm high-volume MEMS foundry services in Järfälla for silicon photonics, medical diagnostics, and automotive LiDAR mirrors.", "en": "October–November 2026: ramping 200 mm high-volume MEMS foundry services in Järfälla for silicon photonics, medical diagnostics and automotive LiDAR mirrors", "de": "October–November 2026: ramping 200 mm high-volume MEMS foundry services in Järfälla for silicon photonics, medical diagnostics and automotive LiDAR mirrors", "u": "", "sn": "", "prec": "month range", "tyg": ""},
+    {"d": "2026-11-01", "a": true, "m": ["teledyne-flir-taby"], "ty": "project", "src": "web", "top": false, "cs": "Oct–Nov 2026: Expanding uncooled microbolometer and cooled IR detector core production in Täby for industrial machine vision, defense, and automotive safety.", "en": "October–November 2026: expanding uncooled microbolometer and cooled IR detector core production in Täby for industrial machine vision, defence and automotive safety", "de": "October–November 2026: expanding uncooled microbolometer and cooled IR detector core production in Täby for industrial machine vision, defence and automotive safety", "u": "", "sn": "", "prec": "month range", "tyg": ""},
+    {"d": "2026-10-23", "a": false, "m": ["hexagon-ab-manufacturing-intelligence"], "ty": "finance", "src": "web", "top": true, "cs": "23. 10. 2026: Organický růst Q3 o 13 % (tržby 1,049 mld. EUR)", "en": "23 Oct 2026: 13% organic growth in Q3 (sales EUR 1.049 bn)", "de": "23 Oct 2026: 13% organic growth in Q3 (sales EUR 1.049 bn)", "u": "", "sn": "", "prec": "day", "tyg": ""},
+    {"d": "2026-10-23", "a": false, "m": ["acconeer-ab"], "ty": "finance", "src": "web", "top": false, "cs": "23 Oct 2026: Reported 5th consecutive quarter of record revenue (Q3 2026 net sales 23.5M SEK, +42% YoY) with record 500,000 radar sensors shipped and 60% product gross margin.", "en": "23 Oct 2026: fifth consecutive quarter of record revenue (Q3 2026 net sales SEK 23.5 m, +42% y/y) with a record 500,000 radar sensors shipped and a 60% product gross margin", "de": "23 Oct 2026: fifth consecutive quarter of record revenue (Q3 2026 net sales SEK 23.5 m, +42% y/y) with a record 500,000 radar sensors shipped and a 60% product gross margin", "u": "", "sn": "", "prec": "day", "tyg": ""},
+    {"d": "2026-10-22", "a": false, "m": ["mycronic-ab"], "ty": "finance", "src": "web", "top": false, "cs": "22. 10. 2026: Rekordní Q3 2026 – tržby +38 % YoY na 2,356 mld. SEK, EBIT +139 % na 610 mil. SEK, rekordní backlog 5,6 mld. SEK.", "en": "22 Oct 2026: record Q3 2026 – sales +38% y/y to SEK 2.356 bn, EBIT +139% to SEK 610 m, record backlog of SEK 5.6 bn", "de": "22 Oct 2026: record Q3 2026 – sales +38% y/y to SEK 2.356 bn, EBIT +139% to SEK 610 m, record backlog of SEK 5.6 bn", "u": "", "sn": "", "prec": "day", "tyg": ""},
+    {"d": "2026-10-22", "a": false, "m": ["sivers-semiconductors-ab"], "ty": "project", "src": "web", "top": false, "cs": "22. 10. 2026: Mimořádná valná hromada v Kistě", "en": "22 Oct 2026: extraordinary general meeting in Kista", "de": "22 Oct 2026: extraordinary general meeting in Kista", "u": "", "sn": "", "prec": "day", "tyg": ""},
+    {"d": "2026-10-22", "a": false, "m": ["nordic-semiconductor-sweden-r-d"], "ty": "finance", "src": "web", "top": false, "cs": "22. 10. 2026: Rekordní tržby Q3 2026 ve výši 235 mil. USD (+32 % YoY), hrubá marže 53 %, rozšíření řady nRF54LC10A.", "en": "22 Oct 2026: record Q3 2026 revenue of USD 235 m (+32% y/y), 53% gross margin, nRF54LC10A series extended", "de": "22 Oct 2026: record Q3 2026 revenue of USD 235 m (+32% y/y), 53% gross margin, nRF54LC10A series extended", "u": "", "sn": "", "prec": "day", "tyg": ""},
+    {"d": "2026-10-15", "a": true, "m": ["kanthal-alleima-ab"], "ty": "finance", "src": "web", "top": false, "cs": "Oct 2026: Reported Q3 2026 results highlighting resilient demand for ultra-pure Kanthal® heating systems in semiconductor diffusion and SiC crystal growth furnaces.", "en": "October 2026: Q3 2026 results highlighting resilient demand for ultra-pure Kanthal heating systems in semiconductor diffusion and SiC crystal-growth furnaces", "de": "October 2026: Q3 2026 results highlighting resilient demand for ultra-pure Kanthal heating systems in semiconductor diffusion and SiC crystal-growth furnaces", "u": "", "sn": "", "prec": "month", "tyg": ""},
+    {"d": "2026-10-05", "a": false, "m": ["frontgrade-gaisler-ab"], "ty": "event", "src": "web", "top": false, "cs": "5 Oct 2026: Published October 2026 Product Newsletter highlighting radiation-tolerant RISC-V / SPARC processor IP and space mission computing updates ahead of NextSpace & Space Tech Expo.", "en": "5 Oct 2026: published its October 2026 product newsletter highlighting radiation-tolerant RISC-V / SPARC processor IP and space mission computing updates ahead of NextSpace and Space Tech Expo", "de": "5 Oct 2026: published its October 2026 product newsletter highlighting radiation-tolerant RISC-V / SPARC processor IP and space mission computing updates ahead of NextSpace and Space Tech Expo", "u": "", "sn": "", "prec": "day", "tyg": ""},
+    {"d": "2026-10-01", "a": false, "m": ["alixlabs-ab"], "ty": "finance", "src": "web", "top": false, "cs": "1. 10. 2026: Zahájení evaluace APS™ na 300mm waferech v pilotní lince NanoIC (imec)", "en": "1 Oct 2026: start of the APS evaluation on 300 mm wafers in the NanoIC pilot line (imec)", "de": "1 Oct 2026: start of the APS evaluation on 300 mm wafers in the NanoIC pilot line (imec)", "u": "", "sn": "", "prec": "day", "tyg": ""}
+  ],
+  "events": [
+
+  ],
+  "sources": [
+    ["CNSC research in public sources (Google AI batches, 2 batches, 17 Nov 2026) / rešerše CNSC ve veřejných zdrojích", "https://www.semicz.cz"],
+    ["Company newsrooms, press, exchange filings and registers – direct links on 0 of 23 items; the rest are research notes awaiting a source link", ""],
+    ["CNSC value-chain taxonomy v1.2 (10 segments, 2.4 sub-segments)", "https://www.semicz.cz"],
+    ["Chips Act footprint: aCCCess network (competence centres, pilot lines)", "https://acccess.eu/network"],
+    ["Pilot-line participants: CORDIS fact sheets (legal seats of participants)", "https://cordis.europa.eu/"],
+    ["EuroCDP design enablement teams (DETs)", "https://eurocdp.eu"],
+    ["ESRA – European Semiconductor Regions Alliance (member regions)", "https://www.esra-org.eu/"],
+    ["Silicon Europe Alliance (member clusters)", "https://www.silicon-europe.eu/"],
+    ["Google Maps / Google Earth links: search by organisation name and city (external services)", ""]
+  ]
+}
+</script>
+<script>
+const D = JSON.parse(document.getElementById('radar-data').textContent.replace(/<\\\//g, '</'));
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+let LANG = 'en';
+try { const _l = localStorage.getItem('gr-se-radar-lang'); if (["cs"].includes(_l)) LANG = _l; } catch (e) {}
+const _h0 = (location.hash || '').replace('#', '');
+if (["cs"].includes(_h0)) LANG = _h0;
+const UI = {
+  cs: {radar:'Radar hodnotového řetězce', edition:'Edice', updated:'aktualizováno', prepared:'sestavuje', alpha:'nultá edice',
+       tabs:['Přehled','Mapa hodnotového řetězce','Novinky','Firmy','Akce','O radaru'],
+       s_members:'organizací švédského polovodičového ekosystému', s_members_s:'v 10 segmentech hodnotového řetězce',
+       s_week:'firem s aktivitou tento týden', s_week_s:'veřejný příspěvek nebo zpráva za posledních 7 dní',
+       s_month:'firem s aktivitou tento měsíc', s_month_s:'posledních 31 dní',
+       s_items:'položek v edici', s_items_s:'novinky zařazené v tomto týdnu',
+       radarH:'Radar hodnotového řetězce', radarSub:'Výseče jsou segmenty hodnotového řetězce, každý bod je jedna firma s veřejnou aktivitou za poslední měsíc: vnitřní kruh tento týden, vnější tento měsíc. Firmy bez aktivity za poslední měsíc se na radaru nezobrazují, zůstávají v záložce Firmy. Najetím myší zobrazíte poslední položku, kliknutím kartu firmy.', legendH:'Legenda', legend:[['Výseč','segment hodnotového řetězce; barva výseče = barva bodu'],['Bod','jedna firma; popisek je zkrácený název'],['Vzdálenost od středu','stáří poslední veřejné aktivity: kruh 1 do 7 dnů, kruh 2 8–31 dnů'],['Zdroj','firemní newsroomy, tisk a výroční zprávy podle rešerše CNSC; stupeň není hodnocení firmy']], legendQuiet:'Mimo radar:', legendQuiet2:'firem bez aktivity za poslední měsíc (záložka Firmy)',
+       level:'Stupeň', none:'zatím žádná firma', topH:'Hlavní položky edice', topSub:'Nejdůležitější novinky týdne napříč segmenty; úplný log je v záložce Novinky.',
+       newsH:'Log novinek', newsSub:'Všechny zařazené položky, nejnovější nahoře. Filtr typu a segmentu se kombinují; číslo u tlačítka říká, kolik položek by zůstalo.', all:'Vše', noitems:'V tomto výběru zatím nic není.',
+       fType:'Typ', fSeg:'Segment', items1:'položka', items2:'položky', items:'položek', filter:'filtr', clear:'zrušit filtr',
+       memH:'Firmy podle segmentů', memSub:'Kmenová data z rešerše CNSC ve veřejných zdrojích; zařazení čeká na ověření s partnerem v zemi. Poslední aktivita se počítá z logu novinek. Rozbalením „Nabídka“ zobrazíte produkty, služby, expertizu a školení, které firma veřejně nabízí.', web:'web', li:'LinkedIn', last:'poslední aktivita', nolast:'zatím bez sledované aktivity', acad:'akademický návrh čipů',
+       offer:'Nabídka: produkty, služby, expertiza', oTech:'Technologické domény', oSrv:'Nabízené služby', oWhat:'Produkty a služby', oTrain:'Školení a kurzy', trainChip:'školení', srcTsm:'Zdroj: CNSC Technology & Service Mapping (8/2026), popisy v původním znění', srcWeb:'Zdroj: veřejný web firmy, tiskové zprávy a veřejné profily', oNone:'Podrobnější nabídka zatím není zpracována.',
+       evH:'Nadcházející akce a termíny', evSub:'Akce firem a ekosystému, které stojí za zápis do kalendáře.', noev:'Žádná nadcházející akce.',
+       cenH:'Centra vedená firmy CNSC', cenSub:'Výzkumná a kompetenční centra, která koordinují nebo provozují firmy CNSC: kdo je vede, kdo je v konsorciu a co nabízejí. Partneři, kteří jsou firmy klastru, odkazují na svou kartu (plný bod); ostatní partneři mají prázdný bod.', cenLead:'Vede', cenPartners:'Partneři a firmy konsorcia', cenLatest:'Poslední položka v logu', cenNone:'zatím žádná položka v logu novinek', cenSrc:'Zdroje', cenNl:'newsletter', cenMembers:'firem CNSC',
+       abH:'O radaru', cluster:'CNSC', approx:'≈', source:'zdroj',
+       about:[
+        ["Co radar sleduje", "Veřejné aktivity firem a institucí švédského polovodičového ekosystému: nové produkty a technologie, finanční výsledky, investice a akvizice, projekty, veletrhy a konference, partnerství, ocenění a změny ve vedení. Pracovní náhled připravil CNSC jako součást globálního radaru hodnotového řetězce; partner v zemi (klastr, kompetenční centrum nebo agentura) bude osloven k validaci."],
+        ["Odkud data pocházejí", "Seznam 20 organizací vznikl rešerší CNSC ve veřejných zdrojích (Google AI, 2 dávek po 10 organizacích; firemní weby, tisk, výroční zprávy, rejstříky) včetně základních ekonomických údajů (právní forma, zaměstnanci, obrat; označeno verified / estimated) a 23 událostí z října–listopadu 2026, z toho 0 s přímým odkazem na zdroj. Zařazení do segmentů taxonomie CNSC v1.2 je pracovní."],
+        ["Jak číst radar", "Výseče jsou segmenty hodnotového řetězce, prstence čerstvost: tento týden (do 7 dnů) a tento měsíc (8–31 dnů). Stupeň říká jen to, kdy jsme naposledy zaznamenali veřejnou aktivitu; není to hodnocení firmy. Datum se značkou ≈ je odvozené z měsíce nebo období v rešerši. Karta organizace ukazuje profil, produkty a služby, ekonomické údaje a odkazy; filtr Segment v záložce Firmy vybírá jednotlivé kódy taxonomie."],
+        ["Stav náhledu", "Jde o první sestavení z rešeršních dávek ze 17. 11. 2026, ne o průběžný týdenní sběr – ten začne po dohodě s partnerem v zemi. Texty profilů a zpráv jsou zatím v jazyce rešerše (převážně česky), překlad do angličtiny následuje. Události bez odkazu na zdroj jsou rešeršní poznámky a před zveřejněním radaru dostanou zdroj. Ekonomické údaje jsou orientační, převzaté z veřejných zdrojů v podobě, jak je uvádí rešerše."],
+        ["Co tu není", "Interní informace klastrů, obchodně citlivé údaje firem a osobní údaje kontaktních osob. Radar pracuje jen s veřejnými informacemi. Opravy a doplnění: info@semicz.cz, předmět „Radar Švédsko“."]
+       ]},
+  en: {radar:'Semiconductor Value Chain Radar', edition:'Edition', updated:'updated', prepared:'compiled by', alpha:'edition zero',
+       tabs:['Overview','Value chain map','News','Companies','Events','About'],
+       s_members:'organisations in the Swedish semiconductor ecosystem', s_members_s:'in 10 value-chain segments',
+       s_week:'companies active this week', s_week_s:'a public post or news item in the last 7 days',
+       s_month:'companies active this month', s_month_s:'last 31 days',
+       s_items:'items in this edition', s_items_s:'news added this week',
+       radarH:'Value chain radar', radarSub:'Sectors are value-chain segments, each dot is one company with public activity in the last month: inner ring this week, outer ring this month. Companies with no activity in the last month are not shown on the radar; they stay listed under Companies. Hover for the latest item, click for the company card.', legendH:'Legend', legend:[['Sector','value-chain segment; sector colour = dot colour'],['Dot','one company; the label is its short name'],['Distance from centre','age of the last public activity: ring 1 up to 7 days, ring 2 8–31 days'],['Source','company newsrooms, press and annual reports as researched by CNSC; the level is not a rating of the company']], legendQuiet:'Off the radar:', legendQuiet2:'companies with no activity in the last month (see Companies)',
+       level:'Level', none:'no company yet', topH:'Headline items of this edition', topSub:'The most important news of the week across segments; the full log is under News.',
+       newsH:'News log', newsSub:'All items recorded, newest first. Type and segment filters combine; the number on a button says how many items would remain.', all:'All', noitems:'Nothing in this selection yet.',
+       fType:'Type', fSeg:'Segment', items1:'item', items2:'items', items:'items', filter:'filter', clear:'clear filter',
+       memH:'Companies by segment', memSub:'Master data from CNSC research in public sources; segments await review with a partner in the country. Last activity is computed from the news log. Expand “Offer” for the products, services, expertise and training a company publicly offers.', web:'website', li:'LinkedIn', last:'last activity', nolast:'no tracked activity yet', acad:'academic chip design',
+       offer:'Offer: products, services, expertise', oTech:'Technology domains', oSrv:'Services offered', oWhat:'Products and services', oTrain:'Training and courses', trainChip:'training', srcTsm:'Source: CNSC Technology & Service Mapping (Aug 2026), descriptions as provided', srcWeb:'Source: company’s public website, press releases and public profiles', oNone:'A detailed offer has not been compiled yet.',
+       evH:'Upcoming events and deadlines', evSub:'Company and ecosystem events worth a calendar entry.', noev:'No upcoming event.',
+       cenH:'Centres led by CNSC companies', cenSub:'Research and competence centres coordinated or run by CNSC companies: who leads them, who is in the consortium and what they offer. Partners that are organisations in the Swedish semiconductor ecosystem link to their card (filled dot); other partners have a hollow dot.', cenLead:'Led by', cenPartners:'Partners and consortium companies', cenLatest:'Latest item in the log', cenNone:'no item in the news log yet', cenSrc:'Sources', cenNl:'newsletter', cenMembers:'CNSC companies',
+       abH:'About the radar', cluster:'CNSC', approx:'≈', source:'source',
+       about:[
+        ["What the radar tracks", "Public activities of companies and institutes in the Swedish semiconductor ecosystem: new products and technologies, financial results, investments and acquisitions, projects, trade fairs and conferences, partnerships, awards and leadership changes. The working preview was prepared by CNSC as part of the global value-chain radar; a partner in the country (cluster, competence centre or agency) will be approached for validation."],
+        ["Where the data comes from", "The list of 20 organisations was built by CNSC research in public sources (Google AI, 2 batches of 10 organisations; company websites, press, annual reports, registers) including basic economic data (legal form, employees, revenue; marked verified / estimated) and 23 events from October–November 2026, 0 of them with a direct source link. Classification into CNSC taxonomy v1.2 segments is provisional."],
+        ["How to read the radar", "Sectors are value-chain segments, rings show freshness: this week (up to 7 days) and this month (8–31 days). The level only says when we last recorded public activity; it is not a rating of the company. A date marked ≈ is derived from a month or period given in the research. The organisation card shows the profile, products and services, economic data and links; the Segment filter in the Companies tab selects individual taxonomy codes."],
+        ["Status of the preview", "This is the first build from the research batches of 17 Nov 2026, not yet a continuous weekly collection – that starts once agreed with a partner in the country. Profile and news texts are still in the research language (mostly Czech); the English translation follows. Events without a source link are research notes and will get a source before the radar is published. Economic data are indicative, taken from public sources as stated by the research."],
+        ["What is not here", "Internal cluster information, commercially sensitive company data and personal data of contact persons. The radar works with public information only. Corrections and additions: info@semicz.cz, subject “Radar Sweden”."]
+       ]},
+  de: {radar:'Radar der Halbleiter-Wertschöpfungskette', edition:'Ausgabe', updated:'aktualisiert', prepared:'erstellt von', alpha:'Nullausgabe',
+       tabs:['Überblick','Wertschöpfungskette','Meldungen','Unternehmen','Termine','Über den Radar'],
+       s_members:'Organisationen im schwedischen Halbleiter-Ökosystem', s_members_s:'in 10 Segmenten der Wertschöpfungskette',
+       s_week:'Unternehmen mit Aktivität diese Woche', s_week_s:'öffentlicher Beitrag oder Meldung in den letzten 7 Tagen',
+       s_month:'Unternehmen mit Aktivität diesen Monat', s_month_s:'letzte 31 Tage',
+       s_items:'Einträge in dieser Ausgabe', s_items_s:'in dieser Woche aufgenommene Meldungen',
+       radarH:'Radar der Halbleiter-Wertschöpfungskette', radarSub:'Die Sektoren sind Segmente der Wertschöpfungskette, jeder Punkt ist ein Unternehmen mit öffentlicher Aktivität im letzten Monat: innerer Ring diese Woche, äußerer Ring diesen Monat. Unternehmen ohne Aktivität im letzten Monat erscheinen nicht im Radar; sie bleiben im Reiter Unternehmen gelistet. Mauszeiger zeigt den letzten Eintrag, Klick öffnet die Unternehmenskarte.', legendH:'Legende', legend:[['Sektor','Segment der Wertschöpfungskette; Sektorfarbe = Punktfarbe'],['Punkt','ein Unternehmen; die Beschriftung ist der Kurzname'],['Abstand vom Zentrum','Alter der letzten öffentlichen Aktivität: Ring 1 bis 7 Tage, Ring 2 8–31 Tage'],['Quelle','Unternehmens-Newsrooms, Presse und Geschäftsberichte laut CNSC-Recherche; die Stufe ist keine Bewertung des Unternehmens']], legendQuiet:'Außerhalb des Radars:', legendQuiet2:'Unternehmen ohne Aktivität im letzten Monat (Reiter Unternehmen)',
+       level:'Stufe', none:'noch kein Unternehmen', topH:'Top-Meldungen dieser Ausgabe', topSub:'Die wichtigsten Meldungen der Woche über alle Segmente; das vollständige Log steht im Reiter Meldungen. Noch nicht übersetzte Einträge erscheinen auf Englisch.',
+       newsH:'Meldungs-Log', newsSub:'Alle erfassten Einträge, neueste zuerst. Typ- und Segmentfilter kombinieren sich; die Zahl am Button zeigt, wie viele Einträge übrig blieben. Noch nicht übersetzte Einträge erscheinen auf Englisch.', all:'Alle', noitems:'In dieser Auswahl ist noch nichts.',
+       fType:'Typ', fSeg:'Segment', items1:'Eintrag', items2:'Einträge', items:'Einträge', filter:'Filter', clear:'Filter zurücksetzen',
+       memH:'Unternehmen nach Segmenten', memSub:'Stammdaten aus CNSC-Recherche in öffentlichen Quellen; die Zuordnung wartet auf die Prüfung mit einem Partner im Land. Die letzte Aktivität wird aus dem Meldungs-Log berechnet. „Angebot“ aufklappen für die Produkte, Dienstleistungen, Expertise und Schulungen, die ein Unternehmen öffentlich anbietet.', web:'Website', li:'LinkedIn', last:'letzte Aktivität', nolast:'noch keine erfasste Aktivität', acad:'akademisches Chipdesign',
+       offer:'Angebot: Produkte, Dienstleistungen, Expertise', oTech:'Technologiedomänen', oSrv:'Angebotene Dienstleistungen', oWhat:'Produkte und Dienstleistungen', oTrain:'Schulungen und Kurse', trainChip:'Schulung', srcTsm:'Quelle: CNSC Technology & Service Mapping (8/2026), Beschreibungen im Originalwortlaut', srcWeb:'Quelle: öffentliche Website des Unternehmens, Pressemitteilungen und öffentliche Profile', oNone:'Ein detailliertes Angebot liegt noch nicht vor.',
+       evH:'Kommende Termine und Fristen', evSub:'Termine der Unternehmen und des Ökosystems, die einen Kalendereintrag wert sind.', noev:'Keine kommenden Termine.',
+       cenH:'Von CNSC-Unternehmen geführte Zentren', cenSub:'Forschungs- und Kompetenzzentren, die von CNSC-Unternehmen koordiniert oder betrieben werden: wer sie führt, wer im Konsortium ist und was sie anbieten. Partner, die Organisationen im schwedischen Halbleiter-Ökosystem sind, verlinken auf ihre Karte (gefüllter Punkt); andere Partner haben einen hohlen Punkt.', cenLead:'Geführt von', cenPartners:'Partner und Konsortialmitglieder', cenLatest:'Letzter Log-Eintrag', cenNone:'noch kein Eintrag im Meldungs-Log', cenSrc:'Quellen', cenNl:'Newsletter', cenMembers:'CNSC-Unternehmen',
+       abH:'Über den Radar', cluster:'CNSC', approx:'≈', source:'Quelle',
+       about:[
+        ["Was der Radar erfasst", "Öffentliche Aktivitäten von Unternehmen und Instituten des schwedischen Halbleiter-Ökosystems: neue Produkte und Technologien, Finanzergebnisse, Investitionen und Übernahmen, Projekte, Messen und Konferenzen, Partnerschaften, Auszeichnungen und Führungswechsel. Die Arbeitsvorschau hat CNSC als Teil des globalen Wertschöpfungsketten-Radars erstellt; ein Partner im Land (Cluster, Kompetenzzentrum oder Agentur) wird zur Validierung angesprochen."],
+        ["Woher die Daten stammen", "Die Liste von 20 Organisationen entstand durch CNSC-Recherchen in öffentlichen Quellen (Google AI, 2 Lieferungen zu je 10 Organisationen; Unternehmenswebsites, Presse, Geschäftsberichte, Register) einschließlich wirtschaftlicher Eckdaten (Rechtsform, Beschäftigte, Umsatz; gekennzeichnet verified / estimated) und 23 Ereignissen aus Oktober–November 2026, davon 0 mit Direktlink zur Quelle. Die Zuordnung zu den Segmenten der CNSC-Taxonomie v1.2 ist vorläufig."],
+        ["Wie der Radar zu lesen ist", "Die Sektoren sind Segmente der Wertschöpfungskette, die Ringe zeigen die Aktualität: diese Woche (bis 7 Tage) und diesen Monat (8–31 Tage). Die Stufe sagt nur, wann wir zuletzt eine öffentliche Aktivität erfasst haben; sie ist keine Bewertung des Unternehmens. Ein Datum mit ≈ ist aus Monat oder Zeitraum der Recherche abgeleitet. Die Organisationskarte zeigt Profil, Produkte und Dienstleistungen, Wirtschaftsdaten und Links; der Filter Segment im Reiter Unternehmen wählt einzelne Taxonomie-Codes aus."],
+        ["Stand der Vorschau", "Dies ist die erste Zusammenstellung aus den Recherche-Lieferungen vom 17. 11. 2026, noch keine laufende wöchentliche Erfassung – diese beginnt nach Abstimmung mit dem Partner im Land. Profil- und Meldungstexte liegen noch in der Recherchesprache vor (überwiegend Tschechisch), die englische Übersetzung folgt. Ereignisse ohne Quellenlink sind Recherchenotizen und erhalten vor der Veröffentlichung eine Quelle. Die Wirtschaftsdaten sind Richtwerte aus öffentlichen Quellen, so wie die Recherche sie angibt."],
+        ["Was hier nicht steht", "Interne Informationen der Cluster, geschäftlich sensible Unternehmensdaten und personenbezogene Daten von Ansprechpartnern. Der Radar arbeitet ausschließlich mit öffentlichen Informationen. Korrekturen und Ergänzungen: info@semicz.cz, Betreff „Radar Schweden“."]
+       ]},
+  zh: {radar:'成員動態雷達', edition:'期號', updated:'更新於', prepared:'編製', alpha:'第零期',
+       tabs:['總覽','動態','成員','CNSC成員主導的中心','活動','關於雷達'],
+       s_members:'聚落成員', s_members_s:'分佈於價值鏈的8個環節',
+       s_week:'本週有動態的成員', s_week_s:'過去7天內的公開貼文或消息',
+       s_month:'本月有動態的成員', s_month_s:'過去31天',
+       s_items:'本期條目', s_items_s:'本週收錄的動態',
+       radarH:'成員動態雷達', radarSub:'扇區代表價值鏈環節，每個圓點是一位在過去一個月有公開動態的成員：內環為本週，外環為本月。過去一個月無動態的成員不會顯示在雷達上，仍列於「成員」頁籤。游標懸停可查看最新條目，點擊開啟成員卡片。', legendH:'圖例', legend:[['扇區','價值鏈環節；扇區顏色＝圓點顏色'],['圓點','一位成員；標註為其簡稱'],['距圓心距離','最近公開動態的時間：第1環為7天內，第2環為8–31天'],['來源','成員LinkedIn官方頁面、成員網站、semicz.cz；級別並非對成員的評價']], legendQuiet:'雷達之外：', legendQuiet2:'位成員過去一個月無動態（見「成員」頁籤）',
+       level:'級別', none:'暫無成員', topH:'本期要聞', topSub:'本週各環節最重要的動態；完整日誌見「動態」頁籤。尚未翻譯的條目以英文顯示。',
+       newsH:'動態日誌', newsSub:'全部收錄條目，最新在前。類型與環節篩選可組合；按鈕上的數字表示篩選後剩餘的條目數。尚未翻譯的條目以英文顯示。', all:'全部', noitems:'目前篩選暫無內容。',
+       fType:'類型', fSeg:'環節', items1:'條', items2:'條', items:'條', filter:'篩選', clear:'清除篩選',
+       memH:'按環節分列的成員', memSub:'主資料來自聚落目錄和semicz.cz。最近動態根據動態日誌計算。展開「產品、服務與專長」可查看成員公開提供的產品、服務、專長與培訓。', web:'網站', li:'LinkedIn', last:'最近動態', nolast:'暫無紀錄的動態', acad:'學術晶片設計',
+       offer:'產品、服務與專長', oTech:'技術領域', oSrv:'提供的服務', oWhat:'產品與服務', oTrain:'培訓與課程', trainChip:'培訓', srcTsm:'來源：CNSC技術與服務盤點（2026年8月），描述保留原文', srcWeb:'來源：成員公開網站、新聞稿及公開資料', oNone:'詳細資訊尚未整理。',
+       evH:'近期活動與截止日期', evSub:'值得記入行事曆的成員及生態系活動。', noev:'暫無近期活動。',
+       cenH:'CNSC成員主導的中心', cenSub:'由CNSC成員協調或營運的研究與能力中心：主導單位、聯盟成員及其服務內容。屬於聚落成員的夥伴連結至其成員卡片（實心圓點）；其他夥伴為空心圓點。', cenLead:'主導單位', cenPartners:'合作夥伴與聯盟成員', cenLatest:'日誌中的最新條目', cenNone:'動態日誌中暫無條目', cenSrc:'來源', cenNl:'電子報', cenMembers:'名CNSC成員',
+       abH:'關於雷達', cluster:'CNSC', approx:'≈', source:'來源',
+       about:[
+        ['雷達追蹤什麼','捷克國家半導體聚落成員的公開動態：新產品與新技術、投資與擴張、獲得的專案與補助、活動與報告、合作與備忘錄、獎項及領導層變動。每條紀錄包含日期、相關成員、類型、來源和一句話描述。'],
+        ['資料來源','成員的LinkedIn官方頁面（絕不使用個人頁面）、成員網站與新聞稿、CNSC管道，以及成員以「Radar」為主旨寄至info@semicz.cz的資訊。成員主資料來自聚落目錄和semicz.cz的成員名單。對跨國成員僅追蹤其捷克據點的消息。'],
+        ['如何閱讀雷達','四個新鮮度級別：本週（7天內）、本月（8–31天）、本季（32–92天）、無紀錄動態。級別僅表示最近一次紀錄到公開動態的時間，並非對成員的評價。雷達僅繪製第1、2級（最近一個月）；其餘成員列於「成員」頁籤。標有≈的日期由貼文的相對時間推算。'],
+        ['更新頻率與編製方','每週日上午發佈新一期；條目只增不刪，舊條目保留在日誌中。由Czech National Semiconductor Cluster, z.s.編製；更正、補充及訂閱：info@semicz.cz。'],
+        ['這裡沒有什麼','聚落內部資訊、成員的商業敏感資料、專案計畫以及公開目錄之外的成員資料。雷達僅使用成員自己公開的資訊。']
+       ]},
+  nl: {radar:'Radar van ledenactiviteiten', edition:'Editie', updated:'bijgewerkt', prepared:'samengesteld door', alpha:'nulde editie',
+       tabs:['Overzicht','Nieuws','Leden','Centra geleid door CNSC-leden','Agenda','Over de radar'],
+       s_members:'clusterleden', s_members_s:'in 8 segmenten van de waardeketen',
+       s_week:'leden met activiteit deze week', s_week_s:'een openbaar bericht of nieuwsitem in de laatste 7 dagen',
+       s_month:'leden met activiteit deze maand', s_month_s:'laatste 31 dagen',
+       s_items:'items in deze editie', s_items_s:'nieuws toegevoegd deze week',
+       radarH:'Radar van ledenactiviteiten', radarSub:'Sectoren zijn segmenten van de waardeketen, elke stip is één lid met openbare activiteit in de afgelopen maand: binnenste ring deze week, buitenste ring deze maand. Leden zonder activiteit in de afgelopen maand staan niet op de radar; ze blijven vermeld onder Leden. Beweeg de muis voor het laatste item, klik voor de ledenkaart.', legendH:'Legenda', legend:[['Sector','segment van de waardeketen; sectorkleur = stipkleur'],['Stip','één lid; het label is de korte naam'],['Afstand tot het midden','ouderdom van de laatste openbare activiteit: ring 1 tot 7 dagen, ring 2 8–31 dagen'],['Bron','LinkedIn-bedrijfspagina’s en websites van de leden, semicz.cz; het niveau is geen beoordeling van het lid']], legendQuiet:'Buiten de radar:', legendQuiet2:'leden zonder activiteit in de afgelopen maand (tabblad Leden)',
+       level:'Niveau', none:'nog geen lid', topH:'Hoofditems van deze editie', topSub:'Het belangrijkste nieuws van de week over alle segmenten; het volledige log staat onder Nieuws. Nog niet vertaalde items verschijnen in het Engels.',
+       newsH:'Nieuwslog', newsSub:'Alle opgenomen items, nieuwste eerst. Type- en segmentfilters combineren; het getal op een knop zegt hoeveel items er overblijven. Nog niet vertaalde items verschijnen in het Engels.', all:'Alles', noitems:'Nog niets in deze selectie.',
+       fType:'Type', fSeg:'Segment', items1:'item', items2:'items', items:'items', filter:'filter', clear:'filter wissen',
+       memH:'Leden per segment', memSub:'Stamgegevens uit de clustercatalogus en semicz.cz. De laatste activiteit wordt berekend uit het nieuwslog. Klap ‘Aanbod’ uit voor de producten, diensten, expertise en trainingen die een lid openbaar aanbiedt.', web:'website', li:'LinkedIn', last:'laatste activiteit', nolast:'nog geen geregistreerde activiteit', acad:'academisch chipontwerp',
+       offer:'Aanbod: producten, diensten, expertise', oTech:'Technologiedomeinen', oSrv:'Aangeboden diensten', oWhat:'Producten en diensten', oTrain:'Trainingen en cursussen', trainChip:'training', srcTsm:'Bron: CNSC Technology & Service Mapping (8/2026), beschrijvingen in de oorspronkelijke bewoording', srcWeb:'Bron: openbare website van het lid, persberichten en openbare profielen', oNone:'Een gedetailleerd aanbod is nog niet uitgewerkt.',
+       evH:'Komende evenementen en deadlines', evSub:'Evenementen van leden en het ecosysteem die een agenda-item waard zijn.', noev:'Geen komende evenementen.',
+       cenH:'Centra geleid door CNSC-leden', cenSub:'Onderzoeks- en competentiecentra die door CNSC-leden worden gecoördineerd of gerund: wie ze leidt, wie in het consortium zit en wat ze aanbieden. Partners die clusterlid zijn linken naar hun kaart (gevulde stip); andere partners hebben een open stip.', cenLead:'Geleid door', cenPartners:'Partners en consortiumleden', cenLatest:'Laatste item in het log', cenNone:'nog geen item in het nieuwslog', cenSrc:'Bronnen', cenNl:'nieuwsbrief', cenMembers:'CNSC-leden',
+       abH:'Over de radar', cluster:'CNSC', approx:'≈', source:'bron',
+       about:[
+        ['Wat de radar volgt','Openbare activiteiten van de leden van het Czech National Semiconductor Cluster: nieuwe producten en technologieën, investeringen en uitbreiding, binnengehaalde projecten en subsidies, evenementen en lezingen, partnerschappen en MoU’s, prijzen en leiderschapswissels. Elk item draagt een datum, de leden, een type, een bron en één zin.'],
+        ['Waar de gegevens vandaan komen','De LinkedIn-bedrijfspagina’s van de leden (nooit persoonlijke profielen), de websites en persberichten van de leden, CNSC-kanalen en items die leden naar info@semicz.cz sturen met het onderwerp ‘Radar’. Stamgegevens komen uit de clustercatalogus en de ledenlijst op semicz.cz. Bij multinationale leden wordt alleen nieuws over hun Tsjechische vestigingen gevolgd.'],
+        ['Hoe de radar te lezen','Vier versheidsniveaus: deze week (tot 7 dagen), deze maand (8–31 dagen), dit kwartaal (32–92 dagen), geen geregistreerde activiteit. Het niveau zegt alleen wanneer we voor het laatst een openbare activiteit registreerden; het is geen beoordeling van het lid. Alleen niveaus 1 en 2 (de afgelopen maand) worden op de radar getekend; de overige leden blijven onder Leden. Data gemarkeerd met ≈ zijn afgeleid van de relatieve ouderdom van een bericht.'],
+        ['Hoe vaak en door wie','Elke zondagochtend een nieuwe editie; items worden toegevoegd, oudere blijven in het log. Samengesteld door Czech National Semiconductor Cluster, z.s.; correcties, aanvullingen en abonneren: info@semicz.cz.'],
+        ['Wat hier niet staat','Interne clusterinformatie, commercieel gevoelige ledengegevens, projectplannen en ledengegevens buiten de openbare catalogus. De radar werkt alleen met wat de leden zelf hebben gepubliceerd.']
+       ]}
+};
+const T = () => UI[LANG];
+const L = o => (o && typeof o === 'object') ? (o[LANG] || (LANG === 'cs' ? o.cs : o.en) || o.en || o.cs || '') : (o || '');
+const MON = {cs:['led','úno','bře','dub','kvě','čvn','čvc','srp','zář','říj','lis','pro'], en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], de:['Jan','Feb','Mär','Apr','Mai','Jun','Jul','Aug','Sep','Okt','Nov','Dez'], nl:['jan','feb','mrt','apr','mei','jun','jul','aug','sep','okt','nov','dec']};
+const fmt = (iso, approx) => { const [y,m,d] = iso.split('-').map(Number); return (approx ? '≈ ' : '') + (LANG === 'cs' ? `${d}. ${m}. ${y}` : LANG === 'zh' ? `${y}年${m}月${d}日` : `${d} ${(MON[LANG] || MON.en)[m-1]} ${y}`); };
+const today = D.meta.updated;
+const dayDiff = iso => Math.round((new Date(today) - new Date(iso)) / 86400000);
+const segById = Object.fromEntries(D.segments.map(s => [s.id, s]));
+const memById = Object.fromEntries(D.members.map(m => [m.id, m]));
+const typeById = Object.fromEntries(D.types.map(t => [t.id, t]));
+const srcById = Object.fromEntries((D.sourcesKinds || []).map(t => [t.id, t]));
+const segColor = id => `var(--seg-${id})`;
+// last activity per member from the news log
+const last = {};
+D.news.forEach(n => (n.m || []).forEach(id => { if (!last[id] || n.d > last[id].d) last[id] = n; }));
+const ringOf = id => { const n = last[id]; if (!n) return 4; const dd = dayDiff(n.d); return dd <= 7 ? 1 : dd <= 31 ? 2 : dd <= 92 ? 3 : 4; };
+const ringColor = n => `var(--ring${n})`;
+
+function renderStatic() {
+  document.documentElement.lang = LANG === 'zh' ? 'zh-TW' : LANG;
+  const t = T();
+  $('strip').innerHTML = `<span><b>${esc(D.meta.org)}</b></span><span>${esc(t.radar)}</span><span>${esc(t.edition)} ${esc(D.meta.edition)} · ${esc(fmt(today))}</span><span class="sp"></span>
+    <span class="lang" role="group" aria-label="Language">${[["en", "EN"], ["cs", "CZ"]].map(([l,lb]) => `<button id="b-${l}" class="${LANG===l?'on':''}">${lb}</button>`).join('')}</span>`;
+  ["en", "cs"].forEach(l => { $('b-' + l).onclick = () => setLang(l); });
+  $('eyebrow').textContent = 'Czech National Semiconductor Cluster · ' + ({cs:'týdenní radar',en:'weekly radar',de:'wöchentlicher Radar',nl:'wekelijkse radar',zh:'每週雷達'})[LANG];
+  $('h1t').textContent = L(D.meta.title);
+  $('alphaTag').textContent = 'alpha';
+  $('fbBtn').textContent = ({cs:'Zpětná vazba',en:'Feedback',de:'Feedback',nl:'Feedback',zh:'意見回饋'})[LANG];
+  $('lede').textContent = L(D.meta.lede);
+  $('tabs').innerHTML = ['overview','map','news','members','events','about'].map((id, i) => `<button role="tab" data-tab="${id}" aria-selected="${i===0}">${esc(t.tabs[i])}</button>`).join('') +
+    `<a class="ext" href="https://theodorkrejci.github.io/CNSC---Funding-calls/" target="_blank" rel="noopener">${({cs:'Aktuální výzvy',en:'Open funding calls',de:'Offene Förderaufrufe',nl:'Open calls',zh:'開放的補助徵件'})[LANG]} ↗</a>`;
+  $('tabs').querySelectorAll('button').forEach(btn => btn.onclick = () => showTab(btn.dataset.tab));
+  $('radarH').textContent = t.radarH; $('radarSub').textContent = t.radarSub;
+  $('topH').textContent = t.topH; $('topSub').textContent = t.topSub;
+  $('newsH').textContent = t.newsH; $('newsSub').textContent = t.newsSub;
+  $('memH').textContent = t.memH; $('memSub').textContent = t.memSub;
+  $('evH').textContent = t.evH; $('evSub').textContent = t.evSub; $('cenH').textContent = t.cenH; $('cenSub').textContent = t.cenSub;
+  $('abH').textContent = t.abH;
+  $('foot').innerHTML = `<span>${esc(L(D.meta.title))} · ${esc(t.edition)} ${esc(D.meta.edition)} · ${esc(t.updated)} ${esc(fmt(today))}</span><span>${esc(D.meta.org)}</span><span><a href="mailto:${esc(D.meta.contact)}">${esc(D.meta.contact)}</a></span>`;
+}
+function showTab(id) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('on', p.id === 'p-' + id));
+  $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === id));
+  if (id === 'overview') requestAnimationFrame(renderRadar);
+}
+function setLang(l) { LANG = l; try { localStorage.setItem('gr-se-radar-lang', l); } catch (e) {} renderAll(); }
+
+function renderStats() {
+  const t = T();
+  const week = D.members.filter(m => ringOf(m.id) === 1).length;
+  const month = D.members.filter(m => ringOf(m.id) <= 2).length;
+  const items = D.news.filter(n => dayDiff(n.d) <= 7).length;
+  const tiles = [
+    [D.members.length, t.s_members, t.s_members_s],
+    [week, t.s_week, t.s_week_s],
+    [month, t.s_month, t.s_month_s],
+    [items, t.s_items, t.s_items_s],
+  ];
+  $('stats').innerHTML = tiles.map(([v,l,s]) => `<div class="st"><div class="v">${v}</div><div class="l">${esc(l)}</div><div class="s">${esc(s)}</div></div>`).join('');
+}
+
+function chipsFor(n) {
+  const t = T();
+  const ms = (n.m || []).map(id => memById[id]).filter(Boolean);
+  let h = ms.map(m => `<a class="chip" href="#member-${m.id}" data-go="${m.id}" style="--c:${segColor(m.s)}"><i></i>${esc(m.short)}</a>`).join('');
+  const cs = (n.c || []).map(id => (D.centres || []).find(c => c.id === id)).filter(Boolean);
+  if (!ms.length && !cs.length) h += `<span class="chip" style="--c:var(--blue)"><i></i>${esc(t.cluster)}</span>`;
+  h += cs.map(c => `<a class="chip" href="#centres" data-cen="${c.id}" style="--c:var(--blue)"><i></i>${esc(c.short)}</a>`).join('');
+  if (typeById[n.ty]) h += `<span class="chip ty">${esc(L(typeById[n.ty]))}</span>`;
+  if (n.src && srcById[n.src]) { const m0 = ms[0]; let href = ''; if (n.src === 'linkedin' && m0 && m0.li) href = 'https://www.linkedin.com/' + m0.li + '/'; else if (n.src === 'youtube' && m0 && m0.yt) href = 'https://www.youtube.com/channel/' + m0.yt; else if (n.u) href = n.u; h += href ? `<a class="chip src" href="${esc(href)}" target="_blank" rel="noopener" title="${esc(href)}">${esc(L(srcById[n.src]))} ↗</a>` : `<span class="chip src">${esc(L(srcById[n.src]))}</span>`; }
+  return h;
+}
+function itemHTML(n) {
+  const txt = L({cs:n.cs,en:n.en,de:n.de});
+  const body = n.u ? `${esc(txt)} <a href="${esc(n.u)}" target="_blank" rel="noopener">↗</a>` : esc(txt);
+  return `<div class="item"><div class="d">${esc(fmt(n.d, n.a))}</div><div><div class="t">${body}</div><div class="meta">${chipsFor(n)}</div></div></div>`;
+}
+function bindGo(root) {
+  root.querySelectorAll('[data-go]').forEach(a => a.onclick = e => { e.preventDefault(); showTab('members'); const el = document.getElementById('member-' + a.dataset.go); if (el) el.scrollIntoView({behavior:'smooth', block:'center'}); });
+  root.querySelectorAll('[data-cen]').forEach(a => a.onclick = e => { e.preventDefault(); showTab('centres'); const el = document.getElementById('centre-' + a.dataset.cen); if (el) el.scrollIntoView({behavior:'smooth', block:'start'}); });
+}
+
+function renderTop() {
+  const t = T();
+  let top = D.news.filter(n => n.top && (n.pin || dayDiff(n.d) <= 14));  // pin: stays in the headline list regardless of age
+  if (!top.length) top = [...D.news].sort((a,b) => b.d.localeCompare(a.d)).slice(0, 5);
+  $('topList').innerHTML = top.length ? top.map(itemHTML).join('') : `<p class="empty">${esc(t.noitems)}</p>`;
+  bindGo($('topList'));
+}
+
+let F = {ty: null, seg: null};
+function renderNews() {
+  const t = T();
+  const fl = $('filters');
+  // Type and segment filters combine (AND). Every button shows how many items the click would
+  // leave given the other filter, so an empty combination is visible before it is chosen.
+  const sorted = [...D.news].sort((a,b) => b.d.localeCompare(a.d));
+  const inSeg = (n, seg) => !seg || (n.m || []).some(id => memById[id] && memById[id].s === seg);
+  const inTy = (n, ty) => !ty || n.ty === ty;
+  const cntTy = ty => sorted.filter(n => inTy(n, ty) && inSeg(n, F.seg)).length;
+  const cntSeg = seg => sorted.filter(n => inTy(n, F.ty) && inSeg(n, seg)).length;
+  const btn = (k, v, on, label, cnt, style) =>
+    `<button data-k="${k}" data-v="${v}" aria-pressed="${on}"${cnt === 0 && !on ? ' disabled' : ''} style="${on && style ? style : ''}">${label} <span class="n">${cnt}</span></button>`;
+  fl.innerHTML = btn('all', '', !F.ty && !F.seg, esc(t.all), sorted.length) +
+    `<span class="lb">${esc(t.fType)}</span>` +
+    D.types.map(x => btn('ty', x.id, F.ty === x.id, esc(L(x)), cntTy(x.id))).join('') +
+    `<span class="sep"></span><span class="lb">${esc(t.fSeg)}</span>` +
+    D.segments.map(s => btn('seg', s.id, F.seg === s.id, `${esc(s.code)} ${esc(L(s))}`, cntSeg(s.id), `background:${segColor(s.id)};border-color:${segColor(s.id)}`)).join('');
+  fl.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const k = b.dataset.k, v = b.dataset.v;
+    if (k === 'all') F = {ty: null, seg: null}; else F[k] = (F[k] === v) ? null : v;
+    renderNews();
+  });
+  const list = sorted.filter(n => inTy(n, F.ty) && inSeg(n, F.seg));
+  const active = [F.ty && L(D.types.find(x => x.id === F.ty)), F.seg && L(D.segments.find(s => s.id === F.seg))].filter(Boolean);
+  const nw = list.length === 1 ? t.items1 : (list.length >= 2 && list.length <= 4 ? t.items2 : t.items);
+  $('newsCount').innerHTML = `${list.length} ${esc(nw)}` + (active.length ? ` · ${esc(t.filter)}: <b>${active.map(esc).join(' × ')}</b> · <a href="#" data-clear>${esc(t.clear)}</a>` : '');
+  const cl = $('newsCount').querySelector('[data-clear]'); if (cl) cl.onclick = e => { e.preventDefault(); F = {ty: null, seg: null}; renderNews(); };
+  $('newsList').innerHTML = list.length ? list.map(itemHTML).join('') : `<p class="empty">${esc(t.noitems)}</p>`;
+  bindGo($('newsList'));
+}
+
+// Member offer: o.tech / o.srv come from the cluster's Technology & Service Mapping (original wording),
+// o.cs / o.en bullets and o.train{cs,en} from the member's public website and semicz.cz profile.
+const hasTraining = m => { const o = m.offer; if (!o) return false; if (o.train && (o.train.cs || o.train.en)) return true; return (o.srv || []).some(([k]) => /training/i.test(k)); };
+function offerHTML(m) {
+  const t = T(), o = m.offer;
+  if (!o) return '';
+  const bullets = L({cs: o.cs, en: o.en});
+  let h = '';
+  if (Array.isArray(bullets) && bullets.length) h += `<div><h5>${esc(t.oWhat)}</h5><ul>${bullets.map(b => `<li>${esc(b)}</li>`).join('')}</ul></div>`;
+  if (o.train && (o.train.cs || o.train.en)) h += `<div class="train">🎓 <b>${esc(t.oTrain)}:</b> ${esc(L(o.train))}</div>`;
+  if (o.tech && o.tech.length) h += `<div><h5>${esc(t.oTech)}</h5>${o.tech.map(([k, v]) => `<div class="oi"><b>${esc(k)}</b><span>${esc(v)}</span></div>`).join('')}</div>`;
+  if (o.srv && o.srv.length) h += `<div><h5>${esc(t.oSrv)}</h5>${o.srv.map(([k, v]) => `<div class="oi"><b>${esc(k)}</b><span>${esc(v)}</span></div>`).join('')}</div>`;
+  if (!h) h = `<div class="fine">${esc(t.oNone)}</div>`;
+  const src = [o.tech || o.srv ? t.srcTsm : null, (Array.isArray(bullets) && bullets.length) || (o.train && (o.train.cs || o.train.en)) ? t.srcWeb : null].filter(Boolean).join(' · ');
+  return `<details class="offer"><summary>${esc(t.offer)}</summary><div class="ob">${h}<div class="osrc">${esc(src)}</div></div></details>`;
+}
+
+function renderMembers() {
+  const t = T();
+  $('memberList').innerHTML = D.segments.map(s => {
+    const ms = D.members.filter(m => m.s === s.id);
+    if (!ms.length) return '';
+    return `<div class="stage" style="--c:${segColor(s.id)}"><div class="stage-head"><span class="code">${esc(s.code)}</span><h3>${esc(L(s))}</h3><span class="sc">${ms.length}</span></div><div class="cards">` +
+      ms.map(m => {
+        const r = ringOf(m.id), n = last[m.id];
+        const lastTxt = n ? `${esc(t.last)}: ${esc(fmt(n.d, n.a))}` : esc(t.nolast);
+        const links = [m.url ? `<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(t.web)} ↗</a>` : '', m.li ? `<a href="https://www.linkedin.com/${esc(m.li)}/" target="_blank" rel="noopener">${esc(t.li)} ↗</a>` : '', m.ytUrl ? `<a href="${esc(m.ytUrl)}" target="_blank" rel="noopener">YouTube ↗</a>` : '', m.gm ? `<a href="${esc(m.gm)}" target="_blank" rel="noopener" title="Google Maps">Maps ↗</a>` : '', m.ge ? `<a href="${esc(m.ge)}" target="_blank" rel="noopener" title="Google Earth – fly to the site">Earth ↗</a>` : '',
+          ...(m.liMore || []).map(([lab, slug]) => `<a href="https://www.linkedin.com/${esc(slug)}/" target="_blank" rel="noopener" title="${esc(t.li)}">${esc(lab)} ↗</a>`)].filter(Boolean).join('');
+        return `<div class="card" data-cc="${esc(m.code||'')}" id="member-${m.id}" style="--c:${segColor(s.id)};--rc:${ringColor(r)}"><div class="hd"><h4>${esc(m.n)}</h4><span class="city">${esc(m.city)}</span></div>` +
+          (m.acadChip ? `<div class="fine">🎓 ${esc(t.acad)}</div>` : '') +
+          `<p>${esc(L({cs:m.cs,en:m.en,de:m.de}))}</p>` + ((m.ipcei||[]).length ? `<div class="ipc">${m.ipcei.map(x=>`<a class="chip ipc" href="${esc(x.u)}" target="_blank" rel="noopener" title="${esc(x.s)}">IPCEI ${esc(x.p)} ${x.y}${x.by===false?' · '+({cs:'mimo region',en:'outside the region',de:'außerhalb der Region'})[LANG]:''} ↗</a>`).join('')}</div>` : '') + (m.eco ? ecoHtml(m) : '') + `<div class="ssm">${bcaChip(m)}${m.verified?'':`<span class="chip unv" title="${({cs:'organizace zatím bez firemního profilu – jen ekonomické údaje z rešerše',en:'organisation without a company profile yet – economic data only',de:'Organisation noch ohne Unternehmensprofil – nur Wirtschaftsdaten aus der Recherche'})[LANG]}">? ${({cs:'bez profilu',en:'no profile yet',de:'ohne Profil'})[LANG]}</span>`}${m.conf==='high'?'':`<span class="chip cf ${m.conf==='uncertain'?'lo':'md'}">${({cs:{'to verify':'zařazení ověřit','uncertain':'zařazení nejisté'},en:{'to verify':'segment to verify','uncertain':'segment uncertain'},de:{'to verify':'Zuordnung zu prüfen','uncertain':'Zuordnung unsicher'}})[LANG][m.conf]||''}</span>`}</div>` + (hasTraining(m) ? `<span class="tr">🎓 ${esc(t.trainChip)}</span>` : '') +
+          `<div class="last"><i></i>${lastTxt}</div><div class="links">${links}</div>` +
+          (m.note ? `<div class="note">${esc(L({cs:m.note,en:m.noteEn||m.note,de:m.noteDe||m.note}))}</div>` : '') + offerHTML(m) + `</div>`;
+      }).join('') + `</div></div>`;
+  }).join('');
+}
+
+function renderEvents() {
+  const t = T();
+  const ev = [...D.events].filter(e => dayDiff(e.d) <= 0 || (e.end && dayDiff(e.end) <= 0)).sort((a,b) => a.d.localeCompare(b.d));
+  $('evList').innerHTML = ev.length ? ev.map(e => {
+    const txt = L({cs:e.cs,en:e.en,de:e.de});
+    const ms = (e.m || []).map(id => memById[id]).filter(Boolean).map(m => `<a class="chip" href="#member-${m.id}" data-go="${m.id}" style="--c:${segColor(m.s)}"><i></i>${esc(m.short)}</a>`).join('');
+    return `<div class="ev"><div class="w">${esc(L(e.when))}</div><div><div class="t">${esc(txt)}${e.u ? ` <a href="${esc(e.u)}" target="_blank" rel="noopener">↗</a>` : ''}</div>${ms ? `<div class="meta" style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap">${ms}</div>` : ''}</div></div>`;
+  }).join('') : `<p class="empty">${esc(t.noev)}</p>`;
+  bindGo($('evList'));
+}
+
+function renderAbout() {
+  const t = T();
+  const srcs = (D.sources || []).map(([n,u]) => `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>` : esc(n)}</li>`).join('');
+  $('about').innerHTML = `<div>${t.about.slice(0,3).map(([h,p]) => `<div class="box"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('')}</div>` +
+    `<div>${t.about.slice(3).map(([h,p]) => `<div class="box"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('')}<div class="box"><h3>${({cs:'Zdroje',en:'Sources',de:'Quellen',nl:'Bronnen',zh:'来源'})[LANG]}</h3><ul>${srcs}</ul></div></div>`;
+}
+
+function renderRadar() {
+  const t = T();
+  const W = 1500, H = 1010, C = W / 2, CY = 500, R = [0, 282, 458];
+  const segs = D.segments;
+  const counts = Object.fromEntries(segs.map(s => [s.id, D.members.filter(m => m.s === s.id).length]));
+  const tot = segs.reduce((a, s) => a + Math.max(2, counts[s.id]), 0);
+  let ang = -Math.PI / 2; const span = {};
+  segs.forEach(s => { const w = Math.max(2, counts[s.id]) / tot * 2 * Math.PI; span[s.id] = [ang, ang + w]; ang += w; });
+  let h = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t.radarH)}">`;
+  for (let i = 2; i >= 1; i--) h += `<circle cx="${C}" cy="${CY}" r="${R[i]}" fill="${i % 2 ? '#141a24' : '#0f141d'}" stroke="#2a3344" stroke-width="1.5"/>`;
+  segs.forEach(s => {
+    const [a0, a1] = span[s.id];
+    h += `<line x1="${C}" y1="${CY}" x2="${(C + R[2] * Math.cos(a0)).toFixed(1)}" y2="${(CY + R[2] * Math.sin(a0)).toFixed(1)}" stroke="#2a3344" stroke-width="1.5"/>`;
+    const m = (a0 + a1) / 2, lr = R[2] + 18, x = C + lr * Math.cos(m), y = CY + lr * Math.sin(m);
+    const anc = Math.abs(Math.cos(m)) < .25 ? 'middle' : (Math.cos(m) > 0 ? 'start' : 'end'); const yoff = Math.abs(Math.cos(m)) < .25 ? (Math.sin(m) < 0 ? -8 : 18) : 6;
+    h += `<text x="${x.toFixed(1)}" y="${(y + yoff).toFixed(1)}" text-anchor="${anc}" font-size="16" font-weight="700" fill="${segColor(s.id)}" font-family="Space Grotesk,Inter,sans-serif">${esc(s.code)} ${esc(L(s))}</text>`;
+  });
+  for (let i = 1; i <= 2; i++) h += `<text x="${C + 6}" y="${CY - R[i] + 16}" font-size="13" fill="#5d6677" font-family="IBM Plex Mono,monospace">${i}</text>`;
+  const dots = [];
+  segs.forEach(s => {
+    const ms = D.members.filter(m => m.s === s.id);
+    const byRing = {1:[],2:[]};
+    ms.forEach(m => { const r = ringOf(m.id); if (r <= 2) byRing[r].push(m); });
+    const [a0, a1] = span[s.id];
+    Object.entries(byRing).forEach(([ring, arr]) => {
+      arr.forEach((m, i) => {
+        const k = arr.length, a = a0 + (a1 - a0) * (i + 1) / (k + 1);
+        // stagger radius inside the ring so dense rings do not overlap
+        const r0 = R[ring - 1], r1 = R[ring];
+        let frac = 0.55;
+        if (ring == 1) frac = k > 3 ? [0.38, 0.66, 0.94][i % 3] : k > 1 ? (i % 2 ? 0.9 : 0.55) : 0.72;
+        else if (k > 3) frac = 0.28 + 0.56 * ((i % 3) / 2);
+        else if (k > 1) frac = i % 2 ? 0.72 : 0.4;
+        const r = r0 + (r1 - r0) * frac;
+        dots.push({m, ring: +ring, x: C + r * Math.cos(a), y: CY + r * Math.sin(a), s});
+      });
+    });
+  });
+  // labels: greedy placement without overlaps (candidates around the dot; obstacles = other dots, placed labels, sector labels, canvas edge), then a repair pass
+  const LH = 17;
+  const _cv = document.createElement('canvas').getContext('2d'); _cv.font = '600 14px Inter, sans-serif';
+  const tw = s => { try { return Math.max(_cv.measureText(s).width, s.length * 6.9) + 8; } catch (e) { return s.length * 7.8 + 8; } };
+  const secRects = segs.map(s => { const [a0, a1] = span[s.id]; const m = (a0 + a1) / 2, lr = R[2] + 18, x = C + lr * Math.cos(m), y = CY + lr * Math.sin(m); const anc = Math.abs(Math.cos(m)) < .25 ? 'middle' : (Math.cos(m) > 0 ? 'start' : 'end'); const yoff = Math.abs(Math.cos(m)) < .25 ? (Math.sin(m) < 0 ? -8 : 18) : 6; const w = (s.code + ' ' + L(s)).length * 9.4; const x0 = anc === 'start' ? x : anc === 'end' ? x - w : x - w / 2; return {x0, x1: x0 + w, y0: y + yoff - 17, y1: y + yoff + 5}; });
+  const dotRects = dots.map(d => ({x0: d.x - 11, x1: d.x + 11, y0: d.y - 11, y1: d.y + 11, d}));
+  const hit = (r, q) => !(r.x1 <= q.x0 || q.x1 <= r.x0 || r.y1 <= q.y0 || q.y1 <= r.y0);
+  const candsFor = (d, wide) => {
+    // candidates on rings around the dot: 12 directions x distances; outward side first, then the rest; the wide set reaches further (leader line is drawn)
+    const ang0 = Math.atan2(d.y - CY, d.x - C);
+    const dists = wide ? [14, 24, 36, 50, 66, 84, 104, 126, 150, 176, 204] : [14, 24, 36];
+    const nd = wide ? 24 : 12;
+    const c = [];
+    dists.forEach(r => {
+      const dirs = [];
+      for (let k = 0; k < nd; k++) dirs.push(k * 2 * Math.PI / nd);
+      dirs.sort((a, b) => Math.abs(Math.atan2(Math.sin(a - ang0), Math.cos(a - ang0))) - Math.abs(Math.atan2(Math.sin(b - ang0), Math.cos(b - ang0))));
+      dirs.forEach(a => {
+        const cx = Math.cos(a), sy = Math.sin(a);
+        const anc = cx > 0.35 ? 'start' : cx < -0.35 ? 'end' : 'middle';
+        const dx = cx * r, dy = sy * r + (anc === 'middle' ? (sy < 0 ? -4 : 12) : 5);
+        c.push({dx, dy, anc});
+      });
+    });
+    return c;
+  };
+  const rectOf = (d, c, w) => { const x = d.x + c.dx, y = d.y + c.dy; const x0 = c.anc === 'start' ? x : c.anc === 'end' ? x - w : x - w / 2; return {x0: x0 - 2, x1: x0 + w + 2, y0: y - 14.5, y1: y + 5.5, x, y}; };
+  const inBounds = r => r.x0 >= 2 && r.x1 <= W - 2 && r.y0 >= 2 && r.y1 <= H - 2;
+  const labels = [];
+  const choose = (d, w, others, wide) => {
+    let best = null, bestScore = Infinity; const cs = candsFor(d, wide);
+    for (let ci = 0; ci < cs.length; ci++) {
+      const r = rectOf(d, cs[ci], w); if (!inBounds(r)) continue;
+      let bad = 0;
+      for (const q of dotRects) if (q.d !== d && hit(r, q)) bad += 4;
+      for (const q of others) if (hit(r, q)) bad += 4;
+      for (const q of secRects) if (hit(r, q)) bad += 2;
+      const score = bad * 1000 + ci;
+      if (score < bestScore) { bestScore = score; best = {c: cs[ci], r}; }
+      if (bad === 0) break;
+    }
+    return {best, clash: bestScore >= 1000};
+  };
+  // dense radars: label only the most relevant dots (top items, financial results/investments, number of items, recency); the rest stay as dots with tooltip
+  const nCount = {}, nTop = {}, nFin = {};
+  D.news.forEach(n => (n.m || []).forEach(id => { nCount[id] = (nCount[id] || 0) + 1; if (n.top) nTop[id] = 1; if (n.ty === 'finance' || n.ty === 'invest') nFin[id] = 1; }));
+  const MAXL = Infinity;
+  const prio = d => (d.ring) * 1000 - (nTop[d.m.id] ? 300 : 0) - (nFin[d.m.id] ? 100 : 0) - Math.min(nCount[d.m.id] || 0, 5) * 20 + Math.hypot(d.x - C, d.y - CY) / 100;
+  const order = dots.slice().sort((p, q) => prio(p) - prio(q));
+  const labelSet = new Set(order.slice(0, MAXL).map(d => d.m.id));
+  const dense = order.length > MAXL;
+  order.forEach(d => { if (!labelSet.has(d.m.id)) { labels.push({d, w: 0, r: null, c: null, clash: false, nolabel: true}); return; } const w = tw(d.m.short); const placed = labels.filter(l => l.r).map(l => l.r); let {best, clash} = choose(d, w, placed, false); if (clash) ({best, clash} = choose(d, w, placed, true)); if (clash && dense) { labels.push({d, w: 0, r: null, c: null, clash: false, nolabel: true}); return; } labels.push({d, w, r: best.r, c: best.c, clash}); });
+  for (let pass = 0; pass < 6; pass++) {
+    let fixedAny = false;
+    labels.forEach(l => { if (!l.clash || l.nolabel) return; const others = labels.filter(o => o !== l && o.r).map(o => o.r); const {best, clash} = choose(l.d, l.w, others, true); l.r = best.r; l.c = best.c; l.clash = clash; if (!clash) fixedAny = true; });
+    if (!fixedAny) break;
+  }
+  // last resort: relocate a blocking neighbour label so that the clashing one gets a free spot
+  labels.forEach(l => {
+    if (!l.clash || l.nolabel) return;
+    const cs = candsFor(l.d, true);
+    for (const c of cs) {
+      const r = rectOf(l.d, c, l.w); if (!inBounds(r)) continue;
+      if (dotRects.some(q => q.d !== l.d && hit(r, q))) continue;
+      if (secRects.some(q => hit(r, q))) continue;
+      const blockers = labels.filter(o => o !== l && o.r && !o.nolabel && hit(r, o.r));
+      if (blockers.length !== 1) continue;
+      const b = blockers[0];
+      const others = labels.filter(o => o !== b && o !== l && o.r).map(o => o.r).concat([r]);
+      const alt = choose(b.d, b.w, others, true);
+      if (alt.clash) continue;
+      b.r = alt.best.r; b.c = alt.best.c; l.r = r; l.c = c; l.clash = false; break;
+    }
+  });
+  labels.forEach(l => { if (l.nolabel) return; l.x = l.r.x; l.y = l.r.y; l.anchor = l.c.anc; l.right = l.c.anc === 'start'; l.moved = Math.hypot(l.c.dx, l.c.dy - 5) > 20; });
+  const nUnl = labels.filter(l => l.nolabel).length;
+  labels.forEach(l => {
+    const d = l.d;
+    h += `<g class="dot" data-id="${d.m.id}" style="cursor:pointer">`;
+    if (l.nolabel) { h += `<circle cx="${d.x.toFixed(1)}" cy="${d.y.toFixed(1)}" r="7" fill="${segColor(d.s.id)}" stroke="#0d121a" stroke-width="2"/></g>`; return; }
+    if (l.moved) { const ex = l.anchor === 'middle' ? l.x : (l.x + (l.anchor === 'start' ? -3 : 3)); const ey = l.y > d.y ? l.y - 12 : l.y + 3; h += `<line x1="${d.x.toFixed(1)}" y1="${d.y.toFixed(1)}" x2="${ex.toFixed(1)}" y2="${ey.toFixed(1)}" stroke="#5d6677" stroke-width="1"/>`; }
+    h += `<circle cx="${d.x.toFixed(1)}" cy="${d.y.toFixed(1)}" r="8" fill="${segColor(d.s.id)}" stroke="#0d121a" stroke-width="2"/>`;
+    h += `<text x="${l.x.toFixed(1)}" y="${l.y.toFixed(1)}" text-anchor="${l.anchor}" font-size="14" font-weight="600" fill="#eef1f6" font-family="Inter,sans-serif">${esc(d.m.short)}</text></g>`;
+  });
+  h += `<text x="12" y="${H - 10}" font-size="14" fill="#8a94a6" font-family="Inter,sans-serif">${esc(({cs:'Najetí myší na bod: poslední zpráva · klik: karta organizace',en:'Hover a dot: latest item · click: organisation card',de:'Mauszeiger auf einen Punkt: letzte Meldung · Klick: Organisationskarte'})[LANG])}</text>`;
+  if (nUnl) h += `<text x="10" y="16" font-size="12" fill="#8a94a6" font-family="Inter,sans-serif">${esc(({cs:`Popisky u ${labels.length - nUnl} z ${labels.length} aktivních organizací (priorita: hlavní zprávy, finance, počet zpráv); ostatní body ukážou název po najetí myší`,en:`Labels on ${labels.length - nUnl} of ${labels.length} active organisations (priority: top items, finance, number of items); hover the other dots for the name`,de:`Beschriftung bei ${labels.length - nUnl} von ${labels.length} aktiven Organisationen (Priorität: Top-Meldungen, Finanzen, Anzahl Meldungen); die übrigen Punkte zeigen den Namen beim Überfahren`})[LANG] || '')}</text>`;
+  h += '</svg>';
+  $('radarSvg').innerHTML = h;
+  const tip = $('tip'), box = $('radarSvg');
+  (() => {
+    const svgEl = box.querySelector('svg'); if (!svgEl) return;
+    const zone = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    zone.setAttribute('x', 12); zone.setAttribute('y', 26); zone.setAttribute('font-size', 15); zone.setAttribute('font-weight', 600); zone.setAttribute('fill', '#c9d1dc'); zone.setAttribute('font-family', 'Inter,sans-serif'); zone.setAttribute('pointer-events', 'none');
+    svgEl.appendChild(zone);
+    const upd = new Date(D.meta.updated + 'T12:00:00');
+    const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    const fd = dt => LANG === 'en' ? `${dt.getDate()} ${MON[dt.getMonth()]}` : `${dt.getDate()}. ${dt.getMonth() + 1}.`;
+    const ago = n => { const x = new Date(upd); x.setDate(x.getDate() - n); return x; };
+    const ZT = {cs:{r1:'Prstenec 1 · posledních 7 dní', r2:(w,d)=>`Prstenec 2 · ${w}. týden zpět · ≈ před ${d} dny`, out:'mimo prstence · bez aktivity za posledních 31 dní'},
+                en:{r1:'Ring 1 · last 7 days', r2:(w,d)=>`Ring 2 · week ${w} back · ≈ ${d} days ago`, out:'outside the rings · no activity in the last 31 days'},
+                de:{r1:'Ring 1 · letzte 7 Tage', r2:(w,d)=>`Ring 2 · Woche ${w} zurück · ≈ vor ${d} Tagen`, out:'außerhalb der Ringe · keine Aktivität in den letzten 31 Tagen'}};
+    const zt = ZT[LANG] || ZT.en;
+    svgEl.addEventListener('mousemove', e => {
+      const pt = svgEl.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY;
+      const ctm = svgEl.getScreenCTM(); if (!ctm) return;
+      const q = pt.matrixTransform(ctm.inverse());
+      const r = Math.hypot(q.x - C, q.y - CY);
+      let s;
+      if (r <= R[1]) s = `${zt.r1} (${fd(ago(6))} – ${fd(upd)})`;
+      else if (r <= R[2]) { const day = Math.round(8 + (r - R[1]) / (R[2] - R[1]) * 23); const w = Math.min(5, Math.ceil(day / 7)); s = `${zt.r2(w, day)} (${fd(ago(w * 7 - 1))} – ${fd(ago((w - 1) * 7))})`; }
+      else s = zt.out;
+      zone.textContent = s;
+    });
+    svgEl.addEventListener('mouseleave', () => { zone.textContent = ''; });
+  })();
+  box.querySelectorAll('.dot').forEach(g => {
+    const m = memById[g.dataset.id], n = last[m.id];
+    g.addEventListener('mousemove', e => {
+      const r = box.getBoundingClientRect();
+      tip.style.display = 'block'; tip.style.left = Math.min(e.clientX - r.left + 14, r.width - 270) + 'px'; tip.style.top = (e.clientY - r.top + 14) + 'px';
+      tip.innerHTML = `<b>${esc(m.n)}</b><span class="m">${esc(L(segById[m.s]))} · ${esc(m.city)}</span><div style="margin-top:4px">${n ? esc(fmt(n.d, n.a)) + ' · ' + esc(L({cs:n.cs,en:n.en,de:n.de})) : esc(T().nolast)}</div>`;
+    });
+    g.addEventListener('mouseleave', () => tip.style.display = 'none');
+    g.addEventListener('click', () => { showTab('members'); const el = document.getElementById('member-' + m.id); if (el) el.scrollIntoView({behavior:'smooth', block:'center'}); });
+  });
+  const quietN = D.members.filter(m => ringOf(m.id) > 2).length;
+  const levels = D.rings.filter(r => r.n <= 2).map(r => {
+    const who = D.members.filter(m => ringOf(m.id) === r.n).sort((a,b)=>a.short.localeCompare(b.short)).map(m => `<a href="#member-${esc(m.id)}" data-go="${esc(m.id)}" class="wk" title="${esc(m.n)}">${esc(m.short)}</a>`);
+    const w = who.length ? who.join(', ') : `<span style="color:var(--faint)">${esc(t.none)}</span>`;
+    return `<div class="rk" style="--c:${ringColor(r.n)}"><div class="n">${esc(t.level)} ${r.n} · ${esc(L({cs:r.desc_cs,en:r.desc_en,de:r.desc_de,nl:r.desc_nl,zh:r.desc_zh}))}</div><div class="t">${esc(L(r))}</div><div class="w">${w}</div></div>`;
+  }).join('');
+  const seglist = segs.map(s => `<span style="--c:${segColor(s.id)}"><i></i>${esc(s.code)} ${esc(L(s))} (${counts[s.id]})</span>`).join('');
+  $('key').innerHTML = `<div class="rk legend" style="--c:var(--line)"><div class="n">${esc(t.legendH)}</div><div class="lis">` +
+    t.legend.map(([k, v]) => `<div class="li"><b>${esc(k)}</b> ${esc(v)}</div>`).join('') +
+    `<div class="li"><b>${esc(t.legendQuiet)}</b> ${quietN} ${esc(t.legendQuiet2)}</div></div><div class="seglist">${seglist}</div></div>`;
+  $('seglist').innerHTML = '';
+  $('key').querySelectorAll('[data-go]').forEach(a => a.onclick = e => { e.preventDefault(); goMember(a.dataset.go); });
+}
+
+function renderCentres() {
+  const t = T(), list = D.centres || [];
+  $('centreList').innerHTML = list.map(c => {
+    const leads = (c.lead || []).map(id => memById[id]).filter(Boolean);
+    const leadH = leads.map(m => `<a href="#member-${m.id}" data-go="${m.id}">${esc(m.n)}</a>`).join(', ') + (c.leadNote ? ` <span class="ln">– ${esc(L(c.leadNote))}</span>` : '');
+    const links = [c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(t.web)} ↗</a>` : '', c.li ? `<a href="https://www.linkedin.com/${esc(c.li)}/" target="_blank" rel="noopener">${esc(t.li)} ↗</a>` : '', c.newsletter ? `<a href="${esc(c.newsletter)}" target="_blank" rel="noopener">${esc(t.cenNl)} ↗</a>` : ''].filter(Boolean).join('');
+    const nMem = (c.members || []).filter(x => x.m && memById[x.m]).length;
+    const parts = (c.members || []).map(x => {
+      const role = x.role ? ` <em>(${esc(L(x.role))})</em>` : '';
+      if (x.m && memById[x.m]) { const m = memById[x.m]; return `<a class="cp m" href="#member-${m.id}" data-go="${m.id}" style="--c:${segColor(m.s)}"><i></i>${esc(x.n)}${role}</a>`; }
+      return x.url ? `<a class="cp" href="${esc(x.url)}" target="_blank" rel="noopener"><i></i>${esc(x.n)}${role}</a>` : `<span class="cp"><i></i>${esc(x.n)}${role}</span>`;
+    }).join('');
+    const items = D.news.filter(n => (n.c || []).includes(c.id)).sort((a, b) => b.d.localeCompare(a.d));
+    const latest = items.length ? itemHTML(items[0]) : `<p class="empty">${esc(t.cenNone)}</p>`;
+    const srcs = (c.src || []).map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(' · ');
+    return `<article class="centre" id="centre-${c.id}">
+      <div class="ch"><div><h3>${esc(c.n)}</h3><div class="kind">${esc(L(c.kind))}${c.period ? ` · ${esc(c.period)}` : ''}</div></div><div class="links">${links}</div></div>
+      <div class="lead"><b>${esc(t.cenLead)}:</b> ${leadH}</div>
+      <p>${esc(L({cs: c.cs, en: c.en}))}</p>
+      ${c.facts ? `<div class="facts">${esc(L(c.facts))}</div>` : ''}
+      <h4>${esc(t.cenPartners)} <span class="cnt">${(c.members || []).length} · ${nMem} ${esc(t.cenMembers)}</span></h4>
+      <div class="parts">${parts}</div>
+      <h4>${esc(t.cenLatest)}</h4>${latest}
+      ${srcs ? `<div class="csrc">${esc(t.cenSrc)}: ${srcs}</div>` : ''}
+    </article>`;
+  }).join('');
+  bindGo($('centreList'));
+}
+
+
+const ECOT={cs:{h:'Ekonomické údaje',legal:'Forma',eb:'Zam. místně',eg:'Zam. celkem',rev:'Obrat',full:{legal:'Právní forma a vlastnictví',eb:'Zaměstnanci v regionu / zemi',eg:'Zaměstnanci celkem (skupina)',rev:'Obrat nebo rozpočet (poslední FY)'},rel:{verified:'ověřeno',estimated:'odhad',mixed:'ověřeno / odhad'},src:'Poznámka'},
+ en:{h:'Economic data',legal:'Legal form',eb:'Staff local',eg:'Staff total',rev:'Revenue',full:{legal:'Legal form and ownership',eb:'Employees in the region / country',eg:'Employees total (group)',rev:'Revenue or budget (last FY)'},rel:{verified:'verified',estimated:'estimated',mixed:'verified / estimated'},src:'Note'},
+ de:{h:'Wirtschaftsdaten',legal:'Rechtsform',eb:'MA lokal',eg:'MA gesamt',rev:'Umsatz',full:{legal:'Rechtsform und Eigentümer',eb:'Mitarbeitende in der Region / im Land',eg:'Mitarbeitende gesamt (Konzern)',rev:'Umsatz oder Budget (letztes GJ)'},rel:{verified:'verifiziert',estimated:'geschätzt',mixed:'verifiziert / geschätzt'},src:'Hinweis'}};
+function ecoHtml(m){ const t=ECOT[LANG]||ECOT.en; const e=m.eco; const v=o=>o?(o[LANG]||o.en||o.cs||''):''; const rows=[[t.legal,v(e.legal),t.full.legal],[t.eb,v(e.emp_by),t.full.eb],[t.eg,v(e.emp_g),t.full.eg],[t.rev,v(e.rev),t.full.rev]].filter(x=>x[1]);
+  if(!rows.length) return ''; const rel=e.rel?`<span class="chip eco-rel ${esc(e.rel)}">${esc(t.rel[e.rel]||e.rel)}</span>`:'';
+  return `<details class="eco"><summary>${esc(t.h)} ${rel}</summary><dl>${rows.map(x=>`<dt title="${esc(x[2])}">${esc(x[0])}</dt><dd>${esc(x[1])}</dd>`).join('')}</dl>${e.note?`<p class="eco-src"><span>${esc(t.src)}:</span> ${esc(e.note)}</p>`:''}</details>`; }
+
+const MAPT={cs:{h:'Mapa hodnotového řetězce',sub:'Všechny organizace na jednom obrázku, uspořádané podle taxonomie CNSC: sloupce jsou fáze řetězce, boxy segmenty, štítky jednotlivé firmy a instituce. Kliknutím na štítek otevřete kartu organizace. Tečka ukazuje čerstvost poslední veřejné aktivity (tmavá: tento týden, střední: tento měsíc, světlá: starší nebo zatím nesledováno).',legend:['tento týden','tento měsíc','starší nebo zatím nesledováno'],flow:'Tok hodnotového řetězce',ipc:'Zařazení do segmentů je pracovní (rešerše CNSC, taxonomie v1.2) a čeká na validaci partnerem v zemi; podrobnosti na kartě organizace'},
+ en:{h:'Value chain map',sub:'All organisations in one picture, arranged by the CNSC taxonomy: columns are stages of the chain, boxes are segments, chips are individual companies and institutes. Click a chip to open the organisation card. The dot shows the freshness of the last public activity (dark: this week, medium: this month, light: older or not yet tracked).',legend:['this week','this month','older or not yet tracked'],flow:'Value chain flow',ipc:'Segment assignment is provisional (CNSC research, taxonomy v1.2) and awaits validation by a partner in the country; details on the organisation card'},
+ de:{h:'Wertschöpfungskette',sub:'Alle Organisationen in einem Bild, geordnet nach der CNSC-Taxonomie: Spalten sind Stufen der Kette, Kästen die Segmente, Chips die einzelnen Unternehmen und Institute. Klick auf einen Chip öffnet die Organisationskarte. Der Punkt zeigt die Aktualität der letzten öffentlichen Aktivität (dunkel: diese Woche, mittel: diesen Monat, hell: älter oder noch nicht erfasst).',legend:['diese Woche','diesen Monat','älter oder noch nicht erfasst'],flow:'Fluss der Wertschöpfungskette',ipc:'Die Segmentzuordnung ist vorläufig (CNSC-Recherche, Taxonomie v1.2) und wartet auf die Validierung durch einen Partner im Land; Details auf der Organisationskarte'}};
+const MAPG=[
+ {id:'design',codes:['1.1','1.2','1.3','1.4'],t:{cs:'1 Návrh a software',en:'1 Design & software',de:'1 Design & Software'}},
+ {id:'equip',codes:['2.1','2.2','2.3'],t:{cs:'2 Zařízení a metrologie',en:'2 Equipment & metrology',de:'2 Anlagen & Messtechnik'}},
+ {id:'subsys',codes:['2.4.1','2.4.2','2.4.3','2.4.4','2.4.5','2.4.6','2.5','F'],t:{cs:'2.4 Subsystémy, služby, infrastruktura',en:'2.4 Subsystems, services & fab infrastructure',de:'2.4 Subsysteme, Dienstleistungen, Fab-Infrastruktur'}},
+ {id:'materials',codes:['3.1','3.2'],t:{cs:'3 Materiály',en:'3 Materials',de:'3 Materialien'}},
+ {id:'fab',codes:['4.2','4.3','4.4','4.5','4.6'],t:{cs:'4 Výroba čipů',en:'4 Chip manufacturing',de:'4 Chipfertigung'}},
+ {id:'pack',codes:['5.1','5.2','5.3'],t:{cs:'5 Pouzdření a test',en:'5 Packaging & test',de:'5 Packaging & Test'}},
+ {id:'apps',codes:['6.1','6.2','6.3','6.4','6.5','6.6','D'],t:{cs:'6 Aplikace a distribuce',en:'6 Applications & distribution',de:'6 Anwendungen & Distribution'}},
+ {id:'eco',codes:['7.1','7.2','7.3'],wide:true,t:{cs:'7 Výzkum, vzdělávání, politika a klastry',en:'7 Research, skills, policy & clusters',de:'7 Forschung, Bildung, Politik & Cluster'}}];
+let MAPSEL=null;
+function segName(m){ return String(L({cs:m.cs,en:m.en,de:m.de})).replace(/^[^ ]+ /,'').split('. ')[0].replace(/\.$/,''); }
+function goMember(id){ showTab('members'); const el=document.getElementById('member-'+id); if(!el) return; el.scrollIntoView({behavior:'smooth',block:'center'}); document.querySelectorAll('.card.hl').forEach(c=>c.classList.remove('hl')); el.classList.add('hl'); setTimeout(()=>el.classList.remove('hl'),4000); }
+function renderMap(){
+  const t=MAPT[LANG]||MAPT.en; $('mapH').textContent=t.h; $('mapSub').textContent=t.sub;
+  const byCode={}; D.members.forEach(m=>{(byCode[m.code]=byCode[m.code]||[]).push(m)});
+  Object.values(byCode).forEach(a=>a.sort((x,y)=>{const rx=ringOf(x.id),ry=ringOf(y.id); return rx!==ry?rx-ry:x.short.localeCompare(y.short)}));
+  const used=new Set(MAPG.flatMap(g=>g.codes));
+  const rest=Object.keys(byCode).filter(c=>!used.has(c)); if(rest.length) MAPG[MAPG.length-1].codes.push(...rest.filter(c=>!MAPG[MAPG.length-1].codes.includes(c)));
+  const chip=m=>`<button class="vc-chip r${ringOf(m.id)}${(m.ipcei||[]).some(x=>x.by!==false)?' ipc':''}${m.ssm===false?' nonmem':''}" data-go="${esc(m.id)}" title="${esc(m.n)} · ${esc(m.city)}${m.verified?'':' · ?'}${(m.ipcei||[]).length?' · IPCEI '+m.ipcei.map(x=>x.p+' '+x.y).join(', '):''}" style="--c:var(--seg-${esc(m.s)})"><span class="d"></span>${esc(m.short)}${m.verified?'':'<span class="unvm" title="ohne Profil / no profile yet">?</span>'}${(m.ipcei||[]).some(x=>x.by!==false)?' <span class="ipcm">IPCEI</span>':''}</button>`;
+  const cnt=g=>g.codes.reduce((a,c)=>a+((byCode[c]||[]).length),0);
+  $('vcstages').innerHTML=`<button type="button" class="vc-stbtn${MAPSEL?'':' on'}" data-st="">${esc(({cs:'Vše',en:'All',de:'Alle'})[LANG]||'All')}<span class="n">${D.members.length}</span></button>`+MAPG.map(g=>`<button type="button" class="vc-stbtn${MAPSEL===g.id?' on':''}" data-st="${g.id}">${esc(L(g.t))}<span class="n">${cnt(g)}</span></button>`).join('');
+  $('vcstages').querySelectorAll('.vc-stbtn').forEach(bt=>bt.onclick=()=>{const v=bt.dataset.st||null; MAPSEL=(MAPSEL===v)?null:v; renderMap();});
+  $('vcmap').innerHTML=MAPG.filter(g=>!MAPSEL||g.id===MAPSEL).map(g=>{const segs=g.codes.filter(c=>byCode[c]); const n=segs.reduce((a,c)=>a+byCode[c].length,0); if(!n) return '';
+    return `<div class="vc-stage${g.wide?' wide':''}"><h3>${esc(L(g.t))}</h3><div class="vc-n">${n}</div>`+segs.map(c=>`<div class="vc-seg"><h4><span><code>${esc(c)}</code>${esc(segName(byCode[c][0]))}</span><span>${byCode[c].length}</span></h4><div class="vc-chips">${byCode[c].map(chip).join('')}</div></div>`).join('')+`</div>`;}).join('');
+  $('vclegend').innerHTML=[1,2,4].map((r,i)=>`<span><span class="vc-chip r${r}" style="pointer-events:none;padding:2px 6px"><span class="d"></span>${esc(t.legend[i])}</span></span>`).join('')+`<span>${esc(t.ipc)}</span>`;
+  $('vcmap').querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>goMember(b.dataset.go));
+}
+function bcaChip(m){return '';}
+
+const CAT={cs:{h:'Stopa Chips Act a IPCEI v zemi',foak:'FOAK fabriky',pl:'Pilotní linky',ccc:'Kompetenční centrum',det:'EuroCDP DET',ipcei:'Účastníci IPCEI',esra:'Regiony ESRA',sea:'Silicon Europe',of:'z 11',none:'žádná',src:'zdroj',note:'Veřejné zdroje: aCCCess (síť center a pilotních linek), CORDIS (účastníci linek – právní sídla), EuroCDP, národní seznamy IPCEI, ESRA, Silicon Europe. Pilotní linka se počítá, má-li v zemi jmenovaného účastníka.'},
+ en:{h:'Chips Act & IPCEI footprint in the country',foak:'FOAK fabs',pl:'Pilot lines',ccc:'Competence centre',det:'EuroCDP DET',ipcei:'IPCEI participants',esra:'ESRA regions',sea:'Silicon Europe',of:'of 11',none:'none',src:'source',note:'Public sources: aCCCess (competence-centre and pilot-line network), CORDIS (pilot-line participants – legal seats), EuroCDP, national IPCEI lists, ESRA, Silicon Europe. A pilot line counts when it has a named participant in the country.'},
+ de:{h:'Chips-Act- und IPCEI-Fußabdruck im Land',foak:'FOAK-Fabs',pl:'Pilotlinien',ccc:'Kompetenzzentrum',det:'EuroCDP DET',ipcei:'IPCEI-Teilnehmer',esra:'ESRA-Regionen',sea:'Silicon Europe',of:'von 11',none:'keine',src:'Quelle',note:'Öffentliche Quellen: aCCCess, CORDIS, EuroCDP, nationale IPCEI-Listen, ESRA, Silicon Europe. Eine Pilotlinie zählt, wenn sie einen benannten Teilnehmer im Land hat.'}};
+function renderChipsAct(){ const el=$('cafoot'); if(!el) return; const c=D.meta.chipsact; if(!c){ el.innerHTML=''; return; } const t=CAT[LANG]||CAT.en;
+  const lk=(u,txt)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(txt)} ↗</a>`:esc(txt);
+  const tile=(v,l,sub)=>`<div class="ca"><div class="v">${v}</div><div class="l">${esc(l)}</div>${sub?`<div class="s">${sub}</div>`:''}</div>`;
+  const pls=(c.pl||[]).map(p=>`<span title="${esc(p.sites)}">${lk(p.u,p.n)}</span>`).join(' · ');
+  const h=[tile(c.foak||0,t.foak,''),
+           tile(`${(c.pl||[]).length} <small>${esc(t.of)}</small>`,t.pl,pls),
+           tile(c.ccc?'1':'0',t.ccc,c.ccc?`${lk(c.ccc.u,c.ccc.n)} – ${esc(c.ccc.host)}`:esc(t.none)),
+           tile((c.det||[]).length,t.det,(c.det||[]).map(d=>`${lk(d.u,d.n)} – ${esc(d.host)}`).join('; ')||esc(t.none)),
+           tile(c.ipcei?c.ipcei.n:0,t.ipcei,c.ipcei&&c.ipcei.n?`${lk(c.ipcei.u,c.ipcei.prog)}: ${esc(c.ipcei.names)}`:esc((c.ipcei&&c.ipcei.note)||t.none)),
+           tile(c.esra?c.esra.n:0,t.esra,c.esra?`${lk(c.esra.u,c.esra.regions)}`:''),
+           tile((c.sea&&c.sea.t)?'✓':'–',t.sea,c.sea?lk(c.sea.u,c.sea.t):'')].join('');
+  el.innerHTML=`<h2>${esc(t.h)}</h2><div class="cagrid">${h}</div><p class="canote">${esc(t.note)}</p>`; }
+function renderAll() { D.members.forEach(m=>{ if(m.nn) m.n=m.nn[LANG]||m.nn.de||m.n; }); renderStatic(); renderStats(); renderRadar(); renderTop(); renderNews(); renderMembers(); renderCentres(); renderEvents(); renderAbout(); renderMap(); renderChipsAct(); }
+renderAll();
+const hash = (location.hash || '').replace('#', '');
+if (['map','news','members','centres','events','about'].includes(hash)) showTab(hash);
+if (hash.startsWith('member-')) { showTab('members'); const el = document.getElementById(hash); if (el) el.scrollIntoView({block:'center'}); }
+</script>
+
+<script>
+// search across all tabs: filters news, members, centres, events and about boxes, dims radar dots,
+// shows hit counts per tab, keeps ?q= in the URL; survives language switches and filter re-renders
+(function(){
+  const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  const qwrap = document.createElement('span'); qwrap.className = 'qwrap'; qwrap.setAttribute('role','search');
+  qwrap.innerHTML = '<span class="cnt" id="qcnt" hidden></span><input type="search" id="q" aria-label="Search across all tabs"><button type="button" class="clr" id="qclr" hidden aria-label="Clear search" title="Clear">✕</button>';
+  const input = qwrap.querySelector('#q'), qcnt = qwrap.querySelector('#qcnt'), qclr = qwrap.querySelector('#qclr');
+  function mount(){ const tabs = $('tabs'); if (tabs && !tabs.contains(qwrap)) tabs.appendChild(qwrap); input.placeholder = ({cs:'Hledat v radaru…',en:'Search the radar…',de:'Radar durchsuchen…',nl:'Zoek in de radar…',zh:'搜尋雷達…'})[LANG]; }
+  function targets(){
+    const t = [];
+    const add = (tab, sel, root) => { if (root) root.querySelectorAll(sel).forEach(el => t.push([tab, el])); };
+    add('overview', '.item', $('topList'));
+    add('news', '.item', $('newsList'));
+    add('members', '.card', $('memberList'));
+    add('centres', '.centre', $('centreList'));
+    add('events', '.ev', $('evList'));
+    add('about', '.box', $('about'));
+    return t;
+  }
+  function badge(tab, n){ const b = document.querySelector('nav.tabs button[data-tab="' + tab + '"]'); if (!b) return; let x = b.querySelector('.qhit-badge'); if (n > 0){ if (!x){ x = document.createElement('span'); x.className = 'qhit-badge'; b.appendChild(x); } x.textContent = n; } else if (x) x.remove(); }
+  function run(){
+    const words = norm(input.value.trim()).split(/\s+/).filter(Boolean);
+    const per = {};
+    targets().forEach(([tab, el]) => { if (!words.length){ el.classList.remove('qhide'); return; } const txt = norm(el.textContent); const hit = words.every(w => txt.includes(w)); el.classList.toggle('qhide', !hit); if (hit) per[tab] = (per[tab] || 0) + 1; });
+    document.querySelectorAll('#radarSvg g.dot').forEach(g => { if (!words.length){ g.classList.remove('qdim'); return; } const m = memById[g.dataset.id]; const n = m && last[m.id]; const txt = norm(m ? [m.n, m.short, m.city, m.cs, m.en, n && n.cs, n && n.en].filter(Boolean).join(' ') : ''); g.classList.toggle('qdim', !words.every(w => txt.includes(w))); });
+    document.querySelectorAll('#vcmap .vc-chip[data-go]').forEach(b => { if (!words.length){ b.classList.remove('qdim'); return; } const m = memById[b.dataset.go]; const n = m && last[m.id]; const txt = norm(m ? [m.n, m.short, m.city, m.code, m.cs, m.en, m.de, n && n.cs, n && n.en, n && n.de].filter(Boolean).join(' ') : ''); const hit = words.every(w => txt.includes(w)); b.classList.toggle('qdim', !hit); if (hit) per.map = (per.map || 0) + 1; });
+    document.querySelectorAll('#vcmap .vc-seg').forEach(s => s.classList.toggle('qhide', !!words.length && !s.querySelector('.vc-chip[data-go]:not(.qdim)')));
+    document.querySelectorAll('#vcmap .vc-stage').forEach(s => s.classList.toggle('qhide', !!words.length && !s.querySelector('.vc-seg:not(.qhide)')));
+    document.querySelectorAll('nav.tabs button[data-tab]').forEach(b => badge(b.dataset.tab, words.length ? (per[b.dataset.tab] || 0) : 0));
+    const total = Object.values(per).reduce((a, b) => a + b, 0);
+    qcnt.hidden = qclr.hidden = !words.length;
+    qcnt.textContent = words.length ? total + ({cs:' výsledků',en:' matches',de:' Treffer',nl:' resultaten',zh:' 筆結果'})[LANG] : '';
+    try { const u = new URL(location.href); if (words.length) u.searchParams.set('q', input.value.trim()); else u.searchParams.delete('q'); history.replaceState(null, '', u); } catch(e){}
+  }
+  let deb = 0;
+  input.addEventListener('input', () => { clearTimeout(deb); deb = setTimeout(run, 120); });
+  qclr.addEventListener('click', () => { input.value = ''; run(); input.focus(); });
+  // re-mount and re-run after the page re-renders itself (language switch, news filters, radar redraw)
+  const wrap = name => { const f = window[name]; if (typeof f === 'function') window[name] = function(){ const r = f.apply(this, arguments); mount(); run(); return r; }; };
+  ['renderAll', 'renderNews', 'renderRadar', 'renderMap'].forEach(wrap);
+  mount();
+  try { const q0 = new URLSearchParams(location.search).get('q'); if (q0) input.value = q0; } catch(e){}
+  run();
+})();
+
+;(function(){
+  let CC='';
+  function apply(){
+    document.querySelectorAll('#memberList .card').forEach(c=>{const v=c.dataset.cc||'';c.style.display=(!CC||v===CC||(CC==='2.4'&&v.startsWith('2.4')))?'':'none';});
+    document.querySelectorAll('#memberList .stage').forEach(s=>{const n=[...s.querySelectorAll('.card')].filter(c=>c.style.display!=='none').length;s.style.display=n?'':'none';const sc=s.querySelector('.sc');if(sc&&sc.textContent!==String(n))sc.textContent=n;});
+  }
+  function ui(){
+    const list=$('memberList');if(!list)return;
+    let bar=$('ccBar');if(!bar){bar=document.createElement('div');bar.id='ccBar';bar.style.cssText='margin:0 0 14px;font:500 14px Inter,sans-serif';list.parentNode.insertBefore(bar,list);}
+    const en=LANG==='en';
+    const codes={};D.members.forEach(m=>{codes[m.code]=(codes[m.code]||0)+1});
+    const order=Object.keys(codes).sort((a,b)=>a.localeCompare(b,undefined,{numeric:true}));
+    const nm=c=>{const m=D.members.find(x=>x.code===c);const t=(m?(LANG==='de'?m.de:en?m.en:m.cs):'').replace(/^[^ ]+ /,'').split('. ')[0].replace(/\.$/,'');return c+' '+t;};
+    bar.innerHTML='<label>'+(en?'Segment: ':'Segment: ')+'<select id="ccSel" style="font:inherit;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:transparent;color:inherit;max-width:100%"><option value="">'+(LANG==='de'?'Alle':en?'All':'Všechny')+' ('+D.members.length+')</option><option value="2.4"'+(CC==='2.4'?' selected':'')+'>2.4 '+(LANG==='de'?'Subsysteme und Komponenten (alle)':en?'Subsystems and components (all)':'Subsystémy a komponenty (vše)')+' ('+order.filter(c=>c.startsWith('2.4')).reduce((a,c)=>a+codes[c],0)+')</option>'+order.map(c=>'<option value="'+c+'"'+(c===CC?' selected':'')+'>'+esc(nm(c))+' ('+codes[c]+')</option>').join('')+'</select></label>';
+    $('ccSel').onchange=e=>{CC=e.target.value;apply();};
+    apply();
+  }
+  const ml=$('memberList');
+  if(ml){new MutationObserver(()=>ui()).observe(ml,{childList:true});ui();}
+})();
+</script>
+</body></html>

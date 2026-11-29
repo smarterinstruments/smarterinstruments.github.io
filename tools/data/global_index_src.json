@@ -736,25 +736,35 @@
     "de": "Schweden"
    },
    "host": {
-    "cs": "dávky Gemini 01–02 (CNSC rešerše)",
-    "en": "Gemini batches 01–02 (CNSC research)",
-    "de": "Gemini-Lieferungen 01–02 (CNSC-Recherche)"
+    "cs": "Švédsko (CNSC rešerše, před validací partnera)",
+    "en": "Sweden (CNSC research, before partner validation)",
+    "de": "Schweden (CNSC-Recherche, vor Partnerprüfung)"
    },
-   "status": "collecting",
-   "public": false,
-   "edition": "intake 2026-11-17",
+   "status": "preview",
+   "public": true,
+   "edition": "preview 2",
    "updated": "2026-11-17",
    "orgs": 20,
    "active31": 18,
    "news": 23,
-   "events": null,
-   "ipcei": null,
+   "events": 0,
+   "ipcei": 0,
    "batches": 2,
    "group": null,
    "workbook": "Sweden_Radar_batches_2026-11-17.xlsx",
-   "seg": {},
-   "url": "https://claude.ai/artifact/JBzoVNdjb1xcVBJepXVPkQ",
-   "preview": "hub"
+   "seg": {
+    "fab": 5,
+    "ecosystem": 5,
+    "design": 4,
+    "equipment": 2,
+    "metrology": 2,
+    "materials": 1,
+    "subsystems": 1
+   },
+   "url": "https://smarterinstruments.github.io/se/",
+   "preview": "hub",
+   "verified": 20,
+   "repo": "https://github.com/smarterinstruments/smarterinstruments.github.io"
   },
   {
    "id": "PT",
@@ -1157,25 +1167,35 @@
     "de": "Frankreich (Schwerpunkt Grenoble)"
    },
    "host": {
-    "cs": "dávky Gemini 01–04 (CNSC rešerše)",
-    "en": "Gemini batches 01–04 (CNSC research)",
-    "de": "Gemini-Lieferungen 01–04 (CNSC-Recherche)"
+    "cs": "Francie – Grenoble (CNSC rešerše, před validací partnera)",
+    "en": "France – Grenoble (CNSC research, before partner validation)",
+    "de": "Frankreich – Grenoble (CNSC-Recherche, vor Partnerprüfung)"
    },
-   "status": "collecting",
-   "public": false,
-   "edition": "intake 2026-11-17",
+   "status": "preview",
+   "public": true,
+   "edition": "preview 2",
    "updated": "2026-11-17",
    "orgs": 40,
    "active31": 28,
-   "news": 48,
-   "events": null,
-   "ipcei": null,
+   "news": 44,
+   "events": 1,
+   "ipcei": 15,
    "batches": 4,
    "group": null,
    "workbook": "France_Radar_batches_2026-11-17.xlsx",
-   "seg": {},
-   "url": "https://claude.ai/artifact/JBzoVNdjb1xcVBJepXVPkQ",
-   "preview": "hub"
+   "seg": {
+    "fab": 12,
+    "design": 11,
+    "ecosystem": 7,
+    "equipment": 4,
+    "materials": 2,
+    "metrology": 2,
+    "subsystems": 2
+   },
+   "url": "https://smarterinstruments.github.io/fr/",
+   "preview": "hub",
+   "verified": 40,
+   "repo": "https://github.com/smarterinstruments/smarterinstruments.github.io"
   },
   {
    "id": "BE",
@@ -1217,25 +1237,37 @@
     "de": "Niederlande"
    },
    "host": {
-    "cs": "dávky Gemini 01–07 (CNSC rešerše)",
-    "en": "Gemini batches 01–07 (CNSC research)",
-    "de": "Gemini-Lieferungen 01–07 (CNSC-Recherche)"
+    "cs": "Nizozemsko (CNSC rešerše, před validací partnera)",
+    "en": "Netherlands (CNSC research, before partner validation)",
+    "de": "Niederlande (CNSC-Recherche, vor Partnerprüfung)"
    },
-   "status": "collecting",
-   "public": false,
-   "edition": "intake 2026-11-17",
+   "status": "preview",
+   "public": true,
+   "edition": "preview 2",
    "updated": "2026-11-17",
    "orgs": 70,
    "active31": 60,
-   "news": 85,
-   "events": null,
-   "ipcei": null,
+   "news": 81,
+   "events": 1,
+   "ipcei": 4,
    "batches": 7,
    "group": null,
    "workbook": "Netherlands_Radar_batches_2026-11-17.xlsx",
-   "seg": {},
-   "url": "https://claude.ai/artifact/JBzoVNdjb1xcVBJepXVPkQ",
-   "preview": "hub"
+   "seg": {
+    "subsystems": 21,
+    "fab": 13,
+    "ecosystem": 13,
+    "equipment": 8,
+    "metrology": 4,
+    "design": 4,
+    "software": 4,
+    "downstream": 2,
+    "distribution": 1
+   },
+   "url": "https://smarterinstruments.github.io/nl/",
+   "preview": "hub",
+   "verified": 70,
+   "repo": "https://github.com/smarterinstruments/smarterinstruments.github.io"
   }
  ]
 }
