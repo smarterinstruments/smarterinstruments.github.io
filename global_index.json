@@ -184,7 +184,7 @@
     "software": 22,
     "downstream": 1
    },
-   "card": "https://smarterinstruments.github.io/sn/",
+   "card": null,
    "esra": {
     "member": true,
     "since": 2023,

@@ -6,7 +6,7 @@ import json, pathlib, re, sys, urllib.request
 HUB = pathlib.Path(__file__).resolve().parent.parent
 DATA = HUB / 'tools' / 'data'                      # world.json, europe.json, esra.json (gen_eu.mjs / gen_esra.mjs in the sandbox global/map), global_index_src.json
 BRAND = 'Global and EU Semiconductor Value Chain Radar'
-CARDS = {'DE-SN': 'https://smarterinstruments.github.io/sn/'}          # regions with a published country card
+CARDS = {}   # 29 Nov 2026: region cards and map clicks open the live radar directly; the Saxony one-pager stays reachable at /sn/ (LinkedIn card QR) but is no longer the hub's click target
 META = {'DE-SN': '/home/claude/saxony-radar/meta.json'}                 # per-region meta.json written by the radar builds (local path or URL)
 
 # ESRA – European Semiconductor Regions Alliance, member regions per country (esra-org.eu, read 17 Nov 2026; 44 regions)
@@ -115,7 +115,7 @@ HOWTO = [
 ]
 assert T.count('/*__HOWTO__*/') == 1; T = T.replace('/*__HOWTO__*/', J(HOWTO))
 for anchor, ins, before in [('</head>', seg('GR_CSS'), True), ('</header>', seg('GR_NAV'), False),
-                            ('<section class="strip" id="strip"></section>', '<div class="gtab on" id="gt-map">\n', True),
+                            ('<section class="strip" id="strip"></section>', '<div class="gtab on" id="gt-map">\n<nav class="jump" id="jump"></nav>\n', True),
                             ('<footer id="foot"></footer>', '</div>\n' + seg('GR_SECTIONS'), True), ('</body>', js, True)]:
     assert T.count(anchor) == 1, anchor
     T = T.replace(anchor, (ins + anchor) if before else (anchor + '\n' + ins))
