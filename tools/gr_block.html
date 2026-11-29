@@ -12,6 +12,7 @@ nav.gtabs::-webkit-scrollbar{display:none}
 nav.gtabs button{flex:0 0 auto;border:0;border-bottom:3px solid transparent;background:transparent;color:var(--muted);padding:9px 12px;font:inherit;font-size:14px;cursor:pointer;white-space:nowrap}
 nav.gtabs button.on{color:var(--blue);border-bottom-color:var(--blue);font-weight:600}
 .gtab{display:none}.gtab.on{display:block}
+.gr-jump{margin:2px 0 12px}
 .gr-lede{color:var(--muted);margin:0 0 12px;font-size:14px}
 .gr-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
 .gr-bar select{font:inherit;font-size:13px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
@@ -123,6 +124,8 @@ const usd = p => p.rev==null?null:(p.cur==='EUR'? p.rev*EURUSD : p.rev);
 const gmapsQ = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
 const gearthS = q => 'https://earth.google.com/web/search/' + encodeURIComponent(q).replace(/%20/g,'+') + '/';   // search form: Earth geocodes the organisation itself (no city-centre coordinates)
 const gearthQ = (lat,lon,d,q) => `https://earth.google.com/web/${q?'search/'+encodeURIComponent(q).replace(/%20/g,'+')+'/':''}@${lat},${lon},0a,${d||3000}d,35y,0h,45t,0r`;
+const jumpNav = () => { const t=T[gl()]; return `<nav class="jump gr-jump"><span>${gesc(t.jumpH)}</span>${t.jump.map(([h,l])=>`<a href="${h}" data-sec="${h}">${gesc(l)} ↓</a>`).join('')}</nav>`; };
+const goSec = h => { if(gtab!=='map'){ gtab='map'; renderNav(); } const u=new URL(location.href); u.hash=h.replace(/^#/,''); history.replaceState(null,'',u); const el=document.querySelector(h); if(el) requestAnimationFrame(()=>el.scrollIntoView({behavior:'smooth',block:'start'})); };
 const go = k => { gtab=k; const u=new URL(location.href); u.hash='tab='+k; history.replaceState(null,'',u); grRender(); window.scrollTo({top:0}); };
 
 function barChart(title, note, rows){ const max=Math.max(...rows.map(r=>r.v||0),1); return `<div class="gchart"><h3>${gesc(title)}</h3><div class="note">${gesc(note)}</div>${rows.map(r=>`<div class="gbar" title="${gesc(r.tip||'')}"><div class="lab">${gesc(r.lab)}</div><div class="trk"><div class="fill" style="width:${(r.v/max*100).toFixed(1)}%"></div></div><div class="val">${gnum(r.v, r.v<10?1:0)}</div></div>`).join('')}</div>`; }
@@ -235,7 +238,7 @@ const _renderPois = renderPois; renderPois = function(){ _renderPois.apply(this,
 try{ const q0=new URLSearchParams(location.search).get('q'); if(q0) qin.value=q0; }catch(e){}
 function renderNav(){ const t=gt(); const nav=document.getElementById('gtabs'); nav.innerHTML=''; TABS.forEach(k=>{ const b=document.createElement('button'); b.textContent=t.tabs[k]; b.dataset.tab=k; b.className=k===gtab?'on':''; b.onclick=()=>go(k); nav.appendChild(b); }); qin.placeholder=({cs:'Hledat v radaru…',en:'Search the radar…',de:'Radar durchsuchen…'})[gl()];
   document.getElementById('gt-map').classList.toggle('on', gtab==='map'); TABS.filter(k=>k!=='map').forEach(k=>document.getElementById('gt-'+k).classList.toggle('on', gtab===k)); }
-window.grRender = function(){ renderNav(); if(gtab!=='map'){ RENDER[gtab](); document.getElementById('gt-'+gtab).dataset.q=''; wireView(document.getElementById('gt-'+gtab)); } if(qin.value.trim()) qRun(); };
+window.grRender = function(){ renderNav(); if(gtab!=='map'){ const el=document.getElementById('gt-'+gtab); RENDER[gtab](); el.insertAdjacentHTML('afterbegin', jumpNav()); el.querySelectorAll('.gr-jump [data-sec]').forEach(a=>a.onclick=e=>{ e.preventDefault(); goSec(a.dataset.sec); }); el.dataset.q=''; wireView(el); } if(qin.value.trim()) qRun(); };
 // hooks into the hub: view (world/europe) and language changes re-render the active GR tab
 const _setView = setView; setView = function(v){ _setView(v); if(gtab!=='map') grRender(); };
 document.getElementById('lang').addEventListener('click', () => { renderNav(); if(gtab!=='map') grRender(); });
