@@ -27,11 +27,11 @@ html{scroll-behavior:smooth}
 body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.4;font-size:15px;-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top,0px)}
 a{color:var(--blue)}
 .wrap{max-width:1180px;margin:0 auto;padding:18px 16px 40px}
-.top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap;margin-bottom:14px}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap;margin-bottom:14px}.top>div:first-child{flex:1 1 520px;min-width:0}.top>.ctrls{flex:0 0 auto}
 .kicker{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 h1{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;font-size:clamp(22px,3.2vw,34px);line-height:1.1;margin:4px 0 6px;letter-spacing:-.01em}
 .lede{margin:0;max-width:760px;color:var(--muted);font-size:15px}
-.ctrls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.ctrls{display:flex;flex-direction:column;gap:8px;align-items:flex-end}.ctlrow{display:flex;gap:8px;align-items:center}@media(max-width:640px){.ctrls{align-items:stretch}.ctlrow{justify-content:flex-start}}
 .lang,.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--panel)}
 .lang button,.seg button{font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;letter-spacing:.08em;padding:6px 12px;border:0;background:transparent;color:var(--muted);cursor:pointer;white-space:nowrap}
 .lang button.on,.seg button.on{background:var(--blue);color:#fff}
@@ -89,6 +89,7 @@ h1{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;font-size:clamp(
 .tip .seglist{color:var(--muted);font-size:12px}
 .tip .seglist i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px;vertical-align:-1px}
 .tip .act{margin-top:6px;font-size:12px;color:var(--blue);font-weight:500}
+.tip.pin{pointer-events:auto}.tip .links{margin-top:7px;display:flex;gap:4px 10px;flex-wrap:wrap;font-size:12px;border-top:1px solid var(--line2);padding-top:6px}.tip .links a{color:var(--blue);font-weight:600;text-decoration:none;white-space:nowrap}.tip .links a:hover{text-decoration:underline}.tip .links .mem{color:var(--muted);font-weight:500}
 .tip .sub{border-top:1px solid var(--line2);margin-top:6px;padding-top:6px}
 .tip .sub div{display:flex;justify-content:space-between;gap:10px}
 .tip .sub b{font-family:"IBM Plex Mono",monospace;font-weight:600}
@@ -118,6 +119,7 @@ h2{font-family:"Space Grotesk",Inter,sans-serif;font-size:19px;margin:26px 0 10p
 .card .links{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
 .btn{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;letter-spacing:.06em;padding:6px 12px;border-radius:999px;border:1px solid var(--blue);color:#fff;background:var(--blue);text-decoration:none}
 .btn.sec{background:transparent;color:var(--blue)}
+.aud{margin-top:16px}.aud h2{font-family:"Space Grotesk",Inter,sans-serif;font-size:17px;margin:0 0 4px}.aud .lede{margin:0 0 10px;font-size:14px;color:var(--muted)}.aud .grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(205px,1fr))}.aud .t{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:11px 13px;font-size:13.5px}.aud .t b{display:block;font-family:"Space Grotesk",Inter,sans-serif;font-size:14.5px;margin-bottom:3px}.aud .t p{margin:0 0 6px;color:var(--muted)}.aud .t a{font-size:12.5px;margin-right:8px;white-space:nowrap}
 .about{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-top:16px;color:var(--ink);font-size:14.5px}
 .about p{margin:6px 0}
 .about ol{margin:6px 0 6px 18px;padding:0}
@@ -148,6 +150,10 @@ footer a{color:var(--muted)}
 :root{--ok:#1D6B3A;--ok-bg:#E2F3E8;--bad:#9B2C2C;--bad-bg:#FBE6E6;--chk:#5A6672;--chk-bg:#EDF0F3}
 [data-theme="dark"]{--ok:#7FD49A;--ok-bg:#143321;--bad:#F08C8C;--bad-bg:#3C1C1C;--chk:#B2BCC8;--chk-bg:#242C36}
 nav.gtabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line);margin:0 0 14px}
+.qwrap input::-webkit-search-cancel-button{-webkit-appearance:none}.qwrap{display:flex;align-items:center;gap:6px;flex-basis:100%;justify-content:flex-end}.qwrap input{width:170px;max-width:60vw;border:1.5px solid var(--blue);border-radius:999px;color:var(--ink);font:600 13px Inter,sans-serif;padding:6px 12px 6px 30px;background-color:var(--blue-soft);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230066B5' stroke-width='3' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m21 21-4.5-4.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-size:15px;background-position:10px center}.qwrap input:focus{outline:2px solid var(--blue);outline-offset:1px}.qwrap input::placeholder{color:var(--muted);opacity:1}.qwrap .cnt{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;color:var(--blue);white-space:nowrap}.qwrap .clr{background:none;border:1px solid var(--line);color:var(--muted);border-radius:50%;width:22px;height:22px;line-height:1;font:600 12px Inter,sans-serif;cursor:pointer;padding:0}.qwrap .clr:hover{color:var(--ink);border-color:var(--blue)}
+.qhit-badge{font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:600;color:#fff;background:var(--blue);border-radius:999px;padding:1px 6px;margin-left:6px;vertical-align:1px}
+.qhide{display:none!important}#map g.poi.qdim{opacity:.12}
+@media (max-width:640px){.qwrap{width:100%;padding:2px 0 4px}.qwrap input,.qwrap input:focus{width:100%;max-width:none;flex:1}}
 nav.gtabs::-webkit-scrollbar{display:none}
 nav.gtabs button{flex:0 0 auto;border:0;border-bottom:3px solid transparent;background:transparent;color:var(--muted);padding:9px 12px;font:inherit;font-size:14px;cursor:pointer;white-space:nowrap}
 nav.gtabs button.on{color:var(--blue);border-bottom-color:var(--blue);font-weight:600}
@@ -188,8 +194,9 @@ ul.gpl{margin:6px 0 0;padding:0;list-style:none}ul.gpl li{display:flex;gap:6px;a
     <p class="lede" id="lede"></p>
   </div>
   <div class="ctrls">
-    <div class="lang" id="lang"><button data-l="cs">CS</button><button data-l="en">EN</button><button data-l="de">DE</button></div>
-    <button class="ico" id="theme" title="light / dark">◐</button>
+    <div class="ctlrow"><div class="lang" id="lang"><button data-l="cs">CS</button><button data-l="en">EN</button><button data-l="de">DE</button></div>
+    <button class="ico" id="theme" title="light / dark">◐</button></div>
+    <span class="qwrap" id="qwrap" role="search"><span class="cnt" id="qcnt" hidden></span><input type="search" id="q" aria-label="Search the radar"><button type="button" class="clr" id="qclr" hidden aria-label="Clear search" title="Clear">✕</button></span>
   </div>
 </header>
 <nav class="gtabs" id="gtabs" aria-label="GR tabs"></nav>
@@ -217,6 +224,7 @@ ul.gpl{margin:6px 0 0;padding:0;list-style:none}ul.gpl li{display:flex;gap:6px;a
 <h2 id="h2cards"></h2>
 <section class="cards" id="cards"></section>
 
+<section class="aud" id="aud"></section>
 <section class="about" id="about"></section>
 </div>
 <div class="gtab" id="gt-overview"></div>
@@ -250,13 +258,21 @@ const T = {
   cs: {
     title: 'Global and EU Semiconductor Value Chain Radar',
     lede: 'Které země a regiony už mají týdenní radar veřejné aktivity firem a institucí v polovodičovém hodnotovém řetězci – ve stejné taxonomii, se stejnou metrikou. Najetím na zemi nebo region se zobrazí čísla; klik otevře kartu regionu a jeho živý radar.',
-    world: 'Svět', europe: 'Evropa', atlas: 'Co kdyby? Krizový scénář (Silicon Atlas)', ip: { me: 'IPCEI ME 2018', mect: 'IPCEI ME/CT 2023', ast: 'IPCEI AST (v přípravě)', role: { direct: 'přímý účastník', assoc: 'přidružený účastník', planned: 'navržen k podpoře (BMWE 30. 6. 2026)' }, sites: 'pracoviště', orgs: 'org.', approxMark: '≈', approxNote: '≈ = zdroj pracoviště neuvádí, zobrazeno hlavní sídlo v zemi', tab: 'Kliknutím otevřete záložku IPCEI (země)' }, cn: { share: 'globální podíl', routes: 'trasy', lead: 'dodací lhůta', wk: 'týd.', util: 'vytížení', show: 'Klik → zobrazit trasy', hide: 'Klik → skrýt trasy', tab: 'detail v záložce Kritické uzly' },
+    world: 'Svět', europe: 'Evropa', atlas: 'Co kdyby? Krizový scénář (Silicon Atlas)', lk: { web: 'Web', maps: 'Google Maps', earth: 'Google Earth', pin: 'Kliknutím připnete odkazy (web · Google Maps · Google Earth)', unpin: 'Klik mimo bod zavře' }, ip: { me: 'IPCEI ME 2018', mect: 'IPCEI ME/CT 2023', ast: 'IPCEI AST (v přípravě)', role: { direct: 'přímý účastník', assoc: 'přidružený účastník', planned: 'navržen k podpoře (BMWE 30. 6. 2026)' }, sites: 'pracoviště', orgs: 'org.', approxMark: '≈', approxNote: '≈ = zdroj pracoviště neuvádí, zobrazeno hlavní sídlo v zemi', tab: 'Kliknutím otevřete záložku IPCEI (země)' }, cn: { share: 'globální podíl', routes: 'trasy', lead: 'dodací lhůta', wk: 'týd.', util: 'vytížení', show: 'Klik → zobrazit trasy', hide: 'Klik → skrýt trasy', tab: 'detail v záložce Kritické uzly' },
     orgs: 'Organizace', active31: 'Aktivní za 31 dní', active31s: 'Aktivní 31 d', news: 'Zprávy', events: 'Termíny', ipcei: 'IPCEI',
     regions: 'Sledované regiony', clickSite: 'Klik → web', plParts: n => `${n} účastníků (CORDIS)`, plOpen: 'Klik → zobrazit všechny lokality účastníků', plHide: 'Klik → skrýt lokality účastníků', plOff: n => `${n} mimo mapu`, plNote: 'Účastníci a sídla podle CORDIS; HQ = centrála organizace (pracoviště mohou být jinde). Web a CORDIS v panelu.', plWeb: 'Web', plClear: 'Skrýt vše', roleC: 'koordinátor', roleP: 'účastník', roleT: 'třetí strana', legendSite: 'partneři pilotní linky – klik na značku linky = zobrazit / skrýt', legendZoom: 'zoom: kolečko, pinch nebo + / − · posun mapy: táhněte se stisknutým levým tlačítkem myši (prstem, je‑li mapa zvětšená) · ⟲ = původní výřez', legendEsra: 'členský region ESRA (44 regionů, esra-org.eu)', esraToggle: 'ESRA regiony', esraMember: 'členský region ESRA', esraInit: 'iniciátor aliance', esraRegion: 'region', esraRegions: 'regiony', esraNone: 'ESRA: žádný členský region', ipceiAst: 'IPCEI AST', ipceiAstNote: 'vyhlédnuto k podpoře (BMWE, 30. 6. 2026), schválení Komise probíhá', updated: 'Aktualizace', edition: 'Edice', open: 'Živý radar', openCard: 'Karta regionu', clickCard: 'Klik → karta regionu a živý radar', repo: 'Data (GitHub)',
     notCovered: 'Zatím bez radaru', join: 'Zájem o zapojení země? info@semicz.cz',
     hint: 'Najeďte na zemi · klik otevře kartu regionu a živý radar · zoom kolečkem nebo + / −, posun tažením se stisknutým levým tlačítkem', clickOpen: 'Klik → plný radar', clickZoom: 'Klik → regionální radary', tapAgain: 'Klepněte znovu → otevřít',
     parentLine: n => `${n} regionální radary`, topSeg: 'Největší segmenty', verified: 'ověřeno', internal: 'interní náhled – zatím bez veřejné stránky',
     legendTracked: 'radar v provozu / náhled', legendPilot: 'interní pilot', legendParent: 'země s regionálními radary', legendNone: 'zatím bez radaru', legendCcc: 'členský stát s kompetenčním centrem (bez radaru)', cccLine: 'Kompetenční centrum Chips Act', legendCollect: 'sběr dat – dávky přijaty', h2collect: 'Ve sběru dat', collectLine: (n,b) => `${n} organizací ve ${b} dávkách`, collectNote: 'Dávky zpracovány do čistého sešitu; radar vznikne po doplnění zdrojů a validaci partnerem.', noAction: 'Radar zatím není otevřený', previewLine: 'Interní náhled radaru sestaven (rozcestník 32 zemí)', inCollect: 've sběru dat',
+    audH: 'Komu je Global Radar určen', audLede: 'Jeden veřejný, týdně aktualizovaný obraz polovodičového hodnotového řetězce – kdo je kde, co se investuje a kde jsou slabá místa. Každé číslo má zdroj a rok; jen veřejné zdroje, žádná osobní data.',
+    aud: [
+      ['Veřejná správa a tvůrci politik', 'MPO, CzechInvest, národní agentury, DG CONNECT, Chips JU: kde Evropa stojí proti světu – hráči, veřejné i soukromé investice, IPCEI, kritické uzly. Podklad pro Chips Act 2.0 a národní strategie.', [['overview','Přehled'],['ipcei','IPCEI'],['nodes','Kritické uzly']]],
+      ['Síť Chips Act', 'Kompetenční centra, pilotní linky, EuroCDP / DET, FOAK fabriky, klastry Silicon Europe a aCCCess: kdo je kde a s kým, navigace pro uživatele linek a partnery projektů, termíny výzev.', [['map','Mapa – vrstvy'],['events','Kalendář akcí']]],
+      ['Firmy v hodnotovém řetězci', 'Členové CNSC, dodavatelé, MSP a startupy: zákazníci, partneři a konkurence podle země a segmentu, pobočky globálních korporací v EU, akvizice a investice, uzávěrky výzev.', [['players','Hlavní hráči'],['startups','Startupy'],['movers','Top movers']]],
+      ['Investoři a rozvojové agentury', 'Kam tečou investice do fabrik, pouzdření a designu, které projekty běží, stojí nebo byly zrušeny, a jaké EU programy je spolufinancují.', [['movers','Top movers'],['overview','Investice EU']]],
+      ['Výzkum, univerzity a média', 'Ověřená čísla trhu se zdrojem, kritické uzly globálního řetězce a krizové scénáře „Co kdyby?“ (Silicon Atlas), metodika a seznam zdrojů.', [['nodes','Kritické uzly'],['sources','Zdroje a metodika']]]
+    ],
     h2cards: 'Sledované regiony', aboutH: 'Jak globální radar vzniká',
     about: [
       'Každý regionální radar sleduje ve stejné taxonomii hodnotového řetězce (v1.2, 10 segmentů) veřejnou aktivitu firem a institucí: zprávy, termíny, LinkedIn, YouTube, newsroomy a veletrhy. Globální radar je společný index těchto edic – kolik organizací a aktivity má která země, s odkazem na plný radar.',
@@ -268,13 +284,21 @@ const T = {
   en: {
     title: 'Global and EU Semiconductor Value Chain Radar',
     lede: 'Which countries and regions already have a weekly radar of public activity across the semiconductor value chain – same taxonomy, same metric. Hover a country or region for its figures; click opens the region\'s card and live radar.',
-    world: 'World', europe: 'Europe', atlas: 'What if? Crisis scenario (Silicon Atlas)', ip: { me: 'IPCEI ME 2018', mect: 'IPCEI ME/CT 2023', ast: 'IPCEI AST (in preparation)', role: { direct: 'direct participant', assoc: 'associated participant', planned: 'planned for funding (BMWE 30 Jun 2026)' }, sites: 'sites', orgs: 'org.', approxMark: '≈', approxNote: '≈ = source names no site, main site in the country shown', tab: 'Click to open the IPCEI tab (country)' }, cn: { share: 'global share', routes: 'routes', lead: 'lead time', wk: 'wk', util: 'utilisation', show: 'Click → show routes', hide: 'Click → hide routes', tab: 'details in the Critical nodes tab' },
+    world: 'World', europe: 'Europe', atlas: 'What if? Crisis scenario (Silicon Atlas)', lk: { web: 'Web', maps: 'Google Maps', earth: 'Google Earth', pin: 'Click to pin the links (web · Google Maps · Google Earth)', unpin: 'Click elsewhere to close' }, ip: { me: 'IPCEI ME 2018', mect: 'IPCEI ME/CT 2023', ast: 'IPCEI AST (in preparation)', role: { direct: 'direct participant', assoc: 'associated participant', planned: 'planned for funding (BMWE 30 Jun 2026)' }, sites: 'sites', orgs: 'org.', approxMark: '≈', approxNote: '≈ = source names no site, main site in the country shown', tab: 'Click to open the IPCEI tab (country)' }, cn: { share: 'global share', routes: 'routes', lead: 'lead time', wk: 'wk', util: 'utilisation', show: 'Click → show routes', hide: 'Click → hide routes', tab: 'details in the Critical nodes tab' },
     orgs: 'Organisations', active31: 'Active in 31 days', active31s: 'Active 31 d', news: 'News items', events: 'Dates', ipcei: 'IPCEI',
     regions: 'Tracked regions', clickSite: 'Click → website', plParts: n => `${n} participants (CORDIS)`, plOpen: 'Click → show all participant sites', plHide: 'Click → hide participant sites', plOff: n => `${n} off map`, plNote: 'Participants and legal seats per CORDIS; HQ = organisation headquarters (operating institutes may be elsewhere). Website and CORDIS links in the panel.', plWeb: 'Website', plClear: 'Hide all', roleC: 'coordinator', roleP: 'participant', roleT: 'third party', legendSite: 'pilot-line partners – click a pilot-line marker to show / hide', legendZoom: 'zoom: wheel, pinch or + / − · pan: drag with the left mouse button held (one finger when zoomed) · ⟲ = reset', legendEsra: 'ESRA member region (44 regions, esra-org.eu)', esraToggle: 'ESRA regions', esraMember: 'ESRA member region', esraInit: 'initiator of the alliance', esraRegion: 'region', esraRegions: 'regions', esraNone: 'ESRA: no member region', ipceiAst: 'IPCEI AST', ipceiAstNote: 'earmarked for funding (BMWE, 30 Jun 2026), Commission approval pending', updated: 'Updated', edition: 'Edition', open: 'Live radar', openCard: 'Country card', clickCard: 'Click → country card & live radar', repo: 'Data (GitHub)',
     notCovered: 'No radar yet', join: 'Want your country in? info@semicz.cz',
     hint: 'Hover a country · click opens the country card and live radar · zoom with the wheel or + / −, drag with the left button to pan', clickOpen: 'Click → full radar', clickZoom: 'Click → regional radars', tapAgain: 'Tap again → open',
     parentLine: n => `${n} regional radars`, topSeg: 'Largest segments', verified: 'verified', internal: 'internal preview – no public page yet',
     legendTracked: 'radar live / preview', legendPilot: 'internal pilot', legendParent: 'country with regional radars', legendNone: 'no radar yet', legendCcc: 'member state with a competence centre (no radar)', cccLine: 'Chips Act competence centre', legendCollect: 'data collection – batches received', h2collect: 'In data collection', collectLine: (n,b) => `${n} organisations in ${b} batches`, collectNote: 'Batches processed into a clean workbook; the radar follows once sources are added and a partner has validated.', noAction: 'Radar not open yet', previewLine: 'Internal radar preview built (hub of 32 countries)', inCollect: 'in data collection',
+    audH: 'Who the Global Radar is for', audLede: 'One public, weekly-updated picture of the semiconductor value chain – who is where, what is being invested and where the weak points are. Every figure carries a source and year; public sources only, no personal data.',
+    aud: [
+      ['Public administration and policy makers', 'Ministries, investment agencies, DG CONNECT, Chips JU: where Europe stands against the world – players, public and private investment, IPCEI, critical nodes. Input for Chips Act 2.0 and national strategies.', [['overview','Overview'],['ipcei','IPCEI'],['nodes','Critical nodes']]],
+      ['The Chips Act network', 'Competence centres, pilot lines, EuroCDP / DETs, first-of-a-kind fabs, Silicon Europe and aCCCess clusters: who is where and with whom, navigation for pilot-line users and project partners, call deadlines.', [['map','Map – layers'],['events','Event calendar']]],
+      ['Companies along the value chain', 'Cluster members, suppliers, SMEs and start-ups: customers, partners and competitors by country and segment, EU sites of global corporations, acquisitions and investments, call deadlines.', [['players','Main players'],['startups','Start-ups'],['movers','Top movers']]],
+      ['Investors and development agencies', 'Where fab, packaging and design investment is flowing, which projects run, pause or were cancelled, and which EU programmes co-fund them.', [['movers','Top movers'],['overview','EU investment']]],
+      ['Research, universities and media', 'Verified market figures with sources, critical nodes of the global chain and “What if?” crisis scenarios (Silicon Atlas), method and source list.', [['nodes','Critical nodes'],['sources','Sources & method']]]
+    ],
     h2cards: 'Tracked regions', aboutH: 'How the global radar is built',
     about: [
       'Every regional radar tracks the public activity of companies and institutions in the same value-chain taxonomy (v1.2, 10 segments): news, dates, LinkedIn, YouTube, newsrooms and trade fairs. The global radar is the shared index of those editions – how many organisations and how much activity each country has, with a link to the full radar.',
@@ -286,13 +310,21 @@ const T = {
   de: {
     title: 'Global and EU Semiconductor Value Chain Radar',
     lede: 'Welche Länder und Regionen bereits einen wöchentlichen Radar der öffentlichen Aktivität entlang der Halbleiter-Wertschöpfungskette haben – gleiche Taxonomie, gleiche Metrik. Mit dem Mauszeiger erscheinen die Zahlen; Klick öffnet Regionskarte und Live-Radar.',
-    world: 'Welt', europe: 'Europa', atlas: 'Was wäre wenn? Krisenszenario (Silicon Atlas)', ip: { me: 'IPCEI ME 2018', mect: 'IPCEI ME/KT 2023', ast: 'IPCEI AST (in Vorbereitung)', role: { direct: 'direkter Teilnehmer', assoc: 'assoziierter Teilnehmer', planned: 'zur Förderung vorgesehen (BMWE 30.06.2026)' }, sites: 'Standorte', orgs: 'Org.', approxMark: '≈', approxNote: '≈ = Quelle nennt keinen Standort, Hauptstandort im Land gezeigt', tab: 'Klick öffnet den IPCEI-Tab (Land)' }, cn: { share: 'Weltanteil', routes: 'Routen', lead: 'Lieferzeit', wk: 'Wo.', util: 'Auslastung', show: 'Klick → Routen zeigen', hide: 'Klick → Routen ausblenden', tab: 'Details im Tab Kritische Knoten' },
+    world: 'Welt', europe: 'Europa', atlas: 'Was wäre wenn? Krisenszenario (Silicon Atlas)', lk: { web: 'Web', maps: 'Google Maps', earth: 'Google Earth', pin: 'Klick heftet die Links an (Web · Google Maps · Google Earth)', unpin: 'Klick daneben schließt' }, ip: { me: 'IPCEI ME 2018', mect: 'IPCEI ME/KT 2023', ast: 'IPCEI AST (in Vorbereitung)', role: { direct: 'direkter Teilnehmer', assoc: 'assoziierter Teilnehmer', planned: 'zur Förderung vorgesehen (BMWE 30.06.2026)' }, sites: 'Standorte', orgs: 'Org.', approxMark: '≈', approxNote: '≈ = Quelle nennt keinen Standort, Hauptstandort im Land gezeigt', tab: 'Klick öffnet den IPCEI-Tab (Land)' }, cn: { share: 'Weltanteil', routes: 'Routen', lead: 'Lieferzeit', wk: 'Wo.', util: 'Auslastung', show: 'Klick → Routen zeigen', hide: 'Klick → Routen ausblenden', tab: 'Details im Tab Kritische Knoten' },
     orgs: 'Organisationen', active31: 'Aktiv in 31 Tagen', active31s: 'Aktiv 31 T.', news: 'Meldungen', events: 'Termine', ipcei: 'IPCEI',
     regions: 'Erfasste Regionen', clickSite: 'Klick → Website', plParts: n => `${n} Teilnehmer (CORDIS)`, plOpen: 'Klick → alle Teilnehmerstandorte zeigen', plHide: 'Klick → Teilnehmerstandorte ausblenden', plOff: n => `${n} außerhalb der Karte`, plNote: 'Teilnehmer und Rechtssitze laut CORDIS; HQ = Zentrale der Organisation (Institute können andernorts sitzen). Website und CORDIS im Panel.', plWeb: 'Website', plClear: 'Alle ausblenden', roleC: 'Koordinator', roleP: 'Teilnehmer', roleT: 'Dritte Partei', legendSite: 'Pilotlinien-Partner – Klick auf die Linienmarke = ein- / ausblenden', legendZoom: 'Zoom: Mausrad, Pinch oder + / − · Verschieben: mit gedrückter linker Maustaste ziehen (ein Finger, wenn vergrößert) · ⟲ = Ausgangsansicht', legendEsra: 'ESRA-Mitgliedsregion (44 Regionen, esra-org.eu)', esraToggle: 'ESRA-Regionen', esraMember: 'ESRA-Mitgliedsregion', esraInit: 'Initiator der Allianz', esraRegion: 'Region', esraRegions: 'Regionen', esraNone: 'ESRA: keine Mitgliedsregion', ipceiAst: 'IPCEI AST', ipceiAstNote: 'zur Förderung vorgesehen (BMWE, 30.06.2026), Genehmigung der Kommission läuft', updated: 'Aktualisiert', edition: 'Ausgabe', open: 'Live-Radar', openCard: 'Regionskarte', clickCard: 'Klick → Regionskarte & Live-Radar', repo: 'Daten (GitHub)',
     notCovered: 'Noch kein Radar', join: 'Interesse am eigenen Land? info@semicz.cz',
     hint: 'Land überfahren · Klick öffnet Regionskarte und Live-Radar · Zoom mit Mausrad oder + / −, Ziehen mit gedrückter linker Taste verschiebt', clickOpen: 'Klick → vollständiger Radar', clickZoom: 'Klick → regionale Radare', tapAgain: 'Erneut tippen → öffnen',
     parentLine: n => `${n} regionale Radare`, topSeg: 'Größte Segmente', verified: 'verifiziert', internal: 'interne Vorschau – noch keine öffentliche Seite',
     legendTracked: 'Radar live / Vorschau', legendPilot: 'interner Pilot', legendParent: 'Land mit regionalen Radaren', legendNone: 'noch kein Radar', legendCcc: 'Mitgliedstaat mit Kompetenzzentrum (ohne Radar)', cccLine: 'Chips-Act-Kompetenzzentrum', legendCollect: 'Datenerhebung – Lieferungen eingegangen', h2collect: 'In Datenerhebung', collectLine: (n,b) => `${n} Organisationen in ${b} Lieferungen`, collectNote: 'Lieferungen in eine bereinigte Arbeitsmappe überführt; der Radar folgt nach Ergänzung der Quellen und Partnervalidierung.', noAction: 'Radar noch nicht geöffnet', previewLine: 'Interne Radar-Vorschau erstellt (Übersicht 32 Länder)', inCollect: 'in Datenerhebung',
+    audH: 'Für wen der Global Radar gedacht ist', audLede: 'Ein öffentliches, wöchentlich aktualisiertes Bild der Halbleiter-Wertschöpfungskette – wer wo ist, was investiert wird und wo die Schwachstellen liegen. Jede Zahl trägt Quelle und Jahr; nur öffentliche Quellen, keine personenbezogenen Daten.',
+    aud: [
+      ['Verwaltung und Politik', 'Ministerien, Förderagenturen, DG CONNECT, Chips JU: wo Europa im Weltvergleich steht – Akteure, öffentliche und private Investitionen, IPCEI, kritische Knoten. Grundlage für den Chips Act 2.0 und nationale Strategien.', [['overview','Überblick'],['ipcei','IPCEI'],['nodes','Kritische Knoten']]],
+      ['Das Chips-Act-Netzwerk', 'Kompetenzzentren, Pilotlinien, EuroCDP / DETs, First-of-a-kind-Fabs, Cluster von Silicon Europe und aCCCess: wer wo und mit wem, Navigation für Nutzer der Pilotlinien und Projektpartner, Fristen der Ausschreibungen.', [['map','Karte – Ebenen'],['events','Terminkalender']]],
+      ['Unternehmen der Wertschöpfungskette', 'Clustermitglieder, Zulieferer, KMU und Start-ups: Kunden, Partner und Wettbewerber nach Land und Segment, EU-Standorte globaler Konzerne, Übernahmen und Investitionen, Fristen.', [['players','Hauptakteure'],['startups','Start-ups'],['movers','Top-Mover']]],
+      ['Investoren und Standortagenturen', 'Wohin Investitionen in Fabs, Packaging und Design fließen, welche Projekte laufen, pausieren oder abgesagt wurden und welche EU-Programme sie mitfinanzieren.', [['movers','Top-Mover'],['overview','EU-Investitionen']]],
+      ['Forschung, Hochschulen und Medien', 'Geprüfte Marktzahlen mit Quelle, kritische Knoten der globalen Kette und „Was wäre wenn?“-Krisenszenarien (Silicon Atlas), Methode und Quellenliste.', [['nodes','Kritische Knoten'],['sources','Quellen & Methode']]]
+    ],
     h2cards: 'Erfasste Regionen', aboutH: 'Wie der globale Radar entsteht',
     about: [
       'Jeder regionale Radar erfasst in derselben Wertschöpfungsketten-Taxonomie (v1.2, 10 Segmente) die öffentliche Aktivität von Unternehmen und Institutionen: Meldungen, Termine, LinkedIn, YouTube, Newsrooms und Messen. Der globale Radar ist der gemeinsame Index dieser Ausgaben – wie viele Organisationen und wie viel Aktivität ein Land hat, mit Link zum vollständigen Radar.',
@@ -365,6 +397,7 @@ function renderTexts() {
     `<span id="legendSites"><svg viewBox="0 0 16 16"><path d="M8,3.4 L12.4,11.2 L3.6,11.2 Z" fill="#fff" stroke="#6741D9" stroke-width="1.4"/></svg>${esc(t.legendSite)}</span>` +
     `<span id="legendZoom"><svg viewBox="0 0 16 16"><circle cx="6.5" cy="6.5" r="4.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 10 L14.2 14.2 M4.3 6.5 H8.7 M6.5 4.3 V8.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>${esc(t.legendZoom)}</span>`;
   renderCards(); renderPlPanel();
+  $('aud').innerHTML = `<h2>${esc(t.audH)}</h2><p class="lede">${esc(t.audLede)}</p><div class="grid">${t.aud.map(([h, p, links]) => `<div class="t"><b>${esc(h)}</b><p>${esc(p)}</p>${links.map(([k, l]) => `<a href="${k === 'map' ? '#mapbox' : '#tab=' + k}">${esc(l)} →</a>`).join('')}</div>`).join('')}</div>`;
   $('about').innerHTML = `<h2 style="margin-top:0">${esc(t.aboutH)}</h2>` + t.about.map(p => `<p>${esc(p)}</p>`).join('') + `<p><b>${esc(t.join)}</b></p>`;
   $('foot').innerHTML = `${esc(t.foot)} · © 2026 Czech National Semiconductor Cluster, z.s. · <a href="https://www.semicz.cz" target="_blank" rel="noopener">semicz.cz</a> · ${esc(t.updated)}: ${fd(IDX.updated)}`;
 }
@@ -592,6 +625,18 @@ function esraLine(r, tr) {
 function esraCountry(a2, tr) { const l = (IDX.esra && IDX.esra.byCountry[a2]) || []; return l.length ? `<div class="seglist esra">ESRA: ${l.length} ${esc(l.length === 1 ? tr.esraRegion : tr.esraRegions)} – ${esc(l.join(', '))}</div>` : `<div class="seglist esra">${esc(tr.esraNone)}</div>`; }
 function astLine(r, tr) { return r.ipcei_ast ? `<div class="seglist">${esc(tr.ipceiAst)}: <b>${fmt(r.ipcei_ast)}</b> · ${esc(tr.ipceiAstNote)}</div>` : ''; }
 function cccLine(a2, tr) { const cs = POINTS.points.filter(p => p.l === 'ccc' && p.a2 === a2); return cs.length ? `<div class="seglist" style="margin-top:4px"><b>${esc(tr.cccLine)}:</b> ${cs.map(c => esc(c.n) + (c.host ? ' (' + esc(c.host) + ')' : '')).join(' · ')}</div>` : ''; }
+const gmaps = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
+const gearth = (lat, lon, d) => `https://earth.google.com/web/@${lat},${lon},0a,${d || 2500}d,35y,0h,45t,0r`;
+function linkRow(p, primary) {   // primary = {href} | {act:true, label} ; Google links by name + city (Maps) and coordinates (Earth)
+  const tr = T[LANG]; const L = [];
+  if (primary && primary.act) L.push(`<a href="#" data-act="1" data-t='${esc(JSON.stringify({ kind: 'poi', id: p.id }))}'>${esc(primary.label)}</a>`);
+  else if (p.u && !/cordis\.europa\.eu/.test(p.u)) L.push(`<a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(tr.lk.web)} ↗</a>`);
+  if (p.l === 'ipcei' && p.members) { const ms = p.members.slice(0, 6); L.push(...ms.map(m => `<a href="${gmaps(m.n + ', ' + p.city)}" target="_blank" rel="noopener" title="Google Maps"><span class="mem">${esc(m.n.length > 28 ? m.n.slice(0, 26) + '…' : m.n)}</span> ↗</a>`)); }
+  else if (p.lat != null) L.push(`<a href="${p.l === 'cn' ? gmaps(p.lat + ',' + p.lon) : gmaps(p.n + ', ' + p.city)}" target="_blank" rel="noopener">${esc(tr.lk.maps)} ↗</a>`);
+  if (p.lat != null) L.push(`<a href="${gearth(p.lat, p.lon, p.approx || p.l === 'ipcei' || p.l === 'cn' ? 4000 : 1200)}" target="_blank" rel="noopener">${esc(tr.lk.earth)} ↗</a>`);
+  const hint = pinned ? (pinned.touch ? '' : `<div class="act">${esc(tr.lk.unpin)}</div>`) : `<div class="act">${esc(tr.lk.pin)}</div>`;
+  return `<div class="links">${L.join('')}</div>${hint}`;
+}
 function tipHtml(t) {
   const tr = T[LANG];
   if (t.kind === 'poi') {
@@ -602,23 +647,23 @@ function tipHtml(t) {
       <span class="st" style="background:${LCOL.cn}22;color:${LCOL.cn}">${esc(cz ? p.hostc : p.host)}</span>
       <div class="seglist" style="margin-top:6px">${esc(cz ? p.cityc : p.city)} · ${esc(cz ? p.chokec : p.choke)}</div>
       <div class="seglist">${esc(cnT.share)}: <b>${p.share == null ? '–' : p.share + ' %'}</b> · ${esc(cnT.routes)}: ${p.inN} ↓ / ${p.outN} ↑ · ${esc(cnT.lead)}: ${p.lead == null ? '–' : p.lead + ' ' + cnT.wk} · ${esc(cnT.util)}: ${p.util == null ? '–' : p.util + ' %'}</div>
-      <div class="act">${esc(CN_OPEN[p.nid] ? cnT.hide : cnT.show)} · ${esc(cnT.tab)}</div>`; }
+      ${linkRow(p, { act: true, label: (CN_OPEN[p.nid] ? cnT.hide : cnT.show) + ' · ' + cnT.tab })}`; }
     if (p.l === 'ipcei') { const ipT = tr.ip; const PS = { ME: ipT.me, MECT: ipT.mect, AST: ipT.ast }; const ms = p.members.slice(0, 9);
       return `<h4><span>${esc(p.city)}</span><span class="code">${esc(p.a2)}</span></h4>
       <span class="st" style="background:${LCOL.ipcei}22;color:${LCOL.ipcei}">IPCEI · ${esc(p.host)} · ${p.count} ${esc(ipT.orgs)}</span>
       ${ms.map(m => `<div class="seglist" style="margin-top:4px"><b>${esc(m.n)}</b>${m.approx ? ' ' + ipT.approxMark : ''}${m.note ? ' · ' + esc(LANG === 'cs' ? m.note.cs : m.note.en) : ''}<br>${m.progs.map(q => esc(PS[q.p]) + ' – ' + esc(ipT.role[q.role] || q.role)).join(' · ')}</div>`).join('')}
       ${p.count > ms.length ? `<div class="seglist">+ ${p.count - ms.length} …</div>` : ''}
       <div class="seglist" style="margin-top:4px">${esc(ipT.approxNote)}</div>
-      <div class="act">${esc(ipT.tab)}</div>`; }
+      ${linkRow(p, { act: true, label: ipT.tab })}`; }
     if (p.sites) return `<h4><span>${esc(p.n)}</span><span class="code">${esc(p.a2)}</span></h4>
       <span class="st" style="background:${LCOL[p.l]}22;color:${LCOL[p.l]}">${esc(ln)}</span>
       <div class="seglist" style="margin-top:6px">${esc(LANG === 'cs' && p.hostc ? p.hostc : p.host)} · ${esc(p.city)}${p.note ? ' · ' + esc(LANG === 'cs' && p.notec ? p.notec : p.note) : ''}</div>
       <div class="seglist">${esc(tr.plParts(p.sites.length))}${p.acronym && p.acronym !== p.n ? ' · ' + esc(p.acronym) : ''}</div>
-      <div class="act">${esc(PL_OPEN[p.id] ? tr.plHide : tr.plOpen)}</div>`;
+      ${linkRow(p, { act: true, label: PL_OPEN[p.id] ? tr.plHide : tr.plOpen })}`;
     return `<h4><span>${esc(p.n)}</span><span class="code">${esc(p.a2)}</span></h4>
       <span class="st" style="background:${LCOL[p.l]}22;color:${LCOL[p.l]}">${esc(ln)}</span>
       <div class="seglist" style="margin-top:6px">${esc(LANG === 'cs' && p.hostc ? p.hostc : p.host)} · ${esc(p.city)}${p.note ? ' · ' + esc(LANG === 'cs' && p.notec ? p.notec : p.note) : ''}</div>
-      ${p.u ? `<div class="act">${esc(tr.clickSite)} ↗</div>` : ''}`;
+      ${linkRow(p)}`;
   }
   if (t.kind === 'site') {
     const p = POINTS.points.find(x => x.id === t.pl); const q = p && p.sites && p.sites[t.i]; if (!q) return ''; const c = plColor(p.id);
@@ -663,18 +708,20 @@ function tipHtml(t) {
     <div class="act">${esc(VIEW === 'world' ? tr.clickZoom : tr.clickOpen)} ↗</div>`;
 }
 function showTip(t, x, y) {
-  tip.innerHTML = tipHtml(t); tip.classList.add('on');
+  tip.innerHTML = tipHtml(t); tip.classList.add('on'); tip.classList.toggle('pin', !!pinned);
   const bw = box.clientWidth, bh = box.clientHeight, tw = tip.offsetWidth, th = tip.offsetHeight;
   let lx = x + 14, ly = y + 14;
   if (lx + tw > bw - 6) lx = x - tw - 14; if (lx < 6) lx = 6;
   if (ly + th > bh - 6) ly = y - th - 14; if (ly < 6) ly = 6;
   tip.style.left = lx + 'px'; tip.style.top = ly + 'px';
 }
-function hideTip() { tip.classList.remove('on'); }
+function hideTip() { tip.classList.remove('on'); tip.classList.remove('pin'); }
+tip.addEventListener('click', e => { const a = e.target.closest('a[data-act]'); if (!a) return; e.preventDefault(); const t0 = JSON.parse(a.dataset.t); pinned = null; hideTip(); activate(t0); });
 function targetOf(e) { let n = e.target; while (n && n !== svg) { if (n.__t) return n; n = n.parentNode; } return null; }
 let hov = null;
 svg.addEventListener('pointermove', e => {
   if (e.pointerType === 'touch') return;
+  if (pinned && pinned.click) return;   // click-pinned tooltip with links stays until a click elsewhere
   const n = targetOf(e);
   if (hov && hov !== n) { hov.classList.remove('hov'); hov = null; }
   if (!n) { if (!pinned) hideTip(); return; }
@@ -697,6 +744,7 @@ let lastTouch = 0;
 svg.addEventListener('click', e => {
   if (Date.now() - lastTouch < 800) return; // handled by the touch path below
   const n = targetOf(e); if (!n) { pinned = null; hideTip(); return; }
+  if (n.__t.kind === 'poi') { const key = JSON.stringify(n.__t); if (pinned && pinned.key === key) { pinned = null; hideTip(); return; } const r = box.getBoundingClientRect(); pinned = { key, click: true }; showTip(n.__t, e.clientX - r.left, e.clientY - r.top); return; }
   activate(n.__t);
 });
 // touch: first tap shows the tooltip, second tap on the same target opens
@@ -827,6 +875,7 @@ const srcLink = (u,label) => u ? `<a class="gr-src" href="${gesc(u)}" target="_b
 const stClass = s => s.startsWith('Potvrzen')?'st-Potvrzen':s.startsWith('Typ')?'st-Typ':s.startsWith('Ov')?'st-Ov':s.startsWith('Pr')?'st-Pr':'st-Zr';
 const stLabel = s => gl()==='cs'? s : ({'Potvrzen':'Confirmed','Typický termín – ověřit':'Typical date – verify','Ověřit':'Verify','Průběžně':'Ongoing','Zrušeno':'Cancelled'}[s]||s);
 const usd = p => p.rev==null?null:(p.cur==='EUR'? p.rev*EURUSD : p.rev);
+const gmapsQ = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
 const go = k => { gtab=k; const u=new URL(location.href); u.hash='tab='+k; history.replaceState(null,'',u); grRender(); window.scrollTo({top:0}); };
 
 function barChart(title, note, rows){ const max=Math.max(...rows.map(r=>r.v||0),1); return `<div class="gchart"><h3>${gesc(title)}</h3><div class="note">${gesc(note)}</div>${rows.map(r=>`<div class="gbar" title="${gesc(r.tip||'')}"><div class="lab">${gesc(r.lab)}</div><div class="trk"><div class="fill" style="width:${(r.v/max*100).toFixed(1)}%"></div></div><div class="val">${gnum(r.v, r.v<10?1:0)}</div></div>`).join('')}</div>`; }
@@ -855,12 +904,12 @@ function rPlayers(){ const t=gt(); const el=document.getElementById('gt-players'
   list.sort((a,b)=>plSort==='rev'?((usd(b)||-1)-(usd(a)||-1)):plSort==='growth'?((b.growth??-999)-(a.growth??-999)):a.n.localeCompare(b.n));
   const rows=list.filter(p=>usd(p)!=null).map(p=>({lab:p.n,v:usd(p),tip:`${p.n}: ${gnum(p.rev)} ${p.cur||'USD'} bn (${p.revY})`}));
   el.innerHTML = bannerNote()+`<p class="gr-lede">${gesc(t.ledePlayers)}</p>${rows.length?barChart(t.chartPlayers,t.chartPlayersNote,rows):''}
-  <table class="gr-table"><thead><tr><th data-k="name">${gesc(t.colCompany)}</th><th>${gesc(t.colSeg)}</th><th class="num" data-k="rev">${gesc(t.colRev)}</th><th class="num" data-k="growth">${gesc(t.colGrowth)}</th><th>${gesc(t.colMoves)}</th></tr></thead><tbody>${list.map(p=>`<tr><td data-l="${gesc(t.colCompany)}"><strong>${gesc(p.n)}</strong> <span class="gchip type">${gesc(p.cc)}</span>${p.euBranch?` <span class="gchip scope">${gesc(t.euBranch)}</span>`:''}<span class="sub">${gesc(gL(p.hq))}${p.note?' · '+gesc(gL(p.note)):''}</span></td><td data-l="${gesc(t.colSeg)}">${gesc(p.seg)} <span class="sub">${gesc(gL(p.segName))}</span></td><td class="num" data-l="${gesc(t.colRev)}">${p.rev==null?'–':`${gnum(p.rev,p.rev<10?2:1)} ${p.cur==='EUR'?'bn EUR':'bn USD'}`}<span class="sub">${relChip(p.rel)} ${srcLink(p.revSrc)}</span></td><td class="num" data-l="${gesc(t.colGrowth)}">${p.growth==null?'–':(p.growth>0?'+':'')+gnum(p.growth,1)+' %'}</td><td data-l="${gesc(t.colMoves)}">${(p.moves||[]).map(m=>`<div style="margin-bottom:4px"><span class="gchip type">${gesc(m.d||'')}</span> ${gesc(gL(m.txt))} ${relChip(m.rel||p.rel)} ${srcLink(m.src)}</div>`).join('')||'–'}</td></tr>`).join('')}</tbody></table>`;
+  <table class="gr-table"><thead><tr><th data-k="name">${gesc(t.colCompany)}</th><th>${gesc(t.colSeg)}</th><th class="num" data-k="rev">${gesc(t.colRev)}</th><th class="num" data-k="growth">${gesc(t.colGrowth)}</th><th>${gesc(t.colMoves)}</th></tr></thead><tbody>${list.map(p=>`<tr><td data-l="${gesc(t.colCompany)}"><strong>${gesc(p.n)}</strong> <span class="gchip type">${gesc(p.cc)}</span>${p.euBranch?` <span class="gchip scope">${gesc(t.euBranch)}</span>`:''}<span class="sub">${gesc(gL(p.hq))}${p.note?' · '+gesc(gL(p.note)):''} · <a href="${gmapsQ(p.n+', '+gL(p.hq))}" target="_blank" rel="noopener" title="Google Maps">Maps ↗</a></span></td><td data-l="${gesc(t.colSeg)}">${gesc(p.seg)} <span class="sub">${gesc(gL(p.segName))}</span></td><td class="num" data-l="${gesc(t.colRev)}">${p.rev==null?'–':`${gnum(p.rev,p.rev<10?2:1)} ${p.cur==='EUR'?'bn EUR':'bn USD'}`}<span class="sub">${relChip(p.rel)} ${srcLink(p.revSrc)}</span></td><td class="num" data-l="${gesc(t.colGrowth)}">${p.growth==null?'–':(p.growth>0?'+':'')+gnum(p.growth,1)+' %'}</td><td data-l="${gesc(t.colMoves)}">${(p.moves||[]).map(m=>`<div style="margin-bottom:4px"><span class="gchip type">${gesc(m.d||'')}</span> ${gesc(gL(m.txt))} ${relChip(m.rel||p.rel)} ${srcLink(m.src)}</div>`).join('')||'–'}</td></tr>`).join('')}</tbody></table>`;
   wireView(el); el.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{plSort=th.dataset.k; rPlayers();});
 }
 function rStartups(){ const t=gt(); const el=document.getElementById('gt-startups');
   const list=GR.startups.filter(s=>inScope(s.scope)).sort((a,b)=>(b.total??-1)-(a.total??-1));
-  el.innerHTML = bannerNote()+`<p class="gr-lede">${gesc(t.ledeStartups)}</p><div class="gr-grid gr-cards">${list.map(s=>`<div class="gr-card"><h3>${gesc(s.n)} <span class="gchip type">${gesc(s.cc)}</span></h3><div class="meta">${gesc(gL(s.city))} · ${s.founded||''}</div><p>${gesc(gL(s.focus))}</p><div class="row"><span>${gesc(t.total)}</span><span class="big">${s.total==null?'–':gnum(s.total,s.total<10?1:0)+' M'}</span></div><div class="row"><span>${gesc(t.lastRound)}</span><span>${s.last&&s.last.amt!=null?`${gnum(s.last.amt,0)} M ${gesc(s.last.cur)} · ${gesc(gL(s.last.stage))} · ${gesc(s.last.d)}`:gesc(gL(s.last&&s.last.stage)||'–')}</span></div>${s.last&&s.last.lead?`<p style="font-size:12.5px">${gesc(gL(s.last.lead))}</p>`:''}${s.eu&&s.eu.length?`<div class="row"><span>${gesc(t.euSupport)}</span><span>${s.eu.map(x=>`<span class="gchip scope">${gesc(gL(x))}</span>`).join(' ')}</span></div>`:''}<div class="row"><span>${gesc(t.traction)}</span><span style="text-align:right">${gesc(gL(s.traction))}</span></div><div class="row"><span>${relChip(s.rel)}</span><span>${srcLink(s.src)}</span></div></div>`).join('')}</div>`;
+  el.innerHTML = bannerNote()+`<p class="gr-lede">${gesc(t.ledeStartups)}</p><div class="gr-grid gr-cards">${list.map(s=>`<div class="gr-card"><h3>${gesc(s.n)} <span class="gchip type">${gesc(s.cc)}</span></h3><div class="meta">${gesc(gL(s.city))} · ${s.founded||''} · <a href="${gmapsQ(s.n+', '+gL(s.city))}" target="_blank" rel="noopener" title="Google Maps">Maps ↗</a></div><p>${gesc(gL(s.focus))}</p><div class="row"><span>${gesc(t.total)}</span><span class="big">${s.total==null?'–':gnum(s.total,s.total<10?1:0)+' M'}</span></div><div class="row"><span>${gesc(t.lastRound)}</span><span>${s.last&&s.last.amt!=null?`${gnum(s.last.amt,0)} M ${gesc(s.last.cur)} · ${gesc(gL(s.last.stage))} · ${gesc(s.last.d)}`:gesc(gL(s.last&&s.last.stage)||'–')}</span></div>${s.last&&s.last.lead?`<p style="font-size:12.5px">${gesc(gL(s.last.lead))}</p>`:''}${s.eu&&s.eu.length?`<div class="row"><span>${gesc(t.euSupport)}</span><span>${s.eu.map(x=>`<span class="gchip scope">${gesc(gL(x))}</span>`).join(' ')}</span></div>`:''}<div class="row"><span>${gesc(t.traction)}</span><span style="text-align:right">${gesc(gL(s.traction))}</span></div><div class="row"><span>${relChip(s.rel)}</span><span>${srcLink(s.src)}</span></div></div>`).join('')}</div>`;
 }
 function rMovers(){ const t=gt(); const el=document.getElementById('gt-movers');
   const list=GR.movers.filter(m=>inScope(m.scope));
@@ -898,7 +947,7 @@ function rIpcei(){ const t=gt(); const n=t.ip; const el=document.getElementById(
   const tiles=PK.map(k=>{ const g=I.programmes[k]; if(!g) return ''; const cnt=[...orgs.values()].filter(o=>o.by[k].length).length;
     return `<div class="gr-card gr-kpi"><div class="l">${gesc(g.short)}</div><div class="v" style="font-size:19px">${gesc(gL(g.n))}</div><div class="s"><b>${gesc(gL(g.public))}</b> · ${gesc(gL(g.private))}<br>${gesc(gL(g.msText))}${g.companies?` · ${g.companies} ${gesc(n.companies)}`:''}${g.projects?` · ${g.projects} ${gesc(n.projects)}`:''}${g.assoc?` · >${g.assoc} ${gesc(n.assoc)}`:''}<br>${gesc(gL(g.msNote))}<br>${g.approved?`${gesc(n.approved)} ${gesc(gdate(g.approved))}`:gesc(n.pending)} · ${gesc(n.end)} ${gesc(g.end)} · <b>${cnt}</b> ${gesc(n.entries)}</div><div class="f"><span class="gchip scope">EU</span>${g.src.map((u,i)=>srcLink(u,gt().source+' '+(i+1))).join(' ')}</div></div>`; }).join('');
   const cell=(o,k)=>{ const L=o.by[k]; if(!L.length) return '–'; const seen=new Set(); return L.filter(q=>{const key=q.role+'|'+(q.s||q.city); if(seen.has(key)) return false; seen.add(key); return true;}).map(q=>`<div style="margin-bottom:3px"><span class="gchip ${q.role==='direct'?'ok':q.role==='assoc'?'chk':'est'}" title="${gesc(n.roleLong[q.role]||q.role)}">${gesc(n.role[q.role]||q.role)}</span> <span class="sub" style="display:inline">${gesc(q.s||q.city)}${q.approx&&!q.s?' '+n.approxMark:''}</span> ${srcLink(q.src)}</div>`).join(''); };
-  const row=o=>`<tr id="ip-${gesc(o.id)}"><td data-l="${gesc(n.cols.org)}"><strong>${gesc(o.n)}</strong> <span class="gchip type">${gesc(o.a2)}</span><span class="sub">${gesc([...new Set(o.sites.map(s=>s.city))].join(' · '))}${o.sites.some(s=>s.approx)?' '+n.approxMark:''}${o.sites.filter(s=>s.note).map(s=>' · '+gesc(gL(s.note))).join('')}</span><span class="sub">${[...new Map(o.sites.map(s=>[s.city,s])).values()].map(s=>`<a href="#" data-ipmap="${gesc('ip-'+s.a2.toLowerCase()+'-'+s.city.toLowerCase().replace(/[^a-z0-9]+/g,'-'))}">${gesc(n.map)}: ${gesc(s.city)} ↗</a>`).join(' · ')}</span></td>
+  const row=o=>`<tr id="ip-${gesc(o.id)}"><td data-l="${gesc(n.cols.org)}"><strong>${gesc(o.n)}</strong> <span class="gchip type">${gesc(o.a2)}</span><span class="sub">${gesc([...new Set(o.sites.map(s=>s.city))].join(' · '))}${o.sites.some(s=>s.approx)?' '+n.approxMark:''}${o.sites.filter(s=>s.note).map(s=>' · '+gesc(gL(s.note))).join('')}</span><span class="sub">${[...new Map(o.sites.map(s=>[s.city,s])).values()].map(s=>`<a href="#" data-ipmap="${gesc('ip-'+s.a2.toLowerCase()+'-'+s.city.toLowerCase().replace(/[^a-z0-9]+/g,'-'))}">${gesc(n.map)}: ${gesc(s.city)} ↗</a> <a href="${gmapsQ(o.n+', '+s.city)}" target="_blank" rel="noopener" title="Google Maps">Maps ↗</a>`).join(' · ')}</span></td>
     <td data-l="${gesc(n.cols.me)}">${cell(o,'ME')}</td><td data-l="${gesc(n.cols.mect)}">${cell(o,'MECT')}</td><td data-l="${gesc(n.cols.ast)}">${cell(o,'AST')}</td></tr>`;
   el.innerHTML = bannerNote()+`<p class="gr-lede">${gesc(n.lede)}</p><div class="gr-grid gr-kpis">${tiles}</div>
   <div class="gr-bar" style="margin-top:14px"><label>${gesc(n.prog)} <select id="ipProg"><option value="all">${gesc(n.all)}</option>${PK.map(k=>`<option value="${k}" ${k===ipProg?'selected':''}>${gesc(PS[k])}</option>`).join('')}</select></label><label>${gesc(n.country)} <select id="ipCountry"><option value="all">${gesc(n.all)}</option>${countries.map(c=>`<option value="${c}" ${c===ipCountry?'selected':''}>${gesc(c)}</option>`).join('')}</select></label><span class="gr-count">${gesc(n.count(list.length, list.reduce((s,o)=>s+o.sites.length,0)))} / ${orgs.size}</span></div>
@@ -914,9 +963,32 @@ function rSources(){ const t=gt(); const el=document.getElementById('gt-sources'
   const todo=[]; GR.kpi.forEach(k=>k.rel==='check'&&todo.push(gL(k.label))); GR.players.forEach(p=>{ if(p.rel==='check') todo.push(p.n+(p.note?' – '+gL(p.note):'')); (p.moves||[]).forEach(m=>m.rel==='check'&&todo.push(p.n+': '+gL(m.txt).slice(0,80)+'…')); }); GR.startups.forEach(s=>s.rel==='check'&&todo.push(s.n)); GR.movers.forEach(m=>m.rel==='check'&&todo.push(gL(m.r)+(gL(m.note)?' – '+gL(m.note):'')));
   el.innerHTML = bannerNote()+`<p class="gr-lede">${gesc(t.ledeSources)}</p><h2>${gesc(t.method)}</h2><div class="gr-card"><ul style="margin:0;padding-left:18px;font-size:13.5px;color:var(--muted)">${t.methodItems.map(x=>`<li>${gesc(x)}</li>`).join('')}</ul></div><h2>${gesc(t.todo)} <span class="gr-count">(${todo.length})</span></h2><div class="gr-card"><ul style="margin:0;padding-left:18px;font-size:13.5px">${todo.map(x=>`<li>${gesc(x)}</li>`).join('')}</ul></div><h2>${gesc(t.srcList)}</h2><div class="gr-card"><ul style="margin:0;padding-left:18px;font-size:13px">${GR.sources.map(([n,u])=>`<li>${u?`<a href="${gesc(u)}" target="_blank" rel="noopener">${gesc(gL(n))}</a>`:gesc(gL(n))}</li>`).join('')}</ul></div>`;
 }
-function renderNav(){ const t=gt(); const nav=document.getElementById('gtabs'); nav.innerHTML=''; TABS.forEach(k=>{ const b=document.createElement('button'); b.textContent=t.tabs[k]; b.className=k===gtab?'on':''; b.onclick=()=>go(k); nav.appendChild(b); });
+// search across all GR tabs and the map: filters cards/rows, dims map points, hit badges on tabs, ?q= in the URL
+const qnorm = s => String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const qin = document.getElementById('q'), qcnt = document.getElementById('qcnt'), qclr = document.getElementById('qclr');
+const QT = { overview:'.gr-kpi,.gev', events:'.gev', players:'tbody tr', startups:'.gr-card', movers:'.gr-card', nodes:'tbody tr,.gr-cards .gr-card', ipcei:'tbody tr', sources:'li' };
+const RENDER = {overview:rOverview,events:rEvents,players:rPlayers,startups:rStartups,movers:rMovers,nodes:rNodes,ipcei:rIpcei,sources:rSources};
+let qwords = [];
+function qwordsNow(){ return qnorm(qin.value.trim()).split(/\s+/).filter(Boolean); }
+function qPointText(p){ return qnorm([p.n, p.nc, p.city, p.cityc, p.host, p.hostc, p.note, p.notec, p.a2, p.acronym, p.members && p.members.map(m=>m.n).join(' '), p.sites && p.sites.map(s=>s.n+' '+s.city).join(' ')].filter(Boolean).join(' ')); }
+function qBadge(tab, n){ const b=document.querySelector('nav.gtabs button[data-tab="'+tab+'"]'); if(!b) return; let x=b.querySelector('.qhit-badge'); if(n>0){ if(!x){ x=document.createElement('span'); x.className='qhit-badge'; b.appendChild(x);} x.textContent=n; } else if(x) x.remove(); }
+function qRun(){ qwords = qwordsNow(); const per={};
+  if(qwords.length) Object.keys(RENDER).forEach(k=>{ const el=document.getElementById('gt-'+k); if(!el.dataset.q || el.dataset.q!==qin.value.trim()+'|'+gl()+'|'+VIEW){ RENDER[k](); el.dataset.q=qin.value.trim()+'|'+gl()+'|'+VIEW; } });
+  Object.keys(QT).forEach(k=>{ document.querySelectorAll(QT[k].split(',').map(s=>'#gt-'+k+' '+s.trim()).join(',')).forEach(el=>{ if(!qwords.length){ el.classList.remove('qhide'); return; } const txt=qnorm(el.textContent); const hit=qwords.every(w=>txt.includes(w)); el.classList.toggle('qhide',!hit); if(hit) per[k]=(per[k]||0)+1; }); });
+  let mapHits=0; document.querySelectorAll('#map g.poi').forEach(g=>{ if(!qwords.length){ g.classList.remove('qdim'); return; } const p=POINTS.points.find(x=>x.id===g.dataset.id); const hit=p&&qwords.every(w=>qPointText(p).includes(w)); g.classList.toggle('qdim',!hit); if(hit) mapHits++; });
+  if(qwords.length) per.map=mapHits;
+  TABS.forEach(k=>qBadge(k, qwords.length?(per[k]||0):0));
+  const total=Object.values(per).reduce((a,b)=>a+b,0);
+  qcnt.hidden=qclr.hidden=!qwords.length; qcnt.textContent=qwords.length? total+({cs:' výsledků',en:' matches',de:' Treffer'})[gl()] : '';
+  try{ const u=new URL(location.href); if(qwords.length) u.searchParams.set('q',qin.value.trim()); else u.searchParams.delete('q'); history.replaceState(null,'',u); }catch(e){}
+}
+let qdeb=0; qin.addEventListener('input',()=>{ clearTimeout(qdeb); qdeb=setTimeout(qRun,150); });
+qclr.addEventListener('click',()=>{ qin.value=''; qRun(); qin.focus(); });
+const _renderPois = renderPois; renderPois = function(){ _renderPois.apply(this, arguments); if(qwords.length) qRun(); };
+try{ const q0=new URLSearchParams(location.search).get('q'); if(q0) qin.value=q0; }catch(e){}
+function renderNav(){ const t=gt(); const nav=document.getElementById('gtabs'); nav.innerHTML=''; TABS.forEach(k=>{ const b=document.createElement('button'); b.textContent=t.tabs[k]; b.dataset.tab=k; b.className=k===gtab?'on':''; b.onclick=()=>go(k); nav.appendChild(b); }); qin.placeholder=({cs:'Hledat v radaru…',en:'Search the radar…',de:'Radar durchsuchen…'})[gl()];
   document.getElementById('gt-map').classList.toggle('on', gtab==='map'); TABS.filter(k=>k!=='map').forEach(k=>document.getElementById('gt-'+k).classList.toggle('on', gtab===k)); }
-window.grRender = function(){ renderNav(); if(gtab==='map'){ return; } ({overview:rOverview,events:rEvents,players:rPlayers,startups:rStartups,movers:rMovers,nodes:rNodes,ipcei:rIpcei,sources:rSources})[gtab](); wireView(document.getElementById('gt-'+gtab)); };
+window.grRender = function(){ renderNav(); if(gtab!=='map'){ RENDER[gtab](); document.getElementById('gt-'+gtab).dataset.q=''; wireView(document.getElementById('gt-'+gtab)); } if(qin.value.trim()) qRun(); };
 // hooks into the hub: view (world/europe) and language changes re-render the active GR tab
 const _setView = setView; setView = function(v){ _setView(v); if(gtab!=='map') grRender(); };
 document.getElementById('lang').addEventListener('click', () => { renderNav(); if(gtab!=='map') grRender(); });
