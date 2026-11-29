@@ -1,0 +1,3467 @@
+{
+"read": "2026-11-29",
+"programmes": {
+"ME": {
+"n": {
+"cs": "IPCEI Mikroelektronika (2018)",
+"en": "IPCEI Microelectronics (2018)"
+},
+"short": "ME 2018",
+"approved": "2018-12-18",
+"end": "2024",
+"ms": [
+"DE",
+"FR",
+"IT",
+"UK",
+"AT"
+],
+"msText": {
+"cs": "4 členské státy + Spojené království",
+"en": "4 member states + United Kingdom"
+},
+"msNote": {
+"cs": "DE, FR, IT, UK; Rakousko přistoupilo 23. 3. 2021 (3 firmy, až 146,5 mil. EUR)",
+"en": "DE, FR, IT, UK; Austria joined 23 Mar 2021 (3 companies, up to €146.5 M)"
+},
+"public": {
+"cs": "až 1,75 mld. EUR veřejné podpory",
+"en": "up to €1.75 bn public support"
+},
+"private": {
+"cs": "≈ 6 mld. EUR soukromých investic",
+"en": "≈ €6 bn private investment"
+},
+"companies": 32,
+"projects": null,
+"src": [
+"https://ec.europa.eu/commission/presscorner/detail/en/IP_18_6862",
+"https://competition-policy.ec.europa.eu/state-aid/ipcei/approved-ipceis/microelectronics-value-chain_en"
+]
+},
+"MECT": {
+"n": {
+"cs": "IPCEI ME/CT – mikroelektronika a komunikační technologie (2023)",
+"en": "IPCEI ME/CT – microelectronics and communication technologies (2023)"
+},
+"short": "ME/CT 2023",
+"approved": "2023-06-08",
+"end": "2032",
+"ms": [
+"AT",
+"CZ",
+"FI",
+"FR",
+"DE",
+"GR",
+"IE",
+"IT",
+"MT",
+"NL",
+"PL",
+"RO",
+"SK",
+"ES"
+],
+"msText": {
+"cs": "14 členských států",
+"en": "14 member states"
+},
+"msNote": {
+"cs": "Německo koordinuje; pracovní proudy SENSE · THINK · ACT · COMMUNICATE",
+"en": "Germany coordinates; workstreams SENSE · THINK · ACT · COMMUNICATE"
+},
+"public": {
+"cs": "až 8,1 mld. EUR veřejné podpory",
+"en": "up to €8.1 bn public support"
+},
+"private": {
+"cs": "≈ 13,7 mld. EUR soukromých investic",
+"en": "≈ €13.7 bn private investment"
+},
+"companies": 56,
+"projects": 68,
+"assoc": 30,
+"src": [
+"https://ec.europa.eu/commission/presscorner/detail/en/ip_23_3087",
+"https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf",
+"https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+]
+},
+"AST": {
+"n": {
+"cs": "IPCEI AST – pokročilé polovodičové technologie (v přípravě)",
+"en": "IPCEI AST – advanced semiconductor technologies (in preparation)"
+},
+"short": "AST 2026",
+"approved": null,
+"end": "2031",
+"ms": [
+"AT",
+"BE",
+"CZ",
+"FI",
+"FR",
+"DE",
+"IE",
+"IT",
+"MT",
+"NL",
+"PL",
+"PT",
+"RO",
+"SK",
+"SI",
+"ES",
+"SE"
+],
+"msText": {
+"cs": "17 členských států",
+"en": "17 member states"
+},
+"msNote": {
+"cs": "koordinují DE, NL, FR; 9 technologických polí ve třech proudech GROW · CHALLENGE · ENABLE; prenotifikace Komisi od 30. 6. 2026, schválení čeká",
+"en": "coordinated by DE, NL, FR; 9 technology fields in three streams GROW · CHALLENGE · ENABLE; pre-notification to the Commission from 30 Jun 2026, approval pending"
+},
+"public": {
+"cs": "DE až 3,8 mld. EUR (35 firem); AT 80 mil. EUR (rozhodnutí 11/2026); CZ výzva MPO do 31. 1. 2026",
+"en": "DE up to €3.8 bn (35 companies); AT €80 M (decision Nov 2026); CZ MPO call to 31 Jan 2026"
+},
+"private": {
+"cs": "celkový rámec EU zatím nezveřejněn",
+"en": "EU-wide envelope not yet published"
+},
+"companies": null,
+"projects": null,
+"src": [
+"https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html",
+"https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Pressemitteilungen/2026/07/20260701-ipcei-projekte-fuer-europa.html",
+"https://www.ffg.at/en/IPCEI-AST-1",
+"https://mpo.gov.cz/cz/prumysl/zpracovatelsky-prumysl/vyzva-k_vyjadreni-zajmu-o-ucast-v_evropskych-projektech-ipcei-ast-_-v_oblasti-pokrocilych-polovodicovych-technologii---prodlouzena-do-31--1--2026---290441/"
+]
+}
+},
+"participants": [
+{
+"id": "ap-s-international-gmbh",
+"n": "AP&S International GmbH",
+"short": "AP&S International GmbH",
+"a2": "DE",
+"city": "Donaueschingen",
+"lat": 47.95,
+"lon": 8.5,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Donaueschingen",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "azur-space-solar-power-gmbh",
+"n": "AZUR SPACE Solar Power GmbH",
+"short": "AZUR SPACE Solar Power GmbH",
+"a2": "DE",
+"city": "Heilbronn",
+"lat": 49.14,
+"lon": 9.22,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Heilbronn",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "carl-zeiss-smt-gmbh",
+"n": "Carl Zeiss SMT GmbH",
+"short": "Carl Zeiss SMT GmbH",
+"a2": "DE",
+"city": "Oberkochen",
+"lat": 48.78,
+"lon": 10.1,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Oberkochen",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": "Oberkochen; Roßdorf; Jena",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "cologne-chip-ag",
+"n": "Cologne Chip AG",
+"short": "Cologne Chip AG",
+"a2": "DE",
+"city": "Köln",
+"lat": 50.94,
+"lon": 6.96,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Köln",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": "Köln",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "cortec-gmbh",
+"n": "CorTec GmbH",
+"short": "CorTec GmbH",
+"a2": "DE",
+"city": "Freiburg",
+"lat": 47.99,
+"lon": 7.85,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Freiburg",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "elmos-semiconductor-se",
+"n": "Elmos Semiconductor SE",
+"short": "Elmos Semiconductor SE",
+"a2": "DE",
+"city": "Dortmund",
+"lat": 51.51,
+"lon": 7.47,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Dortmund",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": "Bruchsal; Berlin; Frankfurt (Oder); Dortmund",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "globalfoundries-dresden-module-one-llc-co-kg",
+"n": "GlobalFoundries Dresden Module One LLC & Co. KG",
+"short": "GlobalFoundries Dresden Module One LLC & Co. KG",
+"a2": "DE",
+"city": "Dresden",
+"lat": 51.05,
+"lon": 13.74,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": "Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "infineon-technologies-ag",
+"n": "Infineon Technologies AG",
+"short": "Infineon Technologies AG",
+"a2": "DE",
+"city": "Regensburg",
+"lat": 49.01,
+"lon": 12.1,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Regensburg; Warstein",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": "München; Regensburg; Warstein",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "infineon-technologies-ag",
+"n": "Infineon Technologies AG",
+"short": "Infineon Technologies AG",
+"a2": "DE",
+"city": "Warstein",
+"lat": 51.45,
+"lon": 8.35,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Regensburg; Warstein",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": "München; Regensburg; Warstein",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "infineon-technologies-dresden-gmbh-co-kg",
+"n": "Infineon Technologies Dresden GmbH & Co. KG",
+"short": "Infineon Technologies Dresden GmbH & Co. KG",
+"a2": "DE",
+"city": "Dresden",
+"lat": 51.05,
+"lon": 13.74,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": "Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "ams-osram-osram-opto-semiconductors-gmbh",
+"n": "ams-OSRAM (OSRAM Opto Semiconductors GmbH)",
+"short": "ams-OSRAM (OSRAM Opto Semiconductors GmbH)",
+"a2": "DE",
+"city": "Regensburg",
+"lat": 49.01,
+"lon": 12.1,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Regensburg",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "racyics-gmbh",
+"n": "Racyics GmbH",
+"short": "Racyics GmbH",
+"a2": "DE",
+"city": "Dresden",
+"lat": 51.05,
+"lon": 13.74,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "robert-bosch-gmbh",
+"n": "Robert Bosch GmbH",
+"short": "Robert Bosch GmbH",
+"a2": "DE",
+"city": "Reutlingen",
+"lat": 48.49,
+"lon": 9.21,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Reutlingen",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": "Abstatt; Leonberg; Reutlingen; Ansbach; Blaichach; Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "robert-bosch-semiconductor-manufacturing-dresden-gmbh",
+"n": "Robert Bosch Semiconductor Manufacturing Dresden GmbH",
+"short": "Robert Bosch Semiconductor Manufacturing Dresden GmbH",
+"a2": "DE",
+"city": "Dresden",
+"lat": 51.05,
+"lon": 13.74,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": "Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "semikron-elektronik-gmbh-co-kg",
+"n": "SEMIKRON Elektronik GmbH & Co. KG",
+"short": "SEMIKRON Elektronik GmbH & Co. KG",
+"a2": "DE",
+"city": "Nürnberg",
+"lat": 49.45,
+"lon": 11.08,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Nürnberg",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "tdk-micronas-gmbh",
+"n": "TDK-Micronas GmbH",
+"short": "TDK-Micronas GmbH",
+"a2": "DE",
+"city": "Freiburg",
+"lat": 47.99,
+"lon": 7.85,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Freiburg",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "x-fab-dresden-gmbh-co-kg",
+"n": "X-FAB Dresden GmbH & Co. KG",
+"short": "X-FAB Dresden GmbH & Co. KG",
+"a2": "DE",
+"city": "Dresden",
+"lat": 51.05,
+"lon": 13.74,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "x-fab-mems-foundry-gmbh",
+"n": "X-FAB MEMS Foundry GmbH",
+"short": "X-FAB MEMS Foundry GmbH",
+"a2": "DE",
+"city": "Erfurt",
+"lat": 50.98,
+"lon": 11.03,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Erfurt",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": "Erfurt",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "advanced-mask-technology-center-gmbh-co-kg",
+"n": "Advanced Mask Technology Center GmbH & Co. KG",
+"short": "Advanced Mask Technology Center GmbH & Co. KG",
+"a2": "DE",
+"city": "Dresden",
+"lat": 51.05,
+"lon": 13.74,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "assoc",
+"s": "Dresden",
+"src": "https://ec.europa.eu/commission/presscorner/detail/en/IP_18_6862"
+}
+]
+},
+{
+"id": "3d-micromac-ag",
+"n": "3D-Micromac AG",
+"short": "3D-Micromac AG",
+"a2": "DE",
+"city": "Chemnitz",
+"lat": 50.83,
+"lon": 12.92,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "assoc",
+"s": "Chemnitz",
+"src": "https://ec.europa.eu/commission/presscorner/detail/en/IP_18_6862"
+}
+]
+},
+{
+"id": "adva-optical-networking-se-adtran",
+"n": "ADVA Optical Networking SE (Adtran)",
+"short": "ADVA Optical Networking SE (Adtran)",
+"a2": "DE",
+"city": "Martinsried",
+"lat": 48.11,
+"lon": 11.46,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Martinsried; Berlin; Meiningen",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "adva-optical-networking-se-adtran",
+"n": "ADVA Optical Networking SE (Adtran)",
+"short": "ADVA Optical Networking SE (Adtran)",
+"a2": "DE",
+"city": "Berlin",
+"lat": 52.52,
+"lon": 13.4,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Martinsried; Berlin; Meiningen",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "adva-optical-networking-se-adtran",
+"n": "ADVA Optical Networking SE (Adtran)",
+"short": "ADVA Optical Networking SE (Adtran)",
+"a2": "DE",
+"city": "Meiningen",
+"lat": 50.57,
+"lon": 10.41,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Martinsried; Berlin; Meiningen",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "applied-materials-gmbh",
+"n": "Applied Materials GmbH",
+"short": "Applied Materials GmbH",
+"a2": "DE",
+"city": "Feldkirchen",
+"lat": 48.15,
+"lon": 11.73,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Feldkirchen b. München",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "black-semiconductor-gmbh",
+"n": "Black Semiconductor GmbH",
+"short": "Black Semiconductor GmbH",
+"a2": "DE",
+"city": "Aachen",
+"lat": 50.78,
+"lon": 6.08,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Aachen",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "carl-zeiss-smt-gmbh",
+"n": "Carl Zeiss SMT GmbH",
+"short": "Carl Zeiss SMT GmbH",
+"a2": "DE",
+"city": "Roßdorf",
+"lat": 49.86,
+"lon": 8.76,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Oberkochen; Roßdorf; Jena",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "carl-zeiss-smt-gmbh",
+"n": "Carl Zeiss SMT GmbH",
+"short": "Carl Zeiss SMT GmbH",
+"a2": "DE",
+"city": "Jena",
+"lat": 50.93,
+"lon": 11.59,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Oberkochen; Roßdorf; Jena",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "elmos-semiconductor-se",
+"n": "Elmos Semiconductor SE",
+"short": "Elmos Semiconductor SE",
+"a2": "DE",
+"city": "Bruchsal",
+"lat": 49.12,
+"lon": 8.6,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Bruchsal; Berlin; Frankfurt (Oder); Dortmund",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "elmos-semiconductor-se",
+"n": "Elmos Semiconductor SE",
+"short": "Elmos Semiconductor SE",
+"a2": "DE",
+"city": "Berlin",
+"lat": 52.52,
+"lon": 13.4,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Bruchsal; Berlin; Frankfurt (Oder); Dortmund",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "elmos-semiconductor-se",
+"n": "Elmos Semiconductor SE",
+"short": "Elmos Semiconductor SE",
+"a2": "DE",
+"city": "Frankfurt (Oder)",
+"lat": 52.35,
+"lon": 14.55,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Bruchsal; Berlin; Frankfurt (Oder); Dortmund",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "ericsson-antenna-technology-germany-gmbh",
+"n": "Ericsson Antenna Technology Germany GmbH",
+"short": "Ericsson Antenna Technology Germany GmbH",
+"a2": "DE",
+"city": "Rosenheim",
+"lat": 47.86,
+"lon": 12.12,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Rosenheim",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "ferroelectric-memory-gmbh",
+"n": "Ferroelectric Memory GmbH",
+"short": "Ferroelectric Memory GmbH",
+"a2": "DE",
+"city": "Dresden",
+"lat": 51.05,
+"lon": 13.74,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "freiberger-compound-materials-gmbh",
+"n": "Freiberger Compound Materials GmbH",
+"short": "Freiberger Compound Materials GmbH",
+"a2": "DE",
+"city": "Freiberg",
+"lat": 50.91,
+"lon": 13.34,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Freiberg",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "infineon-technologies-ag",
+"n": "Infineon Technologies AG",
+"short": "Infineon Technologies AG",
+"a2": "DE",
+"city": "München",
+"lat": 48.14,
+"lon": 11.58,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "München; Regensburg; Warstein",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "siltectra-gmbh-infineon",
+"n": "Siltectra GmbH (Infineon)",
+"short": "Siltectra GmbH (Infineon)",
+"a2": "DE",
+"city": "Dresden",
+"lat": 51.05,
+"lon": 13.74,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "mi2-factory-gmbh",
+"n": "mi2-factory GmbH",
+"short": "mi2-factory GmbH",
+"a2": "DE",
+"city": "Jena",
+"lat": 50.93,
+"lon": 11.59,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Jena",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "nokia-solutions-and-networks-gmbh-co-kg",
+"n": "Nokia Solutions and Networks GmbH & Co. KG",
+"short": "Nokia Solutions and Networks GmbH & Co. KG",
+"a2": "DE",
+"city": "Ulm",
+"lat": 48.4,
+"lon": 9.99,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Ulm; Nürnberg",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "nokia-solutions-and-networks-gmbh-co-kg",
+"n": "Nokia Solutions and Networks GmbH & Co. KG",
+"short": "Nokia Solutions and Networks GmbH & Co. KG",
+"a2": "DE",
+"city": "Nürnberg",
+"lat": 49.45,
+"lon": 11.08,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Ulm; Nürnberg",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "nxp-semiconductors-germany-gmbh",
+"n": "NXP Semiconductors Germany GmbH",
+"short": "NXP Semiconductors Germany GmbH",
+"a2": "DE",
+"city": "München",
+"lat": 48.14,
+"lon": 11.58,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "München; Hamburg; Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "nxp-semiconductors-germany-gmbh",
+"n": "NXP Semiconductors Germany GmbH",
+"short": "NXP Semiconductors Germany GmbH",
+"a2": "DE",
+"city": "Hamburg",
+"lat": 53.55,
+"lon": 9.99,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "München; Hamburg; Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "nxp-semiconductors-germany-gmbh",
+"n": "NXP Semiconductors Germany GmbH",
+"short": "NXP Semiconductors Germany GmbH",
+"a2": "DE",
+"city": "Dresden",
+"lat": 51.05,
+"lon": 13.74,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "München; Hamburg; Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "ams-osram-international-gmbh",
+"n": "ams-OSRAM International GmbH",
+"short": "ams-OSRAM International GmbH",
+"a2": "DE",
+"city": "Regensburg",
+"lat": 49.01,
+"lon": 12.1,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Regensburg",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "robert-bosch-gmbh",
+"n": "Robert Bosch GmbH",
+"short": "Robert Bosch GmbH",
+"a2": "DE",
+"city": "Abstatt",
+"lat": 49.07,
+"lon": 9.29,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Abstatt; Leonberg; Reutlingen; Ansbach; Blaichach; Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "robert-bosch-gmbh",
+"n": "Robert Bosch GmbH",
+"short": "Robert Bosch GmbH",
+"a2": "DE",
+"city": "Leonberg",
+"lat": 48.8,
+"lon": 9.01,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Abstatt; Leonberg; Reutlingen; Ansbach; Blaichach; Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "robert-bosch-gmbh",
+"n": "Robert Bosch GmbH",
+"short": "Robert Bosch GmbH",
+"a2": "DE",
+"city": "Ansbach",
+"lat": 49.3,
+"lon": 10.57,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Abstatt; Leonberg; Reutlingen; Ansbach; Blaichach; Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "robert-bosch-gmbh",
+"n": "Robert Bosch GmbH",
+"short": "Robert Bosch GmbH",
+"a2": "DE",
+"city": "Blaichach",
+"lat": 47.51,
+"lon": 10.26,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Abstatt; Leonberg; Reutlingen; Ansbach; Blaichach; Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "robert-bosch-gmbh",
+"n": "Robert Bosch GmbH",
+"short": "Robert Bosch GmbH",
+"a2": "DE",
+"city": "Dresden",
+"lat": 51.05,
+"lon": 13.74,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Abstatt; Leonberg; Reutlingen; Ansbach; Blaichach; Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "bosch-sensortec-gmbh",
+"n": "Bosch Sensortec GmbH",
+"short": "Bosch Sensortec GmbH",
+"a2": "DE",
+"city": "Reutlingen",
+"lat": 48.49,
+"lon": 9.21,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Reutlingen; München; Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "bosch-sensortec-gmbh",
+"n": "Bosch Sensortec GmbH",
+"short": "Bosch Sensortec GmbH",
+"a2": "DE",
+"city": "München",
+"lat": 48.14,
+"lon": 11.58,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Reutlingen; München; Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "bosch-sensortec-gmbh",
+"n": "Bosch Sensortec GmbH",
+"short": "Bosch Sensortec GmbH",
+"a2": "DE",
+"city": "Dresden",
+"lat": 51.05,
+"lon": 13.74,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Reutlingen; München; Dresden",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "rohde-schwarz-gmbh-co-kg",
+"n": "Rohde & Schwarz GmbH & Co. KG",
+"short": "Rohde & Schwarz GmbH & Co. KG",
+"a2": "DE",
+"city": "Memmingen",
+"lat": 47.98,
+"lon": 10.18,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Memmingen; München; Teisnach; Duisburg",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "rohde-schwarz-gmbh-co-kg",
+"n": "Rohde & Schwarz GmbH & Co. KG",
+"short": "Rohde & Schwarz GmbH & Co. KG",
+"a2": "DE",
+"city": "München",
+"lat": 48.14,
+"lon": 11.58,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Memmingen; München; Teisnach; Duisburg",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "rohde-schwarz-gmbh-co-kg",
+"n": "Rohde & Schwarz GmbH & Co. KG",
+"short": "Rohde & Schwarz GmbH & Co. KG",
+"a2": "DE",
+"city": "Teisnach",
+"lat": 49.04,
+"lon": 12.99,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Memmingen; München; Teisnach; Duisburg",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "rohde-schwarz-gmbh-co-kg",
+"n": "Rohde & Schwarz GmbH & Co. KG",
+"short": "Rohde & Schwarz GmbH & Co. KG",
+"a2": "DE",
+"city": "Duisburg",
+"lat": 51.43,
+"lon": 6.76,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Memmingen; München; Teisnach; Duisburg",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "semikron-elektronik-gmbh-co-kg-semikron-danfoss",
+"n": "SEMIKRON Elektronik GmbH & Co. KG (Semikron Danfoss)",
+"short": "SEMIKRON Elektronik GmbH & Co. KG (Semikron Danfoss)",
+"a2": "DE",
+"city": "Nürnberg",
+"lat": 49.45,
+"lon": 11.08,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Nürnberg",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "sgl-carbon-gmbh",
+"n": "SGL Carbon GmbH",
+"short": "SGL Carbon GmbH",
+"a2": "DE",
+"city": "Bonn",
+"lat": 50.74,
+"lon": 7.1,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Bonn",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "swissbit-germany-ag",
+"n": "Swissbit Germany AG",
+"short": "Swissbit Germany AG",
+"a2": "DE",
+"city": "Berlin",
+"lat": 52.52,
+"lon": 13.4,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Berlin",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+},
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "trumpf-photonic-components-gmbh",
+"n": "TRUMPF Photonic Components GmbH",
+"short": "TRUMPF Photonic Components GmbH",
+"a2": "DE",
+"city": "Ulm",
+"lat": 48.4,
+"lon": 9.99,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Ulm; Aachen",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "trumpf-photonic-components-gmbh",
+"n": "TRUMPF Photonic Components GmbH",
+"short": "TRUMPF Photonic Components GmbH",
+"a2": "DE",
+"city": "Aachen",
+"lat": 50.78,
+"lon": 6.08,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Ulm; Aachen",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "united-monolithic-semiconductors-gmbh",
+"n": "United Monolithic Semiconductors GmbH",
+"short": "United Monolithic Semiconductors GmbH",
+"a2": "DE",
+"city": "Ulm",
+"lat": 48.4,
+"lon": 9.99,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Ulm",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "wacker-chemie-ag",
+"n": "Wacker Chemie AG",
+"short": "Wacker Chemie AG",
+"a2": "DE",
+"city": "Burghausen",
+"lat": 48.17,
+"lon": 12.83,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Burghausen",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "x-fab-mems-foundry-itzehoe-gmbh",
+"n": "X-FAB MEMS Foundry Itzehoe GmbH",
+"short": "X-FAB MEMS Foundry Itzehoe GmbH",
+"a2": "DE",
+"city": "Itzehoe",
+"lat": 53.92,
+"lon": 9.52,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Itzehoe",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "zf-newco-iv-gmbh-zf-friedrichshafen",
+"n": "ZF NewCo IV GmbH (ZF Friedrichshafen)",
+"short": "ZF NewCo IV GmbH (ZF Friedrichshafen)",
+"a2": "DE",
+"city": "Nürnberg",
+"lat": 49.45,
+"lon": 11.08,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Nürnberg",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "wolfspeed-germany-gmbh",
+"n": "Wolfspeed Germany GmbH",
+"short": "Wolfspeed Germany GmbH",
+"a2": "DE",
+"city": "Ensdorf",
+"lat": 49.3,
+"lon": 6.78,
+"approx": false,
+"note": {
+"cs": "závod 2024 zrušen",
+"en": "plant cancelled 2024"
+},
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Ensdorf (Saarland)",
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+}
+]
+},
+{
+"id": "aumovio-germany-gmbh",
+"n": "AUMOVIO Germany GmbH",
+"short": "AUMOVIO Germany GmbH",
+"a2": "DE",
+"city": "Frankfurt am Main",
+"lat": 50.11,
+"lon": 8.68,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "elmos-semiconductor-se",
+"n": "Elmos Semiconductor SE",
+"short": "Elmos Semiconductor SE",
+"a2": "DE",
+"city": "Leverkusen",
+"lat": 51.03,
+"lon": 6.98,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "last-mile-semiconductor-gmbh",
+"n": "Last Mile Semiconductor GmbH",
+"short": "Last Mile Semiconductor GmbH",
+"a2": "DE",
+"city": "Dresden",
+"lat": 51.05,
+"lon": 13.74,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "bosch-quantum-sensing-gmbh",
+"n": "Bosch Quantum Sensing GmbH",
+"short": "Bosch Quantum Sensing GmbH",
+"a2": "DE",
+"city": "Ludwigsburg",
+"lat": 48.9,
+"lon": 9.19,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "sicrystal-gmbh",
+"n": "SiCrystal GmbH",
+"short": "SiCrystal GmbH",
+"a2": "DE",
+"city": "Nürnberg",
+"lat": 49.45,
+"lon": 11.08,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "valeo-eautomotive-gmbh",
+"n": "Valeo eAutomotive GmbH",
+"short": "Valeo eAutomotive GmbH",
+"a2": "DE",
+"city": "Erlangen",
+"lat": 49.6,
+"lon": 11.0,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "valeo-schalter-und-sensoren-gmbh",
+"n": "Valeo Schalter und Sensoren GmbH",
+"short": "Valeo Schalter und Sensoren GmbH",
+"a2": "DE",
+"city": "Bietigheim-Bissingen",
+"lat": 48.96,
+"lon": 9.13,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "vishay-siliconix-itzehoe-gmbh",
+"n": "Vishay Siliconix Itzehoe GmbH",
+"short": "Vishay Siliconix Itzehoe GmbH",
+"a2": "DE",
+"city": "Itzehoe",
+"lat": 53.92,
+"lon": 9.52,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "von-ardenne-gmbh",
+"n": "VON ARDENNE GmbH",
+"short": "VON ARDENNE GmbH",
+"a2": "DE",
+"city": "Dresden",
+"lat": 51.05,
+"lon": 13.74,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "element-3-5-gmbh",
+"n": "ELEMENT 3-5 GmbH",
+"short": "ELEMENT 3-5 GmbH",
+"a2": "DE",
+"city": "Baesweiler",
+"lat": 50.91,
+"lon": 6.19,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "infineon-technologies-ag",
+"n": "Infineon Technologies AG",
+"short": "Infineon Technologies AG",
+"a2": "DE",
+"city": "Neubiberg",
+"lat": 48.08,
+"lon": 11.66,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "lab14-gmbh",
+"n": "LAB14 GmbH",
+"short": "LAB14 GmbH",
+"a2": "DE",
+"city": "Heidelberg",
+"lat": 49.4,
+"lon": 8.69,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "lidrotec-gmbh",
+"n": "Lidrotec GmbH",
+"short": "Lidrotec GmbH",
+"a2": "DE",
+"city": "Bochum",
+"lat": 51.48,
+"lon": 7.22,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "spiketronix-gmbh",
+"n": "Spiketronix GmbH",
+"short": "Spiketronix GmbH",
+"a2": "DE",
+"city": "Dresden",
+"lat": 51.05,
+"lon": 13.74,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "aixtron-se",
+"n": "AIXTRON SE",
+"short": "AIXTRON SE",
+"a2": "DE",
+"city": "Herzogenrath",
+"lat": 50.87,
+"lon": 6.09,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "ict-integrated-circuit-testing-gmbh",
+"n": "ICT Integrated Circuit Testing GmbH",
+"short": "ICT Integrated Circuit Testing GmbH",
+"a2": "DE",
+"city": "Heimstetten",
+"lat": 48.15,
+"lon": 11.75,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "heidelberg-instruments-mikrotechnik-gmbh",
+"n": "Heidelberg Instruments Mikrotechnik GmbH",
+"short": "Heidelberg Instruments Mikrotechnik GmbH",
+"a2": "DE",
+"city": "Heidelberg",
+"lat": 49.4,
+"lon": 8.69,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "notion-systems-gmbh",
+"n": "Notion Systems GmbH",
+"short": "Notion Systems GmbH",
+"a2": "DE",
+"city": "Schwetzingen",
+"lat": 49.38,
+"lon": 8.57,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "nanoscribe-gmbh-co-kg",
+"n": "Nanoscribe GmbH & Co. KG",
+"short": "Nanoscribe GmbH & Co. KG",
+"a2": "DE",
+"city": "Karlsruhe",
+"lat": 49.01,
+"lon": 8.4,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "nanowired-gmbh",
+"n": "NanoWired GmbH",
+"short": "NanoWired GmbH",
+"a2": "DE",
+"city": "Gernsheim",
+"lat": 49.75,
+"lon": 8.49,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "port-industrial-automation-gmbh",
+"n": "port industrial automation GmbH",
+"short": "port industrial automation GmbH",
+"a2": "DE",
+"city": "Halle (Saale)",
+"lat": 51.48,
+"lon": 11.97,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "pva-tepla-ag",
+"n": "PVA TePla AG",
+"short": "PVA TePla AG",
+"a2": "DE",
+"city": "Wettenberg",
+"lat": 50.62,
+"lon": 8.65,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "quintauris-gmbh",
+"n": "Quintauris GmbH",
+"short": "Quintauris GmbH",
+"a2": "DE",
+"city": "München",
+"lat": 48.14,
+"lon": 11.58,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "rena-technologies-gmbh",
+"n": "RENA Technologies GmbH",
+"short": "RENA Technologies GmbH",
+"a2": "DE",
+"city": "Gütenbach",
+"lat": 48.04,
+"lon": 8.14,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "siltronic-ag",
+"n": "Siltronic AG",
+"short": "Siltronic AG",
+"a2": "DE",
+"city": "München",
+"lat": 48.14,
+"lon": 11.58,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "trumpf-lasersystems-for-semiconductor-manufacturing-se",
+"n": "TRUMPF Lasersystems for Semiconductor Manufacturing SE",
+"short": "TRUMPF Lasersystems for Semiconductor Manufacturing SE",
+"a2": "DE",
+"city": "Ditzingen",
+"lat": 48.83,
+"lon": 9.07,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "wacker-chemie-ag",
+"n": "Wacker Chemie AG",
+"short": "Wacker Chemie AG",
+"a2": "DE",
+"city": "München",
+"lat": 48.14,
+"lon": 11.58,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "AST",
+"role": "planned",
+"s": null,
+"src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+}
+]
+},
+{
+"id": "infineon-technologies-austria-ag",
+"n": "Infineon Technologies Austria AG",
+"short": "Infineon Technologies Austria AG",
+"a2": "AT",
+"city": "Villach",
+"lat": 46.61,
+"lon": 13.85,
+"approx": false,
+"note": {
+"cs": "Rakousko přistoupilo 2021",
+"en": "Austria joined 2021"
+},
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Villach",
+"src": "https://www.ffg.at/news/mikroelektronik-startschuss-oesterreich-tritt-groesster-europaeischer-initiative-bei-und-setzt"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": "Villach",
+"src": "https://www.ffg.at/news/startschuss-fuer-groesste-europaeische-mikroelektronik-initiative-unter-oesterreichischer"
+}
+]
+},
+{
+"id": "at-s-austria-technologie-systemtechnik-ag",
+"n": "AT&S Austria Technologie & Systemtechnik AG",
+"short": "AT&S Austria Technologie & Systemtechnik AG",
+"a2": "AT",
+"city": "Leoben",
+"lat": 47.38,
+"lon": 15.09,
+"approx": false,
+"note": {
+"cs": "Rakousko přistoupilo 2021",
+"en": "Austria joined 2021"
+},
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Leoben",
+"src": "https://www.ffg.at/news/mikroelektronik-startschuss-oesterreich-tritt-groesster-europaeischer-initiative-bei-und-setzt"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": "Leoben",
+"src": "https://www.ffg.at/news/startschuss-fuer-groesste-europaeische-mikroelektronik-initiative-unter-oesterreichischer"
+}
+]
+},
+{
+"id": "nxp-semiconductors-austria-gmbh-co-kg",
+"n": "NXP Semiconductors Austria GmbH & Co KG",
+"short": "NXP Semiconductors Austria GmbH & Co KG",
+"a2": "AT",
+"city": "Gratkorn",
+"lat": 47.13,
+"lon": 15.35,
+"approx": false,
+"note": {
+"cs": "Rakousko přistoupilo 2021",
+"en": "Austria joined 2021"
+},
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Gratkorn",
+"src": "https://www.ffg.at/news/mikroelektronik-startschuss-oesterreich-tritt-groesster-europaeischer-initiative-bei-und-setzt"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": "Gratkorn",
+"src": "https://www.ffg.at/news/startschuss-fuer-groesste-europaeische-mikroelektronik-initiative-unter-oesterreichischer"
+}
+]
+},
+{
+"id": "avl-list-gmbh",
+"n": "AVL List GmbH",
+"short": "AVL List GmbH",
+"a2": "AT",
+"city": "Graz",
+"lat": 47.07,
+"lon": 15.44,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Graz",
+"src": "https://www.ffg.at/news/startschuss-fuer-groesste-europaeische-mikroelektronik-initiative-unter-oesterreichischer"
+}
+]
+},
+{
+"id": "eemco-gmbh-ebner-group",
+"n": "EEMCO GmbH (Ebner Group)",
+"short": "EEMCO GmbH (Ebner Group)",
+"a2": "AT",
+"city": "Leonding",
+"lat": 48.28,
+"lon": 14.25,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": "Leonding",
+"src": "https://www.ffg.at/news/startschuss-fuer-groesste-europaeische-mikroelektronik-initiative-unter-oesterreichischer"
+}
+]
+},
+{
+"id": "silicon-austria-labs-gmbh",
+"n": "Silicon Austria Labs GmbH",
+"short": "Silicon Austria Labs GmbH",
+"a2": "AT",
+"city": "Graz",
+"lat": 47.07,
+"lon": 15.44,
+"approx": false,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": "Graz (Villach, Linz)",
+"src": "https://www.bundeskanzleramt.gv.at/eu-aufbauplan/aktuelles/start-der-groessten-europaeischen-mikroelektronik-initiative.html"
+}
+]
+},
+{
+"id": "stmicroelectronics",
+"n": "STMicroelectronics",
+"short": "STMicroelectronics",
+"a2": "FR",
+"city": "Crolles",
+"lat": 45.28,
+"lon": 5.88,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Crolles; Tours",
+"src": "https://www.igf.finances.gouv.fr/files/live/sites/igf/files/contributed/Rapports%20de%20mission/2026/NANO%20rapport%20et%20annexes"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.entreprises.gouv.fr/priorites-et-actions/autonomie-strategique/developper-les-secteurs-strategiques-lechelle-europeenne"
+}
+]
+},
+{
+"id": "stmicroelectronics",
+"n": "STMicroelectronics",
+"short": "STMicroelectronics",
+"a2": "FR",
+"city": "Tours",
+"lat": 47.39,
+"lon": 0.69,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Crolles; Tours",
+"src": "https://www.igf.finances.gouv.fr/files/live/sites/igf/files/contributed/Rapports%20de%20mission/2026/NANO%20rapport%20et%20annexes"
+}
+]
+},
+{
+"id": "soitec",
+"n": "Soitec",
+"short": "Soitec",
+"a2": "FR",
+"city": "Bernin",
+"lat": 45.27,
+"lon": 5.86,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Bernin",
+"src": "https://www.igf.finances.gouv.fr/files/live/sites/igf/files/contributed/Rapports%20de%20mission/2026/NANO%20rapport%20et%20annexes"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.entreprises.gouv.fr/priorites-et-actions/autonomie-strategique/developper-les-secteurs-strategiques-lechelle-europeenne"
+}
+]
+},
+{
+"id": "lynred",
+"n": "Lynred",
+"short": "Lynred",
+"a2": "FR",
+"city": "Veurey-Voroize",
+"lat": 45.27,
+"lon": 5.62,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Veurey-Voroize",
+"src": "https://www.igf.finances.gouv.fr/files/live/sites/igf/files/contributed/Rapports%20de%20mission/2026/NANO%20rapport%20et%20annexes"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.entreprises.gouv.fr/priorites-et-actions/autonomie-strategique/developper-les-secteurs-strategiques-lechelle-europeenne"
+}
+]
+},
+{
+"id": "x-fab-france",
+"n": "X-FAB France",
+"short": "X-FAB France",
+"a2": "FR",
+"city": "Corbeil-Essonnes",
+"lat": 48.61,
+"lon": 2.48,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Corbeil-Essonnes",
+"src": "https://www.igf.finances.gouv.fr/files/live/sites/igf/files/contributed/Rapports%20de%20mission/2026/NANO%20rapport%20et%20annexes"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.entreprises.gouv.fr/priorites-et-actions/autonomie-strategique/developper-les-secteurs-strategiques-lechelle-europeenne"
+}
+]
+},
+{
+"id": "murata-integrated-passive-solutions",
+"n": "Murata Integrated Passive Solutions",
+"short": "Murata Integrated Passive Solutions",
+"a2": "FR",
+"city": "Caen",
+"lat": 49.18,
+"lon": -0.37,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Caen",
+"src": "https://www.igf.finances.gouv.fr/files/live/sites/igf/files/contributed/Rapports%20de%20mission/2026/NANO%20rapport%20et%20annexes"
+}
+]
+},
+{
+"id": "united-monolithic-semiconductors-ums",
+"n": "United Monolithic Semiconductors (UMS)",
+"short": "United Monolithic Semiconductors (UMS)",
+"a2": "FR",
+"city": "Villebon-sur-Yvette",
+"lat": 48.7,
+"lon": 2.23,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Villebon-sur-Yvette",
+"src": "https://www.igf.finances.gouv.fr/files/live/sites/igf/files/contributed/Rapports%20de%20mission/2026/NANO%20rapport%20et%20annexes"
+}
+]
+},
+{
+"id": "airbus",
+"n": "Airbus",
+"short": "Airbus",
+"a2": "FR",
+"city": "Toulouse",
+"lat": 43.6,
+"lon": 1.44,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.entreprises.gouv.fr/priorites-et-actions/autonomie-strategique/developper-les-secteurs-strategiques-lechelle-europeenne"
+}
+]
+},
+{
+"id": "aledia",
+"n": "Aledia",
+"short": "Aledia",
+"a2": "FR",
+"city": "Champagnier",
+"lat": 45.11,
+"lon": 5.73,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.entreprises.gouv.fr/priorites-et-actions/autonomie-strategique/developper-les-secteurs-strategiques-lechelle-europeenne"
+}
+]
+},
+{
+"id": "continental-automotive-france",
+"n": "Continental Automotive France",
+"short": "Continental Automotive France",
+"a2": "FR",
+"city": "Toulouse",
+"lat": 43.6,
+"lon": 1.44,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.entreprises.gouv.fr/priorites-et-actions/autonomie-strategique/developper-les-secteurs-strategiques-lechelle-europeenne"
+}
+]
+},
+{
+"id": "orange",
+"n": "Orange",
+"short": "Orange",
+"a2": "FR",
+"city": "Châtillon",
+"lat": 48.8,
+"lon": 2.29,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.entreprises.gouv.fr/priorites-et-actions/autonomie-strategique/developper-les-secteurs-strategiques-lechelle-europeenne"
+}
+]
+},
+{
+"id": "renault-group",
+"n": "Renault Group",
+"short": "Renault Group",
+"a2": "FR",
+"city": "Guyancourt",
+"lat": 48.77,
+"lon": 2.07,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.entreprises.gouv.fr/priorites-et-actions/autonomie-strategique/developper-les-secteurs-strategiques-lechelle-europeenne"
+}
+]
+},
+{
+"id": "teledyne-e2v-semiconductors",
+"n": "Teledyne e2v Semiconductors",
+"short": "Teledyne e2v Semiconductors",
+"a2": "FR",
+"city": "Grenoble",
+"lat": 45.19,
+"lon": 5.72,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.entreprises.gouv.fr/priorites-et-actions/autonomie-strategique/developper-les-secteurs-strategiques-lechelle-europeenne"
+}
+]
+},
+{
+"id": "valeo",
+"n": "Valeo",
+"short": "Valeo",
+"a2": "FR",
+"city": "Créteil",
+"lat": 48.79,
+"lon": 2.46,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.entreprises.gouv.fr/priorites-et-actions/autonomie-strategique/developper-les-secteurs-strategiques-lechelle-europeenne"
+}
+]
+},
+{
+"id": "vitesco-technologies-france",
+"n": "Vitesco Technologies France",
+"short": "Vitesco Technologies France",
+"a2": "FR",
+"city": "Toulouse",
+"lat": 43.6,
+"lon": 1.44,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.entreprises.gouv.fr/priorites-et-actions/autonomie-strategique/developper-les-secteurs-strategiques-lechelle-europeenne"
+}
+]
+},
+{
+"id": "cea",
+"n": "CEA",
+"short": "CEA",
+"a2": "FR",
+"city": "Grenoble",
+"lat": 45.19,
+"lon": 5.72,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "stmicroelectronics",
+"n": "STMicroelectronics",
+"short": "STMicroelectronics",
+"a2": "IT",
+"city": "Agrate Brianza",
+"lat": 45.58,
+"lon": 9.35,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Agrate Brianza; Catania",
+"src": "https://www.mimit.gov.it/it/incentivi/ipcei-microelettronica-importante-progetto-di-comune-interesse-europeo-nel-settore-della-microelettronica"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.corrierecomunicazioni.it/?p=270384"
+}
+]
+},
+{
+"id": "stmicroelectronics",
+"n": "STMicroelectronics",
+"short": "STMicroelectronics",
+"a2": "IT",
+"city": "Catania",
+"lat": 37.5,
+"lon": 15.09,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "ME",
+"role": "direct",
+"s": "Agrate Brianza; Catania",
+"src": "https://www.mimit.gov.it/it/incentivi/ipcei-microelettronica-importante-progetto-di-comune-interesse-europeo-nel-settore-della-microelettronica"
+},
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.corrierecomunicazioni.it/?p=270384"
+}
+]
+},
+{
+"id": "memc-electronic-materials-globalwafers",
+"n": "MEMC Electronic Materials (GlobalWafers)",
+"short": "MEMC Electronic Materials (GlobalWafers)",
+"a2": "IT",
+"city": "Novara",
+"lat": 45.45,
+"lon": 8.62,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.corrierecomunicazioni.it/?p=270384"
+}
+]
+},
+{
+"id": "menarini-silicon-biosystems",
+"n": "Menarini Silicon Biosystems",
+"short": "Menarini Silicon Biosystems",
+"a2": "IT",
+"city": "Castel Maggiore",
+"lat": 44.58,
+"lon": 11.36,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.corrierecomunicazioni.it/?p=270384"
+}
+]
+},
+{
+"id": "siae-microelettronica",
+"n": "SIAE Microelettronica",
+"short": "SIAE Microelettronica",
+"a2": "IT",
+"city": "Cologno Monzese",
+"lat": 45.53,
+"lon": 9.28,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.corrierecomunicazioni.it/?p=270384"
+}
+]
+},
+{
+"id": "fondazione-bruno-kessler",
+"n": "Fondazione Bruno Kessler",
+"short": "Fondazione Bruno Kessler",
+"a2": "IT",
+"city": "Trento",
+"lat": 46.07,
+"lon": 11.12,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "optoi",
+"n": "OPTOI",
+"short": "OPTOI",
+"a2": "IT",
+"city": "Trento",
+"lat": 46.07,
+"lon": 11.12,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "cnr",
+"n": "CNR",
+"short": "CNR",
+"a2": "IT",
+"city": "Roma",
+"lat": 41.9,
+"lon": 12.5,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "nxp-semiconductors",
+"n": "NXP Semiconductors",
+"short": "NXP Semiconductors",
+"a2": "NL",
+"city": "Eindhoven",
+"lat": 51.44,
+"lon": 5.47,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.rijksoverheid.nl/actueel/nieuws/2023/11/08/nederland-versterkt-verschillende-micro--en-nano-elektronica-innovaties"
+}
+]
+},
+{
+"id": "nxp-semiconductors",
+"n": "NXP Semiconductors",
+"short": "NXP Semiconductors",
+"a2": "NL",
+"city": "Nijmegen",
+"lat": 51.84,
+"lon": 5.85,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.rijksoverheid.nl/actueel/nieuws/2023/11/08/nederland-versterkt-verschillende-micro--en-nano-elektronica-innovaties"
+}
+]
+},
+{
+"id": "asml",
+"n": "ASML",
+"short": "ASML",
+"a2": "NL",
+"city": "Veldhoven",
+"lat": 51.42,
+"lon": 5.4,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.rijksoverheid.nl/actueel/nieuws/2023/11/08/nederland-versterkt-verschillende-micro--en-nano-elektronica-innovaties"
+}
+]
+},
+{
+"id": "nearfield-instruments",
+"n": "Nearfield Instruments",
+"short": "Nearfield Instruments",
+"a2": "NL",
+"city": "Rotterdam",
+"lat": 51.92,
+"lon": 4.48,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.rijksoverheid.nl/actueel/nieuws/2023/11/08/nederland-versterkt-verschillende-micro--en-nano-elektronica-innovaties"
+}
+]
+},
+{
+"id": "thermo-fisher-scientific",
+"n": "Thermo Fisher Scientific",
+"short": "Thermo Fisher Scientific",
+"a2": "NL",
+"city": "Eindhoven",
+"lat": 51.44,
+"lon": 5.47,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.rijksoverheid.nl/actueel/nieuws/2023/11/08/nederland-versterkt-verschillende-micro--en-nano-elektronica-innovaties"
+}
+]
+},
+{
+"id": "innova-irv-microelectronics",
+"n": "Innova IRV Microelectronics",
+"short": "Innova IRV Microelectronics",
+"a2": "ES",
+"city": "Málaga",
+"lat": 36.72,
+"lon": -4.42,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://ametic.es/wp-content/uploads/2023/06/NdP-AMETIC-Microelectronica-DEF.docx"
+}
+]
+},
+{
+"id": "kdpof",
+"n": "KDPOF",
+"short": "KDPOF",
+"a2": "ES",
+"city": "Tres Cantos",
+"lat": 40.6,
+"lon": -3.71,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://ametic.es/wp-content/uploads/2023/06/NdP-AMETIC-Microelectronica-DEF.docx"
+}
+]
+},
+{
+"id": "semidynamics-technology-services",
+"n": "Semidynamics Technology Services",
+"short": "Semidynamics Technology Services",
+"a2": "ES",
+"city": "Barcelona",
+"lat": 41.39,
+"lon": 2.17,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://ametic.es/wp-content/uploads/2023/06/NdP-AMETIC-Microelectronica-DEF.docx"
+}
+]
+},
+{
+"id": "openchip-software-technologies",
+"n": "Openchip & Software Technologies",
+"short": "Openchip & Software Technologies",
+"a2": "ES",
+"city": "Barcelona",
+"lat": 41.39,
+"lon": 2.17,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://ametic.es/wp-content/uploads/2023/06/NdP-AMETIC-Microelectronica-DEF.docx"
+}
+]
+},
+{
+"id": "das-photonics",
+"n": "DAS Photonics",
+"short": "DAS Photonics",
+"a2": "ES",
+"city": "Valencia",
+"lat": 39.47,
+"lon": -0.38,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://ametic.es/wp-content/uploads/2023/06/NdP-AMETIC-Microelectronica-DEF.docx"
+}
+]
+},
+{
+"id": "derivados-del-fluor",
+"n": "Derivados del Flúor",
+"short": "Derivados del Flúor",
+"a2": "ES",
+"city": "Ontón",
+"lat": 43.33,
+"lon": -3.19,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://ametic.es/wp-content/uploads/2023/06/NdP-AMETIC-Microelectronica-DEF.docx"
+}
+]
+},
+{
+"id": "ipronics-programmable-photonics",
+"n": "iPronics Programmable Photonics",
+"short": "iPronics Programmable Photonics",
+"a2": "ES",
+"city": "Valencia",
+"lat": 39.47,
+"lon": -0.38,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://ametic.es/wp-content/uploads/2023/06/NdP-AMETIC-Microelectronica-DEF.docx"
+}
+]
+},
+{
+"id": "vlc-photonics",
+"n": "VLC Photonics",
+"short": "VLC Photonics",
+"a2": "ES",
+"city": "Valencia",
+"lat": 39.47,
+"lon": -0.38,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://ametic.es/wp-content/uploads/2023/06/NdP-AMETIC-Microelectronica-DEF.docx"
+}
+]
+},
+{
+"id": "vodafone-espana",
+"n": "Vodafone España",
+"short": "Vodafone España",
+"a2": "ES",
+"city": "Madrid",
+"lat": 40.42,
+"lon": -3.7,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://ametic.es/wp-content/uploads/2023/06/NdP-AMETIC-Microelectronica-DEF.docx"
+}
+]
+},
+{
+"id": "wooptix",
+"n": "Wooptix",
+"short": "Wooptix",
+"a2": "ES",
+"city": "San Cristóbal de La Laguna",
+"lat": 28.49,
+"lon": -16.32,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://ametic.es/wp-content/uploads/2023/06/NdP-AMETIC-Microelectronica-DEF.docx"
+}
+]
+},
+{
+"id": "codasip",
+"n": "Codasip",
+"short": "Codasip",
+"a2": "CZ",
+"city": "Brno",
+"lat": 49.2,
+"lon": 16.61,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.lupa.cz/clanky/konkurence-pro-arm-ci-radiacni-cipy-cesko-uspelo-v-miliardovem-evropskem-projektu/"
+}
+]
+},
+{
+"id": "mycroft-mind-ttc-group",
+"n": "Mycroft Mind (TTC Group)",
+"short": "Mycroft Mind (TTC Group)",
+"a2": "CZ",
+"city": "Brno",
+"lat": 49.2,
+"lon": 16.61,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://www.lupa.cz/clanky/konkurence-pro-arm-ci-radiacni-cipy-cesko-uspelo-v-miliardovem-evropskem-projektu/"
+}
+]
+},
+{
+"id": "nxp-semiconductors-czech-republic",
+"n": "NXP Semiconductors Czech Republic",
+"short": "NXP Semiconductors Czech Republic",
+"a2": "CZ",
+"city": "Rožnov pod Radhoštěm",
+"lat": 49.46,
+"lon": 18.14,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://www.lupa.cz/clanky/konkurence-pro-arm-ci-radiacni-cipy-cesko-uspelo-v-miliardovem-evropskem-projektu/"
+}
+]
+},
+{
+"id": "ujp-praha",
+"n": "UJP PRAHA",
+"short": "UJP PRAHA",
+"a2": "CZ",
+"city": "Praha",
+"lat": 50.08,
+"lon": 14.42,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://www.lupa.cz/clanky/konkurence-pro-arm-ci-radiacni-cipy-cesko-uspelo-v-miliardovem-evropskem-projektu/"
+}
+]
+},
+{
+"id": "tachyum",
+"n": "Tachyum",
+"short": "Tachyum",
+"a2": "SK",
+"city": "Bratislava",
+"lat": 48.15,
+"lon": 17.11,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "bizzcom",
+"n": "Bizzcom",
+"short": "Bizzcom",
+"a2": "SK",
+"city": "Bučany",
+"lat": 48.42,
+"lon": 17.7,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "murata-electronics-oy",
+"n": "Murata Electronics Oy",
+"short": "Murata Electronics Oy",
+"a2": "FI",
+"city": "Vantaa",
+"lat": 60.29,
+"lon": 25.04,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "nokia",
+"n": "Nokia",
+"short": "Nokia",
+"a2": "FI",
+"city": "Espoo",
+"lat": 60.21,
+"lon": 24.66,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "analog-devices-international",
+"n": "Analog Devices International",
+"short": "Analog Devices International",
+"a2": "IE",
+"city": "Limerick",
+"lat": 52.66,
+"lon": -8.63,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "stmicroelectronics-malta",
+"n": "STMicroelectronics (Malta)",
+"short": "STMicroelectronics (Malta)",
+"a2": "MT",
+"city": "Kirkop",
+"lat": 35.84,
+"lon": 14.49,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "vigo-photonics",
+"n": "VIGO Photonics",
+"short": "VIGO Photonics",
+"a2": "PL",
+"city": "Ożarów Mazowiecki",
+"lat": 52.21,
+"lon": 20.8,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "imt-bucharest",
+"n": "IMT Bucharest",
+"short": "IMT Bucharest",
+"a2": "RO",
+"city": "Bucharest",
+"lat": 44.43,
+"lon": 26.1,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "ansys-hellas",
+"n": "Ansys Hellas",
+"short": "Ansys Hellas",
+"a2": "GR",
+"city": "Athens",
+"lat": 37.98,
+"lon": 23.73,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "nanometrisis",
+"n": "Nanometrisis",
+"short": "Nanometrisis",
+"a2": "GR",
+"city": "Athens",
+"lat": 37.98,
+"lon": 23.73,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "sunlight-group",
+"n": "Sunlight Group",
+"short": "Sunlight Group",
+"a2": "GR",
+"city": "Xanthi",
+"lat": 41.14,
+"lon": 24.89,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "direct",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "latvijas-mobilais-telefons-lmt",
+"n": "Latvijas Mobilais Telefons (LMT)",
+"short": "Latvijas Mobilais Telefons (LMT)",
+"a2": "LV",
+"city": "Riga",
+"lat": 56.95,
+"lon": 24.11,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "beyond-semiconductor",
+"n": "Beyond Semiconductor",
+"short": "Beyond Semiconductor",
+"a2": "SI",
+"city": "Ljubljana",
+"lat": 46.06,
+"lon": 14.51,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "elaphe-propulsion-technologies",
+"n": "Elaphe Propulsion Technologies",
+"short": "Elaphe Propulsion Technologies",
+"a2": "SI",
+"city": "Ljubljana",
+"lat": 46.06,
+"lon": 14.51,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "belgan",
+"n": "BelGaN",
+"short": "BelGaN",
+"a2": "BE",
+"city": "Oudenaarde",
+"lat": 50.85,
+"lon": 3.6,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "sintef",
+"n": "SINTEF",
+"short": "SINTEF",
+"a2": "NO",
+"city": "Trondheim",
+"lat": 63.43,
+"lon": 10.4,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "nordic-semiconductor",
+"n": "Nordic Semiconductor",
+"short": "Nordic Semiconductor",
+"a2": "NO",
+"city": "Trondheim",
+"lat": 63.43,
+"lon": 10.4,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "tungsram",
+"n": "Tungsram",
+"short": "Tungsram",
+"a2": "HU",
+"city": "Budapest",
+"lat": 47.5,
+"lon": 19.04,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "amkor-technology-portugal-atep",
+"n": "Amkor Technology Portugal (ATEP)",
+"short": "Amkor Technology Portugal (ATEP)",
+"a2": "PT",
+"city": "Vila do Conde",
+"lat": 41.35,
+"lon": -8.74,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+},
+{
+"id": "picadvanced",
+"n": "PICadvanced",
+"short": "PICadvanced",
+"a2": "PT",
+"city": "Aveiro",
+"lat": 40.64,
+"lon": -8.65,
+"approx": true,
+"note": null,
+"p": [
+{
+"p": "MECT",
+"role": "assoc",
+"s": null,
+"src": "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+}
+]
+}
+],
+"astNoSite": [
+"POLDI microelectronics GmbH",
+"Indigo Optical Systems GmbH",
+"Infineon Technologies Semiconductor GmbH",
+"TrustMotion Germany GmbH",
+"Carl Zeiss Grundstücks GmbH & Co. KG"
+],
+"src": [
+[
+"European Commission – IPCEI ME press release (Dec 2018)",
+"https://ec.europa.eu/commission/presscorner/detail/en/IP_18_6862"
+],
+[
+"European Commission – IPCEI ME/CT press release (8 Jun 2023)",
+"https://ec.europa.eu/commission/presscorner/detail/en/ip_23_3087"
+],
+[
+"European Commission – IPCEI ME/CT ecosystem figure",
+"https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+],
+[
+"BMWK press paper 18 Sep 2023 – German ME (Abb. 1) and ME/KT participants with sites",
+"https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+],
+[
+"BMWE – IPCEI AST: German companies planned for funding (30 Jun 2026)",
+"https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+],
+[
+"FFG / BKA Austria – ME/CT participants",
+"https://www.ffg.at/news/startschuss-fuer-groesste-europaeische-mikroelektronik-initiative-unter-oesterreichischer"
+],
+[
+"DGE France – 12 French ME/CT companies",
+"https://www.entreprises.gouv.fr/priorites-et-actions/autonomie-strategique/developper-les-secteurs-strategiques-lechelle-europeenne"
+],
+[
+"IGF/NANO report – French IPCEI ME participants",
+"https://www.igf.finances.gouv.fr/files/live/sites/igf/files/contributed/Rapports%20de%20mission/2026/NANO%20rapport%20et%20annexes"
+],
+[
+"Italy – four ME/CT companies (MIMIT, press)",
+"https://www.corrierecomunicazioni.it/?p=270384"
+],
+[
+"Rijksoverheid NL – Dutch ME/CT projects",
+"https://www.rijksoverheid.nl/actueel/nieuws/2023/11/08/nederland-versterkt-verschillende-micro--en-nano-elektronica-innovaties"
+],
+[
+"AMETIC / MINTUR – Spanish direct and associated participants",
+"https://ametic.es/wp-content/uploads/2023/06/NdP-AMETIC-Microelectronica-DEF.docx"
+],
+[
+"Lupa.cz – Czech ME/CT participants",
+"https://www.lupa.cz/clanky/konkurence-pro-arm-ci-radiacni-cipy-cesko-uspelo-v-miliardovem-evropskem-projektu/"
+],
+[
+"FFG – IPCEI AST Austria (decision Nov 2026)",
+"https://www.ffg.at/en/IPCEI-AST-1"
+],
+[
+"MPO – IPCEI AST call (CZ)",
+"https://mpo.gov.cz/cz/prumysl/zpracovatelsky-prumysl/vyzva-k_vyjadreni-zajmu-o-ucast-v_evropskych-projektech-ipcei-ast-_-v_oblasti-pokrocilych-polovodicovych-technologii---prodlouzena-do-31--1--2026---290441/"
+]
+]
+}

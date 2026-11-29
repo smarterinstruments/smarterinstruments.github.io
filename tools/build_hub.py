@@ -44,6 +44,20 @@ def J(o): return json.dumps(o, ensure_ascii=False, separators=(',', ':')).replac
 for tok, f in [('/*__WORLD__*/', 'world.json'), ('/*__EUROPE__*/', 'europe.json'), ('/*__ESRA__*/', 'esra.json'), ('/*__POINTS__*/', 'points.json')]:
     assert T.count(tok) == 1, tok; T = T.replace(tok, J(json.loads((DATA / f).read_text(encoding='utf-8'))))
 assert T.count('/*__INDEX__*/') == 1; T = T.replace('/*__INDEX__*/', J(idx))
+
+# GR tabs (overview, event calendar, main players, SVC start-ups, top movers, sources) – block from tools/gr_block.html, data from tools/data/gr_data.json
+GRB = (HUB / 'tools' / 'gr_block.html').read_text(encoding='utf-8')
+def seg(name):
+    m = re.search(r'<!--%s-->\n?(.*?)<!--/%s-->' % (name, name), GRB, re.S); assert m, name; return m.group(1)
+gr = json.loads((DATA / 'gr_data.json').read_text(encoding='utf-8'))
+gr['atlas'] = json.loads((DATA / 'atlas.json').read_text(encoding='utf-8'))   # Silicon Atlas critical nodes, routes, scenarios (tools/make_atlas.py)
+gr['ipcei'] = json.loads((DATA / 'ipcei.json').read_text(encoding='utf-8'))   # IPCEI participants from public lists (tools/make_ipcei.py)
+js = seg('GR_JS'); assert js.count('/*__GR__*/') == 1; js = js.replace('/*__GR__*/', J(gr))
+for anchor, ins, before in [('</head>', seg('GR_CSS'), True), ('</header>', seg('GR_NAV'), False),
+                            ('<section class="strip" id="strip"></section>', '<div class="gtab on" id="gt-map">\n', True),
+                            ('<footer id="foot"></footer>', '</div>\n' + seg('GR_SECTIONS'), True), ('</body>', js, True)]:
+    assert T.count(anchor) == 1, anchor
+    T = T.replace(anchor, (ins + anchor) if before else (anchor + '\n' + ins))
 import re as _re
 assert not _re.search(r'chipdiplo|\bceias\b|claude\.ai', T, _re.I), 'forbidden string in hub page'
 (HUB / 'index.html').write_text(T, encoding='utf-8')

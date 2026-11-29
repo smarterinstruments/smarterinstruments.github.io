@@ -1,0 +1,2964 @@
+{
+ "meta": {
+  "edition": "W48/2026",
+  "updated": "2026-11-29",
+  "title": {
+   "cs": "Global and EU Semiconductor Value Chain Radar",
+   "en": "Global and EU Semiconductor Value Chain Radar"
+  },
+  "tag": "Alpha demo · GR 0.3",
+  "hub": "https://smarterinstruments.github.io/"
+ },
+ "kpi": [
+  {
+   "id": "mkt2025",
+   "label": {
+    "cs": "Světový trh 2025",
+    "en": "World market 2025"
+   },
+   "value": "795,6 mld. USD",
+   "valueEn": "$795.6 bn",
+   "sub": {
+    "cs": "+26,2 % meziročně (WSTS, finální data)",
+    "en": "+26.2% YoY (WSTS, final)"
+   },
+   "src": "https://www.wsts.org/76/103/Global-Semiconductor-Market-grows-26-in-2025-to-796B",
+   "rel": "verified",
+   "scope": "World"
+  },
+  {
+   "id": "mkt2026",
+   "label": {
+    "cs": "Výhled 2026",
+    "en": "Forecast 2026"
+   },
+   "value": "≈ 1,0–1,5 bil. USD",
+   "valueEn": "≈ $1.0–1.5 tn",
+   "sub": {
+    "cs": "WSTS 12/2025: 975 mld.; SIA State of Industry 7/2026 uvádí WSTS 1,5 bil. – ověřit na wsts.org",
+    "en": "WSTS Dec 2025: $975 bn; SIA State of Industry Jul 2026 cites WSTS $1.5 tn – verify at wsts.org"
+   },
+   "src": "https://www.semiconductors.org/2026-state-of-the-industry-report-historic-growth-amid-intensifying-global-competition/",
+   "rel": "check",
+   "scope": "World"
+  },
+  {
+   "id": "q1_2026",
+   "label": {
+    "cs": "1Q 2026",
+    "en": "Q1 2026"
+   },
+   "value": "298,6 mld. USD",
+   "valueEn": "$298.6 bn",
+   "sub": {
+    "cs": "+79,2 % meziročně (ESIA/WSTS)",
+    "en": "+79.2% YoY (ESIA/WSTS)"
+   },
+   "src": "https://iconnect007.com/article/148780/global-annual-semiconductor-sales-increase-256-to-7917-billion-in-2025/148777/ein",
+   "rel": "verified",
+   "scope": "World"
+  },
+  {
+   "id": "wfe2026",
+   "label": {
+    "cs": "Investice do fab zařízení 2026",
+    "en": "Fab equipment spending 2026"
+   },
+   "value": "159 mld. USD",
+   "valueEn": "$159 bn",
+   "sub": {
+    "cs": "+29 %; 2027: 180 mld. (SEMI World Fab Forecast 3Q26); Evropa+Blízký východ +191 %, Amerika +98 %, Čína největší trh",
+    "en": "+29%; 2027: $180 bn (SEMI WFF Q3 2026); Europe & Mideast +191%, Americas +98%, China largest market"
+   },
+   "src": "https://www.semi.org/en/news-resources/market-data/world-fab-forecast",
+   "rel": "verified",
+   "scope": "World"
+  },
+  {
+   "id": "eu_startups",
+   "label": {
+    "cs": "EU polovodičové startupy – kapitál",
+    "en": "EU semiconductor start-ups – funding"
+   },
+   "value": "972 mil. EUR (2025)",
+   "valueEn": "€972 m (2025)",
+   "sub": {
+    "cs": "rekord; 1Q 2026 přes 380 mil. EUR (PitchBook); největší kola 2026: Olix 312 mil. USD, Axelera >250 mil. USD, Euclyd >200 mil. EUR",
+    "en": "record; Q1 2026 over €380 m (PitchBook); largest 2026 rounds: Olix $312 m, Axelera >$250 m, Euclyd >€200 m"
+   },
+   "src": "https://moshezalcberg.substack.com/p/eu-is-getting-its-act-together",
+   "rel": "estimated",
+   "scope": "EU"
+  },
+  {
+   "id": "eu_fabs",
+   "label": {
+    "cs": "EU Chips Act – označené fabriky",
+    "en": "EU Chips Act – designated fabs"
+   },
+   "value": "4 IPF/OEF",
+   "valueEn": "4 IPF/OEF",
+   "sub": {
+    "cs": "ESMC Dresden (OEF), Infineon Dresden (IPF, otevřeno 2. 7. 2026), ST Catania SiC (IPF), + 1; Intel Magdeburg zrušen",
+    "en": "ESMC Dresden (OEF), Infineon Dresden (IPF, opened 2 Jul 2026), ST Catania SiC (IPF), + 1; Intel Magdeburg cancelled"
+   },
+   "src": "https://www.eenewseurope.com/en/chips-act-2.0-part-3-can-europe-compete/",
+   "rel": "verified",
+   "scope": "EU"
+  }
+ ],
+ "events": [
+  {
+   "n": "EFECS 2026",
+   "d": "2026-12-02",
+   "end": "2026-12-03",
+   "when": "2.–3. 12. 2026",
+   "where": "Helsinki, FI",
+   "scope": "EU",
+   "org": "Chips JU + AENEAS/EPoSS/INSIDE",
+   "type": "conference",
+   "topic": {
+    "cs": "ECS komunita, program Chips JU",
+    "en": "ECS community, Chips JU programme"
+   },
+   "status": "Potvrzen",
+   "src": "https://efecs.eu/"
+  },
+  {
+   "n": "Chips Think Tank #10 – China's Semiconductor Rise",
+   "d": "2026-12-17",
+   "when": "17. 12. 2026",
+   "where": "online",
+   "scope": "World",
+   "org": "Blumorpho",
+   "type": "webinar",
+   "topic": {
+    "cs": "Geopolitika, Čína",
+    "en": "Geopolitics, China"
+   },
+   "status": "Potvrzen",
+   "src": ""
+  },
+  {
+   "n": {
+    "cs": "Chips JU – uzávěrka AI chip demonstrators (AI1-SG, 70 M€)",
+    "en": "Chips JU – deadline AI chip demonstrators (AI1-SG, €70 M)"
+   },
+   "d": "2026-12-01",
+   "when": "1. 12. 2026",
+   "where": "online (Funding & Tenders)",
+   "scope": "EU",
+   "org": "Chips JU",
+   "type": "call",
+   "topic": {
+    "cs": "AI čipy pro EU compute infrastrukturu",
+    "en": "AI chips for EU compute infrastructure"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "n": {
+    "cs": "Chips JU – uzávěrka AI compute evaluation platform (AI-GfP, 10 M€)",
+    "en": "Chips JU – deadline AI compute evaluation platform (AI-GfP, €10 M)"
+   },
+   "d": "2026-12-01",
+   "when": "1. 12. 2026",
+   "where": "online (Funding & Tenders)",
+   "scope": "EU",
+   "org": "Chips JU",
+   "type": "call",
+   "topic": {
+    "cs": "Stream B – validace, pilotní racky",
+    "en": "Stream B – validation, pilot racks"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "n": {
+    "cs": "Chips JU výzvy 2027 – jednostupňové (skills, quantum…)",
+    "en": "Chips JU calls 2027 – single-stage (skills, quantum…)"
+   },
+   "d": "2026-12-01",
+   "end": "2027-03-31",
+   "when": "1. 12. 2026 – 31. 3. 2027",
+   "where": "online",
+   "scope": "EU",
+   "org": "Chips JU",
+   "type": "call",
+   "topic": {
+    "cs": "Chips for Europe Initiative",
+    "en": "Chips for Europe Initiative"
+   },
+   "status": "Ověřit",
+   "src": "https://www.chips-ju.europa.eu/mawp/"
+  },
+  {
+   "n": "EuroCDP Grant (FSTP) – 1. cut-off (50 M€)",
+   "d": "2027-01-12",
+   "when": "12. 1. 2027 17:00 (Brusel)",
+   "where": {
+    "cs": "online (portál EuroCDP)",
+    "en": "online (EuroCDP portal)"
+   },
+   "scope": "EU",
+   "org": "EuroCDP / DECIDE",
+   "type": "call",
+   "topic": {
+    "cs": "FSTP granty Level 1 a 2 pro fabless SME",
+    "en": "FSTP grants Level 1 & 2 for fabless SMEs"
+   },
+   "status": "Potvrzen",
+   "src": "https://eurocdp.eu/grant"
+  },
+  {
+   "n": "Photonics West 2027",
+   "d": "2027-01-15",
+   "when": "leden 2027",
+   "where": "San Francisco, USA",
+   "scope": "World",
+   "org": "SPIE",
+   "type": "fair",
+   "topic": {
+    "cs": "Fotonika",
+    "en": "Photonics"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": "ECS Brokerage Event 2027",
+   "d": "2027-02-04",
+   "when": "únor 2027 (2026: 4. 2.)",
+   "where": {
+    "cs": "ověřit",
+    "en": "to verify"
+   },
+   "scope": "EU",
+   "org": "AENEAS, EPoSS, INSIDE",
+   "type": "brokerage",
+   "topic": {
+    "cs": "Hledání partnerů pro výzvy Chips JU",
+    "en": "Partner search for Chips JU calls"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": {
+    "cs": "ENCCC Annual Meeting (síť CCC)",
+    "en": "ENCCC Annual Meeting (CCC network)"
+   },
+   "d": "2027-02-05",
+   "when": "únor 2027 (2026: 5.–6. 2.)",
+   "where": {
+    "cs": "Brusel, BE",
+    "en": "Brussels, BE"
+   },
+   "scope": "EU",
+   "org": "aCCCess / Chips JU",
+   "type": "conference",
+   "topic": {
+    "cs": "Síť CCC, KPI, priority",
+    "en": "CCC network, KPIs, priorities"
+   },
+   "status": "Typický termín – ověřit",
+   "src": "https://silicon-saxony.de/en/enccc-annual-conference-strengthening-the-european-semiconductor-network/"
+  },
+  {
+   "n": {
+    "cs": "Chips JU ECS R&I výzvy 2027 – otevření",
+    "en": "Chips JU ECS R&I calls 2027 – opening"
+   },
+   "d": "2027-02-03",
+   "when": "únor 2027 (2026: 3. 2.)",
+   "where": "online",
+   "scope": "EU",
+   "org": "Chips JU",
+   "type": "call",
+   "topic": {
+    "cs": "ECS R&I (IA/RIA, dvoustupňové)",
+    "en": "ECS R&I (IA/RIA, two-stage)"
+   },
+   "status": "Typický termín – ověřit",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "n": "ISSCC 2027",
+   "d": "2027-02-14",
+   "when": "únor 2027",
+   "where": "San Francisco, USA",
+   "scope": "World",
+   "org": "IEEE",
+   "type": "conference",
+   "topic": {
+    "cs": "Obvody, design",
+    "en": "Circuits, design"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": "SEMICON Korea 2027",
+   "d": "2027-02-10",
+   "when": "únor 2027",
+   "where": {
+    "cs": "Soul, KR",
+    "en": "Seoul, KR"
+   },
+   "scope": "World",
+   "org": "SEMI",
+   "type": "fair",
+   "topic": {
+    "cs": "Výroba, zařízení",
+    "en": "Manufacturing, equipment"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": {
+    "cs": "EuroCDP Grant – výsledky 1. cut-offu",
+    "en": "EuroCDP Grant – results of the 1st cut-off"
+   },
+   "d": "2027-03-01",
+   "when": "konec února / březen 2027",
+   "where": "online",
+   "scope": "EU",
+   "org": "EuroCDP / DECIDE",
+   "type": "call",
+   "topic": {
+    "cs": "ESR, reserve listy, grant preparation",
+    "en": "ESR, reserve lists, grant preparation"
+   },
+   "status": "Ověřit",
+   "src": "https://eurocdp.eu/grant"
+  },
+  {
+   "n": "ISS Europe 2027",
+   "d": "2027-03-08",
+   "end": "2027-03-10",
+   "when": "8.–10. 3. 2027",
+   "where": {
+    "cs": "Drážďany, DE",
+    "en": "Dresden, DE"
+   },
+   "scope": "EU",
+   "org": "SEMI Europe",
+   "type": "conference",
+   "topic": {
+    "cs": "Strategie, tržní výhledy (WSTS/SEMI)",
+    "en": "Strategy, market outlooks (WSTS/SEMI)"
+   },
+   "status": "Potvrzen",
+   "src": ""
+  },
+  {
+   "n": "APEC 2027",
+   "d": "2027-03-15",
+   "when": "březen 2027",
+   "where": "USA",
+   "scope": "World",
+   "org": "IEEE / PSMA",
+   "type": "conference",
+   "topic": {
+    "cs": "Výkonová elektronika",
+    "en": "Power electronics"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": "SEMICON China 2027",
+   "d": "2027-03-17",
+   "when": "březen 2027",
+   "where": {
+    "cs": "Šanghaj, CN",
+    "en": "Shanghai, CN"
+   },
+   "scope": "World",
+   "org": "SEMI China",
+   "type": "fair",
+   "topic": {
+    "cs": "Výroba, zařízení",
+    "en": "Manufacturing, equipment"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": "embedded world 2027",
+   "d": "2027-03-16",
+   "end": "2027-03-18",
+   "when": "16.–18. 3. 2027",
+   "where": {
+    "cs": "Norimberk, DE",
+    "en": "Nuremberg, DE"
+   },
+   "scope": "EU",
+   "org": "NürnbergMesse",
+   "type": "fair",
+   "topic": {
+    "cs": "Embedded, MCU, edge AI",
+    "en": "Embedded, MCU, edge AI"
+   },
+   "status": "Potvrzen",
+   "src": "https://embedded-world.de/"
+  },
+  {
+   "n": "FAMES – Open-Access Call 2027",
+   "d": "2027-03-15",
+   "when": "březen 2027 (2026: 15. 3.)",
+   "where": "online",
+   "scope": "EU",
+   "org": "FAMES (CEA-Leti)",
+   "type": "call",
+   "topic": {
+    "cs": "Open access k pilotní lince",
+    "en": "Open access to the pilot line"
+   },
+   "status": "Typický termín – ověřit",
+   "src": "https://fames-pilot-line.eu/"
+  },
+  {
+   "n": "SEMICON West 2027",
+   "d": "2027-03-30",
+   "end": "2027-04-01",
+   "when": "30. 3. – 1. 4. 2027",
+   "where": "Phoenix, USA",
+   "scope": "World",
+   "org": "SEMI",
+   "type": "fair",
+   "topic": {
+    "cs": "Zařízení, výroba",
+    "en": "Equipment, manufacturing"
+   },
+   "status": "Potvrzen",
+   "src": ""
+  },
+  {
+   "n": "DATE 2027",
+   "d": "2027-04-01",
+   "when": "březen/duben 2027",
+   "where": {
+    "cs": "Evropa",
+    "en": "Europe"
+   },
+   "scope": "EU",
+   "org": "DATE",
+   "type": "conference",
+   "topic": {
+    "cs": "EDA, design, test",
+    "en": "EDA, design, test"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": "DTU Chip Day 2027",
+   "d": "2027-04-14",
+   "when": "duben 2027 (2026: 14. 4.)",
+   "where": "Lyngby, DK",
+   "scope": "EU",
+   "org": "DTU / DkCCC",
+   "type": "conference",
+   "topic": {
+    "cs": "Chip design – studenti, výzkum, průmysl",
+    "en": "Chip design – students, research, industry"
+   },
+   "status": "Typický termín – ověřit",
+   "src": "https://chips-competence-centre.dtu.dk/en/"
+  },
+  {
+   "n": "PCIM Europe 2027",
+   "d": "2027-05-11",
+   "end": "2027-05-13",
+   "when": "11.–13. 5. 2027",
+   "where": {
+    "cs": "Norimberk, DE",
+    "en": "Nuremberg, DE"
+   },
+   "scope": "EU",
+   "org": "Mesago Messe Frankfurt",
+   "type": "fair",
+   "topic": {
+    "cs": "Výkonová elektronika",
+    "en": "Power electronics"
+   },
+   "status": "Potvrzen",
+   "src": "https://pcim.mesago.com/"
+  },
+  {
+   "n": "Riga Chip Summit 2027",
+   "d": "2027-05-13",
+   "when": "květen 2027 (2026: 13. 5.)",
+   "where": "Riga, LV",
+   "scope": "EU",
+   "org": "LCCC + KIIP + ChipsC²-LT + LMT",
+   "type": "conference",
+   "topic": {
+    "cs": "Baltsko-severský ekosystém",
+    "en": "Baltic–Nordic ecosystem"
+   },
+   "status": "Typický termín – ověřit",
+   "src": "https://www.linkedin.com/showcase/latvian-chip-competence-centre/"
+  },
+  {
+   "n": "ITF World 2027",
+   "d": "2027-05-19",
+   "when": "květen 2027 (2026: 19.–20. 5.)",
+   "where": {
+    "cs": "Antverpy, BE",
+    "en": "Antwerp, BE"
+   },
+   "scope": "EU",
+   "org": "imec",
+   "type": "conference",
+   "topic": {
+    "cs": "Roadmap, AI, NanoIC",
+    "en": "Roadmap, AI, NanoIC"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": "PIXEurope Connect 2027",
+   "d": "2027-05-21",
+   "when": "květen 2027 (2026: 21. 5.)",
+   "where": "Barcelona, ES (2026)",
+   "scope": "EU",
+   "org": "PIXEurope (ICFO / CEA-Leti)",
+   "type": "conference",
+   "topic": {
+    "cs": "Fotonická pilotní linka – nabídka pro průmysl",
+    "en": "Photonic pilot line – industry offer"
+   },
+   "status": "Ověřit",
+   "src": ""
+  },
+  {
+   "n": "Chips JU ECS R&I 2027 – Project Outline",
+   "d": "2027-05-07",
+   "when": "květen 2027 (2026: 7. 5.)",
+   "where": "online",
+   "scope": "EU",
+   "org": "Chips JU",
+   "type": "call",
+   "topic": {
+    "cs": "ECS R&I (dvoustupňové)",
+    "en": "ECS R&I (two-stage)"
+   },
+   "status": "Typický termín – ověřit",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "n": "ECTC 2027",
+   "d": "2027-05-26",
+   "when": "květen/červen 2027",
+   "where": "USA",
+   "scope": "World",
+   "org": "IEEE EPS",
+   "type": "conference",
+   "topic": {
+    "cs": "Packaging",
+    "en": "Packaging"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": "RISC-V Summit Europe 2027",
+   "d": "2027-06-01",
+   "when": "květen/červen 2027",
+   "where": {
+    "cs": "Evropa",
+    "en": "Europe"
+   },
+   "scope": "EU",
+   "org": "RISC-V International",
+   "type": "conference",
+   "topic": {
+    "cs": "RISC-V",
+    "en": "RISC-V"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": "Silicon Saxony Day 2027",
+   "d": "2027-06-15",
+   "when": "červen 2027",
+   "where": {
+    "cs": "Drážďany, DE",
+    "en": "Dresden, DE"
+   },
+   "scope": "EU",
+   "org": "Silicon Saxony",
+   "type": "conference",
+   "topic": {
+    "cs": "Klastr",
+    "en": "Cluster"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": "Leti Innovation Days 2027",
+   "d": "2027-06-22",
+   "when": "červen 2027",
+   "where": "Grenoble, FR",
+   "scope": "EU",
+   "org": "CEA-Leti",
+   "type": "conference",
+   "topic": {
+    "cs": "Výzkum",
+    "en": "Research"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": "3D & Systems Summit 2027",
+   "d": "2027-06-23",
+   "end": "2027-06-24",
+   "when": "23.–24. 6. 2027",
+   "where": "Grenoble, FR",
+   "scope": "EU",
+   "org": "SEMI Europe",
+   "type": "conference",
+   "topic": {
+    "cs": "Advanced packaging, 3D integrace",
+    "en": "Advanced packaging, 3D integration"
+   },
+   "status": "Potvrzen",
+   "src": ""
+  },
+  {
+   "n": "Laser World of Photonics 2027",
+   "d": "2027-06-28",
+   "when": "červen 2027 (liché roky)",
+   "where": {
+    "cs": "Mnichov, DE",
+    "en": "Munich, DE"
+   },
+   "scope": "EU",
+   "org": "Messe München",
+   "type": "fair",
+   "topic": {
+    "cs": "Fotonika",
+    "en": "Photonics"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": {
+    "cs": "Chips JU Chips for Europe + Resilience 2027 – otevření",
+    "en": "Chips JU Chips for Europe + Resilience 2027 – opening"
+   },
+   "d": "2027-07-07",
+   "when": "červenec 2027 (2026: 7. 7.)",
+   "where": "online",
+   "scope": "EU",
+   "org": "Chips JU",
+   "type": "call",
+   "topic": {
+    "cs": "Resilience, skills, C4EI",
+    "en": "Resilience, skills, C4EI"
+   },
+   "status": "Typický termín – ověřit",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "n": "SEMICON Taiwan 2027",
+   "d": "2027-09-08",
+   "when": "září 2027",
+   "where": "Taipei, TW",
+   "scope": "World",
+   "org": "SEMI",
+   "type": "fair",
+   "topic": {
+    "cs": "Výroba, packaging",
+    "en": "Manufacturing, packaging"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": "SEMICON India 2027",
+   "d": "2027-09-15",
+   "when": "září 2027",
+   "where": {
+    "cs": "Indie",
+    "en": "India"
+   },
+   "scope": "World",
+   "org": "SEMI",
+   "type": "fair",
+   "topic": {
+    "cs": "Výroba, packaging",
+    "en": "Manufacturing, packaging"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": "Chips JU ECS R&I 2027 – Full Proposal",
+   "d": "2027-09-17",
+   "when": "září 2027 (2026: 17. 9.)",
+   "where": "online",
+   "scope": "EU",
+   "org": "Chips JU",
+   "type": "call",
+   "topic": {
+    "cs": "ECS R&I",
+    "en": "ECS R&I"
+   },
+   "status": "Typický termín – ověřit",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "n": "FIRST by FMD 2027",
+   "d": "2027-09-30",
+   "when": "září/říjen 2027",
+   "where": {
+    "cs": "Berlín, DE",
+    "en": "Berlin, DE"
+   },
+   "scope": "EU",
+   "org": "FMD",
+   "type": "conference",
+   "topic": {
+    "cs": "Výzkumné fabriky",
+    "en": "Research fabs"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": "ECOC 2027",
+   "d": "2027-09-27",
+   "when": "září/říjen 2027",
+   "where": {
+    "cs": "Evropa",
+    "en": "Europe"
+   },
+   "scope": "EU",
+   "org": "ECOC",
+   "type": "conference",
+   "topic": {
+    "cs": "Optická komunikace",
+    "en": "Optical communication"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": "SEMICON Europa 2027",
+   "d": "2027-11-16",
+   "end": "2027-11-19",
+   "when": "16.–19. 11. 2027",
+   "where": {
+    "cs": "Mnichov, DE",
+    "en": "Munich, DE"
+   },
+   "scope": "EU",
+   "org": "SEMI Europe / Messe München",
+   "type": "fair",
+   "topic": {
+    "cs": "Celý řetězec, APC, FMF",
+    "en": "Whole value chain, APC, FMF"
+   },
+   "status": "Potvrzen",
+   "src": ""
+  },
+  {
+   "n": "EFECS 2027",
+   "d": "2027-12-01",
+   "when": "prosinec 2027",
+   "where": {
+    "cs": "ověřit",
+    "en": "to verify"
+   },
+   "scope": "EU",
+   "org": "Chips JU",
+   "type": "conference",
+   "topic": {
+    "cs": "ECS komunita",
+    "en": "ECS community"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": "SEMICON Japan 2027",
+   "d": "2027-12-15",
+   "when": "prosinec 2027",
+   "where": {
+    "cs": "Tokio, JP",
+    "en": "Tokyo, JP"
+   },
+   "scope": "World",
+   "org": "SEMI",
+   "type": "fair",
+   "topic": {
+    "cs": "Výroba",
+    "en": "Manufacturing"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": "IEDM 2027",
+   "d": "2027-12-11",
+   "when": "prosinec 2027",
+   "where": "San Francisco, USA",
+   "scope": "World",
+   "org": "IEEE",
+   "type": "conference",
+   "topic": {
+    "cs": "Součástky, technologie",
+    "en": "Devices, technology"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  },
+  {
+   "n": {
+    "cs": "Industrial Alliance for Semiconductors – plenární zasedání / workshopy",
+    "en": "Industrial Alliance for Semiconductors – plenary / workshops"
+   },
+   "d": "",
+   "when": "průběžně (2026: červen, 4.–5. 11.)",
+   "where": {
+    "cs": "Brusel, BE",
+    "en": "Brussels, BE"
+   },
+   "scope": "EU",
+   "org": "Industrial Alliance / ALLPROS.eu + EK",
+   "type": "conference",
+   "topic": {
+    "cs": "Chips Act 2.0, WG Skills / Supply Chain / PFAS / Automotive",
+    "en": "Chips Act 2.0, WGs Skills / Supply Chain / PFAS / Automotive"
+   },
+   "status": "Průběžně",
+   "src": "https://allpros.eu/"
+  },
+  {
+   "n": "Coffee & Chips (CC-NorChip)",
+   "d": "",
+   "when": "měsíčně",
+   "where": "Oslo, NO",
+   "scope": "EU",
+   "org": "CC-NorChip",
+   "type": "webinar",
+   "topic": {
+    "cs": "Neformální přednášky",
+    "en": "Informal talks"
+   },
+   "status": "Průběžně",
+   "src": "https://forskningsparken.no/en/event"
+  },
+  {
+   "n": "aCCCess webinar series – training catalogue",
+   "d": "",
+   "when": "průběžně",
+   "where": "online",
+   "scope": "EU",
+   "org": "aCCCess",
+   "type": "webinar",
+   "topic": {
+    "cs": "Školení CCC a pilotních linek",
+    "en": "CCC and pilot-line trainings"
+   },
+   "status": "Průběžně",
+   "src": "https://www.acccess.eu/"
+  }
+ ],
+ "players": [
+  {
+   "n": "NVIDIA",
+   "cc": "US",
+   "hq": "Santa Clara",
+   "seg": "1.1",
+   "segName": {
+    "cs": "Design – AI akcelerátory, GPU",
+    "en": "Design – AI accelerators, GPUs"
+   },
+   "rev": 125.7,
+   "revY": 2025,
+   "growth": 63.9,
+   "revSrc": "https://www.gartner.com/en/newsroom/press-releases/2026-01-12-gartner-says-worldwide-semiconductor-revenue-grew-21-percent-in-2025",
+   "rel": "verified",
+   "scope": "World",
+   "moves": [
+    {
+     "t": "partnership",
+     "d": "2026-09",
+     "txt": {
+      "cs": "Rozšíření AI platformy s MediaTek; podíly ve Scintil Photonics (FR) a iPronics (ES)",
+      "en": "Expanded AI platform partnership with MediaTek; stakes in Scintil Photonics (FR) and iPronics (ES)"
+     },
+     "src": "https://www.allaboutcircuits.com/news/recent-semiconductor-deals-reflect-uptick-in-ai-quantum-development/"
+    }
+   ]
+  },
+  {
+   "n": "Samsung Electronics (Semiconductor)",
+   "cc": "KR",
+   "hq": "Suwon",
+   "seg": "4.2",
+   "segName": {
+    "cs": "Paměti, foundry",
+    "en": "Memory, foundry"
+   },
+   "rev": 72.5,
+   "revY": 2025,
+   "growth": 10.4,
+   "revSrc": "https://www.gartner.com/en/newsroom/press-releases/2026-01-12-gartner-says-worldwide-semiconductor-revenue-grew-21-percent-in-2025",
+   "rel": "verified",
+   "scope": "World",
+   "moves": [
+    {
+     "t": "fab",
+     "d": "2025-09",
+     "txt": {
+      "cs": "Taylor (Texas) ~37 mld. USD, 2nm výroba od 9/2025 (kontrakt Tesla 16,5 mld. USD) – ověřit u SIA/Samsung",
+      "en": "Taylor (Texas) ~$37 bn, 2 nm production since Sep 2025 ($16.5 bn Tesla contract) – verify with SIA/Samsung"
+     },
+     "src": "",
+     "rel": "check"
+    }
+   ]
+  },
+  {
+   "n": "SK hynix",
+   "cc": "KR",
+   "hq": "Icheon",
+   "seg": "4.2",
+   "segName": {
+    "cs": "Paměti (HBM)",
+    "en": "Memory (HBM)"
+   },
+   "rev": 60.6,
+   "revY": 2025,
+   "growth": 37.2,
+   "revSrc": "https://www.gartner.com/en/newsroom/press-releases/2026-01-12-gartner-says-worldwide-semiconductor-revenue-grew-21-percent-in-2025",
+   "rel": "verified",
+   "scope": "World",
+   "moves": [
+    {
+     "t": "fab",
+     "d": "2025",
+     "txt": {
+      "cs": "Yongin cluster – celková investice až 600 bil. KRW (~407 mld. USD); HBM packaging Indiana ~4 mld. USD",
+      "en": "Yongin cluster – total investment up to KRW 600 tn (~$407 bn); HBM packaging plant Indiana ~$4 bn"
+     },
+     "src": "https://semiengineering.com/annual-global-ic-fabs-and-facilities-report/",
+     "rel": "estimated"
+    }
+   ]
+  },
+  {
+   "n": "Intel",
+   "cc": "US",
+   "hq": "Santa Clara",
+   "seg": "4.1",
+   "segName": {
+    "cs": "IDM – CPU, foundry",
+    "en": "IDM – CPUs, foundry"
+   },
+   "rev": 47.9,
+   "revY": 2025,
+   "growth": -3.9,
+   "revSrc": "https://www.gartner.com/en/newsroom/press-releases/2026-01-12-gartner-says-worldwide-semiconductor-revenue-grew-21-percent-in-2025",
+   "rel": "verified",
+   "scope": "World",
+   "moves": [
+    {
+     "t": "investment",
+     "d": "2026",
+     "txt": {
+      "cs": "Leixlip (IE): rozšíření Fab 34 za 5 mld. EUR pro Intel 3 (Xeon 6); zpětný odkup 49 % podílu ve Fab 34 za 14,2 mld. USD (4/2026)",
+      "en": "Leixlip (IE): €5 bn Fab 34 expansion for Intel 3 (Xeon 6); 49% Fab 34 stake bought back for $14.2 bn (Apr 2026)"
+     },
+     "src": "https://www.datacenterdynamics.com/en/news/intel-to-invest-57bn-in-irish-fab-to-expand-xeon-production-capacity/",
+     "rel": "estimated"
+    },
+    {
+     "t": "fab",
+     "d": "2026",
+     "txt": {
+      "cs": "Fab 52 Arizona 18A od 10/2025; Ohio fáze 1 (28 mld. USD) posunuta na 2030–31; Magdeburg zrušen; vláda USA ~9,9 % podíl (8/2025)",
+      "en": "Fab 52 Arizona on 18A since Oct 2025; Ohio phase 1 ($28 bn) pushed to 2030–31; Magdeburg cancelled; US government ~9.9% stake (Aug 2025)"
+     },
+     "src": "https://tech-insider.org/de/tsmc-dresden-esmc-intel-magdeburg-2026/",
+     "rel": "estimated"
+    }
+   ]
+  },
+  {
+   "n": "Micron Technology",
+   "cc": "US",
+   "hq": "Boise",
+   "seg": "4.2",
+   "segName": {
+    "cs": "Paměti",
+    "en": "Memory"
+   },
+   "rev": 41.5,
+   "revY": 2025,
+   "growth": 50.2,
+   "revSrc": "https://www.gartner.com/en/newsroom/press-releases/2026-01-12-gartner-says-worldwide-semiconductor-revenue-grew-21-percent-in-2025",
+   "rel": "verified",
+   "scope": "World",
+   "moves": [
+    {
+     "t": "fab",
+     "d": "2026-07",
+     "txt": {
+      "cs": "USA 250+ mld. USD do 2035 (New York megafab, Boise, Virginia); Sanand (Indie) ATMP 2,75 mld. USD otevřen 28. 2. 2026; fab v Japonsku (Hirošima) s podporou vlády",
+      "en": "US $250 bn+ through 2035 (New York megafab, Boise, Virginia); Sanand (India) ATMP $2.75 bn opened 28 Feb 2026; Japan (Hiroshima) fab with government support"
+     },
+     "src": "https://tele.net.in/manufacturing-momentum-india-seeks-to-strengthen-its-semiconductor-value-chain-with-fresh-investments/",
+     "rel": "estimated"
+    }
+   ]
+  },
+  {
+   "n": "Qualcomm",
+   "cc": "US",
+   "hq": "San Diego",
+   "seg": "1.1",
+   "segName": {
+    "cs": "Design – mobilní, AI DC",
+    "en": "Design – mobile, AI DC"
+   },
+   "rev": 37,
+   "revY": 2025,
+   "growth": 12.3,
+   "revSrc": "https://www.gartner.com/en/newsroom/press-releases/2026-01-12-gartner-says-worldwide-semiconductor-revenue-grew-21-percent-in-2025",
+   "rel": "verified",
+   "scope": "World",
+   "moves": [
+    {
+     "t": "acquisition",
+     "d": "2026-07",
+     "txt": {
+      "cs": "Akvizice Modular (AI software, ~4 mld. USD, all-stock); spolupráce s Amazonem na AI DC křemíku (9/2026)",
+      "en": "Acquisition of Modular (AI software, ~$4 bn, all-stock); AI data-centre silicon collaboration with Amazon (Sep 2026)"
+     },
+     "src": "https://www.allaboutcircuits.com/news/its-been-a-busy-summer-for-semiconductor-acquisitions/",
+     "rel": "estimated"
+    }
+   ]
+  },
+  {
+   "n": "Broadcom",
+   "cc": "US",
+   "hq": "Palo Alto",
+   "seg": "1.1",
+   "segName": {
+    "cs": "Design – síťové, custom AI ASIC",
+    "en": "Design – networking, custom AI ASICs"
+   },
+   "rev": 34.3,
+   "revY": 2025,
+   "growth": 23.3,
+   "revSrc": "https://www.gartner.com/en/newsroom/press-releases/2026-01-12-gartner-says-worldwide-semiconductor-revenue-grew-21-percent-in-2025",
+   "rel": "verified",
+   "scope": "World",
+   "moves": []
+  },
+  {
+   "n": "AMD",
+   "cc": "US",
+   "hq": "Santa Clara",
+   "seg": "1.1",
+   "segName": {
+    "cs": "Design – CPU, GPU",
+    "en": "Design – CPUs, GPUs"
+   },
+   "rev": 32.5,
+   "revY": 2025,
+   "growth": 34.6,
+   "revSrc": "https://www.gartner.com/en/newsroom/press-releases/2026-01-12-gartner-says-worldwide-semiconductor-revenue-grew-21-percent-in-2025",
+   "rel": "verified",
+   "scope": "World",
+   "moves": []
+  },
+  {
+   "n": "Apple",
+   "cc": "US",
+   "hq": "Cupertino",
+   "seg": "1.1",
+   "segName": {
+    "cs": "Design – vlastní SoC",
+    "en": "Design – in-house SoCs"
+   },
+   "rev": 24.6,
+   "revY": 2025,
+   "growth": null,
+   "revSrc": "https://www.gartner.com/en/newsroom/press-releases/2026-01-12-gartner-says-worldwide-semiconductor-revenue-grew-21-percent-in-2025",
+   "rel": "verified",
+   "scope": "World",
+   "moves": [],
+   "note": {
+    "cs": "vlastní čipy (Apple silicon)",
+    "en": "in-house chips (Apple silicon)"
+   }
+  },
+  {
+   "n": "TSMC",
+   "cc": "TW",
+   "hq": "Hsinchu",
+   "seg": "4.1",
+   "segName": {
+    "cs": "Foundry",
+    "en": "Foundry"
+   },
+   "rev": null,
+   "revY": 2025,
+   "growth": null,
+   "revSrc": "",
+   "rel": "check",
+   "scope": "World",
+   "moves": [
+    {
+     "t": "fab",
+     "d": "2026-07",
+     "txt": {
+      "cs": "USA celkem 265 mld. USD (12 zařízení v Arizoně, +100 mld. 7/2026); Arizona N4 v provozu, N3 2H 2027, N2 do konce dekády; ESMC Dresden – hrubá stavba dokončena 1/2026, zařízení 2H 2026",
+      "en": "US total $265 bn (12 facilities in Arizona, +$100 bn Jul 2026); Arizona N4 in volume, N3 2H 2027, N2 by end of decade; ESMC Dresden – shell completed Jan 2026, tool move-in 2H 2026"
+     },
+     "src": "https://www.nist.gov/document/tsmc-doc-release-2026-07-16",
+     "rel": "verified"
+    }
+   ],
+   "note": {
+    "cs": "Tržby 2025 doplnit z výroční zprávy TSMC (není ve vendor rankingu Gartner)",
+    "en": "Add 2025 revenue from TSMC annual report (not in Gartner vendor ranking)"
+   }
+  },
+  {
+   "n": "Texas Instruments",
+   "cc": "US",
+   "hq": "Dallas",
+   "seg": "4.1",
+   "segName": {
+    "cs": "IDM – analog, embedded",
+    "en": "IDM – analog, embedded"
+   },
+   "rev": null,
+   "revY": 2025,
+   "growth": null,
+   "revSrc": "",
+   "rel": "check",
+   "scope": "World",
+   "moves": [
+    {
+     "t": "acquisition",
+     "d": "2026-02",
+     "txt": {
+      "cs": "Akvizice Silicon Labs za 7,5 mld. USD (all-cash, 231 USD/akcie), uzavření 1H 2027 – největší od National Semiconductor 2011",
+      "en": "Acquisition of Silicon Labs for $7.5 bn (all-cash, $231/share), closing 1H 2027 – largest since National Semiconductor 2011"
+     },
+     "src": "https://www.spacedaily.com/afp/260204132641.3ehr2gny.html",
+     "rel": "verified"
+    }
+   ]
+  },
+  {
+   "n": "onsemi",
+   "cc": "US",
+   "hq": "Scottsdale",
+   "seg": "4.1",
+   "segName": {
+    "cs": "IDM – power, sensing (CZ: Rožnov p. R.)",
+    "en": "IDM – power, sensing (CZ: Rožnov p. R.)"
+   },
+   "rev": 5.995,
+   "revY": 2025,
+   "growth": null,
+   "revSrc": "https://tech-insider.org/ca/onsemi-synaptics-acquisition-2026/",
+   "rel": "estimated",
+   "scope": "World",
+   "euBranch": true,
+   "moves": [
+    {
+     "t": "fab",
+     "d": "2026-11",
+     "txt": {
+      "cs": "Rozšíření Rožnova o end‑to‑end výrobu SiC (plán 2024, až 2 mld. USD) ukončeno dohodou s MPO 6. 11. 2026 – důvod: změna podmínek na trhu SiC a ekonomika projektu; stávající výroba Si/SiC, investice a nábor v Rožnově a Brně pokračují",
+      "en": "Rožnov end‑to‑end SiC expansion (2024 plan, up to $2 bn) ended by agreement with MPO on 6 Nov 2026 – changed SiC market conditions and project economics; existing Si/SiC production, investment and hiring in Rožnov and Brno continue"
+     },
+     "src": "https://www.onsemi.com/company/newsroom/news-and-insights/onsemi-and-czech-ministry-of-industry-and-trade-agree-to-conclude-sic-expansion-project-reaffirm-partnership",
+     "rel": "verified"
+    },
+    {
+     "t": "acquisition",
+     "d": "2026-06",
+     "txt": {
+      "cs": "Akvizice Synaptics ~7 mld. USD (all-stock, EV vč. dluhu), uzavření v polovině 2027 – největší v historii onsemi; buyback 6 mld. USD",
+      "en": "Acquisition of Synaptics ~$7 bn (all-stock, EV incl. debt), closing mid-2027 – largest in onsemi's history; $6 bn buyback"
+     },
+     "src": "https://www.allaboutcircuits.com/news/its-been-a-busy-summer-for-semiconductor-acquisitions/",
+     "rel": "verified"
+    }
+   ]
+  },
+  {
+   "n": "ASML",
+   "cc": "NL",
+   "hq": "Veldhoven",
+   "seg": "2.1",
+   "segName": {
+    "cs": "Zařízení – litografie",
+    "en": "Equipment – lithography"
+   },
+   "rev": 32.7,
+   "revY": 2025,
+   "cur": "EUR",
+   "growth": 16,
+   "revSrc": "https://counterpointresearch.com/en/insights/asml-2025-revenue-up-16-yoy-as-strong-euv-shipments-boost-systems-and-service-performance",
+   "rel": "verified",
+   "scope": "EU",
+   "moves": [
+    {
+     "t": "investment",
+     "d": "2026-09",
+     "txt": {
+      "cs": "Vstup do Xanadu (fotonické kvantové čipy); navýšení kapacity low-NA EUV a immersion DUV o 30 % pro 2027; MoU s Tata Electronics (Dholera, 5/2026)",
+      "en": "Joined Xanadu (photonic quantum chips); +30% low-NA EUV and immersion DUV capacity for 2027; MoU with Tata Electronics (Dholera, May 2026)"
+     },
+     "src": "https://bits-chips.com/?p=231717",
+     "rel": "estimated"
+    }
+   ]
+  },
+  {
+   "n": "Infineon Technologies",
+   "cc": "DE",
+   "hq": "Neubiberg",
+   "seg": "4.1",
+   "segName": {
+    "cs": "IDM – power, automotive, MCU",
+    "en": "IDM – power, automotive, MCUs"
+   },
+   "rev": 14.662,
+   "revY": 2025,
+   "cur": "EUR",
+   "growth": -2,
+   "revSrc": "https://iconnect007.com/article/147669/infineon-meets-fy-2025-targets-raises-ai-power-revenue-goal-for-fy-2026/147666/ein",
+   "rel": "verified",
+   "scope": "EU",
+   "moves": [
+    {
+     "t": "fab",
+     "d": "2026-07",
+     "txt": {
+      "cs": "Smart Power Fab Dresden (5 mld. EUR, ~1 000 míst) otevřena 2. 7. 2026, ~1 mld. EUR podpora (Chips Act + IPCEI); FY26: AI power tržby cíl ~1,5 mld. EUR",
+      "en": "Smart Power Fab Dresden (€5 bn, ~1,000 jobs) opened 2 Jul 2026, ~€1 bn support (Chips Act + IPCEI); FY26 AI power revenue target ~€1.5 bn"
+     },
+     "src": "https://www.eenewseurope.com/en/chips-act-2.0-part-3-can-europe-compete/",
+     "rel": "verified"
+    },
+    {
+     "t": "acquisition",
+     "d": "2026-02",
+     "txt": {
+      "cs": "Koupě portfolia analogových/mixed-signal senzorů za 570 mil. EUR (uzavření 2Q 2026); Marvell Automotive Ethernet (FY25)",
+      "en": "Purchase of an analog/mixed-signal sensor portfolio for €570 m (closing Q2 2026); Marvell Automotive Ethernet (FY25)"
+     },
+     "src": "https://www.allaboutcircuits.com/news/ti-to-acquire-silicon-labs-plus-other-new-semiconductor-world/",
+     "rel": "verified"
+    }
+   ]
+  },
+  {
+   "n": "STMicroelectronics",
+   "cc": "CH/FR/IT",
+   "hq": {
+    "cs": "Ženeva",
+    "en": "Geneva"
+   },
+   "seg": "4.1",
+   "segName": {
+    "cs": "IDM – analog, power (SiC), MEMS, MCU",
+    "en": "IDM – analog, power (SiC), MEMS, MCUs"
+   },
+   "rev": 11.8,
+   "revY": 2025,
+   "growth": -11.1,
+   "revSrc": "https://www.sec.gov/Archives/edgar/data/932787/000093278726000003/c3383c-q425earningsprx29ja.htm",
+   "rel": "verified",
+   "scope": "EU",
+   "moves": [
+    {
+     "t": "investment",
+     "d": "2026-01",
+     "txt": {
+      "cs": "Capex 2025 1,79 mld. USD, plán 2026 ~2,2 mld.; přechod na 8\"/300 mm; Catania SiC kampus (IPF, 5 mld. EUR, 2 mld. IPCEI); akvizice NXP MEMS (1H 2026)",
+      "en": "Capex 2025 $1.79 bn, plan 2026 ~$2.2 bn; shift to 8\"/300 mm; Catania SiC campus (IPF, €5 bn, €2 bn IPCEI); NXP MEMS acquisition (1H 2026)"
+     },
+     "src": "https://finance.yahoo.com/news/stmicroelectronics-q4-earnings-call-highlights-101736031.html",
+     "rel": "verified"
+    }
+   ]
+  },
+  {
+   "n": "NXP Semiconductors",
+   "cc": "NL",
+   "hq": "Eindhoven",
+   "seg": "1.1",
+   "segName": {
+    "cs": "Fabless/fab-lite – automotive, MCU, RF",
+    "en": "Fabless/fab-lite – automotive, MCUs, RF"
+   },
+   "rev": null,
+   "revY": 2025,
+   "growth": null,
+   "revSrc": "",
+   "rel": "check",
+   "scope": "EU",
+   "moves": [
+    {
+     "t": "partnership",
+     "d": "2026",
+     "txt": {
+      "cs": "Partner ESMC Dresden; prodej MEMS divize ST (1H 2026); 2Q 2026 tržby +15,9 % (přepočet)",
+      "en": "ESMC Dresden partner; MEMS division sold to ST (1H 2026); Q2 2026 revenue +15.9% (converted)"
+     },
+     "src": "",
+     "rel": "check"
+    }
+   ],
+   "note": {
+    "cs": "Tržby FY2025 doplnit z výroční zprávy NXP",
+    "en": "Add FY2025 revenue from NXP annual report"
+   }
+  },
+  {
+   "n": "ESMC (TSMC · Bosch · Infineon · NXP)",
+   "cc": "DE",
+   "hq": {
+    "cs": "Drážďany",
+    "en": "Dresden"
+   },
+   "seg": "4.1",
+   "segName": {
+    "cs": "Foundry – FinFET 300 mm (OEF)",
+    "en": "Foundry – FinFET 300 mm (OEF)"
+   },
+   "rev": null,
+   "revY": 2025,
+   "growth": null,
+   "revSrc": "",
+   "rel": "check",
+   "scope": "EU",
+   "moves": [
+    {
+     "t": "fab",
+     "d": "2026-01",
+     "txt": {
+      "cs": "Hrubá stavba dokončena 28. 1. 2026, instalace zařízení 2H 2026, cíl až 480 tis. wafer/rok do 2029; status OEF (13. 10. 2025)",
+      "en": "Shell completed 28 Jan 2026, tool move-in 2H 2026, target up to 480k wafers/yr by 2029; OEF status (13 Oct 2025)"
+     },
+     "src": "https://tech-insider.org/de/tsmc-dresden-esmc-intel-magdeburg-2026/",
+     "rel": "verified"
+    }
+   ]
+  },
+  {
+   "n": "Silicon Box",
+   "cc": "SG/IT",
+   "hq": {
+    "cs": "Singapur / Novara",
+    "en": "Singapore / Novara"
+   },
+   "seg": "5.1",
+   "segName": {
+    "cs": "Advanced packaging – chiplety",
+    "en": "Advanced packaging – chiplets"
+   },
+   "rev": null,
+   "revY": 2025,
+   "growth": null,
+   "revSrc": "",
+   "rel": "check",
+   "scope": "EU",
+   "moves": [
+    {
+     "t": "fab",
+     "d": "2026",
+     "txt": {
+      "cs": "Novara (IT): chipletová továrna 3,2 mld. EUR, státní podpora 1,3 mld. EUR schválena EK, provoz 2028",
+      "en": "Novara (IT): €3.2 bn chiplet plant, €1.3 bn Italian state aid approved by the Commission, operation 2028"
+     },
+     "src": "https://www.gtai.de/de/trade/eu/branchen/investitionsvorhaben-in-europas-halbleiterindustrie-1890986",
+     "rel": "verified"
+    }
+   ]
+  },
+  {
+   "n": "GlobalFoundries (Dresden)",
+   "cc": "US/DE",
+   "hq": {
+    "cs": "Malta NY / Drážďany",
+    "en": "Malta NY / Dresden"
+   },
+   "seg": "4.1",
+   "segName": {
+    "cs": "Foundry – FD-SOI, 22FDX",
+    "en": "Foundry – FD-SOI, 22FDX"
+   },
+   "rev": null,
+   "revY": 2025,
+   "growth": null,
+   "revSrc": "",
+   "rel": "check",
+   "scope": "EU",
+   "euBranch": true,
+   "moves": [
+    {
+     "t": "acquisition",
+     "d": "2026-01",
+     "txt": {
+      "cs": "Akvizice ARC Processor IP od Synopsys; federální R&D financování pro kvantové polovodiče (9/2026); USA 16 mld. USD plán",
+      "en": "Acquired ARC Processor IP business from Synopsys; federal R&D funding for quantum semiconductor manufacturing (Sep 2026); US $16 bn plan"
+     },
+     "src": "https://embeddedcomputing.com/technology/processing/semiconductor-ip/semiconductor-ma-heats-up-early-in-2026-more-to-come",
+     "rel": "estimated"
+    }
+   ]
+  },
+  {
+   "n": "Allegro MicroSystems",
+   "cc": "US",
+   "hq": "Manchester NH",
+   "seg": "1.1",
+   "segName": {
+    "cs": "Fabless – senzory, power IC (EU design centra)",
+    "en": "Fabless – sensors, power ICs (EU design centres)"
+   },
+   "rev": null,
+   "revY": 2025,
+   "growth": null,
+   "revSrc": "",
+   "rel": "check",
+   "scope": "World",
+   "euBranch": true,
+   "moves": [],
+   "note": {
+    "cs": "Doplnit evropské pobočky z webu firmy (vrstva non-EU korporací)",
+    "en": "Add European sites from company web (non-EU corporations layer)"
+   }
+  }
+ ],
+ "startups": [
+  {
+   "n": "Axelera AI",
+   "cc": "NL",
+   "city": "Eindhoven",
+   "founded": 2021,
+   "focus": {
+    "cs": "AI inference (edge → AI factory): Metis, Europa (9/2026), Titania (4nm, LPDDR6, 11/2026)",
+    "en": "AI inference (edge → AI factory): Metis, Europa (Sep 2026), Titania (4 nm, LPDDR6, Nov 2026)"
+   },
+   "total": 450,
+   "last": {
+    "d": "2026-02",
+    "amt": 250,
+    "cur": "USD",
+    "stage": "Series C",
+    "lead": {
+     "cs": "Innovation Industries; BlackRock, SiteGround (noví); EIC Fund, Samsung Catalyst, Invest-NL",
+     "en": "Innovation Industries; BlackRock, SiteGround (new); EIC Fund, Samsung Catalyst, Invest-NL"
+    }
+   },
+   "eu": [
+    "EIC Accelerator",
+    "EIC STEP Scale Up",
+    "EuroHPC grant",
+    {
+     "cs": "IPCEI (žádost)",
+     "en": "IPCEI (application)"
+    }
+   ],
+   "traction": {
+    "cs": "600+ zákazníků, pipeline 1,5 mld. USD, dodavatel EU AI factories (IT4LIA, MeluXina); jednání o dalších 400 mil. USD",
+    "en": "600+ customers, $1.5 bn pipeline, supplier to EU AI factories (IT4LIA, MeluXina); in talks for another $400 m"
+   },
+   "src": "https://sifted.eu/articles/axelera-ai-inference-250m-raise",
+   "rel": "verified",
+   "scope": "EU"
+  },
+  {
+   "n": "Euclyd",
+   "cc": "NL",
+   "city": "Eindhoven (HTCE)",
+   "founded": 2024,
+   "focus": {
+    "cs": "AI inference pro foundation modely – čip craftwerk, systém CWS, processor-memory co-design",
+    "en": "AI inference for foundation models – craftwerk chip, CWS system, processor-memory co-design"
+   },
+   "total": 230,
+   "last": {
+    "d": "2026-09",
+    "amt": 200,
+    "cur": "EUR",
+    "stage": "Series A",
+    "lead": "Samsung, Somerset Capital Partners, Scaleup Europe Fund (EQT), Innovation Industries; EIFO"
+   },
+   "eu": [
+    "Scaleup Europe Fund"
+   ],
+   "traction": {
+    "cs": "Cíl: exaflop clustery; bývalý CEO ASML předsedou představenstva",
+    "en": "Target: exaflop clusters; former ASML CEO as chairman"
+   },
+   "src": "https://siliconangle.com/2026/09/15/euclyd-raises-230m-to-develop-chips-for-ai-agents/",
+   "rel": "verified",
+   "scope": "EU"
+  },
+  {
+   "n": "SiPearl",
+   "cc": "FR",
+   "city": "Maisons-Laffitte",
+   "founded": 2019,
+   "focus": {
+    "cs": "HPC CPU Rhea1 (80× Arm Neoverse V1 + HBM) pro JUPITER",
+    "en": "HPC CPU Rhea1 (80× Arm Neoverse V1 + HBM) for JUPITER"
+   },
+   "total": 152,
+   "last": {
+    "d": "2025-07",
+    "amt": 130,
+    "cur": "EUR",
+    "stage": {
+     "cs": "Series A (celkem)",
+     "en": "Series A (total)"
+    },
+    "lead": "Cathay Ventures, EIC Fund, France 2030"
+   },
+   "eu": [
+    "European Processor Initiative",
+    "EIC Fund",
+    "France 2030"
+   ],
+   "traction": {
+    "cs": "Rhea1 tape-out; převážně státní/EU kapitál",
+    "en": "Rhea1 taped out; mostly state/EU capital"
+   },
+   "src": "https://semiengineering.com/startup-funding-q3-2025/",
+   "rel": "verified",
+   "scope": "EU"
+  },
+  {
+   "n": "Openchip",
+   "cc": "ES",
+   "city": "Barcelona",
+   "founded": 2021,
+   "focus": {
+    "cs": "RISC-V procesory a SoC pro AI/HPC (fabless)",
+    "en": "RISC-V processors and SoCs for AI/HPC (fabless)"
+   },
+   "total": 132,
+   "last": {
+    "d": "2026-06",
+    "amt": 115,
+    "cur": "EUR",
+    "stage": "Growth equity",
+    "lead": "SETT / SEPI"
+   },
+   "eu": [
+    "Chips Act Industry Advisory Group"
+   ],
+   "traction": {
+    "cs": "Jeden ze dvou fabless startupů v IAG Chips Act",
+    "en": "One of two fabless start-ups on the Chips Act IAG"
+   },
+   "src": "https://www.eu-startups.com/2026/06/spains-openchip-lands-e115-million-sett-investment-to-strengthen-europes-semiconductor-capabilities/",
+   "rel": "verified",
+   "scope": "EU"
+  },
+  {
+   "n": "VSORA",
+   "cc": "FR",
+   "city": "Meudon",
+   "founded": 2015,
+   "focus": {
+    "cs": "AI inference procesor Jotunn8",
+    "en": "Jotunn8 AI inference processor"
+   },
+   "total": null,
+   "last": {
+    "d": "2026-07",
+    "amt": null,
+    "cur": "",
+    "stage": "Series D+",
+    "lead": {
+     "cs": "Ardian (7/2026); 2025: 46 mil. USD – Otium, EIC Fund",
+     "en": "Ardian (Jul 2026); 2025: $46 M – Otium, EIC Fund"
+    }
+   },
+   "eu": [
+    "EIC Fund"
+   ],
+   "traction": {
+    "cs": "Výroba J8",
+    "en": "J8 production"
+   },
+   "src": "https://dealflowfrance.substack.com/p/dealflow-france-22-fidji-simo-joins",
+   "rel": "estimated",
+   "scope": "EU"
+  },
+  {
+   "n": "Semron",
+   "cc": "DE",
+   "city": {
+    "cs": "Drážďany",
+    "en": "Dresden"
+   },
+   "founded": 2020,
+   "focus": {
+    "cs": "Analogový in-memory computing (memkapacitory) pro edge AI",
+    "en": "Analog in-memory computing (memcapacitors) for edge AI"
+   },
+   "total": 7.3,
+   "last": {
+    "d": "2024-01",
+    "amt": 7.3,
+    "cur": "EUR",
+    "stage": "Seed",
+    "lead": "Join Capital"
+   },
+   "eu": [],
+   "traction": {
+    "cs": "Saský radar",
+    "en": "Saxony radar"
+   },
+   "src": "https://computecompass.com/technologies/ai-accelerators/",
+   "rel": "verified",
+   "scope": "EU"
+  },
+  {
+   "n": "Innatera",
+   "cc": "NL",
+   "city": "Rijswijk",
+   "founded": 2018,
+   "focus": {
+    "cs": "Neuromorfní (spiking) procesory",
+    "en": "Neuromorphic (spiking) processors"
+   },
+   "total": 15,
+   "last": {
+    "d": "2024",
+    "amt": 15,
+    "cur": "EUR",
+    "stage": "Series A",
+    "lead": "–"
+   },
+   "eu": [],
+   "traction": {
+    "cs": "Edge AI",
+    "en": "Edge AI"
+   },
+   "src": "https://www.businesswire.com/news/home/20250918874043/en/",
+   "rel": "estimated",
+   "scope": "EU"
+  },
+  {
+   "n": "Fortaegis",
+   "cc": "NL",
+   "city": "Amsterdam",
+   "founded": 2022,
+   "focus": {
+    "cs": "Secure Compute platforma",
+    "en": "Secure Compute platform"
+   },
+   "total": 50,
+   "last": {
+    "d": "2026-09",
+    "amt": 50,
+    "cur": "USD",
+    "stage": "–",
+    "lead": "–"
+   },
+   "eu": [],
+   "traction": {
+    "cs": "Komercializace",
+    "en": "Commercialisation"
+   },
+   "src": "https://bits-chips.com/?p=231717",
+   "rel": "estimated",
+   "scope": "EU"
+  },
+  {
+   "n": "CamGraPhIC",
+   "cc": "IT",
+   "city": "Pisa",
+   "founded": 2018,
+   "focus": {
+    "cs": "Grafenové optické interconnecty pro AI datová centra",
+    "en": "Graphene optical interconnects for AI data centres"
+   },
+   "total": 211,
+   "last": {
+    "d": "2026",
+    "amt": 211,
+    "cur": "EUR",
+    "stage": {
+     "cs": "státní podpora",
+     "en": "state aid"
+    },
+    "lead": {
+     "cs": "stát IT",
+     "en": "Italian state"
+    }
+   },
+   "eu": [],
+   "traction": {
+    "cs": "Fotonika pro DC",
+    "en": "Photonics for DC"
+   },
+   "src": "https://www.eu-startups.com/2026/06/spains-openchip-lands-e115-million-sett-investment-to-strengthen-europes-semiconductor-capabilities/",
+   "rel": "estimated",
+   "scope": "EU"
+  },
+  {
+   "n": "QuantWare",
+   "cc": "NL",
+   "city": "Delft",
+   "founded": 2020,
+   "focus": {
+    "cs": "Kvantové procesory (supravodivé, VIO)",
+    "en": "Quantum processors (superconducting, VIO)"
+   },
+   "total": 152,
+   "last": {
+    "d": "2026",
+    "amt": 152,
+    "cur": "EUR",
+    "stage": "Series B",
+    "lead": "–"
+   },
+   "eu": [
+    "EIC Transition"
+   ],
+   "traction": {
+    "cs": "Nová fabrika Delft",
+    "en": "New Delft facility"
+   },
+   "src": "https://nltimes.nl/2026/02/24/eindhovens-axelera-ai-raises-eu211-million-energy-efficient-ai-chips",
+   "rel": "estimated",
+   "scope": "EU"
+  },
+  {
+   "n": "Codasip",
+   "cc": "CZ",
+   "city": "Brno",
+   "founded": 2014,
+   "focus": {
+    "cs": "RISC-V procesorová IP, bezpečnost (CHERI)",
+    "en": "RISC-V processor IP, security (CHERI)"
+   },
+   "total": null,
+   "last": {
+    "d": "",
+    "amt": null,
+    "cur": "",
+    "stage": "–",
+    "lead": "–"
+   },
+   "eu": [],
+   "traction": {
+    "cs": "Český pilot GR – doplnit z CZ radaru",
+    "en": "CZ pilot of GR – add from CZ radar"
+   },
+   "src": "",
+   "rel": "check",
+   "scope": "EU"
+  },
+  {
+   "n": "Tropic Square",
+   "cc": "CZ",
+   "city": {
+    "cs": "Praha",
+    "en": "Prague"
+   },
+   "founded": 2020,
+   "focus": {
+    "cs": "Otevřené bezpečnostní čipy (TROPIC01)",
+    "en": "Open secure chips (TROPIC01)"
+   },
+   "total": null,
+   "last": {
+    "d": "",
+    "amt": null,
+    "cur": "",
+    "stage": "–",
+    "lead": "–"
+   },
+   "eu": [
+    {
+     "cs": "EuroCDP Grant – kandidát",
+     "en": "EuroCDP Grant – candidate"
+    }
+   ],
+   "traction": {
+    "cs": "Český pilot GR – doplnit",
+    "en": "CZ pilot of GR – add"
+   },
+   "src": "",
+   "rel": "check",
+   "scope": "EU"
+  },
+  {
+   "n": "Olix",
+   "cc": "GB",
+   "city": {
+    "cs": "Londýn",
+    "en": "London"
+   },
+   "founded": 2024,
+   "focus": {
+    "cs": "AI inference čipy s optickým interconnectem, bez HBM",
+    "en": "AI inference chips with optical interconnect, no HBM"
+   },
+   "total": 532,
+   "last": {
+    "d": "2026-08",
+    "amt": 312,
+    "cur": "USD",
+    "stage": {
+     "cs": "Series B (3,3 mld. USD)",
+     "en": "Series B ($3.3 bn)"
+    },
+    "lead": "Hummingbird, Crane, Plural; Arm, Fundomo, Hudson River Trading"
+   },
+   "eu": [],
+   "traction": {
+    "cs": "Největší evropské polovodičové VC kolo",
+    "en": "Largest European semiconductor VC round"
+   },
+   "src": "https://pitchbook.com/news/articles/olix-raises-europes-largest-chip-round-at-3-3b-valuation",
+   "rel": "verified",
+   "scope": "World"
+  },
+  {
+   "n": "Kandou",
+   "cc": "CH",
+   "city": "Lausanne",
+   "founded": 2011,
+   "focus": {
+    "cs": "Vysokorychlostní interconnect pro AI",
+    "en": "High-speed interconnect for AI"
+   },
+   "total": 551,
+   "last": {
+    "d": "2026-03",
+    "amt": 225,
+    "cur": "USD",
+    "stage": "Series A",
+    "lead": "SoftBank, Maverick Silicon, Cadence"
+   },
+   "eu": [],
+   "traction": {
+    "cs": "–",
+    "en": "–"
+   },
+   "src": "https://ca.finance.yahoo.com/news/european-semiconductor-startups-cash-vcs-113636548.html",
+   "rel": "verified",
+   "scope": "World"
+  }
+ ],
+ "movers": [
+  {
+   "r": "USA",
+   "cc": "US",
+   "scope": "World",
+   "headline": 800,
+   "unit": "mld. USD",
+   "unitEn": "$ bn",
+   "title": {
+    "cs": "800+ mld. USD oznámených soukromých investic",
+    "en": "$800 bn+ announced private investment"
+   },
+   "period": "2020–2026",
+   "projects": [
+    {
+     "c": "TSMC Arizona",
+     "v": {
+      "cs": "265 mld. USD, 12 zařízení",
+      "en": "$265 bn, 12 facilities"
+     },
+     "s": "under construction",
+     "src": "https://www.nist.gov/document/tsmc-doc-release-2026-07-16"
+    },
+    {
+     "c": "Micron (NY, Boise, Virginia)",
+     "v": {
+      "cs": "250+ mld. USD do 2035",
+      "en": "$250 bn+ by 2035"
+     },
+     "s": "announced",
+     "src": ""
+    },
+    {
+     "c": "Intel (Arizona, Ohio)",
+     "v": {
+      "cs": "100+ mld. USD; Ohio 2030–31",
+      "en": "$100 bn+; Ohio 2030–31"
+     },
+     "s": "paused",
+     "src": ""
+    },
+    {
+     "c": "Samsung Taylor",
+     "v": {
+      "cs": "~37 mld. USD, 2nm",
+      "en": "~$37 bn, 2 nm"
+     },
+     "s": "operating",
+     "src": ""
+    },
+    {
+     "c": "GlobalFoundries",
+     "v": {
+      "cs": "16 mld. USD",
+      "en": "$16 bn"
+     },
+     "s": "announced",
+     "src": ""
+    },
+    {
+     "c": "SK hynix Indiana (HBM packaging)",
+     "v": {
+      "cs": "~4 mld. USD",
+      "en": "~$4 bn"
+     },
+     "s": "under construction",
+     "src": ""
+    }
+   ],
+   "src": "https://www.semiconductors.org/",
+   "rel": "estimated",
+   "note": {
+    "cs": "Souhrn 160+ projektů ve 30 státech podle SIA; federální CHIPS granty ~34 mld. USD – ověřit přímo u SIA",
+    "en": "160+ projects in 30 states per SIA; federal CHIPS grants ~$34 bn – verify directly with SIA"
+   }
+  },
+  {
+   "r": {
+    "cs": "Jižní Korea",
+    "en": "South Korea"
+   },
+   "cc": "KR",
+   "scope": "World",
+   "headline": 407,
+   "unit": "mld. USD",
+   "unitEn": "$ bn",
+   "title": {
+    "cs": "Yongin cluster – SK hynix až 600 bil. KRW (~407 mld. USD)",
+    "en": "Yongin cluster – SK hynix up to KRW 600 tn (~$407 bn)"
+   },
+   "period": "do 2040s",
+   "projects": [
+    {
+     "c": "SK hynix Yongin",
+     "v": {
+      "cs": "první fab zpoždění na 2027",
+      "en": "first fab delayed to 2027"
+     },
+     "s": "under construction",
+     "src": "https://semiengineering.com/annual-global-ic-fabs-and-facilities-report/"
+    },
+    {
+     "c": "Samsung Pyeongtaek / Yongin",
+     "v": "–",
+     "s": "under construction",
+     "src": ""
+    },
+    {
+     "c": {
+      "cs": "Stát: 14,7 GW pro Yongin do 2041",
+      "en": "State: 14.7 GW for Yongin by 2041"
+     },
+     "v": {
+      "cs": "program ~700 mil. USD pro dodavatele",
+      "en": "~$700 M programme for suppliers"
+     },
+     "s": "announced",
+     "src": "https://siteselection.com/asia-india-where-the-semiconductor-program-stands-among-asian-hubs/"
+    }
+   ],
+   "src": "https://semiengineering.com/annual-global-ic-fabs-and-facilities-report/",
+   "rel": "estimated",
+   "note": {
+    "cs": "Dlouhodobý součet; roční capex doplnit z výročních zpráv",
+    "en": "Long-term total; annual capex to add from annual reports"
+   }
+  },
+  {
+   "r": {
+    "cs": "Tchaj-wan",
+    "en": "Taiwan"
+   },
+   "cc": "TW",
+   "scope": "World",
+   "headline": null,
+   "unit": "",
+   "unitEn": "",
+   "title": {
+    "cs": "2nm a sub-2nm expanze TSMC – největší leading-edge capex",
+    "en": "TSMC 2 nm and sub-2 nm expansion – largest leading-edge capex"
+   },
+   "period": "2026–2029",
+   "projects": [
+    {
+     "c": "TSMC (Hsinchu, Kaohsiung, Taichung)",
+     "v": {
+      "cs": "capex 2026 doplnit z výroční zprávy",
+      "en": "capex 2026 – add from the annual report"
+     },
+     "s": "under construction",
+     "src": "https://www.semi.org/en/semi-press-release/semi-projects-double-digit-growth-in-global-300mm-fab-equipment-spending-for-2026-and-2027"
+    }
+   ],
+   "src": "https://www.semi.org/en/semi-press-release/semi-projects-double-digit-growth-in-global-300mm-fab-equipment-spending-for-2026-and-2027",
+   "rel": "check",
+   "note": {
+    "cs": "SEMI: Tchaj-wan tažen leading-edge foundry; číslo doplnit (TSMC capex 2026)",
+    "en": "SEMI: Taiwan driven by leading-edge foundry; add figure (TSMC capex 2026)"
+   }
+  },
+  {
+   "r": {
+    "cs": "Čína",
+    "en": "China"
+   },
+   "cc": "CN",
+   "scope": "World",
+   "headline": null,
+   "unit": "",
+   "unitEn": "",
+   "title": {
+    "cs": "Největší trh fab zařízení 2026 (SEMI); YMTC 3. fab, SMIC/Huawei 5nm",
+    "en": "Largest fab equipment market 2026 (SEMI); YMTC 3rd fab, SMIC/Huawei 5 nm"
+   },
+   "period": "2026",
+   "projects": [
+    {
+     "c": "YMTC",
+     "v": {
+      "cs": "3. paměťová fab",
+      "en": "3rd memory fab"
+     },
+     "s": "under construction",
+     "src": "https://semiengineering.com/annual-global-ic-fabs-and-facilities-report/"
+    },
+    {
+     "c": "SMIC / Huawei",
+     "v": {
+      "cs": "cíl 5nm",
+      "en": "target 5 nm"
+     },
+     "s": "under construction",
+     "src": ""
+    }
+   ],
+   "src": "https://www.semi.org/en/news-resources/market-data/world-fab-forecast",
+   "rel": "estimated",
+   "note": {
+    "cs": "Agregát jen přes SEMI (placená data); firemní čísla doplnit",
+    "en": "Aggregate only via SEMI (paid data); company figures to add"
+   }
+  },
+  {
+   "r": {
+    "cs": "Japonsko",
+    "en": "Japan"
+   },
+   "cc": "JP",
+   "scope": "World",
+   "headline": null,
+   "unit": "",
+   "unitEn": "",
+   "title": {
+    "cs": "Rapidus Chitose 2nm (sériová výroba 2027), TSMC Kumamoto, Micron Hirošima",
+    "en": "Rapidus Chitose 2 nm (mass production 2027), TSMC Kumamoto, Micron Hiroshima"
+   },
+   "period": "2026–2027",
+   "projects": [
+    {
+     "c": {
+      "cs": "Rapidus (Chitose, Hokkaidó)",
+      "en": "Rapidus (Chitose, Hokkaido)"
+     },
+     "v": {
+      "cs": "2nm GAA prototyp 2025, výroba 2027",
+      "en": "2 nm GAA prototype 2025, production 2027"
+     },
+     "s": "under construction",
+     "src": "https://eastasiaforum.org/?p=2353233"
+    },
+    {
+     "c": "TSMC Kumamoto (JASM)",
+     "v": {
+      "cs": "fab 1 v provozu, fab 2",
+      "en": "fab 1 operating, fab 2"
+     },
+     "s": "under construction",
+     "src": ""
+    },
+    {
+     "c": {
+      "cs": "Micron Hirošima",
+      "en": "Micron Hiroshima"
+     },
+     "v": {
+      "cs": "pokročilá paměťová fab s podporou vlády",
+      "en": "advanced memory fab with government support"
+     },
+     "s": "under construction",
+     "src": "https://semiengineering.com/annual-global-ic-fabs-and-facilities-report/"
+    }
+   ],
+   "src": "https://semiengineering.com/annual-global-ic-fabs-and-facilities-report/",
+   "rel": "estimated",
+   "note": {
+    "cs": "Částky doplnit (METI podpora Rapidus)",
+    "en": "Amounts to add (METI support for Rapidus)"
+   }
+  },
+  {
+   "r": {
+    "cs": "Indie",
+    "en": "India"
+   },
+   "cc": "IN",
+   "scope": "World",
+   "headline": 11,
+   "unit": "mld. USD",
+   "unitEn": "$ bn",
+   "title": {
+    "cs": "Tata Dholera – první fab (~10,7–11 mld. USD, PSMC), Micron Sanand otevřen 2/2026",
+    "en": "Tata Dholera – first fab (~$10.7–11 bn, PSMC), Micron Sanand opened Feb 2026"
+   },
+   "period": "2026–2028",
+   "projects": [
+    {
+     "c": "Tata Electronics Dholera",
+     "v": {
+      "cs": "~11 mld. USD, 50k wafer/měs., 28–110 nm, 2028; 50 % civil 3/2026; úvěr 735 mil. USD",
+      "en": "~$11 bn, 50k wafers/month, 28–110 nm, 2028; civil works 50% Mar 2026; $735 M loan"
+     },
+     "s": "under construction",
+     "src": "https://www.finnovate.in/learn/blog/india-semiconductor-industry-2026-chip-ecosystem"
+    },
+    {
+     "c": "Micron Sanand ATMP",
+     "v": {
+      "cs": "2,75 mld. USD, otevřeno 28. 2. 2026",
+      "en": "$2.75 bn, opened 28 Feb 2026"
+     },
+     "s": "operating",
+     "src": "https://tele.net.in/manufacturing-momentum-india-seeks-to-strengthen-its-semiconductor-value-chain-with-fresh-investments/"
+    },
+    {
+     "c": "Applied Materials",
+     "v": {
+      "cs": "5 mld. USD plán (SEMICON India 2026)",
+      "en": "$5 bn plan (SEMICON India 2026)"
+     },
+     "s": "announced",
+     "src": "https://openthemagazine.com/india/semicon-india-2026-applied-materials-5-billion-plan-leads-chip-supply-chain-push"
+    },
+    {
+     "c": {
+      "cs": "ISM: 12 schválených projektů",
+      "en": "ISM: 12 approved projects"
+     },
+     "v": {
+      "cs": "3 v komerční výrobě (Micron, Kaynes, CG Semi)",
+      "en": "3 in commercial production (Micron, Kaynes, CG Semi)"
+     },
+     "s": "operating",
+     "src": "https://siteselection.com/asia-india-where-the-semiconductor-program-stands-among-asian-hubs/"
+    }
+   ],
+   "src": "https://siteselection.com/asia-india-where-the-semiconductor-program-stands-among-asian-hubs/",
+   "rel": "verified",
+   "note": {
+    "cs": "",
+    "en": ""
+   }
+  },
+  {
+   "r": {
+    "cs": "Evropa – Sasko (DE)",
+    "en": "Europe – Saxony (DE)"
+   },
+   "cc": "DE",
+   "scope": "EU",
+   "headline": 15,
+   "unit": "mld. EUR",
+   "unitEn": "€ bn",
+   "title": {
+    "cs": "ESMC Dresden (~10 mld. EUR) + Infineon Smart Power Fab (5 mld. EUR, otevřeno 2. 7. 2026)",
+    "en": "ESMC Dresden (~€10 bn) + Infineon Smart Power Fab (€5 bn, opened 2 Jul 2026)"
+   },
+   "period": "2023–2029",
+   "projects": [
+    {
+     "c": "ESMC (TSMC, Bosch, Infineon, NXP)",
+     "v": {
+      "cs": "OEF; hrubá stavba 1/2026, zařízení 2H 2026, 480k wafer/rok do 2029",
+      "en": "OEF; shell Jan 2026, tool move-in 2H 2026, 480k wafers/yr by 2029"
+     },
+     "s": "under construction",
+     "src": "https://tech-insider.org/de/tsmc-dresden-esmc-intel-magdeburg-2026/"
+    },
+    {
+     "c": "Infineon Smart Power Fab",
+     "v": {
+      "cs": "5 mld. EUR, ~1 mld. EUR podpora, 1 000 míst",
+      "en": "€5 bn, ~€1 bn aid, 1,000 jobs"
+     },
+     "s": "operating",
+     "src": "https://www.eenewseurope.com/en/chips-act-2.0-part-3-can-europe-compete/"
+    },
+    {
+     "c": "GlobalFoundries Dresden",
+     "v": {
+      "cs": "rozšíření Fab 1 · SPRINT: 1,1 mld. EUR, 1,1 mil. plátků/rok do 2028",
+      "en": "Fab 1 expansion · SPRINT: €1.1 bn, 1.1 M wafers/yr by 2028"
+     },
+     "s": "operating",
+     "src": "https://gf.com/manufacturing/dresden/"
+    }
+   ],
+   "src": "https://www.eenewseurope.com/en/chips-act-2.0-part-3-can-europe-compete/",
+   "rel": "verified",
+   "note": {
+    "cs": "Částka ESMC podle oznámení 2023 (~10 mld. EUR) – ověřit aktuální",
+    "en": "ESMC amount per 2023 announcement (~€10 bn) – verify current"
+   }
+  },
+  {
+   "r": {
+    "cs": "Evropa – Itálie",
+    "en": "Europe – Italy"
+   },
+   "cc": "IT",
+   "scope": "EU",
+   "headline": 8.2,
+   "unit": "mld. EUR",
+   "unitEn": "€ bn",
+   "title": {
+    "cs": "ST Catania SiC (5 mld. EUR, IPF) + Silicon Box Novara (3,2 mld. EUR)",
+    "en": "ST Catania SiC (€5 bn, IPF) + Silicon Box Novara (€3.2 bn)"
+   },
+   "period": "2025–2032",
+   "projects": [
+    {
+     "c": "STMicroelectronics Catania",
+     "v": {
+      "cs": "200 mm SiC, 5 mld. EUR (2 mld. IPCEI), provoz 2032",
+      "en": "200 mm SiC, €5 bn (€2 bn IPCEI), full operation 2032"
+     },
+     "s": "under construction",
+     "src": "https://www.gtai.de/de/trade/eu/branchen/investitionsvorhaben-in-europas-halbleiterindustrie-1890986"
+    },
+    {
+     "c": "Silicon Box Novara",
+     "v": {
+      "cs": "3,2 mld. EUR, státní podpora 1,3 mld. EUR, provoz 2028",
+      "en": "€3.2 bn, state aid €1.3 bn, operation 2028"
+     },
+     "s": "under construction",
+     "src": "https://www.eenewseurope.com/en/chips-act-2.0-part-3-can-europe-compete/"
+    },
+    {
+     "c": "GlobalWafers / MEMC Novara",
+     "v": {
+      "cs": "300 mm wafery, 103 mil. EUR IPCEI",
+      "en": "300 mm wafers, €103 M IPCEI"
+     },
+     "s": "announced",
+     "src": ""
+    }
+   ],
+   "src": "https://www.gtai.de/de/trade/eu/branchen/investitionsvorhaben-in-europas-halbleiterindustrie-1890986",
+   "rel": "verified",
+   "note": {
+    "cs": "",
+    "en": ""
+   }
+  },
+  {
+   "r": {
+    "cs": "Evropa – Francie",
+    "en": "Europe – France"
+   },
+   "cc": "FR",
+   "scope": "EU",
+   "headline": null,
+   "unit": "",
+   "unitEn": "",
+   "title": {
+    "cs": "ST / GlobalFoundries Crolles 300 mm FD-SOI (18 nm), start stavby 2025, provoz 2026",
+    "en": "ST / GlobalFoundries Crolles 300 mm FD-SOI (18 nm), construction 2025, operation 2026"
+   },
+   "period": "2025–2026",
+   "projects": [
+    {
+     "c": "ST + GlobalFoundries Crolles",
+     "v": {
+      "cs": "rozšíření 300 mm, FD-SOI 18 nm",
+      "en": "300 mm expansion, FD-SOI 18 nm"
+     },
+     "s": "under construction",
+     "src": "https://www.gtai.de/de/trade/eu/branchen/investitionsvorhaben-in-europas-halbleiterindustrie-1890986"
+    },
+    {
+     "c": {
+      "cs": "Soitec, FAMES pilotní linka (CEA-Leti)",
+      "en": "Soitec, FAMES pilot line (CEA-Leti)"
+     },
+     "v": "–",
+     "s": "operating",
+     "src": ""
+    }
+   ],
+   "src": "https://www.gtai.de/de/trade/eu/branchen/investitionsvorhaben-in-europas-halbleiterindustrie-1890986",
+   "rel": "estimated",
+   "note": {
+    "cs": "Částku Crolles doplnit (původně 7,5 mld. EUR, 2022)",
+    "en": "Crolles amount to add (originally €7.5 bn, 2022)"
+   }
+  },
+  {
+   "r": {
+    "cs": "Evropa – zrušené / pozastavené",
+    "en": "Europe – cancelled / paused"
+   },
+   "cc": "EU",
+   "scope": "EU",
+   "headline": null,
+   "unit": "",
+   "unitEn": "",
+   "title": {
+    "cs": "Intel Magdeburg (zrušen), Wolfspeed Saarland (pozastaven), Intel Wrocław (zrušen), onsemi Rožnov SiC (ukončeno 11/2026)",
+    "en": "Intel Magdeburg (cancelled), Wolfspeed Saarland (paused), Intel Wrocław (cancelled), onsemi Rožnov SiC (ended Nov 2026)"
+   },
+   "period": "2024–2026",
+   "projects": [
+    {
+     "c": "Intel Magdeburg",
+     "v": {
+      "cs": "30 mld. EUR – definitivně zrušeno",
+      "en": "€30 bn – definitively cancelled"
+     },
+     "s": "cancelled",
+     "src": "https://www.boerse-express.com/news/articles/infineon-dresden-fuenf-milliarden-euro-fuer-neue-smart-power-fabrik-927159"
+    },
+    {
+     "c": "Wolfspeed Ensdorf (SiC)",
+     "v": {
+      "cs": "pozastaveno",
+      "en": "paused"
+     },
+     "s": "paused",
+     "src": ""
+    },
+    {
+     "c": {
+      "cs": "onsemi Rožnov – SiC end‑to‑end rozšíření",
+      "en": "onsemi Rožnov – SiC end‑to‑end expansion"
+     },
+     "v": {
+      "cs": "až 2 mld. USD (plán 2024) – ukončeno 6. 11. 2026",
+      "en": "up to $2 bn (2024 plan) – ended 6 Nov 2026"
+     },
+     "s": "cancelled",
+     "src": "https://www.onsemi.com/company/newsroom/news-and-insights/onsemi-and-czech-ministry-of-industry-and-trade-agree-to-conclude-sic-expansion-project-reaffirm-partnership"
+    }
+   ],
+   "src": "https://tech-insider.org/de/tsmc-dresden-esmc-intel-magdeburg-2026/",
+   "rel": "verified",
+   "note": {
+    "cs": "Ukazatel rizika pro Top movers (status cancelled/paused)",
+    "en": "Risk indicator for Top movers (status cancelled/paused)"
+   }
+  },
+  {
+   "r": {
+    "cs": "Evropa + Blízký východ (agregát SEMI)",
+    "en": "Europe + Middle East (SEMI aggregate)"
+   },
+   "cc": "EU",
+   "scope": "EU",
+   "headline": 191,
+   "unit": "% růst 2026",
+   "unitEn": "% growth 2026",
+   "title": {
+    "cs": "Nejvyšší regionální růst investic do fab zařízení 2026 (+191 % meziročně, SEMI WFF 3Q26)",
+    "en": "Highest regional growth of fab equipment spending 2026 (+191% YoY, SEMI WFF Q3 2026)"
+   },
+   "period": "2026",
+   "projects": [],
+   "src": "https://www.semi.org/en/news-resources/market-data/world-fab-forecast",
+   "rel": "verified",
+   "note": {
+    "cs": "Procento, ne částka – z malé základny; absolutní hodnota jen v placené zprávě SEMI (CNSC je členem SEMI)",
+    "en": "Percentage, not amount – from a small base; absolute value only in the paid SEMI report (CNSC is a SEMI member)"
+   }
+  },
+  {
+   "r": {
+    "cs": "Evropa – Irsko",
+    "en": "Europe – Ireland"
+   },
+   "cc": "IE",
+   "scope": "EU",
+   "headline": 5.6,
+   "unit": "mld. EUR",
+   "unitEn": "bn EUR",
+   "title": {
+    "cs": "Intel Leixlip 5 mld. EUR (Intel 3, 2026) · ADI Limerick 630 mil. EUR (IPCEI ME/CT) · Qualcomm Cork 125 mil. EUR",
+    "en": "Intel Leixlip €5 bn (Intel 3, 2026) · ADI Limerick €630 M (IPCEI ME/CT) · Qualcomm Cork €125 M"
+   },
+   "period": "2023–2026",
+   "projects": [
+    {
+     "c": {
+      "cs": "Intel Leixlip – Fab 34 rozšíření pro Intel 3",
+      "en": "Intel Leixlip – Fab 34 expansion for Intel 3"
+     },
+     "v": {
+      "cs": "5 mld. EUR (2026)",
+      "en": "€5 bn (2026)"
+     },
+     "s": "under construction",
+     "src": "https://www.datacenterdynamics.com/en/news/intel-to-invest-57bn-in-irish-fab-to-expand-xeon-production-capacity/"
+    },
+    {
+     "c": {
+      "cs": "Analog Devices Limerick – R&D + výroba",
+      "en": "Analog Devices Limerick – R&D + manufacturing"
+     },
+     "v": {
+      "cs": "630 mil. EUR, 600 míst",
+      "en": "€630 M, 600 jobs"
+     },
+     "s": "under construction",
+     "src": "https://www.analog.com/en/newsroom/press-releases/2023/5-15-23-adi-announces-investment-in-next-gen-semiconductor-facility-in-limerick.html"
+    },
+    {
+     "c": "Qualcomm Cork – AI R&D",
+     "v": {
+      "cs": "125 mil. EUR (1/2026)",
+      "en": "€125 M (Jan 2026)"
+     },
+     "s": "announced",
+     "src": "https://www.rte.ie/news/business/2026/0116/1553446-qualcomms-125m-cork-investment"
+    },
+    {
+     "c": "AMD Dublin/Cork – R&D",
+     "v": {
+      "cs": "135 mil. USD (2023–27)",
+      "en": "$135 M (2023–27)"
+     },
+     "s": "operating",
+     "src": "https://www.idaireland.com/success-stories/amd"
+    }
+   ],
+   "src": "https://www.intel.ie/content/www/ie/en/company-overview/intel-leixlip.html",
+   "rel": "estimated",
+   "note": {
+    "cs": "Součet = oznámené částky; Intel 5 mld. EUR dle sekundárního zdroje – ověřit v tiskové zprávě Intel",
+    "en": "Sum of announced amounts; Intel €5 bn per secondary source – verify in Intel press release"
+   }
+  },
+  {
+   "r": {
+    "cs": "Evropa – Německo mimo Sasko",
+    "en": "Europe – Germany outside Saxony"
+   },
+   "cc": "DE",
+   "scope": "EU",
+   "headline": null,
+   "unit": "",
+   "unitEn": "",
+   "title": {
+    "cs": "Vishay Itzehoe 300mm fab (325 mil. EUR, BMWE 215 mil. EUR) · SiCrystal Norimberk (3× SiC substráty) · Nexperia Hamburk (200 mil. USD WBG) · Apple Mnichov (2 mld. EUR design)",
+    "en": "Vishay Itzehoe 300 mm fab (€325 M, BMWE €215 M) · SiCrystal Nuremberg (3× SiC substrates) · Nexperia Hamburg ($200 M WBG) · Apple Munich (€2 bn design)"
+   },
+   "period": "2023–2027",
+   "projects": [
+    {
+     "c": "Vishay Siliconix Itzehoe – 300 mm MOSFET fab",
+     "v": {
+      "cs": "~325 mil. EUR; dotace BMWE ~215 mil. EUR (30. 10. 2026)",
+      "en": "~€325 M; BMWE grant ~€215 M (30 Oct 2026)"
+     },
+     "s": "under construction",
+     "src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/10/20261030-foerderbescheid-an-vishay-siliconix.html"
+    },
+    {
+     "c": {
+      "cs": "SiCrystal (ROHM) Norimberk – nová budova SiC",
+      "en": "SiCrystal (ROHM) Nuremberg – new SiC building"
+     },
+     "v": {
+      "cs": "kapacita 3× do 2027",
+      "en": "capacity 3× by 2027"
+     },
+     "s": "under construction",
+     "src": "https://www.eenewseurope.com/en/sicrystal-to-triple-sic-wafer-production-in-europe"
+    },
+    {
+     "c": {
+      "cs": "Nexperia Hamburk – SiC/GaN linky",
+      "en": "Nexperia Hamburg – SiC/GaN lines"
+     },
+     "v": {
+      "cs": "200 mil. USD (6/2024)",
+      "en": "$200 M (Jun 2024)"
+     },
+     "s": "under construction",
+     "src": "https://www.nexperia.com/about/news-events/press-releases/Nexperia-to-Invest-200-Million-USD-in-Hamburg"
+    },
+    {
+     "c": {
+      "cs": "Apple Mnichov – European Silicon Design Centre",
+      "en": "Apple Munich – European Silicon Design Centre"
+     },
+     "v": {
+      "cs": "1 + 1 mld. EUR (2021, 2023)",
+      "en": "€1 bn + €1 bn (2021, 2023)"
+     },
+     "s": "operating",
+     "src": "https://www.apple.com/uk/newsroom/2023/03/apple-accelerates-investment-in-germany-to-expand-silicon-design-center"
+    },
+    {
+     "c": {
+      "cs": "TSMC Mnichov – EU Design Centre",
+      "en": "TSMC Munich – EU Design Centre"
+     },
+     "v": {
+      "cs": "otevřeno 3Q 2025",
+      "en": "opened Q3 2025"
+     },
+     "s": "operating",
+     "src": "https://heise.de/-10404476"
+    }
+   ],
+   "src": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/10/20261030-foerderbescheid-an-vishay-siliconix.html",
+   "rel": "verified",
+   "note": {
+    "cs": "Bez celkové částky – projekty různého typu (fab, materiály, design)",
+    "en": "No total – mixed project types (fab, materials, design)"
+   }
+  }
+ ],
+ "sources": [
+  [
+   "WSTS – Global Semiconductor Market 2025",
+   "https://www.wsts.org/76/103/Global-Semiconductor-Market-grows-26-in-2025-to-796B"
+  ],
+  [
+   "SIA – Global annual semiconductor sales 2025",
+   "https://www.semiconductors.org/global-annual-semiconductor-sales-increase-25-6-to-791-7-billion-in-2025/"
+  ],
+  [
+   "SIA – 2026 State of the Industry Report",
+   "https://www.semiconductors.org/2026-state-of-the-industry-report-historic-growth-amid-intensifying-global-competition/"
+  ],
+  [
+   "Gartner – Top 10 semiconductor vendors 2025",
+   "https://www.gartner.com/en/newsroom/press-releases/2026-01-12-gartner-says-worldwide-semiconductor-revenue-grew-21-percent-in-2025"
+  ],
+  [
+   "SEMI – World Fab Forecast (Q3 2026)",
+   "https://www.semi.org/en/news-resources/market-data/world-fab-forecast"
+  ],
+  [
+   "SEMI – 300mm Fab Outlook (Apr 2026)",
+   "https://www.semi.org/en/semi-press-release/semi-projects-double-digit-growth-in-global-300mm-fab-equipment-spending-for-2026-and-2027"
+  ],
+  [
+   "Chips JU – Open & Upcoming Calls",
+   "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  ],
+  [
+   "EuroCDP Grant (DECIDE FSTP)",
+   "https://eurocdp.eu/grant"
+  ],
+  [
+   "Infineon – FY2025 results",
+   "https://iconnect007.com/article/147669/infineon-meets-fy-2025-targets-raises-ai-power-revenue-goal-for-fy-2026/147666/ein"
+  ],
+  [
+   "STMicroelectronics – Q4/FY2025 results (SEC 6-K)",
+   "https://www.sec.gov/Archives/edgar/data/932787/000093278726000003/c3383c-q425earningsprx29ja.htm"
+  ],
+  [
+   "Counterpoint – ASML 2025 revenue",
+   "https://counterpointresearch.com/en/insights/asml-2025-revenue-up-16-yoy-as-strong-euv-shipments-boost-systems-and-service-performance"
+  ],
+  [
+   "NIST/DoC – TSMC $265 bn (Jul 2026)",
+   "https://www.nist.gov/document/tsmc-doc-release-2026-07-16"
+  ],
+  [
+   "GTAI – Investitionsvorhaben in Europas Halbleiterindustrie",
+   "https://www.gtai.de/de/trade/eu/branchen/investitionsvorhaben-in-europas-halbleiterindustrie-1890986"
+  ],
+  [
+   "eeNews Europe – Chips Act 2.0 part 3",
+   "https://www.eenewseurope.com/en/chips-act-2.0-part-3-can-europe-compete/"
+  ],
+  [
+   "Semiconductor Engineering – Annual Global IC Fabs and Facilities Report",
+   "https://semiengineering.com/annual-global-ic-fabs-and-facilities-report/"
+  ],
+  [
+   "Sifted – Axelera AI $250m",
+   "https://sifted.eu/articles/axelera-ai-inference-250m-raise"
+  ],
+  [
+   "PitchBook – Olix $312m",
+   "https://pitchbook.com/news/articles/olix-raises-europes-largest-chip-round-at-3-3b-valuation"
+  ],
+  [
+   "EU-Startups – Openchip €115m",
+   "https://www.eu-startups.com/2026/06/spains-openchip-lands-e115-million-sett-investment-to-strengthen-europes-semiconductor-capabilities/"
+  ],
+  [
+   "Hub – Global and EU Semiconductor Value Chain Radar",
+   "https://smarterinstruments.github.io/"
+  ],
+  [
+   {
+    "cs": "Registr zdrojů CNSC (interní Sheet) – Kalendář akcí",
+    "en": "CNSC source registry (internal sheet) – event calendar"
+   },
+   ""
+  ],
+  [
+   "onsemi – conclusion of SiC expansion project in Rožnov (6 Nov 2026)",
+   "https://www.onsemi.com/company/newsroom/news-and-insights/onsemi-and-czech-ministry-of-industry-and-trade-agree-to-conclude-sic-expansion-project-reaffirm-partnership"
+  ],
+  [
+   "onsemi – global locations",
+   "https://onsemi.com/about/company/global-locations"
+  ],
+  [
+   "Allegro MicroSystems – Prague R&D centre (2018)",
+   "https://www.allegromicro.com/en/about-allegro/news-room/2018/prague-announcement"
+  ],
+  [
+   "GlobalFoundries – Dresden site",
+   "https://gf.com/manufacturing/dresden/"
+  ],
+  [
+   "Intel Ireland – Leixlip campus",
+   "https://www.intel.ie/content/www/ie/en/company-overview/intel-leixlip.html"
+  ],
+  [
+   "Vishay – BMWE funding decision Itzehoe (30 Oct 2026)",
+   "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/10/20261030-foerderbescheid-an-vishay-siliconix.html"
+  ],
+  [
+   "Qualcomm – €125 M Cork investment (RTÉ, 16 Jan 2026)",
+   "https://www.rte.ie/news/business/2026/0116/1553446-qualcomms-125m-cork-investment"
+  ],
+  [
+   "GlobalWafers – FAB300 Novara (Oct 2025)",
+   "https://evertiq.com/design/2025-10-16-globalwafers-opens-new-300mm-wafer-plant-in-italy"
+  ],
+  [
+   "LFoundry – MIMIT (2026)",
+   "https://www.mimit.gov.it/it/notizie-stampa/lfoundry-azienda-presenta-piano-confermato-impegno-per-la-continuita-produttiva-e-la-tutela-occupazionale"
+  ],
+  [
+   "Lam Research – Salzburg Panel CoE (May 2026)",
+   "https://investinaustria.at/en/blog/lam-research-opens-chip-centre-of-excellence-in-austria"
+  ],
+  [
+   "Commission report on the Chips Act – Council doc ST 10094/26 ADD 5 (5 Jun 2026)",
+   "https://data.consilium.europa.eu/doc/document/ST-10094-2026-ADD-5/en/pdf"
+  ],
+  [
+   "SEMI Europe – Chips Act Report (Nov 2025)",
+   "https://www.semi.org/sites/semi.org/files/2025-11/SEMI_Chips_Act_Report_Full_Report.pdf"
+  ],
+  [
+   "BMWE – IPCEI AST prenotification (1 Jul 2026)",
+   "https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Pressemitteilungen/2026/07/20260701-ipcei-projekte-fuer-europa.html"
+  ],
+  [
+   "EIB Group – TechEU package (Nov 2025)",
+   "https://www.eib.org/en/press/all/2025-463-eib-group-endorses-eur17-7-billion-of-support-for-semiconductors-green-transition-energy-networks-and-social-housing"
+  ],
+  [
+   "EIC STEP Scale Up 2026",
+   "https://www.horizon-europe.gouv.fr/eic-step-scale-41233"
+  ],
+  [
+   "Chips JU calls 2026 (DTU webinar 5 May 2026)",
+   "https://chips-competence-centre.dtu.dk/-/media/websites/chips-competence-centre/library-files/presentations/2026/chips-ju-webinar-05-05-2026.pdf"
+  ],
+  [
+   "European Commission – IPCEI ME press release (18 Dec 2018)",
+   "https://ec.europa.eu/commission/presscorner/detail/en/IP_18_6862"
+  ],
+  [
+   "European Commission – IPCEI ME/CT ecosystem figure (June 2023)",
+   "https://competition-policy.ec.europa.eu/system/files/2023-06/2023_IPCEI_ME_CT_ecosystem_en_0.pdf"
+  ],
+  [
+   "BMWK press paper 18 Sep 2023 – German IPCEI ME / ME/KT participants and sites",
+   "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/M-O/20230918-mikroelektronik-bmwk-pressepapier.html"
+  ],
+  [
+   "BMWE – IPCEI AST: German companies planned for funding (30 Jun 2026)",
+   "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
+  ],
+  [
+   "FFG – IPCEI AST Austria, stage 1 (decision Nov 2026)",
+   "https://www.ffg.at/en/IPCEI-AST-1"
+  ]
+ ],
+ "eufund": [
+  {
+   "id": "ca1",
+   "org": "Chips Act 1.0 (2023)",
+   "label": {
+    "cs": "Mobilizované investice",
+    "en": "Investment mobilised"
+   },
+   "value": "> 80 mld. EUR",
+   "valueEn": "> €80 bn",
+   "sub": {
+    "cs": "oznámené/plánované investice od přijetí; roční investice do polovodičů 85 mld. EUR (5×); plán zákona: 43 mld. EUR veřejných, Komise přímo řídí ~4,5 mld.",
+    "en": "announced/planned investment since adoption; annual chip investment €85 bn (5×); Act plan: €43 bn public, ~€4.5 bn directly managed by the Commission"
+   },
+   "period": "2023–2026",
+   "src": "https://digital-strategy.ec.europa.eu/en/policies/european-chips-act",
+   "rel": "verified"
+  },
+  {
+   "id": "c4ei",
+   "org": "Chips for Europe Initiative · Chips JU",
+   "label": {
+    "cs": "Rozpočet EU 2021–27",
+    "en": "EU budget 2021–27"
+   },
+   "value": "4,175 mld. EUR",
+   "valueEn": "€4.175 bn",
+   "sub": {
+    "cs": "DEP + Horizon Europe do Chips JU, z toho 2,875 mld. na Chips for Europe Initiative (celkem 3,3 mld. EUR; > 85 % zavázáno)",
+    "en": "DEP + Horizon Europe to the Chips JU, incl. €2.875 bn for the Chips for Europe Initiative (€3.3 bn total; > 85% committed)"
+   },
+   "period": "2021–2027",
+   "src": "https://data.consilium.europa.eu/doc/document/ST-10094-2026-ADD-5/en/pdf",
+   "rel": "verified"
+  },
+  {
+   "id": "pl",
+   "org": {
+    "cs": "Chips JU – pilotní linky",
+    "en": "Chips JU – pilot lines"
+   },
+   "label": {
+    "cs": "Pilotní linky – veřejné financování",
+    "en": "Pilot lines – public funding"
+   },
+   "value": "3,7 mld. EUR",
+   "valueEn": "€3.7 bn",
+   "sub": {
+    "cs": "EU 1 831 mil. + národní 1 862 mil. EUR; 6 linek (FAMES, NanoIC, APECS, PIXEurope, WBG + kvantové); SEMI uvádí 5,1 mld. EUR vč. soukromých",
+    "en": "EU €1,831 M + national €1,862 M; 6 lines (FAMES, NanoIC, APECS, PIXEurope, WBG + quantum); SEMI counts €5.1 bn incl. private"
+   },
+   "period": "2024–2030",
+   "src": "https://data.consilium.europa.eu/doc/document/ST-10094-2026-ADD-5/en/pdf",
+   "rel": "verified"
+  },
+  {
+   "id": "ju26",
+   "org": {
+    "cs": "Chips JU – výzvy 2026",
+    "en": "Chips JU – calls 2026"
+   },
+   "label": {
+    "cs": "Výzvy Chips JU 2026",
+    "en": "Chips JU calls 2026"
+   },
+   "value": "~394 mil. EUR",
+   "valueEn": "~€394 M",
+   "sub": {
+    "cs": "Chips for Europe Initiative 8 výzev 215 mil. (AI chip demonstrátory, Pilot Federation, design, skills) + ECS R&I 10 výzev 179 mil. EUR",
+    "en": "Chips for Europe Initiative 8 calls €215 M (AI chip demonstrators, Pilot Federation, design, skills) + ECS R&I 10 calls €179 M"
+   },
+   "period": "2026",
+   "src": "https://chips-competence-centre.dtu.dk/-/media/websites/chips-competence-centre/library-files/presentations/2026/chips-ju-webinar-05-05-2026.pdf",
+   "rel": "estimated"
+  },
+  {
+   "id": "ipcei0",
+   "org": "IPCEI ME (2018)",
+   "label": {
+    "cs": "IPCEI Mikroelektronika – celkem",
+    "en": "IPCEI Microelectronics – total"
+   },
+   "value": "≈ 7,75 mld. EUR",
+   "valueEn": "≈ €7.75 bn",
+   "sub": {
+    "cs": "až 1,75 mld. EUR veřejné podpory + ≈ 6 mld. soukromých; 32 firem, DE/FR/IT/UK, Rakousko přistoupilo 2021 (až 146,5 mil. EUR); ukončeno 2024",
+    "en": "up to €1.75 bn public support + ≈ €6 bn private; 32 companies, DE/FR/IT/UK, Austria joined 2021 (up to €146.5 M); closed 2024"
+   },
+   "period": "2018–2024",
+   "src": "https://ec.europa.eu/commission/presscorner/detail/en/IP_18_6862",
+   "rel": "verified",
+   "tab": "ipcei"
+  },
+  {
+   "id": "ipcei1",
+   "org": "IPCEI ME/CT (2023)",
+   "label": {
+    "cs": "IPCEI ME/CT – celkem",
+    "en": "IPCEI ME/CT – total"
+   },
+   "value": "21,8 mld. EUR",
+   "valueEn": "€21.8 bn",
+   "sub": {
+    "cs": "8,1 mld. EUR veřejné podpory + 13,7 mld. EUR soukromých investic; 56 firem, 68 projektů, 14 států, přes 30 přidružených; dokončení 2032",
+    "en": "€8.1 bn public support + €13.7 bn private investment; 56 companies, 68 projects, 14 states, over 30 associated participants; completion 2032"
+   },
+   "period": "2023–2032",
+   "src": "https://ec.europa.eu/commission/presscorner/detail/en/ip_23_3087",
+   "rel": "verified",
+   "tab": "ipcei"
+  },
+  {
+   "id": "ipcei2",
+   "org": {
+    "cs": "IPCEI AST (v přípravě)",
+    "en": "IPCEI AST (in preparation)"
+   },
+   "label": {
+    "cs": "IPCEI AST – národní rámce",
+    "en": "IPCEI AST – national envelopes"
+   },
+   "value": "DE až 3,8 mld. EUR",
+   "valueEn": "DE up to €3.8 bn",
+   "sub": {
+    "cs": "17 států, koordinují DE/NL/FR; Německo: 35 firem, 14 projektů prenotifikováno 30. 6. 2026; AT výzva FFG 80 mil. EUR (rozhodnutí 11/2026); ES očekává > 1,4 mld. EUR; CZ výzva MPO do 31. 1. 2026 – schválení Komise čeká",
+    "en": "17 states, coordinated by DE/NL/FR; Germany: 35 companies, 14 projects pre-notified 30 Jun 2026; AT FFG call €80 M (decision Nov 2026); ES expects > €1.4 bn; CZ MPO call to 31 Jan 2026 – Commission approval pending"
+   },
+   "period": "2026–2027",
+   "src": "https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Pressemitteilungen/2026/07/20260701-ipcei-projekte-fuer-europa.html",
+   "rel": "verified",
+   "tab": "ipcei"
+  },
+  {
+   "id": "eic",
+   "org": "Horizon Europe · EIC STEP Scale Up",
+   "label": {
+    "cs": "EIC STEP Scale Up (polovodiče, kvantum)",
+    "en": "EIC STEP Scale Up (semis, quantum)"
+   },
+   "value": "300 mil. EUR / rok",
+   "valueEn": "€300 M / yr",
+   "sub": {
+    "cs": "equity 10–30 mil. EUR na firmu, 900 mil. EUR 2025–27 (2027: 290 mil.); EIC WP 2026 celkem > 1,4 mld. EUR; příjemci např. Axelera AI",
+    "en": "equity €10–30 M per company, €900 M 2025–27 (2027: €290 M); EIC WP 2026 > €1.4 bn in total; beneficiaries e.g. Axelera AI"
+   },
+   "period": "2025–2027",
+   "src": "https://www.horizon-europe.gouv.fr/eic-step-scale-41233",
+   "rel": "verified"
+  },
+  {
+   "id": "eib",
+   "org": "EIB Group · TechEU",
+   "label": {
+    "cs": "EIB – polovodiče a deep tech",
+    "en": "EIB – semiconductors & deep tech"
+   },
+   "value": "4,2 mld. EUR",
+   "valueEn": "€4.2 bn",
+   "sub": {
+    "cs": "schváleno pod TechEU 11/2025 (část balíku 17,7 mld.); přímé úvěry: NXP 1 mld. (2025), STMicroelectronics 1 mld. EUR (FR 270 + IT 730, podpis 12/2025–1/2026)",
+    "en": "approved under TechEU Nov 2025 (part of €17.7 bn package); direct loans: NXP €1 bn (2025), STMicroelectronics €1 bn (FR 270 + IT 730, signed Dec 2025–Jan 2026)"
+   },
+   "period": "2025–2026",
+   "src": "https://www.eib.org/en/press/all/2025-463-eib-group-endorses-eur17-7-billion-of-support-for-semiconductors-green-transition-energy-networks-and-social-housing",
+   "rel": "verified"
+  },
+  {
+   "id": "sa",
+   "org": {
+    "cs": "Státní podpora (čl. 107(3)(c)) – FOAK",
+    "en": "State aid (Art. 107(3)(c)) – FOAK"
+   },
+   "label": {
+    "cs": "Schválená státní podpora pro fabriky",
+    "en": "Approved state aid for fabs"
+   },
+   "value": "~31,5 mld. EUR",
+   "valueEn": "~€31.5 bn",
+   "sub": {
+    "cs": "7 rozhodnutí Komise do 12/2025 (ESMC 5 mld., Infineon Drážďany ~1 mld., ST Catania 2 mld., Silicon Box 1,3 mld., Crolles …); SEMI: FOAK/non‑FOAK investice 53,8 mld. EUR potvrzené/čekající",
+    "en": "7 Commission decisions to Dec 2025 (ESMC €5 bn, Infineon Dresden ~€1 bn, ST Catania €2 bn, Silicon Box €1.3 bn, Crolles …); SEMI: FOAK/non‑FOAK investment €53.8 bn confirmed/pending"
+   },
+   "period": "2024–2025",
+   "src": "https://www.semi.org/sites/semi.org/files/2025-11/SEMI_Chips_Act_Report_Full_Report.pdf",
+   "rel": "estimated"
+  },
+  {
+   "id": "ca2",
+   "org": {
+    "cs": "Chips Act 2.0 – COM(2026) 504 (3. 6. 2026)",
+    "en": "Chips Act 2.0 – COM(2026) 504 (3 Jun 2026)"
+   },
+   "label": {
+    "cs": "Chips Act 2.0 – financování",
+    "en": "Chips Act 2.0 – funding"
+   },
+   "value": "bez obálky",
+   "valueEn": "no envelope yet",
+   "sub": {
+    "cs": "návrh bez vlastního rozpočtu – strategické projekty přes European Competitiveness Fund (VFR 2028–34); pracovní odhad 120 mld. EUR veřejných + soukromých do 2035, vč. ~30 mld. EUR AI foundry; EP ITRE zpravodaj O. Schenk (od 14. 9. 2026)",
+    "en": "proposal without its own budget – strategic projects via the European Competitiveness Fund (MFF 2028–34); working estimate €120 bn public + private by 2035, incl. ~€30 bn AI foundry; EP ITRE rapporteur O. Schenk (since 14 Sep 2026)"
+   },
+   "period": "2026–2035",
+   "src": "https://www.europeaneconomics.com/en/european-chips-act/",
+   "rel": "check"
+  },
+  {
+   "id": "q",
+   "org": {
+    "cs": "Chips JU – kvantové čipy",
+    "en": "Chips JU – quantum chips"
+   },
+   "label": {
+    "cs": "Kvantové čipy (Chips JU)",
+    "en": "Quantum chips (Chips JU)"
+   },
+   "value": "200 mil. EUR",
+   "valueEn": "€200 M",
+   "sub": {
+    "cs": "6 vybraných projektů (4/2025); kvantové pilotní linky vč. CHAMP‑ION (CZ účast)",
+    "en": "6 projects selected (Apr 2025); quantum pilot lines incl. CHAMP‑ION (CZ participation)"
+   },
+   "period": "2025–2030",
+   "src": "https://www.embedded.com/a-brief-overview-of-the-eu-chips-act/",
+   "rel": "estimated"
+  }
+ ]
+}
