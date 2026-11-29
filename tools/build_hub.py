@@ -96,7 +96,7 @@ HOWTO = [
   'period': L3('model 2026', 'model 2026', 'Modell 2026'),
   'src': L3('Silicon Atlas (CNSC) – sešit kritických uzlů a tras', 'Silicon Atlas (CNSC) – critical nodes & routes workbook', 'Silicon Atlas (CNSC) – Arbeitsmappe kritische Knoten und Routen'),
   'read': _rd('atlas.json')},
- {'layer': L3('Přehled trhu a investice EU (záložka Přehled)', 'Market overview and EU investment (Overview tab)', 'Marktüberblick und EU-Investitionen (Tab Überblick)'),
+ {'layer': L3('Trh a investice EU (záložka Investice)', 'Market and EU investment (Investment tab)', 'Markt und EU-Investitionen (Tab Investitionen)'),
   'period': L3('trh 2025 (finální) + výhled 2026; Chips Act 1.0, Chips JU, IPCEI', 'market 2025 (final) + 2026 outlook; Chips Act 1.0, Chips JU, IPCEI', 'Markt 2025 (final) + Ausblick 2026; Chips Act 1.0, Chips JU, IPCEI'),
   'src': L3('WSTS, Gartner, SEMI; Komise a Chips JU (u každé dlaždice odkaz)', 'WSTS, Gartner, SEMI; Commission and Chips JU (link on every tile)', 'WSTS, Gartner, SEMI; Kommission und Chips JU (Link auf jeder Kachel)'),
   'read': gr['meta']['updated']},
