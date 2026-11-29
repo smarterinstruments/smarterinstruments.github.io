@@ -576,14 +576,14 @@ function esraCountry(a2, tr) { const l = (IDX.esra && IDX.esra.byCountry[a2]) ||
 function astLine(r, tr) { return r.ipcei_ast ? `<div class="seglist">${esc(tr.ipceiAst)}: <b>${fmt(r.ipcei_ast)}</b> · ${esc(tr.ipceiAstNote)}</div>` : ''; }
 function cccLine(a2, tr) { const cs = POINTS.points.filter(p => p.l === 'ccc' && p.a2 === a2); return cs.length ? `<div class="seglist" style="margin-top:4px"><b>${esc(tr.cccLine)}:</b> ${cs.map(c => esc(c.n) + (c.host ? ' (' + esc(c.host) + ')' : '')).join(' · ')}</div>` : ''; }
 const gmaps = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
-const gearth = (lat, lon, d) => `https://earth.google.com/web/@${lat},${lon},0a,${d || 2500}d,35y,0h,45t,0r`;
+const gearth = (lat, lon, d, q) => `https://earth.google.com/web/${q ? 'search/' + encodeURIComponent(q).replace(/%20/g, '+') + '/' : ''}@${lat},${lon},0a,${d || 2500}d,35y,0h,45t,0r`;
 function linkRow(p, primary) {   // primary = {href} | {act:true, label} ; Google links by name + city (Maps) and coordinates (Earth)
   const tr = T[LANG]; const L = [];
   if (primary && primary.act) L.push(`<a href="#" data-act="1" data-t='${esc(JSON.stringify({ kind: 'poi', id: p.id }))}'>${esc(primary.label)}</a>`);
   else if (p.u && !/cordis\.europa\.eu/.test(p.u)) L.push(`<a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(tr.lk.web)} ↗</a>`);
   if (p.l === 'ipcei' && p.members) { const ms = p.members.slice(0, 6); L.push(...ms.map(m => `<a href="${gmaps(m.n + ', ' + p.city)}" target="_blank" rel="noopener" title="Google Maps"><span class="mem">${esc(m.n.length > 28 ? m.n.slice(0, 26) + '…' : m.n)}</span> ↗</a>`)); }
   else if (p.lat != null) L.push(`<a href="${p.l === 'cn' ? gmaps(p.lat + ',' + p.lon) : gmaps(p.n + ', ' + p.city)}" target="_blank" rel="noopener">${esc(tr.lk.maps)} ↗</a>`);
-  if (p.lat != null) L.push(`<a href="${gearth(p.lat, p.lon, p.approx || p.l === 'ipcei' || p.l === 'cn' ? 4000 : 1200)}" target="_blank" rel="noopener">${esc(tr.lk.earth)} ↗</a>`);
+  if (p.lat != null) L.push(`<a href="${gearth(p.lat, p.lon, p.approx || p.l === 'ipcei' || p.l === 'cn' ? 4000 : 1200, p.l === 'cn' || p.l === 'ipcei' ? p.city : p.n + ', ' + p.city)}" target="_blank" rel="noopener">${esc(tr.lk.earth)} ↗</a>`);
   const hint = pinned ? (pinned.touch ? '' : `<div class="act">${esc(tr.lk.unpin)}</div>`) : `<div class="act">${esc(tr.lk.pin)}</div>`;
   return `<div class="links">${L.join('')}</div>${hint}`;
 }

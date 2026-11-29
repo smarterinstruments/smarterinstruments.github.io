@@ -906,8 +906,10 @@
    "geo": [
     {
      "c": "Santa Clara",
-     "lat": 37.3541,
-     "lon": -121.9552
+     "lat": 37.37054,
+     "lon": -121.96708,
+     "addr": "NVIDIA Endeavor, 2788 San Tomas Expy",
+     "approx": false
     }
    ]
   },
@@ -941,8 +943,10 @@
    "geo": [
     {
      "c": "Suwon",
-     "lat": 37.2636,
-     "lon": 127.0286
+     "lat": 37.25729,
+     "lon": 127.05209,
+     "addr": "Samsung Digital City",
+     "approx": false
     }
    ]
   },
@@ -976,8 +980,10 @@
    "geo": [
     {
      "c": "Icheon",
-     "lat": 37.272,
-     "lon": 127.435
+     "lat": 37.25014,
+     "lon": 127.48207,
+     "addr": "SK hynix Icheon campus",
+     "approx": false
     }
    ]
   },
@@ -1021,8 +1027,10 @@
    "geo": [
     {
      "c": "Santa Clara",
-     "lat": 37.3541,
-     "lon": -121.9552
+     "lat": 37.38783,
+     "lon": -121.96337,
+     "addr": "Robert Noyce Building, 2200 Mission College Blvd",
+     "approx": false
     }
    ]
   },
@@ -1056,8 +1064,10 @@
    "geo": [
     {
      "c": "Boise",
-     "lat": 43.615,
-     "lon": -116.2023
+     "lat": 43.52748,
+     "lon": -116.1444,
+     "addr": "8000 S Federal Way",
+     "approx": false
     }
    ]
   },
@@ -1091,8 +1101,10 @@
    "geo": [
     {
      "c": "San Diego",
-     "lat": 32.7157,
-     "lon": -117.1611
+     "lat": 32.89594,
+     "lon": -117.19582,
+     "addr": "5775 Morehouse Dr",
+     "approx": false
     }
    ]
   },
@@ -1115,8 +1127,10 @@
    "geo": [
     {
      "c": "Palo Alto",
-     "lat": 37.4419,
-     "lon": -122.143
+     "lat": 37.39903,
+     "lon": -122.14442,
+     "addr": "3421 Hillview Ave",
+     "approx": false
     }
    ]
   },
@@ -1139,8 +1153,10 @@
    "geo": [
     {
      "c": "Santa Clara",
-     "lat": 37.3541,
-     "lon": -121.9552
+     "lat": 37.38296,
+     "lon": -121.97038,
+     "addr": "2485 Augustine Dr",
+     "approx": false
     }
    ]
   },
@@ -1167,8 +1183,10 @@
    "geo": [
     {
      "c": "Cupertino",
-     "lat": 37.323,
-     "lon": -122.0322
+     "lat": 37.33168,
+     "lon": -122.00828,
+     "addr": "Apple Park",
+     "approx": false
     }
    ]
   },
@@ -1206,8 +1224,10 @@
    "geo": [
     {
      "c": "Hsinchu",
-     "lat": 24.8138,
-     "lon": 120.9675
+     "lat": 24.77292,
+     "lon": 121.01275,
+     "addr": "TSMC HQ / Fab 12A, Hsinchu Science Park",
+     "approx": false
     }
    ]
   },
@@ -1241,8 +1261,10 @@
    "geo": [
     {
      "c": "Dallas",
-     "lat": 32.7767,
-     "lon": -96.797
+     "lat": 32.9295,
+     "lon": -96.74839,
+     "addr": "TI campus, TI Boulevard",
+     "approx": false
     }
    ]
   },
@@ -1287,8 +1309,10 @@
    "geo": [
     {
      "c": "Scottsdale",
-     "lat": 33.4942,
-     "lon": -111.9261
+     "lat": 33.51945,
+     "lon": -111.88912,
+     "addr": "5701 N Pima Rd",
+     "approx": false
     }
    ]
   },
@@ -1323,8 +1347,10 @@
    "geo": [
     {
      "c": "Veldhoven",
-     "lat": 51.419,
-     "lon": 5.405
+     "lat": 51.40322,
+     "lon": 5.41437,
+     "addr": "De Run 6501",
+     "approx": false
     }
    ]
   },
@@ -1369,8 +1395,10 @@
    "geo": [
     {
      "c": "Neubiberg",
-     "lat": 48.077,
-     "lon": 11.661
+     "lat": 48.07877,
+     "lon": 11.61714,
+     "addr": "Am Campeon",
+     "approx": false
     }
    ]
   },
@@ -1407,8 +1435,10 @@
    "geo": [
     {
      "c": "Geneva",
-     "lat": 46.2044,
-     "lon": 6.1432
+     "lat": 46.16473,
+     "lon": 6.10158,
+     "addr": "39 Chemin du Champ-des-Filles, Plan-les-Ouates",
+     "approx": false
     }
    ]
   },
@@ -1446,8 +1476,10 @@
    "geo": [
     {
      "c": "Eindhoven",
-     "lat": 51.4416,
-     "lon": 5.4697
+     "lat": 51.40889,
+     "lon": 5.46039,
+     "addr": "High Tech Campus 60",
+     "approx": false
     }
    ]
   },
@@ -1484,8 +1516,10 @@
    "geo": [
     {
      "c": "Dresden",
-     "lat": 51.0504,
-     "lon": 13.7373
+     "lat": 51.12994,
+     "lon": 13.74615,
+     "addr": "ESMC site, Dresden-Klotzsche",
+     "approx": false
     }
    ]
   },
@@ -1522,13 +1556,17 @@
    "geo": [
     {
      "c": "Singapore",
-     "lat": 1.3521,
-     "lon": 103.8198
+     "lat": 1.36054,
+     "lon": 103.9279,
+     "addr": "20 Tampines Industrial Ave 3",
+     "approx": false
     },
     {
      "c": "Novara",
      "lat": 45.4469,
-     "lon": 8.6222
+     "lon": 8.6222,
+     "addr": null,
+     "approx": true
     }
    ]
   },
@@ -1566,13 +1604,17 @@
    "geo": [
     {
      "c": "Malta NY",
-     "lat": 42.9712,
-     "lon": -73.7937
+     "lat": 42.97076,
+     "lon": -73.75654,
+     "addr": "Fab 8, Luther Forest",
+     "approx": false
     },
     {
      "c": "Dresden",
-     "lat": 51.0504,
-     "lon": 13.7373
+     "lat": 51.12869,
+     "lon": 13.71538,
+     "addr": "Fab 1, Wilschdorfer Landstraße",
+     "approx": false
     }
    ]
   },
@@ -1600,8 +1642,10 @@
    "geo": [
     {
      "c": "Manchester NH",
-     "lat": 42.9956,
-     "lon": -71.4548
+     "lat": 42.93962,
+     "lon": -71.44522,
+     "addr": "955 Perimeter Rd",
+     "approx": false
     }
    ]
   }
