@@ -318,6 +318,49 @@
    "repo": "https://github.com/smarterinstruments/smarterinstruments.github.io"
   },
   {
+   "id": "SI",
+   "a2": "SI",
+   "level": "country",
+   "name": {
+    "cs": "Slovinsko",
+    "en": "Slovenia",
+    "de": "Slowenien"
+   },
+   "host": {
+    "cs": "Slovinsko (CNSC rešerše, před validací partnera)",
+    "en": "Slovenia (CNSC research, before partner validation)",
+    "de": "Slowenien (CNSC-Recherche, vor Partnerprüfung)"
+   },
+   "status": "preview",
+   "public": true,
+   "edition": "preview 1",
+   "updated": "2026-11-29",
+   "orgs": 45,
+   "active31": 7,
+   "news": 14,
+   "events": 0,
+   "ipcei": 2,
+   "batches": 5,
+   "group": null,
+   "workbook": "Slovenia_Radar_komplet_v2.xlsx",
+   "seg": {
+    "ecosystem": 12,
+    "design": 3,
+    "equipment": 1,
+    "metrology": 3,
+    "subsystems": 8,
+    "distribution": 6,
+    "software": 1,
+    "fab": 1,
+    "downstream": 8,
+    "materials": 2
+   },
+   "url": "https://smarterinstruments.github.io/si/",
+   "preview": "hub",
+   "verified": 45,
+   "repo": "https://github.com/smarterinstruments/smarterinstruments.github.io"
+  },
+  {
    "id": "CA",
    "a2": "CA",
    "level": "country",
