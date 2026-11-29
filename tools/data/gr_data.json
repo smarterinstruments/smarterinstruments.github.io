@@ -902,6 +902,13 @@
      },
      "src": "https://www.allaboutcircuits.com/news/recent-semiconductor-deals-reflect-uptick-in-ai-quantum-development/"
     }
+   ],
+   "geo": [
+    {
+     "c": "Santa Clara",
+     "lat": 37.3541,
+     "lon": -121.9552
+    }
    ]
   },
   {
@@ -930,6 +937,13 @@
      "src": "",
      "rel": "check"
     }
+   ],
+   "geo": [
+    {
+     "c": "Suwon",
+     "lat": 37.2636,
+     "lon": 127.0286
+    }
    ]
   },
   {
@@ -957,6 +971,13 @@
      },
      "src": "https://semiengineering.com/annual-global-ic-fabs-and-facilities-report/",
      "rel": "estimated"
+    }
+   ],
+   "geo": [
+    {
+     "c": "Icheon",
+     "lat": 37.272,
+     "lon": 127.435
     }
    ]
   },
@@ -996,6 +1017,13 @@
      "src": "https://tech-insider.org/de/tsmc-dresden-esmc-intel-magdeburg-2026/",
      "rel": "estimated"
     }
+   ],
+   "geo": [
+    {
+     "c": "Santa Clara",
+     "lat": 37.3541,
+     "lon": -121.9552
+    }
    ]
   },
   {
@@ -1023,6 +1051,13 @@
      },
      "src": "https://tele.net.in/manufacturing-momentum-india-seeks-to-strengthen-its-semiconductor-value-chain-with-fresh-investments/",
      "rel": "estimated"
+    }
+   ],
+   "geo": [
+    {
+     "c": "Boise",
+     "lat": 43.615,
+     "lon": -116.2023
     }
    ]
   },
@@ -1052,6 +1087,13 @@
      "src": "https://www.allaboutcircuits.com/news/its-been-a-busy-summer-for-semiconductor-acquisitions/",
      "rel": "estimated"
     }
+   ],
+   "geo": [
+    {
+     "c": "San Diego",
+     "lat": 32.7157,
+     "lon": -117.1611
+    }
    ]
   },
   {
@@ -1069,7 +1111,14 @@
    "revSrc": "https://www.gartner.com/en/newsroom/press-releases/2026-01-12-gartner-says-worldwide-semiconductor-revenue-grew-21-percent-in-2025",
    "rel": "verified",
    "scope": "World",
-   "moves": []
+   "moves": [],
+   "geo": [
+    {
+     "c": "Palo Alto",
+     "lat": 37.4419,
+     "lon": -122.143
+    }
+   ]
   },
   {
    "n": "AMD",
@@ -1086,7 +1135,14 @@
    "revSrc": "https://www.gartner.com/en/newsroom/press-releases/2026-01-12-gartner-says-worldwide-semiconductor-revenue-grew-21-percent-in-2025",
    "rel": "verified",
    "scope": "World",
-   "moves": []
+   "moves": [],
+   "geo": [
+    {
+     "c": "Santa Clara",
+     "lat": 37.3541,
+     "lon": -121.9552
+    }
+   ]
   },
   {
    "n": "Apple",
@@ -1107,7 +1163,14 @@
    "note": {
     "cs": "vlastní čipy (Apple silicon)",
     "en": "in-house chips (Apple silicon)"
-   }
+   },
+   "geo": [
+    {
+     "c": "Cupertino",
+     "lat": 37.323,
+     "lon": -122.0322
+    }
+   ]
   },
   {
    "n": "TSMC",
@@ -1139,7 +1202,14 @@
    "note": {
     "cs": "Tržby 2025 doplnit z výroční zprávy TSMC (není ve vendor rankingu Gartner)",
     "en": "Add 2025 revenue from TSMC annual report (not in Gartner vendor ranking)"
-   }
+   },
+   "geo": [
+    {
+     "c": "Hsinchu",
+     "lat": 24.8138,
+     "lon": 120.9675
+    }
+   ]
   },
   {
    "n": "Texas Instruments",
@@ -1166,6 +1236,13 @@
      },
      "src": "https://www.spacedaily.com/afp/260204132641.3ehr2gny.html",
      "rel": "verified"
+    }
+   ],
+   "geo": [
+    {
+     "c": "Dallas",
+     "lat": 32.7767,
+     "lon": -96.797
     }
    ]
   },
@@ -1206,6 +1283,13 @@
      "src": "https://www.allaboutcircuits.com/news/its-been-a-busy-summer-for-semiconductor-acquisitions/",
      "rel": "verified"
     }
+   ],
+   "geo": [
+    {
+     "c": "Scottsdale",
+     "lat": 33.4942,
+     "lon": -111.9261
+    }
    ]
   },
   {
@@ -1234,6 +1318,13 @@
      },
      "src": "https://bits-chips.com/?p=231717",
      "rel": "estimated"
+    }
+   ],
+   "geo": [
+    {
+     "c": "Veldhoven",
+     "lat": 51.419,
+     "lon": 5.405
     }
    ]
   },
@@ -1274,6 +1365,13 @@
      "src": "https://www.allaboutcircuits.com/news/ti-to-acquire-silicon-labs-plus-other-new-semiconductor-world/",
      "rel": "verified"
     }
+   ],
+   "geo": [
+    {
+     "c": "Neubiberg",
+     "lat": 48.077,
+     "lon": 11.661
+    }
    ]
   },
   {
@@ -1304,6 +1402,13 @@
      },
      "src": "https://finance.yahoo.com/news/stmicroelectronics-q4-earnings-call-highlights-101736031.html",
      "rel": "verified"
+    }
+   ],
+   "geo": [
+    {
+     "c": "Geneva",
+     "lat": 46.2044,
+     "lon": 6.1432
     }
    ]
   },
@@ -1337,7 +1442,14 @@
    "note": {
     "cs": "Tržby FY2025 doplnit z výroční zprávy NXP",
     "en": "Add FY2025 revenue from NXP annual report"
-   }
+   },
+   "geo": [
+    {
+     "c": "Eindhoven",
+     "lat": 51.4416,
+     "lon": 5.4697
+    }
+   ]
   },
   {
    "n": "ESMC (TSMC · Bosch · Infineon · NXP)",
@@ -1367,6 +1479,13 @@
      },
      "src": "https://tech-insider.org/de/tsmc-dresden-esmc-intel-magdeburg-2026/",
      "rel": "verified"
+    }
+   ],
+   "geo": [
+    {
+     "c": "Dresden",
+     "lat": 51.0504,
+     "lon": 13.7373
     }
    ]
   },
@@ -1398,6 +1517,18 @@
      },
      "src": "https://www.gtai.de/de/trade/eu/branchen/investitionsvorhaben-in-europas-halbleiterindustrie-1890986",
      "rel": "verified"
+    }
+   ],
+   "geo": [
+    {
+     "c": "Singapore",
+     "lat": 1.3521,
+     "lon": 103.8198
+    },
+    {
+     "c": "Novara",
+     "lat": 45.4469,
+     "lon": 8.6222
     }
    ]
   },
@@ -1431,6 +1562,18 @@
      "src": "https://embeddedcomputing.com/technology/processing/semiconductor-ip/semiconductor-ma-heats-up-early-in-2026-more-to-come",
      "rel": "estimated"
     }
+   ],
+   "geo": [
+    {
+     "c": "Malta NY",
+     "lat": 42.9712,
+     "lon": -73.7937
+    },
+    {
+     "c": "Dresden",
+     "lat": 51.0504,
+     "lon": 13.7373
+    }
    ]
   },
   {
@@ -1453,7 +1596,14 @@
    "note": {
     "cs": "Doplnit evropské pobočky z webu firmy (vrstva non-EU korporací)",
     "en": "Add European sites from company web (non-EU corporations layer)"
-   }
+   },
+   "geo": [
+    {
+     "c": "Manchester NH",
+     "lat": 42.9956,
+     "lon": -71.4548
+    }
+   ]
   }
  ],
  "startups": [
@@ -1492,7 +1642,9 @@
    },
    "src": "https://sifted.eu/articles/axelera-ai-inference-250m-raise",
    "rel": "verified",
-   "scope": "EU"
+   "scope": "EU",
+   "lat": 51.4416,
+   "lon": 5.4697
   },
   {
    "n": "Euclyd",
@@ -1520,7 +1672,9 @@
    },
    "src": "https://siliconangle.com/2026/09/15/euclyd-raises-230m-to-develop-chips-for-ai-agents/",
    "rel": "verified",
-   "scope": "EU"
+   "scope": "EU",
+   "lat": 51.411,
+   "lon": 5.458
   },
   {
    "n": "SiPearl",
@@ -1553,7 +1707,9 @@
    },
    "src": "https://semiengineering.com/startup-funding-q3-2025/",
    "rel": "verified",
-   "scope": "EU"
+   "scope": "EU",
+   "lat": 48.947,
+   "lon": 2.146
   },
   {
    "n": "Openchip",
@@ -1581,7 +1737,9 @@
    },
    "src": "https://www.eu-startups.com/2026/06/spains-openchip-lands-e115-million-sett-investment-to-strengthen-europes-semiconductor-capabilities/",
    "rel": "verified",
-   "scope": "EU"
+   "scope": "EU",
+   "lat": 41.3874,
+   "lon": 2.1686
   },
   {
    "n": "VSORA",
@@ -1612,7 +1770,9 @@
    },
    "src": "https://dealflowfrance.substack.com/p/dealflow-france-22-fidji-simo-joins",
    "rel": "estimated",
-   "scope": "EU"
+   "scope": "EU",
+   "lat": 48.813,
+   "lon": 2.236
   },
   {
    "n": "Semron",
@@ -1641,7 +1801,9 @@
    },
    "src": "https://computecompass.com/technologies/ai-accelerators/",
    "rel": "verified",
-   "scope": "EU"
+   "scope": "EU",
+   "lat": 51.0504,
+   "lon": 13.7373
   },
   {
    "n": "Innatera",
@@ -1667,7 +1829,9 @@
    },
    "src": "https://www.businesswire.com/news/home/20250918874043/en/",
    "rel": "estimated",
-   "scope": "EU"
+   "scope": "EU",
+   "lat": 52.0365,
+   "lon": 4.325
   },
   {
    "n": "Fortaegis",
@@ -1693,7 +1857,9 @@
    },
    "src": "https://bits-chips.com/?p=231717",
    "rel": "estimated",
-   "scope": "EU"
+   "scope": "EU",
+   "lat": 52.3676,
+   "lon": 4.9041
   },
   {
    "n": "CamGraPhIC",
@@ -1725,7 +1891,9 @@
    },
    "src": "https://www.eu-startups.com/2026/06/spains-openchip-lands-e115-million-sett-investment-to-strengthen-europes-semiconductor-capabilities/",
    "rel": "estimated",
-   "scope": "EU"
+   "scope": "EU",
+   "lat": 43.7228,
+   "lon": 10.4017
   },
   {
    "n": "QuantWare",
@@ -1753,7 +1921,9 @@
    },
    "src": "https://nltimes.nl/2026/02/24/eindhovens-axelera-ai-raises-eu211-million-energy-efficient-ai-chips",
    "rel": "estimated",
-   "scope": "EU"
+   "scope": "EU",
+   "lat": 52.0116,
+   "lon": 4.3571
   },
   {
    "n": "Codasip",
@@ -1779,7 +1949,9 @@
    },
    "src": "",
    "rel": "check",
-   "scope": "EU"
+   "scope": "EU",
+   "lat": 49.1951,
+   "lon": 16.6068
   },
   {
    "n": "Tropic Square",
@@ -1813,7 +1985,9 @@
    },
    "src": "",
    "rel": "check",
-   "scope": "EU"
+   "scope": "EU",
+   "lat": 50.0755,
+   "lon": 14.4378
   },
   {
    "n": "Olix",
@@ -1845,7 +2019,9 @@
    },
    "src": "https://pitchbook.com/news/articles/olix-raises-europes-largest-chip-round-at-3-3b-valuation",
    "rel": "verified",
-   "scope": "World"
+   "scope": "World",
+   "lat": 51.5072,
+   "lon": -0.1276
   },
   {
    "n": "Kandou",
@@ -1871,7 +2047,9 @@
    },
    "src": "https://ca.finance.yahoo.com/news/european-semiconductor-startups-cash-vcs-113636548.html",
    "rel": "verified",
-   "scope": "World"
+   "scope": "World",
+   "lat": 46.5197,
+   "lon": 6.6323
   }
  ],
  "movers": [
