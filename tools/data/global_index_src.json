@@ -644,25 +644,36 @@
     "de": "China"
    },
    "host": {
-    "cs": "dávky Gemini 01–03 (CNSC rešerše)",
-    "en": "Gemini batches 01–03 (CNSC research)",
-    "de": "Gemini-Lieferungen 01–03 (CNSC-Recherche)"
+    "cs": "Čína (CNSC rešerše, před validací partnera)",
+    "en": "China (CNSC research, before partner validation)",
+    "de": "China (CNSC-Recherche, vor Partnerprüfung)"
    },
-   "status": "collecting",
-   "public": false,
-   "edition": "intake 2026-11-17",
-   "updated": "2026-11-17",
-   "orgs": 30,
-   "active31": 28,
-   "news": 30,
-   "events": null,
+   "status": "preview",
+   "public": true,
+   "edition": "preview 1",
+   "updated": "2026-11-30",
+   "orgs": 145,
+   "active31": 34,
+   "news": 85,
+   "events": 0,
    "ipcei": null,
-   "batches": 3,
+   "batches": 13,
    "group": null,
-   "workbook": "China_Radar_batches_2026-11-17.xlsx",
-   "seg": {},
-   "url": "https://claude.ai/artifact/JBzoVNdjb1xcVBJepXVPkQ",
-   "preview": "hub"
+   "workbook": "China_Radar_komplet_v2_1.xlsx",
+   "seg": {
+    "fab": 51,
+    "design": 41,
+    "equipment": 19,
+    "metrology": 5,
+    "subsystems": 1,
+    "materials": 10,
+    "ecosystem": 12,
+    "distribution": 6
+   },
+   "url": "https://smarterinstruments.github.io/cn/",
+   "preview": "hub",
+   "verified": 145,
+   "repo": "https://github.com/smarterinstruments/smarterinstruments.github.io"
   },
   {
    "id": "SG",
