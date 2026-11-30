@@ -137,12 +137,13 @@
    "l": "ccc",
    "id": "kiip",
    "n": "KIIP",
-   "host": "EIS",
+   "host": "Metrosert",
    "city": "Tallinn",
    "a2": "EE",
    "lat": 59.44,
    "lon": 24.75,
-   "u": "https://kiip.ee/en/"
+   "u": "https://kiip.ee/en/",
+   "note": "hosted at Metrosert; partners EETL, EIS (kiip.ee)"
   },
   {
    "l": "ccc",
