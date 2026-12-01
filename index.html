@@ -23,7 +23,7 @@
   color-scheme:dark;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}#h2cards,#aud,#howto,#about,#mapbox{scroll-margin-top:12px}.jump{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:13px;margin:4px 0 10px}.jump span{color:var(--muted)}.jump a{color:var(--blue);font-weight:600;text-decoration:none;white-space:nowrap}.jump a:hover{text-decoration:underline}
+html{scroll-behavior:smooth}#h2cards,#aud,#howto,#about,#mapbox{scroll-margin-top:12px}.jump{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:13px;margin:4px 0 10px}.secnav{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:13px;margin:-2px 0 10px}.secnav a{color:var(--blue);font-weight:600;text-decoration:none;white-space:nowrap}.secnav a:hover{text-decoration:underline}.secnav span{color:var(--muted)}.jump span{color:var(--muted)}.jump a{color:var(--blue);font-weight:600;text-decoration:none;white-space:nowrap}.jump a:hover{text-decoration:underline}
 body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.4;font-size:15px;-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top,0px)}
 a{color:var(--blue)}
 .wrap{max-width:1180px;margin:0 auto;padding:18px 16px 40px}
@@ -285,7 +285,7 @@ const T = {
     hint: 'Najeďte na zemi · klik otevře živý radar · zoom kolečkem nebo + / −, posun tažením se stisknutým levým tlačítkem', clickOpen: 'Klik → plný radar', clickZoom: 'Klik → regionální radary', tapAgain: 'Klepněte znovu → otevřít',
     parentLine: n => `${n} regionální radary`, topSeg: 'Největší segmenty', verified: 'ověřeno', internal: 'interní náhled – zatím bez veřejné stránky',
     legendTracked: 'radar v provozu / náhled', legendPilot: 'interní pilot', legendParent: 'země s regionálními radary', legendNone: 'zatím bez radaru', legendCcc: 'členský stát s kompetenčním centrem (bez radaru)', cccLine: 'Kompetenční centrum Chips Act', legendCollect: 'sběr dat – dávky přijaty', h2collect: 'Ve sběru dat', collectLine: (n,b) => `${n} organizací ve ${b} dávkách`, collectNote: 'Dávky zpracovány do čistého sešitu; radar vznikne po doplnění zdrojů a validaci partnerem.', noAction: 'Radar zatím není otevřený', previewLine: 'Interní náhled radaru sestaven (rozcestník 32 zemí)', inCollect: 've sběru dat',
-    jumpH: 'Na stránce:', jump: [['#mapbox','Mapa'],['#h2cards','Sledované regiony'],['#aud','Komu je radar určen'],['#howto','Jak číst'],['#about','Jak radar vzniká']],
+    secTop: 'Nahoru', secIn: 'Sekce:', jumpH: 'Na stránce:', jump: [['#mapbox','Mapa'],['#h2cards','Sledované regiony'],['#aud','Komu je radar určen'],['#howto','Jak číst'],['#about','Jak radar vzniká']],
     audH: 'Komu je Global Radar určen', audSet: 'Nastavit jako mou roli', audSetOn: 'Moje role', audLede: 'Jeden veřejný, týdně aktualizovaný obraz polovodičového hodnotového řetězce – kdo je kde, co se investuje a kde jsou slabá místa. Každé číslo má zdroj a rok; jen veřejné zdroje, žádná osobní data.',
     aud: [
       ['Veřejná správa a tvůrci politik', 'MPO, CzechInvest, národní agentury, DG CONNECT, Chips JU: kde Evropa stojí proti světu – hráči, veřejné i soukromé investice, IPCEI, kritické uzly. Podklad pro Chips Act 2.0 a národní strategie.', [['overview','Investice'],['ipcei','IPCEI'],['nodes','Kritické uzly']], 'policy'],
@@ -320,7 +320,7 @@ const T = {
     hint: 'Hover a country · click opens the live radar · zoom with the wheel or + / −, drag with the left button to pan', clickOpen: 'Click → full radar', clickZoom: 'Click → regional radars', tapAgain: 'Tap again → open',
     parentLine: n => `${n} regional radars`, topSeg: 'Largest segments', verified: 'verified', internal: 'internal preview – no public page yet',
     legendTracked: 'radar live / preview', legendPilot: 'internal pilot', legendParent: 'country with regional radars', legendNone: 'no radar yet', legendCcc: 'member state with a competence centre (no radar)', cccLine: 'Chips Act competence centre', legendCollect: 'data collection – batches received', h2collect: 'In data collection', collectLine: (n,b) => `${n} organisations in ${b} batches`, collectNote: 'Batches processed into a clean workbook; the radar follows once sources are added and a partner has validated.', noAction: 'Radar not open yet', previewLine: 'Internal radar preview built (hub of 32 countries)', inCollect: 'in data collection',
-    jumpH: 'On this page:', jump: [['#mapbox','Map'],['#h2cards','Tracked regions'],['#aud','Who the Radar is for'],['#howto','How to read'],['#about','How it is made']],
+    secTop: 'Top', secIn: 'Section:', jumpH: 'On this page:', jump: [['#mapbox','Map'],['#h2cards','Tracked regions'],['#aud','Who the Radar is for'],['#howto','How to read'],['#about','How it is made']],
     audH: 'Who the Global Radar is for', audSet: 'Set as my role', audSetOn: 'My role', audLede: 'One public, weekly-updated picture of the semiconductor value chain – who is where, what is being invested and where the weak points are. Every figure carries a source and year; public sources only, no personal data.',
     aud: [
       ['Public administration and policy makers', 'Ministries, investment agencies, DG CONNECT, Chips JU: where Europe stands against the world – players, public and private investment, IPCEI, critical nodes. Input for Chips Act 2.0 and national strategies.', [['overview','Investment'],['ipcei','IPCEI'],['nodes','Critical nodes']], 'policy'],
@@ -355,7 +355,7 @@ const T = {
     hint: 'Land überfahren · Klick öffnet den Live-Radar · Zoom mit Mausrad oder + / −, Ziehen mit gedrückter linker Taste verschiebt', clickOpen: 'Klick → vollständiger Radar', clickZoom: 'Klick → regionale Radare', tapAgain: 'Erneut tippen → öffnen',
     parentLine: n => `${n} regionale Radare`, topSeg: 'Größte Segmente', verified: 'verifiziert', internal: 'interne Vorschau – noch keine öffentliche Seite',
     legendTracked: 'Radar live / Vorschau', legendPilot: 'interner Pilot', legendParent: 'Land mit regionalen Radaren', legendNone: 'noch kein Radar', legendCcc: 'Mitgliedstaat mit Kompetenzzentrum (ohne Radar)', cccLine: 'Chips-Act-Kompetenzzentrum', legendCollect: 'Datenerhebung – Lieferungen eingegangen', h2collect: 'In Datenerhebung', collectLine: (n,b) => `${n} Organisationen in ${b} Lieferungen`, collectNote: 'Lieferungen in eine bereinigte Arbeitsmappe überführt; der Radar folgt nach Ergänzung der Quellen und Partnervalidierung.', noAction: 'Radar noch nicht geöffnet', previewLine: 'Interne Radar-Vorschau erstellt (Übersicht 32 Länder)', inCollect: 'in Datenerhebung',
-    jumpH: 'Auf dieser Seite:', jump: [['#mapbox','Karte'],['#h2cards','Erfasste Regionen'],['#aud','Für wen'],['#howto','Wie man liest'],['#about','Wie er entsteht']],
+    secTop: 'Nach oben', secIn: 'Abschnitt:', jumpH: 'Auf dieser Seite:', jump: [['#mapbox','Karte'],['#h2cards','Erfasste Regionen'],['#aud','Für wen'],['#howto','Wie man liest'],['#about','Wie er entsteht']],
     audH: 'Für wen der Global Radar gedacht ist', audSet: 'Als meine Rolle wählen', audSetOn: 'Meine Rolle', audLede: 'Ein öffentliches, wöchentlich aktualisiertes Bild der Halbleiter-Wertschöpfungskette – wer wo ist, was investiert wird und wo die Schwachstellen liegen. Jede Zahl trägt Quelle und Jahr; nur öffentliche Quellen, keine personenbezogenen Daten.',
     aud: [
       ['Verwaltung und Politik', 'Ministerien, Förderagenturen, DG CONNECT, Chips JU: wo Europa im Weltvergleich steht – Akteure, öffentliche und private Investitionen, IPCEI, kritische Knoten. Grundlage für den Chips Act 2.0 und nationale Strategien.', [['overview','Investitionen'],['ipcei','IPCEI'],['nodes','Kritische Knoten']], 'policy'],
@@ -420,6 +420,21 @@ function countryStatus(a2) {
 function sum(rs, k) { return rs.reduce((a, r) => a + (r[k] || 0), 0); }
 
 // ---------- texts ----------
+// section navigation under every section heading: ↑ top · ← previous section · next section → (decision 1 Dec 2026)
+function renderSecNav(t) {
+  document.querySelectorAll('.secnav').forEach(n => n.remove());
+  const J = t.jump;
+  J.forEach(([h, l], i) => {
+    if (h === '#mapbox') return;
+    const sec = document.querySelector(h); if (!sec) return;
+    const head = sec.tagName === 'H2' ? sec : sec.querySelector('h2'); if (!head) return;
+    const prev = J[i - 1], next = J[i + 1];
+    const nav = document.createElement('nav'); nav.className = 'secnav'; nav.setAttribute('aria-label', t.secIn + ' ' + l);
+    nav.innerHTML = `<a href="#top" data-top="1">↑ ${esc(t.secTop)}</a>` + (prev ? `<a href="${prev[0]}">← ${esc(prev[1])}</a>` : '') + (next ? `<a href="${next[0]}">${esc(next[1])} →</a>` : '');
+    nav.querySelector('[data-top]').addEventListener('click', e => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); history.replaceState(null, '', location.pathname + location.search); });
+    head.insertAdjacentElement('afterend', nav);
+  });
+}
 function renderTexts() {
   const t = T[LANG];
   document.documentElement.lang = LANG;
@@ -451,6 +466,7 @@ function renderTexts() {
   $('howto').innerHTML = `<h2>${esc(H.h)}</h2><p class="lede">${esc(H.lede)}</p><h3>${esc(H.tableH)}</h3><div class="tw"><table><thead><tr>${H.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${HOWTO.map(r => `<tr><td>${esc(L_(r.layer))}</td><td>${esc(L_(r.period))}</td><td>${esc(L_(r.src))}</td><td class="num">${r.read ? fd(r.read) : '–'}</td></tr>`).join('')}</tbody></table></div><div class="grid3"><div><h3>${esc(H.canH)}</h3><ul>${H.can.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div><div><h3>${esc(H.cannotH)}</h3><ul>${H.cannot.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div><div><h3>${esc(H.defH)}</h3><ul>${H.def.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div><h3>${esc(H.logH)}</h3><ul class="log">${H.log.map(([v, d, x]) => `<li><b>${esc(v)}</b><span class="d">${esc(d)}</span>${esc(x)}</li>`).join('')}</ul><p class="sug"><b>${esc(H.sugH)}</b> ${esc(H.sug)} <a href="mailto:info@semicz.cz?subject=${encodeURIComponent(H.mailSubj)}">info@semicz.cz</a></p>`;
   $('aud').innerHTML = `<h2>${esc(t.audH)}</h2><p class="lede">${esc(t.audLede)}</p><div class="grid">${t.aud.map(([h, p, links, role]) => { const on = role && window.grRole === role; return `<div class="t${on ? ' on' : ''}"><b>${esc(h)}</b><p>${esc(p)}</p>${links.map(([k, l]) => `<a href="${k === 'map' ? '#mapbox' : '#tab=' + k}">${esc(l)} →</a>`).join('')}${role ? `<button type="button" class="setrole" data-role="${role}">${esc(on ? t.audSetOn : t.audSet)}</button>` : ''}</div>`; }).join('')}</div>`;
   $('about').innerHTML = `<h2 style="margin-top:0">${esc(t.aboutH)}</h2>` + t.about.map(p => `<p>${esc(p)}</p>`).join('') + `<p><b>${esc(t.join)}</b></p>`;
+  renderSecNav(t);
   $('foot').innerHTML = `${esc(t.foot)} · © 2026 Czech National Semiconductor Cluster, z.s. · <a href="https://www.semicz.cz" target="_blank" rel="noopener">semicz.cz</a> · ${esc(t.updated)}: ${fd(IDX.updated)}`;
 }
 
