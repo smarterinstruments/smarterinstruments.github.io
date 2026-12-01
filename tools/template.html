@@ -735,6 +735,12 @@ function esraAt(cx, cy) {
   }
   return null;
 }
+function esraAtUser(ux, uy) { const pt = svg.createSVGPoint(); pt.x = ux; pt.y = uy; try { const sp = pt.matrixTransform(svg.getScreenCTM()); return esraAt(sp.x, sp.y); } catch (err) { return null; } }   // map coordinates (viewBox units) → screen → hit test
+function esraForTarget(t, cx, cy) {   // POIs and pilot-line sites: test the organisation's own point, not the marker (markers are offset per layer and spread apart)
+  if (t.kind === 'poi') { const p = POINTS.points.find(x => x.id === t.id); return (p && p.x != null && VIEW !== 'world') ? esraAtUser(p.x, p.y) : null; }
+  if (t.kind === 'site') { const p = POINTS.points.find(x => x.id === t.pl); const q = p && p.sites && p.sites[t.i]; return (q && q.x != null) ? esraAtUser(q.x, q.y) : null; }
+  return esraAt(cx, cy);
+}
 function esraHovLine(tr, link) { if (!ESRA_HOV) return ''; const nm = link ? `<a href="#" data-esra="${esc(ESRA_HOV.id)}" title="${esc(tr.esraClickPoi)}">${esc(ESRA_HOV.name)}</a>` : `<b>${esc(tr.esraHov)}: ${esc(ESRA_HOV.name)}</b>`; return `<div class="seglist esra">${link ? esc(tr.esraHov) + ': ' : ''}${nm} · ${esc(ESRA_HOV.id)}</div>`; }
 let hov = null;
 svg.addEventListener('pointermove', e => {
@@ -744,7 +750,7 @@ svg.addEventListener('pointermove', e => {
   if (hov && hov !== n) { hov.classList.remove('hov'); hov = null; }
   if (!n) { ESRA_HOV = null; if (!pinned) hideTip(); return; }
   if (n.classList.contains('land') || n.classList.contains('state') || n.classList.contains('poi') || n.classList.contains('site')) { n.classList.add('hov'); hov = n; }
-  ESRA_HOV = esraAt(e.clientX, e.clientY);   // null when the ESRA layer is off or the pointer is outside every member region
+  ESRA_HOV = esraForTarget(n.__t, e.clientX, e.clientY);   // null when the ESRA layer is off or the point is outside every member region
   const r = box.getBoundingClientRect();
   pinned = null; showTip(n.__t, e.clientX - r.left, e.clientY - r.top);
 });
