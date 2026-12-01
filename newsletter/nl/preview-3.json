@@ -1,5 +1,8 @@
 {
  "radar": "nl",
+ "scope": null,
+ "name": null,
+ "radars": [],
  "edition": "preview 3",
  "updated": "2026-11-29",
  "period_days": 31,
@@ -76,28 +79,6 @@
    "radar": "nl",
    "date": "2026-11-10",
    "block": "finance",
-   "org": "Nexperia B.V.",
-   "orgs": [
-    "Nexperia B.V."
-   ],
-   "country": "NL",
-   "seg": "fab",
-   "url": "https://www.nexperia.com/about/news-events/press-releases/Statement-from-Nexperia-12-11-26",
-   "source_kind": "press",
-   "source_name": "",
-   "score": 9,
-   "top": true,
-   "lang": {
-    "cs": "10. 11. 2026 vystoupení prozatímního CEO Stefana Tilgera na electronica 2026 v Mnichově k výsledkům Q3 2026",
-    "en": "10 Nov 2026: interim CEO Stefan Tilger spoke at electronica 2026 in Munich on the Q3 2026 results",
-    "de": "10 Nov 2026: interim CEO Stefan Tilger spoke at electronica 2026 in Munich on the Q3 2026 results"
-   }
-  },
-  {
-   "id": "nl-preview-3-026",
-   "radar": "nl",
-   "date": "2026-11-10",
-   "block": "finance",
    "org": "VDL Enabling Technologies Group (VDL ETG)",
    "orgs": [
     "VDL Enabling Technologies Group (VDL ETG)"
@@ -113,6 +94,28 @@
     "cs": "10. 11. 2026: Slavnostní otevření nového inženýrského a výrobního centra SQ1 v Singapuru s cílem zdvojnásobit tamní tržby na 1 mld. SGD",
     "en": "10 Nov 2026: official opening of the new SQ1 engineering and manufacturing centre in Singapore, aiming to double sales there to SGD 1 bn",
     "de": "10 Nov 2026: official opening of the new SQ1 engineering and manufacturing centre in Singapore, aiming to double sales there to SGD 1 bn"
+   }
+  },
+  {
+   "id": "nl-preview-3-022",
+   "radar": "nl",
+   "date": "2026-11-11",
+   "block": "finance",
+   "org": "Frencken Europe B.V.",
+   "orgs": [
+    "Frencken Europe B.V."
+   ],
+   "country": "NL",
+   "seg": "subsystems",
+   "url": "http://frenckengroup.listedcompany.com/financials.html",
+   "source_kind": "press",
+   "source_name": "",
+   "score": 9,
+   "top": true,
+   "lang": {
+    "cs": "11. 11. 2026: Zveřejnění výsledků za 3. čtvrtletí / 9M 2026 potvrzující oživení polovodičového segmentu ve 2. pololetí a pokračující rozšiřování čistoprostorových kapacit směrem k cíli 1 mld. SGD obratu do roku 2028.",
+    "en": "11 Nov 2026: Q3 / 9M 2026 results confirming the recovery of the semiconductor segment in the second half and continued expansion of cleanroom capacity towards the SGD 1 bn sales target by 2028",
+    "de": "11 Nov 2026: Q3 / 9M 2026 results confirming the recovery of the semiconductor segment in the second half and continued expansion of cleanroom capacity towards the SGD 1 bn sales target by 2028"
    }
   }
  ],
@@ -141,7 +144,7 @@
     }
    },
    {
-    "id": "nl-preview-3-050",
+    "id": "nl-preview-3-049",
     "radar": "nl",
     "date": "2026-11-04",
     "block": "finance",
@@ -163,7 +166,7 @@
     }
    },
    {
-    "id": "nl-preview-3-048",
+    "id": "nl-preview-3-047",
     "radar": "nl",
     "date": "2026-11-05",
     "block": "project",
@@ -185,7 +188,7 @@
     }
    },
    {
-    "id": "nl-preview-3-030",
+    "id": "nl-preview-3-029",
     "radar": "nl",
     "date": "2026-11-10",
     "block": "project",
@@ -207,7 +210,7 @@
     }
    },
    {
-    "id": "nl-preview-3-038",
+    "id": "nl-preview-3-037",
     "radar": "nl",
     "date": "2026-11-09",
     "block": "partner",
@@ -231,7 +234,7 @@
   ],
   "software": [
    {
-    "id": "nl-preview-3-055",
+    "id": "nl-preview-3-054",
     "radar": "nl",
     "date": "2026-11-04",
     "block": "project",
@@ -253,7 +256,7 @@
     }
    },
    {
-    "id": "nl-preview-3-036",
+    "id": "nl-preview-3-035",
     "radar": "nl",
     "date": "2026-11-10",
     "block": "event",
@@ -365,7 +368,7 @@
     }
    },
    {
-    "id": "nl-preview-3-066",
+    "id": "nl-preview-3-065",
     "radar": "nl",
     "date": "2026-11-01",
     "block": "launch",
@@ -387,7 +390,7 @@
     }
    },
    {
-    "id": "nl-preview-3-060",
+    "id": "nl-preview-3-059",
     "radar": "nl",
     "date": "2026-11-02",
     "block": "launch",
@@ -411,7 +414,7 @@
   ],
   "metrology": [
    {
-    "id": "nl-preview-3-063",
+    "id": "nl-preview-3-062",
     "radar": "nl",
     "date": "2026-11-01",
     "block": "finance",
@@ -433,7 +436,7 @@
     }
    },
    {
-    "id": "nl-preview-3-031",
+    "id": "nl-preview-3-030",
     "radar": "nl",
     "date": "2026-11-10",
     "block": "event",
@@ -457,29 +460,7 @@
   ],
   "subsystems": [
    {
-    "id": "nl-preview-3-022",
-    "radar": "nl",
-    "date": "2026-11-11",
-    "block": "finance",
-    "org": "Frencken Europe B.V.",
-    "orgs": [
-     "Frencken Europe B.V."
-    ],
-    "country": "NL",
-    "seg": "subsystems",
-    "url": "http://frenckengroup.listedcompany.com/financials.html",
-    "source_kind": "press",
-    "source_name": "",
-    "score": 9,
-    "top": true,
-    "lang": {
-     "cs": "11. 11. 2026: Zveřejnění výsledků za 3. čtvrtletí / 9M 2026 potvrzující oživení polovodičového segmentu ve 2. pololetí a pokračující rozšiřování čistoprostorových kapacit směrem k cíli 1 mld. SGD obratu do roku 2028.",
-     "en": "11 Nov 2026: Q3 / 9M 2026 results confirming the recovery of the semiconductor segment in the second half and continued expansion of cleanroom capacity towards the SGD 1 bn sales target by 2028",
-     "de": "11 Nov 2026: Q3 / 9M 2026 results confirming the recovery of the semiconductor segment in the second half and continued expansion of cleanroom capacity towards the SGD 1 bn sales target by 2028"
-    }
-   },
-   {
-    "id": "nl-preview-3-065",
+    "id": "nl-preview-3-064",
     "radar": "nl",
     "date": "2026-11-01",
     "block": "invest",
@@ -501,7 +482,7 @@
     }
    },
    {
-    "id": "nl-preview-3-067",
+    "id": "nl-preview-3-066",
     "radar": "nl",
     "date": "2026-11-01",
     "block": "project",
@@ -523,7 +504,7 @@
     }
    },
    {
-    "id": "nl-preview-3-068",
+    "id": "nl-preview-3-067",
     "radar": "nl",
     "date": "2026-11-01",
     "block": "invest",
@@ -545,7 +526,7 @@
     }
    },
    {
-    "id": "nl-preview-3-070",
+    "id": "nl-preview-3-069",
     "radar": "nl",
     "date": "2026-11-01",
     "block": "project",
@@ -565,11 +546,33 @@
      "en": "In autumn 2026 the company presented new automated robotic cells with advanced sensor guidance for precision production of frames and parts in European high-tech engineering",
      "de": "In autumn 2026 the company presented new automated robotic cells with advanced sensor guidance for precision production of frames and parts in European high-tech engineering"
     }
+   },
+   {
+    "id": "nl-preview-3-048",
+    "radar": "nl",
+    "date": "2026-11-05",
+    "block": "launch",
+    "org": "PI Benelux (Physik Instrumente)",
+    "orgs": [
+     "PI Benelux (Physik Instrumente)"
+    ],
+    "country": "NL",
+    "seg": "subsystems",
+    "url": "https://www.physikinstrumente.com/en/about/news-press",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 6,
+    "top": false,
+    "lang": {
+     "cs": "5. 11. 2026 zveřejnila skupina PI sborník prvního sympozia o návrhu mechatronických systémů a 7. 11. představila v síti DutchHTS přehled novinek pro křemíkovou fotoniku a kvantové technologie po převzetí skupinou HOERBIGER.",
+     "en": "5 Nov 2026: the PI group published the proceedings of its first symposium on mechatronic system design and on 7 Nov presented news for silicon photonics and quantum technologies in the DutchHTS network after the takeover by the HOERBIGER group",
+     "de": "5 Nov 2026: the PI group published the proceedings of its first symposium on mechatronic system design and on 7 Nov presented news for silicon photonics and quantum technologies in the DutchHTS network after the takeover by the HOERBIGER group"
+    }
    }
   ],
   "fab": [
    {
-    "id": "nl-preview-3-071",
+    "id": "nl-preview-3-070",
     "radar": "nl",
     "date": "2026-10-30",
     "block": "finance",
@@ -591,7 +594,7 @@
     }
    },
    {
-    "id": "nl-preview-3-053",
+    "id": "nl-preview-3-052",
     "radar": "nl",
     "date": "2026-11-04",
     "block": "project",
@@ -613,7 +616,7 @@
     }
    },
    {
-    "id": "nl-preview-3-044",
+    "id": "nl-preview-3-043",
     "radar": "nl",
     "date": "2026-11-05",
     "block": "invest",
@@ -635,7 +638,7 @@
     }
    },
    {
-    "id": "nl-preview-3-028",
+    "id": "nl-preview-3-027",
     "radar": "nl",
     "date": "2026-11-10",
     "block": "finance",
@@ -747,7 +750,7 @@
     }
    },
    {
-    "id": "nl-preview-3-061",
+    "id": "nl-preview-3-060",
     "radar": "nl",
     "date": "2026-11-02",
     "block": "project",
@@ -769,7 +772,7 @@
     }
    },
    {
-    "id": "nl-preview-3-051",
+    "id": "nl-preview-3-050",
     "radar": "nl",
     "date": "2026-11-04",
     "block": "finance",
@@ -1048,7 +1051,7 @@
   "VDL Enabling Technologies Group (VDL ETG)": "vdletg.com",
   "Axelera AI B.V.": "axelera.ai",
   "Qblox B.V.": "qblox.com",
-  "Nexperia B.V.": "nexperia.com",
+  "Frencken Europe B.V.": "frenckengroup.com",
   "NXP Semiconductors N.V.": "nxp.com",
   "Innatera Nanosystems B.V.": "innatera.com",
   "Bruco Integrated Circuits B.V.": "bruco-ic.com",
@@ -1062,14 +1065,15 @@
   "ITEC B.V.": "itecequipment.com",
   "Nearfield Instruments B.V.": "nearfieldinstruments.com",
   "Thermo Fisher Scientific (Eindhoven)": "thermofisher.com",
-  "Frencken Europe B.V.": "frenckengroup.com",
   "Mecal High-Tech / Systems": "mecal-hts.com",
   "LouwersHanique": "louwershanique.com",
   "Settels Savenije Group of Companies": "sttls.nl",
   "Valk Welding": "valkwelding.com",
+  "PI Benelux (Physik Instrumente)": "physikinstrumente.nl",
   "Signify N.V. (Novio Tech Campus Nijmegen)": "signify.com",
   "QuiX Quantum B.V.": "quixquantum.com",
   "SMART Photonics B.V.": "smartphotonics.nl",
+  "Nexperia B.V.": "nexperia.com",
   "QuTech (TU Delft & TNO)": "qutech.nl",
   "Eindhoven University of Technology (TU/e – Casimir Institute)": "tue.nl",
   "Brainport Development N.V.": "brainporteindhoven.com"

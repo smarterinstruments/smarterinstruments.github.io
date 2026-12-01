@@ -1,0 +1,1860 @@
+{
+ "radar": "europe",
+ "scope": "europe",
+ "name": {
+  "cs": "Evropa",
+  "en": "Europe",
+  "de": "Europa"
+ },
+ "radars": [
+  {
+   "id": "CZ",
+   "edition": "preview 2",
+   "updated": "2026-12-01",
+   "url": "https://smarterinstruments.github.io/cz/"
+  },
+  {
+   "id": "DE-SN",
+   "edition": "W46/2026",
+   "updated": "2026-11-16",
+   "url": "https://smarterinstruments.github.io/Saxony-Radar/"
+  },
+  {
+   "id": "DE-BY",
+   "edition": "W46/2026",
+   "updated": "2026-11-16",
+   "url": "https://smarterinstruments.github.io/Bavaria-Radar/"
+  },
+  {
+   "id": "RO",
+   "edition": "preview 1",
+   "updated": "2026-11-29",
+   "url": "https://smarterinstruments.github.io/ro/"
+  },
+  {
+   "id": "SK",
+   "edition": "preview 2",
+   "updated": "2026-11-29",
+   "url": "https://smarterinstruments.github.io/sk/"
+  },
+  {
+   "id": "SI",
+   "edition": "preview 2",
+   "updated": "2026-11-29",
+   "url": "https://smarterinstruments.github.io/si/"
+  },
+  {
+   "id": "EE",
+   "edition": "preview 1",
+   "updated": "2026-11-30",
+   "url": "https://smarterinstruments.github.io/ee/"
+  },
+  {
+   "id": "PL",
+   "edition": "preview 1",
+   "updated": "2026-11-30",
+   "url": "https://smarterinstruments.github.io/pl/"
+  },
+  {
+   "id": "FI",
+   "edition": "preview 1",
+   "updated": "2026-11-30",
+   "url": "https://smarterinstruments.github.io/fi/"
+  },
+  {
+   "id": "SE",
+   "edition": "preview 4",
+   "updated": "2026-11-29",
+   "url": "https://smarterinstruments.github.io/se/"
+  },
+  {
+   "id": "PT",
+   "edition": "preview 1",
+   "updated": "2026-11-30",
+   "url": "https://smarterinstruments.github.io/pt/"
+  },
+  {
+   "id": "ES",
+   "edition": "preview 1",
+   "updated": "2026-11-30",
+   "url": "https://smarterinstruments.github.io/es/"
+  },
+  {
+   "id": "GB",
+   "edition": "preview 1",
+   "updated": "2026-11-30",
+   "url": "https://smarterinstruments.github.io/gb/"
+  },
+  {
+   "id": "AT",
+   "edition": "preview 3",
+   "updated": "2026-11-29",
+   "url": "https://smarterinstruments.github.io/at/"
+  },
+  {
+   "id": "IT",
+   "edition": "preview 3",
+   "updated": "2026-11-29",
+   "url": "https://smarterinstruments.github.io/it/"
+  },
+  {
+   "id": "IE",
+   "edition": "preview 1",
+   "updated": "2026-11-30",
+   "url": "https://smarterinstruments.github.io/ie/"
+  },
+  {
+   "id": "FR",
+   "edition": "preview 3",
+   "updated": "2026-11-29",
+   "url": "https://smarterinstruments.github.io/fr/"
+  },
+  {
+   "id": "BE",
+   "edition": "preview 1",
+   "updated": "2026-11-29",
+   "url": "https://smarterinstruments.github.io/be/"
+  },
+  {
+   "id": "NL",
+   "edition": "preview 3",
+   "updated": "2026-11-29",
+   "url": "https://smarterinstruments.github.io/nl/"
+  }
+ ],
+ "edition": "W49/2026",
+ "updated": "2026-12-01",
+ "period_days": 31,
+ "radar_url": "https://smarterinstruments.github.io/",
+ "top": [
+  {
+   "id": "europe-W49-2026-291",
+   "radar": "europe",
+   "date": "2026-11-25",
+   "block": "finance",
+   "org": "Mycronic AB",
+   "orgs": [
+    "Mycronic AB"
+   ],
+   "country": "SE",
+   "seg": "equipment",
+   "url": "https://www.bure.se/en/news/mycronic-receives-order-for-an-slx-mask-writer-2026-11-25-en",
+   "source_kind": "press",
+   "source_name": "Mycronic | Bure Equity",
+   "score": 18,
+   "top": true,
+   "lang": {
+    "cs": "Received a USD 5–7 million repeat order for an SLX semiconductor photomask writer from an existing Asian customer, scheduled for delivery in Q2 2028.",
+    "en": "Received a USD 5–7 million repeat order for an SLX semiconductor photomask writer from an existing Asian customer, scheduled for delivery in Q2 2028.",
+    "de": "Received a USD 5–7 million repeat order for an SLX semiconductor photomask writer from an existing Asian customer, scheduled for delivery in Q2 2028."
+   }
+  },
+  {
+   "id": "europe-W49-2026-317",
+   "radar": "europe",
+   "date": "2026-11-25",
+   "block": "project",
+   "org": "iPronics Programmable Photonics S.L.",
+   "orgs": [
+    "iPronics Programmable Photonics S.L."
+   ],
+   "country": "ES",
+   "seg": "fab",
+   "url": "https://ipronics.com/ipronics-promotes-luis-torrijos-moran-to-chief-technology-officer/",
+   "source_kind": "press",
+   "source_name": "iPronics",
+   "score": 18,
+   "top": true,
+   "lang": {
+    "cs": "Promoted a new Chief Technology Officer in Valencia and Santa Clara to accelerate silicon-photonics optical circuit switching (OCS) for AI infrastructure.",
+    "en": "Promoted a new Chief Technology Officer in Valencia and Santa Clara to accelerate silicon-photonics optical circuit switching (OCS) for AI infrastructure.",
+    "de": "Promoted a new Chief Technology Officer in Valencia and Santa Clara to accelerate silicon-photonics optical circuit switching (OCS) for AI infrastructure."
+   }
+  },
+  {
+   "id": "europe-W49-2026-440",
+   "radar": "europe",
+   "date": "2026-11-25",
+   "block": "invest",
+   "org": "VDL Enabling Technologies Group (VDL ETG)",
+   "orgs": [
+    "VDL Enabling Technologies Group (VDL ETG)"
+   ],
+   "country": "NL",
+   "seg": "subsystems",
+   "url": "https://www.edb.gov.sg/news-and-insights/dutch-high-tech-equipment-maker-vdl-etg-opens-new-facility-in-singapore",
+   "source_kind": "press",
+   "source_name": "EDB Singapore",
+   "score": 18,
+   "top": true,
+   "lang": {
+    "cs": "Opened a new semiconductor wafer-fab equipment manufacturing facility in Singapore to scale global production alongside its Eindhoven headquarters.",
+    "en": "Opened a new semiconductor wafer-fab equipment manufacturing facility in Singapore to scale global production alongside its Eindhoven headquarters.",
+    "de": "Opened a new semiconductor wafer-fab equipment manufacturing facility in Singapore to scale global production alongside its Eindhoven headquarters."
+   }
+  },
+  {
+   "id": "europe-W49-2026-292",
+   "radar": "europe",
+   "date": "2026-11-24",
+   "block": "project",
+   "org": "AlixLabs AB",
+   "orgs": [
+    "AlixLabs AB"
+   ],
+   "country": "SE",
+   "seg": "equipment",
+   "url": "https://alixlabs.com/2026/11/24/alixlabs-demonstrates-advanced-via-patterning-for-future-dram-applications/",
+   "source_kind": "press",
+   "source_name": "AlixLabs | Dealroom | AlixLabs",
+   "score": 18,
+   "top": false,
+   "lang": {
+    "cs": "Demonstrated advanced via patterning for future DRAM applications in Lund using its Atomic Layer Etch Pitch Splitting technology.",
+    "en": "Demonstrated advanced via patterning for future DRAM applications in Lund using its Atomic Layer Etch Pitch Splitting technology.",
+    "de": "Demonstrated advanced via patterning for future DRAM applications in Lund using its Atomic Layer Etch Pitch Splitting technology."
+   }
+  },
+  {
+   "id": "europe-W49-2026-294",
+   "radar": "europe",
+   "date": "2026-11-24",
+   "block": "project",
+   "org": "BeammWave AB",
+   "orgs": [
+    "BeammWave AB"
+   ],
+   "country": "SE",
+   "seg": "design",
+   "url": "https://beammwave.com/press-releases/",
+   "source_kind": "press",
+   "source_name": "BeammWave",
+   "score": 18,
+   "top": false,
+   "lang": {
+    "cs": "Completed physical interface integration with Alpha Networks in Lund to advance digital beamforming for fixed wireless access equipment.",
+    "en": "Completed physical interface integration with Alpha Networks in Lund to advance digital beamforming for fixed wireless access equipment.",
+    "de": "Completed physical interface integration with Alpha Networks in Lund to advance digital beamforming for fixed wireless access equipment."
+   }
+  }
+ ],
+ "segments": {
+  "design": [
+   {
+    "id": "europe-W49-2026-354",
+    "radar": "europe",
+    "date": "2026-11-25",
+    "block": "project",
+    "org": "Axelera AI Italy (Bologna & Milan)",
+    "orgs": [
+     "Axelera AI Italy (Bologna & Milan)",
+     "Axelera AI B.V."
+    ],
+    "country": "IT",
+    "seg": "design",
+    "url": "https://ioplus.nl/en/posts/axelera-ai-in-talks-to-raise-400-million-more-",
+    "source_kind": "press",
+    "source_name": "DARE | IO+",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Parent Axelera AI entered talks to raise approximately USD 400 million in growth capital to scale production of European AI inference chips co-developed in Bologna and Milan.",
+     "en": "Parent Axelera AI entered talks to raise approximately USD 400 million in growth capital to scale production of European AI inference chips co-developed in Bologna and Milan.",
+     "de": "Parent Axelera AI entered talks to raise approximately USD 400 million in growth capital to scale production of European AI inference chips co-developed in Bologna and Milan."
+    }
+   },
+   {
+    "id": "europe-W49-2026-394",
+    "radar": "europe",
+    "date": "2026-11-09",
+    "block": "finance",
+    "org": "NXP Semiconductors Ireland (Dublin)",
+    "orgs": [
+     "NXP Semiconductors Ireland (Dublin)"
+    ],
+    "country": "IE",
+    "seg": "design",
+    "url": "NXP Newsroom (26. 10. – 9. 11. 2026): https://www.nxp.com/company/about-nxp/newsroom:NEWSROOM",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "9. 11. 2026 NXP uvedla platformu Unified Robotics Platform pro Physical AI (prezentováno na electronica 2026), 27. 10. zveřejnila výsledky za Q3 2026 a 26. 10. uzavřela strategické partnerství s VW Group.",
+     "en": "9 Nov 2026: NXP introduced its Unified Robotics Platform for Physical AI (presented at electronica 2026); Q3 2026 results published on 27 Oct and a strategic partnership with VW Group concluded on 26 Oct.",
+     "de": "9 Nov 2026: NXP introduced its Unified Robotics Platform for Physical AI (presented at electronica 2026); Q3 2026 results published on 27 Oct and a strategic partnership with VW Group concluded on 26 Oct."
+    }
+   },
+   {
+    "id": "europe-W49-2026-165",
+    "radar": "europe",
+    "date": "2026-11-10",
+    "block": "invest",
+    "org": "Siemens EDA GmbH",
+    "orgs": [
+     "Siemens EDA GmbH"
+    ],
+    "country": "DE",
+    "seg": "design",
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:8c89b67e-37c0-4853-9006-97944fc8dd3a/HQCOPR202611097495EN.pdf",
+    "source_kind": "web",
+    "source_name": "assets.new.siemens.com",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Siemens oznámil v Mnichově plánovanou akvizici bavorského specialisty na debug/trace nástroje Lauterbach (Höhenkirchen) za účelem propojení hardwarově asistované verifikace EDA s embedded SW debugem do jednoho shift-left workflow.",
+     "en": "Siemens announced in Munich the planned acquisition of the Bavarian debug/trace specialist Lauterbach (Höhenkirchen) to combine hardware-assisted EDA verification with embedded software debugging in a single shift-left workflow.",
+     "de": "Siemens kündigte in München die geplante Übernahme des bayerischen Debug-/Trace-Spezialisten Lauterbach (Höhenkirchen) an, um hardwaregestützte EDA-Verifikation und Embedded-Software-Debugging in einem Shift-Left-Workflow zu vereinen."
+    }
+   },
+   {
+    "id": "europe-W49-2026-242",
+    "radar": "europe",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "NXP Semiconductors Romania S.R.L.",
+    "orgs": [
+     "NXP Semiconductors Romania S.R.L."
+    ],
+    "country": "RO",
+    "seg": "design",
+    "url": "https://www.nxp.com/company/about-nxp/newsroom:NEWSROOM",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Zisk dvojitého ocenění na Automotive Industry Forum v Bukurešti (10. 11. 2026) za přínos k softwarově definovaným vozidlům a hlavní partnerství na Sibiu Innovation Week 2026.",
+     "en": "10 Nov 2026: double award at the Automotive Industry Forum in Bucharest for contributions to software-defined vehicles, and main partnership of Sibiu Innovation Week 2026.",
+     "de": "10 Nov 2026: double award at the Automotive Industry Forum in Bucharest for contributions to software-defined vehicles, and main partnership of Sibiu Innovation Week 2026."
+    }
+   },
+   {
+    "id": "europe-W49-2026-373",
+    "radar": "europe",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "Infineon Technologies Italia S.r.l.",
+    "orgs": [
+     "Infineon Technologies Italia S.r.l."
+    ],
+    "country": "IT",
+    "seg": "design",
+    "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-infineon-jumps-on-upbeat-q4-2026-outlook-and-ai-demand-93CH-5014324",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "10. 11. 2026 prezentace výročních výsledků FY26 (tržby 16,35 mld. EUR) přímo na stánku veletrhu electronica 2026 v Mnichově a oznámení investice 1,1 mld. EUR do 300mm GaN výroby v sousedním Villachu (27. 10.).",
+     "en": "10 Nov 2026: FY26 results (revenue EUR 16.35 bn) presented at the electronica 2026 stand in Munich; EUR 1.1 bn investment in 300 mm GaN production in neighbouring Villach announced (27 Oct).",
+     "de": "10 Nov 2026: FY26 results (revenue EUR 16.35 bn) presented at the electronica 2026 stand in Munich; EUR 1.1 bn investment in 300 mm GaN production in neighbouring Villach announced (27 Oct)."
+    }
+   }
+  ],
+  "software": [
+   {
+    "id": "europe-W49-2026-250",
+    "radar": "europe",
+    "date": "2026-11-05",
+    "block": "finance",
+    "org": "Kontron Slovakia s.r.o.",
+    "orgs": [
+     "Kontron Slovakia s.r.o."
+    ],
+    "country": "SK",
+    "seg": "software",
+    "url": "https://www.kontron.com/en/media/news/kontron-publishes-figures-for-the-first-nine-months-of-2026-forecast-confirmed?eqs=1203989711",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "5. 11. 2026: Zveřejnění výsledků za 9M 2026, potvrzení celoročního výhledu tržeb ~1,6 mld. EUR a řešení dodávek paměťových čipů v Q4 2026.",
+     "en": "5 Nov 2026: published 9M 2026 results, confirmed the full-year revenue outlook of ~EUR 1.6 bn and addressed memory-chip supply in Q4 2026.",
+     "de": "5 Nov 2026: published 9M 2026 results, confirmed the full-year revenue outlook of ~EUR 1.6 bn and addressed memory-chip supply in Q4 2026."
+    }
+   },
+   {
+    "id": "europe-W49-2026-175",
+    "radar": "europe",
+    "date": "2026-11-10",
+    "block": "invest",
+    "org": "Lauterbach GmbH",
+    "orgs": [
+     "Lauterbach GmbH"
+    ],
+    "country": "DE",
+    "seg": "software",
+    "url": "https://www.lauterbach.com/press-releases/lauterbach-signs-agreement-to-be-acquired-by-siemens",
+    "source_kind": "press",
+    "source_name": "Lauterbach Press Releases",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Podpis dohody o akvizici mnichovským koncernem Siemens AG – propojení debugovacích a trace nástrojů TRACE32 se Siemens EDA verifikací (uzavření v H1 2027).",
+     "en": "Signing of an acquisition agreement with Munich-based Siemens AG – linking the TRACE32 debug and trace tools with Siemens EDA verification (closing in H1 2027).",
+     "de": "Unterzeichnung einer Übernahmevereinbarung mit dem Münchner Konzern Siemens AG – Verbindung der Debug- und Trace-Werkzeuge TRACE32 mit der Siemens-EDA-Verifikation (Abschluss im 1. Halbjahr 2027)."
+    }
+   },
+   {
+    "id": "europe-W49-2026-240",
+    "radar": "europe",
+    "date": "2026-11-19",
+    "block": "finance",
+    "org": "AROBS Transilvania Software S.A.",
+    "orgs": [
+     "AROBS Transilvania Software S.A."
+    ],
+    "country": "RO",
+    "seg": "software",
+    "url": "https://m.bvb.ro/infocont/infocont26/AROBS_20261119185127_EN-AROBS-Q3-2026-Report-19112026.pdf",
+    "source_kind": "press",
+    "source_name": "AROBS | Bucharest Stock Exchange (BVB)",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Published its Q3 2026 financial report on the Bucharest Stock Exchange consolidating AROBS Tech embedded engineering revenues.",
+     "en": "Published its Q3 2026 financial report on the Bucharest Stock Exchange consolidating AROBS Tech embedded engineering revenues.",
+     "de": "Published its Q3 2026 financial report on the Bucharest Stock Exchange consolidating AROBS Tech embedded engineering revenues."
+    }
+   },
+   {
+    "id": "europe-W49-2026-485",
+    "radar": "europe",
+    "date": "2026-11-04",
+    "block": "project",
+    "org": "Nobleo Technology",
+    "orgs": [
+     "Nobleo Technology"
+    ],
+    "country": "NL",
+    "seg": "software",
+    "url": "https://nobleo-technology.nl/news/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Koncem října a 4. 11. 2026 publikoval tým Nobleo sérii odborných studií o vysokorychlostním skenování transparentních waferů, sjednocování defektních map napříč metrologickými nástroji a AI predikci fotonických vazebních mřížek.",
+     "en": "Late October and 4 Nov 2026: the Nobleo team published a series of technical studies on high-speed scanning of transparent wafers, unifying defect maps across metrology tools and AI prediction of photonic grating couplers",
+     "de": "Late October and 4 Nov 2026: the Nobleo team published a series of technical studies on high-speed scanning of transparent wafers, unifying defect maps across metrology tools and AI prediction of photonic grating couplers"
+    }
+   },
+   {
+    "id": "europe-W49-2026-224",
+    "radar": "europe",
+    "date": "2026-11-05",
+    "block": "finance",
+    "org": "PDF Solutions GmbH (DACH Office)",
+    "orgs": [
+     "PDF Solutions GmbH (DACH Office)"
+    ],
+    "country": "DE",
+    "seg": "software",
+    "url": "https://www.pdf.com/resources/pdf-solutions-reports-third-quarter-2026-financial-results/",
+    "source_kind": "press",
+    "source_name": "PDF Solutions Press Releases",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Rekordní kvartální tržby v Q3 2026 ve výši 68,3 mil. USD (+20 % meziročně) a nasazení nové AI-nativní analytické architektury Exensio Aurora pro výrobní data ve fabech.",
+     "en": "Record quarterly revenue of USD 68.3 million in Q3 2026 (+20% year on year) and deployment of the new AI-native analytics architecture Exensio Aurora for fab manufacturing data.",
+     "de": "Rekord-Quartalsumsatz von 68,3 Mio. USD im Q3 2026 (+20 % gegenüber Vorjahr) und Einführung der neuen KI-nativen Analysearchitektur Exensio Aurora für Fertigungsdaten in Fabs."
+    }
+   }
+  ],
+  "equipment": [
+   {
+    "id": "europe-W49-2026-327",
+    "radar": "europe",
+    "date": "2026-11-03",
+    "block": "finance",
+    "org": "KLA UK (SPTS Technologies Ltd. – Newport)",
+    "orgs": [
+     "KLA UK (SPTS Technologies Ltd. – Newport)",
+     "KLA Austria GmbH",
+     "KLA Italy S.r.l."
+    ],
+    "country": "GB",
+    "seg": "equipment",
+    "url": "https://semiconglobal.org/articles/kla-and-applied-materials-raise-2026-equipment-spending-outlook-on-ai-infrastructure-32",
+    "source_kind": "press",
+    "source_name": "SEMICON GLOBAL",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Parent KLA Corporation raised its 2026 semiconductor equipment spending outlook on surging AI metrology and advanced-packaging demand supporting Newport SPTS operations.",
+     "en": "Parent KLA Corporation raised its 2026 semiconductor equipment spending outlook on surging AI metrology and advanced-packaging demand supporting Newport SPTS operations.",
+     "de": "Parent KLA Corporation raised its 2026 semiconductor equipment spending outlook on surging AI metrology and advanced-packaging demand supporting Newport SPTS operations."
+    }
+   },
+   {
+    "id": "europe-W49-2026-341",
+    "radar": "europe",
+    "date": "2026-11-05",
+    "block": "invest",
+    "org": "Lam Research AG (Villach)",
+    "orgs": [
+     "Lam Research AG (Villach)",
+     "SEMSYSCO (Lam Research Salzburg)",
+     "Lam Research Ireland Limited (Celbridge & Dublin)"
+    ],
+    "country": "AT",
+    "seg": "equipment",
+    "url": "https://newsroom.lamresearch.com/press-releases/",
+    "source_kind": "press",
+    "source_name": "Lam Research",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Parent Lam Research authorized a USD 25 billion share repurchase program supporting global wafer-fab equipment manufacturing including Villach.",
+     "en": "Parent Lam Research authorized a USD 25 billion share repurchase program supporting global wafer-fab equipment manufacturing including Villach.",
+     "de": "Parent Lam Research authorized a USD 25 billion share repurchase program supporting global wafer-fab equipment manufacturing including Villach."
+    }
+   },
+   {
+    "id": "europe-W49-2026-180",
+    "radar": "europe",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "SUSS MicroTec SE",
+    "orgs": [
+     "SUSS MicroTec SE"
+    ],
+    "country": "DE",
+    "seg": "equipment",
+    "url": "https://www.suss.com/en/news/corporate-news/2026/suss-reports-first-nine-months-2026-results-record-order-book-of-601-million-provides-strong-visibility",
+    "source_kind": "press",
+    "source_name": "SUSS MicroTec Corporate News / EQS",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Dne 5. 11. 2026 vykázala rekordní knihu objednávek 601 mil. EUR za 9M 2026; 27. 10. 2026 oznámila přesun sériové výroby z Garchingu do Sternenfelsu a tchajwanského Zhubei (Garching zůstává sídlem a R&D centrem) a 9. 11. uvedla čistič fotomasek ASC9500.",
+     "en": "On 5 Nov 2026 a record order backlog of EUR 601 million for 9M 2026; on 27 Oct 2026 announced the relocation of series production from Garching to Sternenfels and Zhubei, Taiwan (Garching remains the headquarters and R&D centre); on 9 Nov launched the ASC9500 photomask cleaner.",
+     "de": "Am 5. 11. 2026 Rekord-Auftragsbestand von 601 Mio. EUR nach 9M 2026; am 27. 10. 2026 Ankündigung der Verlagerung der Serienfertigung von Garching nach Sternenfels und ins taiwanesische Zhubei (Garching bleibt Sitz und F&E-Zentrum); am 9. 11. Einführung des Fotomaskenreinigers ASC9500."
+    }
+   },
+   {
+    "id": "europe-W49-2026-183",
+    "radar": "europe",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "Applied Materials GmbH",
+    "orgs": [
+     "Applied Materials GmbH"
+    ],
+    "country": "DE",
+    "seg": "equipment",
+    "url": "https://www.appliedmaterials.com/us/en/newsroom/press-releases/111226-applied-materials-announces-fourth-qtr-fiscal-year-end-2026-results.html",
+    "source_kind": "press",
+    "source_name": "Applied Materials Newsroom",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Dne 12. 11. 2026 reportovala rekordní čtvrtletní tržby 10,41 mld. USD (+53 % meziročně) a celoroční tržby 34,45 mld. USD za FY26; v říjnu zároveň otevřela miliardové inovační centrum EPIC (již 15 výzkumných partnerů) a navýšila strategický podíl v Besi (26. 10.).",
+     "en": "On 12 Nov 2026 reported record quarterly revenue of USD 10.41 billion (+53% year on year) and full-year FY26 revenue of USD 34.45 billion; in October opened the billion-dollar EPIC innovation centre (already 15 research partners) and increased its strategic stake in Besi (26 Oct).",
+     "de": "Am 12. 11. 2026 Rekord-Quartalsumsatz von 10,41 Mrd. USD (+53 % gegenüber Vorjahr) und Jahresumsatz von 34,45 Mrd. USD für FY26; im Oktober Eröffnung des milliardenschweren Innovationszentrums EPIC (bereits 15 Forschungspartner) und Aufstockung der strategischen Beteiligung an Besi (26. 10.)."
+    }
+   },
+   {
+    "id": "europe-W49-2026-367",
+    "radar": "europe",
+    "date": "2026-11-11",
+    "block": "finance",
+    "org": "Technoprobe S.p.A.",
+    "orgs": [
+     "Technoprobe S.p.A."
+    ],
+    "country": "IT",
+    "seg": "equipment",
+    "url": "https://www.technoprobe.com/wp-content/uploads/2026/11/PR-9M-2026.pdf",
+    "source_kind": "press",
+    "source_name": "Technoprobe",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Reported 9M 2026 consolidated revenue of EUR 787.4 million (+68.8% YoY) and EBITDA of EUR 376.3 million (+158% YoY) from Cernusco Lombardone.",
+     "en": "Reported 9M 2026 consolidated revenue of EUR 787.4 million (+68.8% YoY) and EBITDA of EUR 376.3 million (+158% YoY) from Cernusco Lombardone.",
+     "de": "Reported 9M 2026 consolidated revenue of EUR 787.4 million (+68.8% YoY) and EBITDA of EUR 376.3 million (+158% YoY) from Cernusco Lombardone."
+    }
+   }
+  ],
+  "metrology": [
+   {
+    "id": "europe-W49-2026-256",
+    "radar": "europe",
+    "date": "2026-11-25",
+    "block": "award",
+    "org": "Red Pitaya d.o.o.",
+    "orgs": [
+     "Red Pitaya d.o.o."
+    ],
+    "country": "SI",
+    "seg": "metrology",
+    "url": "https://community.element14.com/products/roadtest/rv/roadtest_reviews/1945/red-pitaya-stemlab-125-14-pro-gen-2-starter-kit-review",
+    "source_kind": "press",
+    "source_name": "element14 / Red Pitaya",
+    "score": 12,
+    "top": true,
+    "lang": {
+     "cs": "Featured in an element14 engineering review highlighting its Solkan-developed STEMlab 125-14 Pro Gen 2 FPGA measurement platform alongside three 2026 Elektra Awards nominations.",
+     "en": "Featured in an element14 engineering review highlighting its Solkan-developed STEMlab 125-14 Pro Gen 2 FPGA measurement platform alongside three 2026 Elektra Awards nominations.",
+     "de": "Featured in an element14 engineering review highlighting its Solkan-developed STEMlab 125-14 Pro Gen 2 FPGA measurement platform alongside three 2026 Elektra Awards nominations."
+    }
+   },
+   {
+    "id": "europe-W49-2026-260",
+    "radar": "europe",
+    "date": "2026-11-17",
+    "block": "launch",
+    "org": "Instrumentation Technologies d.o.o.",
+    "orgs": [
+     "Instrumentation Technologies d.o.o."
+    ],
+    "country": "SI",
+    "seg": "metrology",
+    "url": "https://www.i-tech.si/category/news/",
+    "source_kind": "press",
+    "source_name": "Instrumentation Technologies",
+    "score": 6,
+    "top": true,
+    "lang": {
+     "cs": "Partnered with ScandiNova from Solkan to launch the industry's first closed-loop RF functionality integrating Libera LLRF into ScandiNova's RF unit.",
+     "en": "Partnered with ScandiNova from Solkan to launch the industry's first closed-loop RF functionality integrating Libera LLRF into ScandiNova's RF unit.",
+     "de": "Partnered with ScandiNova from Solkan to launch the industry's first closed-loop RF functionality integrating Libera LLRF into ScandiNova's RF unit."
+    }
+   },
+   {
+    "id": "europe-W49-2026-493",
+    "radar": "europe",
+    "date": "2026-11-01",
+    "block": "finance",
+    "org": "Nearfield Instruments B.V.",
+    "orgs": [
+     "Nearfield Instruments B.V."
+    ],
+    "country": "NL",
+    "seg": "metrology",
+    "url": "https://metrology.news/nearfield-raises-380m-to-advance-ai-era-semiconductor-metrology/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Podzim 2026: Budování nových aplikačních center excelence a rozšiřování výrobních kapacit v Rotterdamu a Eindhovenu z prostředků rekordního kola Series D (380 mil. USD); aktivní účast na SEMICON Europa 2026",
+     "en": "Autumn 2026: building new application centres of excellence and expanding production capacity in Rotterdam and Eindhoven from the record USD 380 m Series D round; active presence at SEMICON Europa 2026",
+     "de": "Autumn 2026: building new application centres of excellence and expanding production capacity in Rotterdam and Eindhoven from the record USD 380 m Series D round; active presence at SEMICON Europa 2026"
+    }
+   },
+   {
+    "id": "europe-W49-2026-233",
+    "radar": "europe",
+    "date": "2026-11-04",
+    "block": "finance",
+    "org": "Bruker Nano GmbH / Bruker Daltonics",
+    "orgs": [
+     "Bruker Nano GmbH / Bruker Daltonics"
+    ],
+    "country": "DE",
+    "seg": "metrology",
+    "url": "https://www.nasdaq.com/press-release/bruker-reports-third-quarter-2026-financial-results-2026-11-04",
+    "source_kind": "press",
+    "source_name": "Bruker Q3 2026 Earnings Release",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Mateřská Bruker Corporation zveřejnila 4. 11. 2026 výsledky za Q3 2026 (tržby 874 mil. USD, +24,4 % non-GAAP EPS) a zdůraznila silný nárůst objednávek polovodičové metrologie pro AI paměti a advanced packaging (divize Bruker Nano dosáhla 770 mil. USD za 9M 2026).",
+     "en": "Parent company Bruker Corporation published Q3 2026 results on 4 Nov 2026 (revenue USD 874 million, +24.4% non-GAAP EPS) and highlighted strong order growth in semiconductor metrology for AI memory and advanced packaging (the Bruker Nano division reached USD 770 million for 9M 2026).",
+     "de": "Die Muttergesellschaft Bruker Corporation veröffentlichte am 4. 11. 2026 die Q3-2026-Ergebnisse (Umsatz 874 Mio. USD, +24,4 % Non-GAAP-EPS) und hob den starken Auftragszuwachs in der Halbleitermetrologie für KI-Speicher und Advanced Packaging hervor (Sparte Bruker Nano erreichte 770 Mio. USD nach 9M 2026)."
+    }
+   },
+   {
+    "id": "europe-W49-2026-052",
+    "radar": "europe",
+    "date": "2026-11-17",
+    "block": "partner",
+    "org": "NenoVision s.r.o.",
+    "orgs": [
+     "NenoVision s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "metrology",
+    "url": "https://www.linkedin.com/company/nenovision/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 4,
+    "top": true,
+    "lang": {
+     "cs": "NenoVision tested LiteScope on JEOL FIB-SEM and SEM instruments at JEOL Asia in Singapore with its regional partner, a first step towards offering AFM-in-SEM on JEOL microscopes in Asia.",
+     "en": "NenoVision tested LiteScope on JEOL FIB-SEM and SEM instruments at JEOL Asia in Singapore with its regional partner, a first step towards offering AFM-in-SEM on JEOL microscopes in Asia.",
+     "de": "NenoVision tested LiteScope on JEOL FIB-SEM and SEM instruments at JEOL Asia in Singapore with its regional partner, a first step towards offering AFM-in-SEM on JEOL microscopes in Asia."
+    }
+   }
+  ],
+  "subsystems": [
+   {
+    "id": "europe-W49-2026-396",
+    "radar": "europe",
+    "date": "2026-11-06",
+    "block": "invest",
+    "org": "Edwards Vacuum Ireland (Atlas Copco Group)",
+    "orgs": [
+     "Edwards Vacuum Ireland (Atlas Copco Group)"
+    ],
+    "country": "IE",
+    "seg": "subsystems",
+    "url": "Edwards News & Events (6.–9. 11. 2026): https://www.edwardsvacuum.com/en-uk/news-and-events",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "6.–9. 11. 2026 společnost Edwards oznámila otevření nového výrobního závodu na suché vývěvy v Genesee (USA) pro navýšení globálních kapacit a vystoupila jako sponzor na SEMICON Europa 2026.",
+     "en": "6–9 Nov 2026: Edwards announced the opening of a new dry-pump manufacturing plant in Genesee (USA) to raise global capacity and appeared as a sponsor at SEMICON Europa 2026.",
+     "de": "6–9 Nov 2026: Edwards announced the opening of a new dry-pump manufacturing plant in Genesee (USA) to raise global capacity and appeared as a sponsor at SEMICON Europa 2026."
+    }
+   },
+   {
+    "id": "europe-W49-2026-458",
+    "radar": "europe",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "VDL Enabling Technologies Group (VDL ETG)",
+    "orgs": [
+     "VDL Enabling Technologies Group (VDL ETG)"
+    ],
+    "country": "NL",
+    "seg": "subsystems",
+    "url": "https://www.edb.gov.sg/news-and-insights/dutch-high-tech-equipment-maker-vdl-etg-opens-new-facility-in-singapore",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "10. 11. 2026: Slavnostní otevření nového inženýrského a výrobního centra SQ1 v Singapuru s cílem zdvojnásobit tamní tržby na 1 mld. SGD",
+     "en": "10 Nov 2026: official opening of the new SQ1 engineering and manufacturing centre in Singapore, aiming to double sales there to SGD 1 bn",
+     "de": "10 Nov 2026: official opening of the new SQ1 engineering and manufacturing centre in Singapore, aiming to double sales there to SGD 1 bn"
+    }
+   },
+   {
+    "id": "europe-W49-2026-455",
+    "radar": "europe",
+    "date": "2026-11-11",
+    "block": "finance",
+    "org": "Frencken Europe B.V.",
+    "orgs": [
+     "Frencken Europe B.V."
+    ],
+    "country": "NL",
+    "seg": "subsystems",
+    "url": "http://frenckengroup.listedcompany.com/financials.html",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "11. 11. 2026: Zveřejnění výsledků za 3. čtvrtletí / 9M 2026 potvrzující oživení polovodičového segmentu ve 2. pololetí a pokračující rozšiřování čistoprostorových kapacit směrem k cíli 1 mld. SGD obratu do roku 2028.",
+     "en": "11 Nov 2026: Q3 / 9M 2026 results confirming the recovery of the semiconductor segment in the second half and continued expansion of cleanroom capacity towards the SGD 1 bn sales target by 2028",
+     "de": "11 Nov 2026: Q3 / 9M 2026 results confirming the recovery of the semiconductor segment in the second half and continued expansion of cleanroom capacity towards the SGD 1 bn sales target by 2028"
+    }
+   },
+   {
+    "id": "europe-W49-2026-036",
+    "radar": "europe",
+    "date": "2026-11-24",
+    "block": "partner",
+    "org": "MIRAI INTEX s.r.o.",
+    "orgs": [
+     "MIRAI INTEX s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "subsystems",
+    "url": "https://www.linkedin.com/company/mirai-intex/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 8,
+    "top": true,
+    "lang": {
+     "cs": "MIRAI INTEX air-cycle refrigeration (air as refrigerant) was integrated into the HOF FTU blood-plasma freezer developed with HOF Sonderanlagenbau and Refolution Industriekälte in Germany.",
+     "en": "MIRAI INTEX air-cycle refrigeration (air as refrigerant) was integrated into the HOF FTU blood-plasma freezer developed with HOF Sonderanlagenbau and Refolution Industriekälte in Germany.",
+     "de": "MIRAI INTEX air-cycle refrigeration (air as refrigerant) was integrated into the HOF FTU blood-plasma freezer developed with HOF Sonderanlagenbau and Refolution Industriekälte in Germany."
+    }
+   },
+   {
+    "id": "europe-W49-2026-127",
+    "radar": "europe",
+    "date": "2026-11-01",
+    "block": "project",
+    "org": "DAS Environmental Expert GmbH",
+    "orgs": [
+     "DAS Environmental Expert GmbH",
+     "Advanced Mask Technology Center GmbH & Co.KG"
+    ],
+    "country": "DE",
+    "seg": "subsystems",
+    "url": "https://www.linkedin.com/company/das-environmental-experts/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 6,
+    "top": true,
+    "lang": {
+     "cs": "DAS Environmental Experts a AMTC dokončili instalaci a uvedení do provozu všech systémů STYRAX Plasma-Wet pro čištění odpadních plynů; cílem je dekarbonizace výroby fotomasek od subfabu.",
+     "en": "DAS Environmental Experts and AMTC completed installation and commissioning of all STYRAX Plasma-Wet waste-gas treatment systems, aiming to decarbonise photomask manufacturing from the subfab.",
+     "de": "DAS Environmental Experts und AMTC haben Installation und Inbetriebnahme aller STYRAX-Plasma-Wet-Abgasreinigungsanlagen abgeschlossen; Ziel ist die Dekarbonisierung der Photomaskenfertigung vom Subfab aus."
+    }
+   }
+  ],
+  "materials": [
+   {
+    "id": "europe-W49-2026-365",
+    "radar": "europe",
+    "date": "2026-11-12",
+    "block": "finance",
+    "org": "SOL Group (SOL S.p.A.)",
+    "orgs": [
+     "SOL Group (SOL S.p.A.)"
+    ],
+    "country": "IT",
+    "seg": "materials",
+    "url": "https://www.solgroup.com/en/PR_ENG_121126.pdf",
+    "source_kind": "press",
+    "source_name": "SOL Group",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Published 9M 2026 financial results from Monza confirming solid growth across industrial, technical, and specialty gas operations.",
+     "en": "Published 9M 2026 financial results from Monza confirming solid growth across industrial, technical, and specialty gas operations.",
+     "de": "Published 9M 2026 financial results from Monza confirming solid growth across industrial, technical, and specialty gas operations."
+    }
+   },
+   {
+    "id": "europe-W49-2026-430",
+    "radar": "europe",
+    "date": "2026-11-12",
+    "block": "finance",
+    "org": "Umicore N.V. (Electro-Optic Materials – Olen)",
+    "orgs": [
+     "Umicore N.V. (Electro-Optic Materials – Olen)"
+    ],
+    "country": "BE",
+    "seg": "materials",
+    "url": "https://www.umicore.com/en/media/newsroom/half-year-results-2026/",
+    "source_kind": "press",
+    "source_name": "Umicore",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Announced a EUR 450 million growth investment plan and reiterated FY2026 financial guidance across its Belgian and global materials operations.",
+     "en": "Announced a EUR 450 million growth investment plan and reiterated FY2026 financial guidance across its Belgian and global materials operations.",
+     "de": "Announced a EUR 450 million growth investment plan and reiterated FY2026 financial guidance across its Belgian and global materials operations."
+    }
+   },
+   {
+    "id": "europe-W49-2026-005",
+    "radar": "europe",
+    "date": "2026-11-30",
+    "block": "project",
+    "org": "UJP PRAHA a.s.",
+    "orgs": [
+     "UJP PRAHA a.s."
+    ],
+    "country": "CZ",
+    "seg": "materials",
+    "url": "https://www.linkedin.com/company/ujp/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 12,
+    "top": false,
+    "lang": {
+     "cs": "UJP PRAHA serviced its TERASIX radiotherapy unit at the Dharmais National Cancer Hospital in Jakarta three years after installation, together with its Indonesian partner.",
+     "en": "UJP PRAHA serviced its TERASIX radiotherapy unit at the Dharmais National Cancer Hospital in Jakarta three years after installation, together with its Indonesian partner.",
+     "de": "UJP PRAHA serviced its TERASIX radiotherapy unit at the Dharmais National Cancer Hospital in Jakarta three years after installation, together with its Indonesian partner."
+    }
+   },
+   {
+    "id": "europe-W49-2026-116",
+    "radar": "europe",
+    "date": "2026-11-08",
+    "block": "invest",
+    "org": "Siltronic AG",
+    "orgs": [
+     "Siltronic AG"
+    ],
+    "country": "DE",
+    "seg": "materials",
+    "url": "https://www.linkedin.com/company/siltronic-ag/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 6,
+    "top": true,
+    "lang": {
+     "cs": "Siltronic: tržby ve 3. čtvrtletí vzrostly o 11 % na 355 mil. EUR, EBITDA 81 mil. EUR; poptávka po waferech roste.",
+     "en": "Siltronic: Q3 sales rose 11% quarter on quarter to EUR 355 million, EBITDA EUR 81 million; wafer demand is growing.",
+     "de": "Siltronic: Der Umsatz stieg im 3. Quartal um 11 % gegenüber dem Vorquartal auf 355 Mio. EUR, EBITDA 81 Mio. EUR; die Wafernachfrage wächst."
+    }
+   },
+   {
+    "id": "europe-W49-2026-231",
+    "radar": "europe",
+    "date": "2026-11-04",
+    "block": "finance",
+    "org": "Siltronic AG",
+    "orgs": [
+     "Siltronic AG"
+    ],
+    "country": "DE",
+    "seg": "materials",
+    "url": "https://www.siltronic.com/en/press/press-releases/siltronic-slightly-raises-sales-guidance-for-2026-higher-demand-drives-volume-development-in-q3-2026.html",
+    "source_kind": "press",
+    "source_name": "Siltronic Press Release & Q3 Presentation",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Zveřejnění výsledků za Q3 2026 (tržby +10,5 % mezikvartálně na 355,4 mil. EUR díky poptávce po 300mm waferech pro AI) a mírné zvýšení celoročního výhledu tržeb pro FY 2026; v říjnu získala ocenění Intel EPIC Supplier Award.",
+     "en": "Q3 2026 results published (sales up 10.5% quarter on quarter to EUR 355.4 million on demand for 300 mm wafers for AI) with a slight increase in the full-year 2026 sales outlook; in October the company received the Intel EPIC Supplier Award.",
+     "de": "Veröffentlichung der Q3-2026-Ergebnisse (Umsatz +10,5 % gegenüber dem Vorquartal auf 355,4 Mio. EUR dank der Nachfrage nach 300-mm-Wafern für KI) und leichte Anhebung der Umsatzprognose für das Geschäftsjahr 2026; im Oktober erhielt das Unternehmen den Intel EPIC Supplier Award."
+    }
+   }
+  ],
+  "fab": [
+   {
+    "id": "europe-W49-2026-355",
+    "radar": "europe",
+    "date": "2026-11-24",
+    "block": "project",
+    "org": "Silicon Box Italy S.r.l. (Novara)",
+    "orgs": [
+     "Silicon Box Italy S.r.l. (Novara)"
+    ],
+    "country": "IT",
+    "seg": "fab",
+    "url": "https://intnews.it/en/en-chip-factory-novara-silicon-box-2033/",
+    "source_kind": "press",
+    "source_name": "IntNews | Stantec",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Progressed its EUR 3.2 billion investment to build the European Union's largest advanced chiplet packaging plant in Novara creating 1,600 jobs.",
+     "en": "Progressed its EUR 3.2 billion investment to build the European Union's largest advanced chiplet packaging plant in Novara creating 1,600 jobs.",
+     "de": "Progressed its EUR 3.2 billion investment to build the European Union's largest advanced chiplet packaging plant in Novara creating 1,600 jobs."
+    }
+   },
+   {
+    "id": "europe-W49-2026-282",
+    "radar": "europe",
+    "date": "2026-11-25",
+    "block": "project",
+    "org": "IQM Quantum Computers Plc",
+    "orgs": [
+     "IQM Quantum Computers Plc"
+    ],
+    "country": "FI",
+    "seg": "fab",
+    "url": "https://www.globenewswire.com/fr/news-release/2026/11/25/3410386/0/en/inside-information-iqm-quantum-computers-plc-has-received-a-new-order-for-an-iqm-radiance-54-qubit-quantum-computer-from-qai-a-south-korean-quantum-ai-company.html",
+    "source_kind": "press",
+    "source_name": "Dealroom | CommonWealth Magazine | Quantum Computing Report | GlobeNewswire / IQM",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Received a new order from South Korean quantum-AI company QAI for an IQM Radiance 54-qubit superconducting quantum computer built in Espoo.",
+     "en": "Received a new order from South Korean quantum-AI company QAI for an IQM Radiance 54-qubit superconducting quantum computer built in Espoo.",
+     "de": "Received a new order from South Korean quantum-AI company QAI for an IQM Radiance 54-qubit superconducting quantum computer built in Espoo."
+    }
+   },
+   {
+    "id": "europe-W49-2026-283",
+    "radar": "europe",
+    "date": "2026-11-25",
+    "block": "project",
+    "org": "Modulight Corporation",
+    "orgs": [
+     "Modulight Corporation"
+    ],
+    "country": "FI",
+    "seg": "fab",
+    "url": "https://spaceconomy.fi/en/modulight-receives-eur-102-million-order-satellite-optical-communications",
+    "source_kind": "press",
+    "source_name": "Spaceconomy Finland",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Received a EUR 10.2 million order in Tampere for satellite optical-communication laser technology from one of the world's largest aerospace and defense groups.",
+     "en": "Received a EUR 10.2 million order in Tampere for satellite optical-communication laser technology from one of the world's largest aerospace and defense groups.",
+     "de": "Received a EUR 10.2 million order in Tampere for satellite optical-communication laser technology from one of the world's largest aerospace and defense groups."
+    }
+   },
+   {
+    "id": "europe-W49-2026-385",
+    "radar": "europe",
+    "date": "2026-11-26",
+    "block": "project",
+    "org": "InnaLabs Limited",
+    "orgs": [
+     "InnaLabs Limited"
+    ],
+    "country": "IE",
+    "seg": "fab",
+    "url": "https://www.siliconrepublic.com/innovation/innalabs-supports-esas-asteroid-imaging-dublin-space-exploration",
+    "source_kind": "press",
+    "source_name": "Silicon Republic",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Highlighted by Silicon Republic for supplying Dublin-built inertial sensor technology aiding ESA's mission capturing the first close-up images of asteroid Dimorphos.",
+     "en": "Highlighted by Silicon Republic for supplying Dublin-built inertial sensor technology aiding ESA's mission capturing the first close-up images of asteroid Dimorphos.",
+     "de": "Highlighted by Silicon Republic for supplying Dublin-built inertial sensor technology aiding ESA's mission capturing the first close-up images of asteroid Dimorphos."
+    }
+   },
+   {
+    "id": "europe-W49-2026-384",
+    "radar": "europe",
+    "date": "2026-11-27",
+    "block": "project",
+    "org": "Equal1 Laboratories Ireland Ltd.",
+    "orgs": [
+     "Equal1 Laboratories Ireland Ltd."
+    ],
+    "country": "IE",
+    "seg": "fab",
+    "url": "https://www.equal1.com/insights/equal1-selected-to-advance-in-eic-step-scale-up-program-for-potential-equity-investment-of-up-to-eu30-million",
+    "source_kind": "press",
+    "source_name": "Equal1 | Equal1",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Selected to advance to due diligence under the European Innovation Council (EIC) STEP Scale Up program for a potential equity investment of up to EUR 30 million.",
+     "en": "Selected to advance to due diligence under the European Innovation Council (EIC) STEP Scale Up program for a potential equity investment of up to EUR 30 million.",
+     "de": "Selected to advance to due diligence under the European Innovation Council (EIC) STEP Scale Up program for a potential equity investment of up to EUR 30 million."
+    }
+   }
+  ],
+  "distribution": [
+   {
+    "id": "europe-W49-2026-288",
+    "radar": "europe",
+    "date": "2026-11-27",
+    "block": "project",
+    "org": "OEM International AB",
+    "orgs": [
+     "OEM International AB"
+    ],
+    "country": "SE",
+    "seg": "distribution",
+    "url": "https://www.oem.se/en/investors/pressreleases",
+    "source_kind": "press",
+    "source_name": "OEM International",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Announced the appointment of a new President and CEO in Tranås effective January 1, 2027, succeeding the outgoing chief executive.",
+     "en": "Announced the appointment of a new President and CEO in Tranås effective January 1, 2027, succeeding the outgoing chief executive.",
+     "de": "Announced the appointment of a new President and CEO in Tranås effective January 1, 2027, succeeding the outgoing chief executive."
+    }
+   },
+   {
+    "id": "europe-W49-2026-278",
+    "radar": "europe",
+    "date": "2026-11-11",
+    "block": "partner",
+    "org": "Future Electronics Poland Sp. z o.o.",
+    "orgs": [
+     "Future Electronics Poland Sp. z o.o.",
+     "Sivers Semiconductors AB",
+     "Future Electronics Portugal",
+     "Future Electronics Spain S.L.",
+     "Future Electronics Limited (UK – EMEA HQ)"
+    ],
+    "country": "PL",
+    "seg": "distribution",
+    "url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-expands-global-market-reach-through-strategic-agreement-with-wt-microelectronics/",
+    "source_kind": "press",
+    "source_name": "Sivers Semiconductors",
+    "score": 6,
+    "top": true,
+    "lang": {
+     "cs": "Parent group WT Microelectronics signed a global distribution agreement with Sweden's Sivers Semiconductors expanding photonics and mmWave chip availability in Poland.",
+     "en": "Parent group WT Microelectronics signed a global distribution agreement with Sweden's Sivers Semiconductors expanding photonics and mmWave chip availability in Poland.",
+     "de": "Parent group WT Microelectronics signed a global distribution agreement with Sweden's Sivers Semiconductors expanding photonics and mmWave chip availability in Poland."
+    }
+   },
+   {
+    "id": "europe-W49-2026-037",
+    "radar": "europe",
+    "date": "2026-11-24",
+    "block": "launch",
+    "org": "H TEST a.s.",
+    "orgs": [
+     "H TEST a.s."
+    ],
+    "country": "CZ",
+    "seg": "distribution",
+    "url": "https://www.linkedin.com/company/h-test/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "H TEST introduced the Keysight XR3 oscilloscopes to the Czech market: 1U units with 4 analogue and 16 digital channels, 14-bit converters, up to 1 GHz bandwidth and 3.2 GSa/s, for measurement systems with hundreds of synchronised channels.",
+     "en": "H TEST introduced the Keysight XR3 oscilloscopes to the Czech market: 1U units with 4 analogue and 16 digital channels, 14-bit converters, up to 1 GHz bandwidth and 3.2 GSa/s, for measurement systems with hundreds of synchronised channels.",
+     "de": "H TEST introduced the Keysight XR3 oscilloscopes to the Czech market: 1U units with 4 analogue and 16 digital channels, 14-bit converters, up to 1 GHz bandwidth and 3.2 GSa/s, for measurement systems with hundreds of synchronised channels."
+    }
+   },
+   {
+    "id": "europe-W49-2026-202",
+    "radar": "europe",
+    "date": "2026-11-10",
+    "block": "launch",
+    "org": "Arrow Central Europe GmbH",
+    "orgs": [
+     "Arrow Central Europe GmbH"
+    ],
+    "country": "DE",
+    "seg": "distribution",
+    "url": "https://news.arrow.com/news-releases/news-details/2026/Arrow-Electronics-brings-AI-robotics-and-edge-applications-to-electronica-2026/default.aspx",
+    "source_kind": "fair",
+    "source_name": "Arrow Electronics Newsroom",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Prezentace živých technologických ukázek pro AI, robotiku a edge computing na veletrhu electronica 2026 v Mnichově (stánky C4.420/421) včetně autonomního vozidla, elektrostatického uchopovače, AI brýlí pro nevidomé a Supply Chain Intelligence Centra.",
+     "en": "Live technology demos on AI, robotics and edge computing at electronica 2026 in Munich (stands C4.420/421), including an autonomous vehicle, an electrostatic gripper, AI glasses for the blind and a Supply Chain Intelligence Center.",
+     "de": "Live-Technologiedemos zu KI, Robotik und Edge Computing auf der electronica 2026 in München (Stände C4.420/421), darunter ein autonomes Fahrzeug, ein elektrostatischer Greifer, KI-Brillen für Blinde und ein Supply Chain Intelligence Center."
+    }
+   },
+   {
+    "id": "europe-W49-2026-204",
+    "radar": "europe",
+    "date": "2026-11-10",
+    "block": "launch",
+    "org": "Bürklin Elektronik (Bürklin GmbH & Co. KG)",
+    "orgs": [
+     "Bürklin Elektronik (Bürklin GmbH & Co. KG)"
+    ],
+    "country": "DE",
+    "seg": "distribution",
+    "url": "https://www.buerklin.com/en/exhibition-dates/",
+    "source_kind": "fair",
+    "source_name": "Bürklin Elektronik Web",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Účast na domácím veletrhu electronica 2026 v Mnichově s prezentací rozšířeného portfolia polovodičových a elektromechanických součástek a rychlé logistiky pro německé a evropské vývojáře.",
+     "en": "Participation in the home trade fair electronica 2026 in Munich presenting an expanded portfolio of semiconductor and electromechanical components and fast logistics for German and European developers.",
+     "de": "Teilnahme an der Heimmesse electronica 2026 in München mit einem erweiterten Portfolio an Halbleiter- und elektromechanischen Bauteilen und schneller Logistik für deutsche und europäische Entwickler."
+    }
+   }
+  ],
+  "downstream": [
+   {
+    "id": "europe-W49-2026-287",
+    "radar": "europe",
+    "date": "2026-11-03",
+    "block": "finance",
+    "org": "Kempower Oyj",
+    "orgs": [
+     "Kempower Oyj"
+    ],
+    "country": "FI",
+    "seg": "downstream",
+    "url": "https://investors.kempower.com/wp-content/uploads/sites/2/2026/11/kempower-interim-report-q3-2026-presentation.pdf",
+    "source_kind": "press",
+    "source_name": "Kempower",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Reported Q3 2026 revenue of EUR 66.2 million in Lahti (+12% Q1–Q3 growth and +83% Q3 aftermarket expansion) with EUR 91 million liquidity.",
+     "en": "Reported Q3 2026 revenue of EUR 66.2 million in Lahti (+12% Q1–Q3 growth and +83% Q3 aftermarket expansion) with EUR 91 million liquidity.",
+     "de": "Reported Q3 2026 revenue of EUR 66.2 million in Lahti (+12% Q1–Q3 growth and +83% Q3 aftermarket expansion) with EUR 91 million liquidity."
+    }
+   },
+   {
+    "id": "europe-W49-2026-375",
+    "radar": "europe",
+    "date": "2026-11-09",
+    "block": "finance",
+    "org": "SECO S.p.A.",
+    "orgs": [
+     "SECO S.p.A."
+    ],
+    "country": "IT",
+    "seg": "downstream",
+    "url": "https://www.seco.com/news/details/the-board-of-directors-has-approved-the-companys-consolidated-results-as-of-september-30-2026",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "9. 11. 2026 – Zveřejnění rekordních výsledků za Q3 2026 s růstem tržeb o 24 % na 59,6 mil. EUR a rekordní EBITDA marží 24,7 % díky poptávce po Edge AI a Physical AI",
+     "en": "9 Nov 2026: record Q3 2026 results with revenue up 24% to EUR 59.6 m and a record 24.7% EBITDA margin on demand for Edge AI and Physical AI.",
+     "de": "9 Nov 2026: record Q3 2026 results with revenue up 24% to EUR 59.6 m and a record 24.7% EBITDA margin on demand for Edge AI and Physical AI."
+    }
+   },
+   {
+    "id": "europe-W49-2026-025",
+    "radar": "europe",
+    "date": "2026-11-25",
+    "block": "project",
+    "org": "ESC Aerospace s.r.o.",
+    "orgs": [
+     "ESC Aerospace s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "downstream",
+    "url": "https://www.linkedin.com/company/esc-aerospace/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 12,
+    "top": false,
+    "lang": {
+     "cs": "ESC Aerospace is commissioning the motor EGSE it developed for the Space Rider programme, including connection and testing of flight stepper motors.",
+     "en": "ESC Aerospace is commissioning the motor EGSE it developed for the Space Rider programme, including connection and testing of flight stepper motors.",
+     "de": "ESC Aerospace is commissioning the motor EGSE it developed for the Space Rider programme, including connection and testing of flight stepper motors."
+    }
+   },
+   {
+    "id": "europe-W49-2026-254",
+    "radar": "europe",
+    "date": "2026-11-01",
+    "block": "project",
+    "org": "Sensoneo j.s.a.",
+    "orgs": [
+     "Sensoneo j.s.a."
+    ],
+    "country": "SK",
+    "seg": "downstream",
+    "url": "https://www.sensoneo.com/news/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Podzim 2026: Rozšiřování celostátních senzorových sítí a nasazování nové generace nízkospotřebových NB-IoT senzorových modulů v Evropě a USA.",
+     "en": "Autumn 2026: expansion of nationwide sensor networks and roll-out of a new generation of low-power NB-IoT sensor modules in Europe and the USA.",
+     "de": "Autumn 2026: expansion of nationwide sensor networks and roll-out of a new generation of low-power NB-IoT sensor modules in Europe and the USA."
+    }
+   },
+   {
+    "id": "europe-W49-2026-314",
+    "radar": "europe",
+    "date": "2026-11-01",
+    "block": "invest",
+    "org": "Bosch Car Multimedia Portugal, S.A. (Braga)",
+    "orgs": [
+     "Bosch Car Multimedia Portugal, S.A. (Braga)"
+    ],
+    "country": "PT",
+    "seg": "downstream",
+    "url": "https://www.bosch.pt/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "2) Podzim 2026: Pokračující R&D investice v Braze do senzoriky pro autonomní řízení.",
+     "en": "Autumn 2026: continued R&D investment in Braga in sensing for autonomous driving.",
+     "de": "Autumn 2026: continued R&D investment in Braga in sensing for autonomous driving."
+    }
+   }
+  ],
+  "ecosystem": [
+   {
+    "id": "europe-W49-2026-426",
+    "radar": "europe",
+    "date": "2026-11-24",
+    "block": "project",
+    "org": "Flanders Make",
+    "orgs": [
+     "Flanders Make"
+    ],
+    "country": "BE",
+    "seg": "ecosystem",
+    "url": "Flanders Make Events (listopad 2026): https://www.flandersmake.be/en/events/fwd-2026",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Příprava hlavního výročního sympozia FWD>> 2026 v Antverpách (24. 11. 2026) zaměřeného na technologickou odolnost a autonomii evropského průmyslu.",
+     "en": "24 Nov 2026: flagship annual symposium FWD>> 2026 in Antwerp on technological resilience and autonomy of European industry.",
+     "de": "24 Nov 2026: flagship annual symposium FWD>> 2026 in Antwerp on technological resilience and autonomy of European industry."
+    }
+   },
+   {
+    "id": "europe-W49-2026-290",
+    "radar": "europe",
+    "date": "2026-11-26",
+    "block": "project",
+    "org": "Swedish Chips Competence Centre (SCCC)",
+    "orgs": [
+     "Swedish Chips Competence Centre (SCCC)"
+    ],
+    "country": "SE",
+    "seg": "ecosystem",
+    "url": "https://sccc.se/category/news/",
+    "source_kind": "press",
+    "source_name": "Semiconductor Sweden | SCCC",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Hosted the SCCC User Meetup 2026 in Stockholm sharing SME use cases and European pilot-line access opportunities, alongside joining SEMI.",
+     "en": "Hosted the SCCC User Meetup 2026 in Stockholm sharing SME use cases and European pilot-line access opportunities, alongside joining SEMI.",
+     "de": "Hosted the SCCC User Meetup 2026 in Stockholm sharing SME use cases and European pilot-line access opportunities, alongside joining SEMI."
+    }
+   },
+   {
+    "id": "europe-W49-2026-007",
+    "radar": "europe",
+    "date": "2026-11-30",
+    "block": "invest",
+    "org": "IT4Innovations National Supercomputing Center (VŠB-TUO)",
+    "orgs": [
+     "IT4Innovations National Supercomputing Center (VŠB-TUO)"
+    ],
+    "country": "CZ",
+    "seg": "ecosystem",
+    "url": "https://www.linkedin.com/company/it4innovations/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 12,
+    "top": true,
+    "lang": {
+     "cs": "IT4Innovations will host CLARA, a CZK 225 m supercomputer for AI research, large scientific datasets and simulations, by June 2027 as part of the international CLARA Center combining supercomputing, AI and quantum technologies.",
+     "en": "IT4Innovations will host CLARA, a CZK 225 m supercomputer for AI research, large scientific datasets and simulations, by June 2027 as part of the international CLARA Center combining supercomputing, AI and quantum technologies.",
+     "de": "IT4Innovations will host CLARA, a CZK 225 m supercomputer for AI research, large scientific datasets and simulations, by June 2027 as part of the international CLARA Center combining supercomputing, AI and quantum technologies."
+    }
+   },
+   {
+    "id": "europe-W49-2026-275",
+    "radar": "europe",
+    "date": "2026-11-03",
+    "block": "invest",
+    "org": "KIIP – Estonian Chip Competence Center (ECCC)",
+    "orgs": [
+     "KIIP – Estonian Chip Competence Center (ECCC)",
+     "Polish Chips Competence Centre (PL-CCC / EU Chips Act Node)",
+     "Łukasiewicz Research Network – Institute of Microelectronics and Photonics (Łukasiewicz – IMiF)",
+     "FiCCC – Finnish Chips Competence Centre",
+     "INL – International Iberian Nanotechnology Laboratory",
+     "Portuguese Chips Competence Centre (ChipsPT / EU Chips Act Node)",
+     "imec Spain (Málaga 300mm R&D Fab Project)",
+     "I-C3 – Ireland's Chips Competence Centre",
+     "imec vzw",
+     "EuroCDP / imec.IC-link (European Chips Design Platform & DET)"
+    ],
+    "country": "EE",
+    "seg": "ecosystem",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2345",
+    "source_kind": "press",
+    "source_name": "KIIP Estonia | TalTech TAICHIP | KIIP Estonia | European Commission",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "European Commission officially launched the EUR 525 million European Chips Design Platform (EuroCDP), opening cloud EDA and prototyping access for Estonian startups via KIIP.",
+     "en": "European Commission officially launched the EUR 525 million European Chips Design Platform (EuroCDP), opening cloud EDA and prototyping access for Estonian startups via KIIP.",
+     "de": "European Commission officially launched the EUR 525 million European Chips Design Platform (EuroCDP), opening cloud EDA and prototyping access for Estonian startups via KIIP."
+    }
+   },
+   {
+    "id": "europe-W49-2026-343",
+    "radar": "europe",
+    "date": "2026-11-05",
+    "block": "invest",
+    "org": "Silicon Austria Labs GmbH (SAL)",
+    "orgs": [
+     "Silicon Austria Labs GmbH (SAL)"
+    ],
+    "country": "AT",
+    "seg": "ecosystem",
+    "url": "https://silicon-austria-labs.com/en/news-events/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "5. 11. 2026: Otevření nové 5G/6G testovací laboratoře v Linci",
+     "en": "5 Nov 2026: opening of a new 5G/6G test laboratory in Linz.",
+     "de": "5 Nov 2026: opening of a new 5G/6G test laboratory in Linz."
+    }
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "chipsju-ai1-sg-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-01",
+   "n": {
+    "cs": "Chips JU – AI chip demonstrators (DIGITAL-JU-CHIPS-2026-AI1-SG)",
+    "en": "Chips JU – AI chip demonstrators (DIGITAL-JU-CHIPS-2026-AI1-SG)"
+   },
+   "who": {
+    "cs": "konsorcia (Digital Europe, jednoduchý grant)",
+    "en": "consortia (Digital Europe, simple grant)"
+   },
+   "amount": {
+    "cs": "10 mil. EUR",
+    "en": "EUR 10 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "chipsju-ai-gfp-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-01",
+   "n": {
+    "cs": "Chips JU – AI compute evaluation & deployment platform (DIGITAL-JU-CHIPS-2026-AI-GfP)",
+    "en": "Chips JU – AI compute evaluation & deployment platform (DIGITAL-JU-CHIPS-2026-AI-GfP)"
+   },
+   "who": {
+    "cs": "konsorcia (grant na zadávání zakázek)",
+    "en": "consortia (grant for procurement)"
+   },
+   "amount": {
+    "cs": "70 mil. EUR",
+    "en": "EUR 70 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "chipsju-sg-japan-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-08",
+   "n": {
+    "cs": "Chips JU – spolupráce EU–Japonsko (SG-JAPAN)",
+    "en": "Chips JU – EU–Japan cooperation (SG-JAPAN)"
+   },
+   "who": {
+    "cs": "konsorcia s japonskými partnery",
+    "en": "consortia with Japanese partners"
+   },
+   "amount": {
+    "cs": "5 mil. EUR",
+    "en": "EUR 5 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "eurocdp-grant-c1",
+   "prog": "eurocdp",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": "2027-01-12",
+   "time": "17:00 CET",
+   "open": "2026-11-04",
+   "n": {
+    "cs": "EuroCDP Grant (FSTP) – 1. uzávěrka",
+    "en": "EuroCDP Grant (FSTP) – 1st cut-off"
+   },
+   "who": {
+    "cs": "jeden fabless MSP z EU/zemí HE navrhující vlastní čip (bez konsorcií)",
+    "en": "a single EU/HE-associated fabless SME designing its own chip (no consortia)"
+   },
+   "amount": {
+    "cs": "50 mil. EUR v 1. uzávěrce · Level 1 do 100 tis. EUR (100 %) · Level 2 do 8 mil. EUR (35 %, veřejné zdroje max. 70 %)",
+    "en": "EUR 50 m in the 1st cut-off · Level 1 up to EUR 100 k (100 %) · Level 2 up to EUR 8 m (35 %, public funding max. 70 %)"
+   },
+   "help": {
+    "cs": "CSC/CNSC – kontrola způsobilosti, checklist dokladů, kontakt na DET; národní dofinancování Level 2 – CNSC jedná s MPO (NPS)",
+    "en": "CSC/CNSC – eligibility check, document checklist, DET contact; national top-up for Level 2 – CNSC in talks with MPO (NPS)"
+   },
+   "status": "Potvrzen",
+   "src": "https://eurocdp.eu/grant"
+  },
+  {
+   "id": "eic-acc-2027-1",
+   "prog": "eic",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": "2027-01-20",
+   "n": {
+    "cs": "EIC Accelerator 2027 – uzávěrka úplné žádosti 1/4 (Open + Challenges)",
+    "en": "EIC Accelerator 2027 – full application cut-off 1/4 (Open + Challenges)"
+   },
+   "who": {
+    "cs": "start-upy a MSP (krátká žádost průběžně)",
+    "en": "start-ups and SMEs (short application any time)"
+   },
+   "amount": {
+    "cs": "Open 428 mil. EUR · Challenges 150 mil. EUR · grant do 2,5 mil. EUR + investice",
+    "en": "Open EUR 428 m · Challenges EUR 150 m · grant up to EUR 2.5 m + investment"
+   },
+   "help": {
+    "cs": "CSC/CNSC – konzultace; TA ČR SIGMA DC1 (plug-in pro Seal of Excellence)",
+    "en": "CSC/CNSC – advice; TA ČR SIGMA DC1 (plug-in for Seal of Excellence)"
+   },
+   "status": "Potvrzen",
+   "src": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+  },
+  {
+   "id": "chipsju-2027-upcoming",
+   "prog": "chipsju",
+   "kind": "info",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "Chips JU – výzvy 2027 (pracovní program 2027)",
+    "en": "Chips JU – 2027 calls (work programme 2027)"
+   },
+   "who": {
+    "cs": "stav 1. 12. 2026: stránka Chips JU neuvádí žádné plánované výzvy",
+    "en": "as of 1 Dec 2026 the Chips JU page lists no planned calls"
+   },
+   "amount": {
+    "cs": "–",
+    "en": "–"
+   },
+   "help": {
+    "cs": "CSC – sledování pracovního programu",
+    "en": "CSC – work-programme watch"
+   },
+   "status": "Ověřit",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "eurocdp-grant-next",
+   "prog": "eurocdp",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "EuroCDP Grant – další uzávěrky 2027 (nejméně 4 ročně; data zveřejní EuroCDP)",
+    "en": "EuroCDP Grant – further 2027 cut-offs (at least 4 a year; dates to be published by EuroCDP)"
+   },
+   "who": {
+    "cs": "fabless MSP; projekty Level 2 s národním dofinancováním reálně od 2. pol. 2027",
+    "en": "fabless SMEs; Level 2 projects with a national top-up realistically from H2 2027"
+   },
+   "amount": {
+    "cs": "poslední hodnocení milníku 28. 2. 2029, konec akce 31. 8. 2029",
+    "en": "last milestone evaluation 28 Feb 2029, end of action 31 Aug 2029"
+   },
+   "help": {
+    "cs": "CSC/CNSC – „EuroCDP Grant readiness“ pro české MSP",
+    "en": "CSC/CNSC – “EuroCDP Grant readiness” for Czech SMEs"
+   },
+   "status": "Průběžně",
+   "src": "https://eurocdp.eu/grant"
+  },
+  {
+   "id": "ted-chipsju-tenders",
+   "prog": "ted",
+   "kind": "tender",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "TED – zakázky pilotních linek Chips JU (zařízení, metrologie, infrastruktura)",
+    "en": "TED – Chips JU pilot-line procurements (equipment, metrology, infrastructure)"
+   },
+   "who": {
+    "cs": "dodavatelé zařízení a služeb; 81 oznámení s textem „Chips JU“ (54 soutěží; SAL 40 aktivních) – stav 17. 11. 2026",
+    "en": "equipment and service suppliers; 81 notices mentioning “Chips JU” (54 competitions; SAL 40 active) – as of 17 Nov 2026"
+   },
+   "amount": {
+    "cs": "průběžně; aktivní oznámení viz TED (fulltext „Chips JU“)",
+    "en": "rolling; active notices on TED (full-text “Chips JU”)"
+   },
+   "help": {
+    "cs": "CNSC – tender radar pilotních linek a matice linka × dodavatel (týdenní přehled v přípravě)",
+    "en": "CNSC – pilot-line tender radar and line × supplier matrix (weekly digest in preparation)"
+   },
+   "status": "Průběžně",
+   "src": "https://ted.europa.eu/en/search/result?FT=%22Chips%20JU%22&search-scope=ACTIVE"
+  }
+ ],
+ "calendar": [
+  {
+   "n": "EFECS 2026",
+   "d": "2026-12-02",
+   "end": "2026-12-03",
+   "when": "2.–3. 12. 2026",
+   "where": "Helsinki, FI",
+   "scope": "EU",
+   "org": "Chips JU + AENEAS/EPoSS/INSIDE",
+   "type": "conference",
+   "topic": {
+    "cs": "ECS komunita, program Chips JU",
+    "en": "ECS community, Chips JU programme"
+   },
+   "status": "Potvrzen",
+   "src": "https://efecs.eu/"
+  },
+  {
+   "n": {
+    "cs": "AMIRES moderates a side event of EQTC in Dublin presenting seven European quantum pilot lines and their testing and fabrication services in one session.",
+    "en": "AMIRES moderates a side event of EQTC in Dublin presenting seven European quantum pilot lines and their testing and fabrication services in one session.",
+    "de": "AMIRES moderates a side event of EQTC in Dublin presenting seven European quantum pilot lines and their testing and fabrication services in one session."
+   },
+   "d": "2026-12-02",
+   "where": "",
+   "org": "AMIRES s.r.o.",
+   "status": "Potvrzen",
+   "src": "https://www.linkedin.com/company/amires-s-rl/posts/",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "CzechInvest organises the 3rd National Spin-off Day at the University of Hradec Králové on 2 December with the Industrial Property Office and the Technology Incubation project.",
+    "en": "CzechInvest organises the 3rd National Spin-off Day at the University of Hradec Králové on 2 December with the Industrial Property Office and the Technology Incubation project.",
+    "de": "CzechInvest organises the 3rd National Spin-off Day at the University of Hradec Králové on 2 December with the Industrial Property Office and the Technology Incubation project."
+   },
+   "d": "2026-12-02",
+   "where": "",
+   "org": "CzechInvest – Business and Investment Development Agency",
+   "status": "Potvrzen",
+   "src": "https://www.linkedin.com/company/czechinvest/posts/",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Hosting the EMS & Beyond 2026 international electronics industry seminar at Swissôtel Tallinn uniting Nordic-Baltic EMS, component, and chip stakeholders.",
+    "en": "Hosting the EMS & Beyond 2026 international electronics industry seminar at Swissôtel Tallinn uniting Nordic-Baltic EMS, component, and chip stakeholders.",
+    "de": "Hosting the EMS & Beyond 2026 international electronics industry seminar at Swissôtel Tallinn uniting Nordic-Baltic EMS, component, and chip stakeholders."
+   },
+   "d": "2026-12-03",
+   "where": "",
+   "org": "Estonian Electronics Industries Association (EETL)",
+   "status": "Potvrzen",
+   "src": "https://estonianelectronics.eu/ems-and-beyond-2026/",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Announced the Romanian Semiconductor Forum 2026 in Bucharest uniting European Commission, FAMES, APECS, NXP, Infineon, Bosch, and Aumovio.",
+    "en": "Announced the Romanian Semiconductor Forum 2026 in Bucharest uniting European Commission, FAMES, APECS, NXP, Infineon, Bosch, and Aumovio.",
+    "de": "Announced the Romanian Semiconductor Forum 2026 in Bucharest uniting European Commission, FAMES, APECS, NXP, Infineon, Bosch, and Aumovio."
+   },
+   "d": "2026-12-08",
+   "where": "",
+   "org": "RO-SMARTSYS – Romanian CHIPS Competence Centre",
+   "status": "Potvrzen",
+   "src": "https://ro-chips.ro/romanian-semiconductor-forum-2026/",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Příprava vlajkové národní akce Romanian Semiconductor Forum 2026 (plánované na 8. 12. 2026 v Bukurešti) zaměřené na propojení rumunských firem se sítěmi EU Chips Act.",
+    "en": "Preparation of the flagship national event Romanian Semiconductor Forum 2026 (planned for 8 Dec 2026 in Bucharest) connecting Romanian companies with the EU Chips Act networks.",
+    "de": "Preparation of the flagship national event Romanian Semiconductor Forum 2026 (planned for 8 Dec 2026 in Bucharest) connecting Romanian companies with the EU Chips Act networks."
+   },
+   "d": "2026-12-08",
+   "where": "",
+   "org": "RO-SMARTSYS – Romanian CHIPS Competence Centre",
+   "status": "Potvrzen",
+   "src": "https://www.acccess.eu/events/romanian-semiconductor-forum-2026",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Scheduled to present Romania's national semiconductor ecosystem mapping and PNTS infrastructure capabilities at the Romanian Semiconductor Forum 2026 in Bucharest.",
+    "en": "Scheduled to present Romania's national semiconductor ecosystem mapping and PNTS infrastructure capabilities at the Romanian Semiconductor Forum 2026 in Bucharest.",
+    "de": "Scheduled to present Romania's national semiconductor ecosystem mapping and PNTS infrastructure capabilities at the Romanian Semiconductor Forum 2026 in Bucharest."
+   },
+   "d": "2026-12-08",
+   "where": "",
+   "org": "IMT Bucharest (National Institute for R&D in Microtechnologies)",
+   "status": "Potvrzen",
+   "src": "https://ro-chips.ro/romanian-semiconductor-forum-2026/",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Confirmed participation in the IPCEI and European Semiconductor Ecosystem panels at the Romanian Semiconductor Forum 2026 in Bucharest.",
+    "en": "Confirmed participation in the IPCEI and European Semiconductor Ecosystem panels at the Romanian Semiconductor Forum 2026 in Bucharest.",
+    "de": "Confirmed participation in the IPCEI and European Semiconductor Ecosystem panels at the Romanian Semiconductor Forum 2026 in Bucharest."
+   },
+   "d": "2026-12-08",
+   "where": "",
+   "org": "Infineon Technologies Romania & CO. Societate in Comandita Simpla",
+   "status": "Potvrzen",
+   "src": "https://ro-chips.ro/romanian-semiconductor-forum-2026/",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Scheduled to showcase Romanian IPCEI ME/CT microelectronics execution at the Romanian Semiconductor Forum 2026 in Bucharest.",
+    "en": "Scheduled to showcase Romanian IPCEI ME/CT microelectronics execution at the Romanian Semiconductor Forum 2026 in Bucharest.",
+    "de": "Scheduled to showcase Romanian IPCEI ME/CT microelectronics execution at the Romanian Semiconductor Forum 2026 in Bucharest."
+   },
+   "d": "2026-12-08",
+   "where": "",
+   "org": "NXP Semiconductors Romania S.R.L.",
+   "status": "Potvrzen",
+   "src": "https://ro-chips.ro/romanian-semiconductor-forum-2026/",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Scheduled to co-present Romanian IPCEI ME/CT achievements and IPCEI 2 microelectronics opportunities at the Romanian Semiconductor Forum 2026 in Bucharest.",
+    "en": "Scheduled to co-present Romanian IPCEI ME/CT achievements and IPCEI 2 microelectronics opportunities at the Romanian Semiconductor Forum 2026 in Bucharest.",
+    "de": "Scheduled to co-present Romanian IPCEI ME/CT achievements and IPCEI 2 microelectronics opportunities at the Romanian Semiconductor Forum 2026 in Bucharest."
+   },
+   "d": "2026-12-08",
+   "where": "",
+   "org": "Aumovio Romania S.R.L. (formerly Continental Automotive Romania)",
+   "status": "Potvrzen",
+   "src": "https://ro-chips.ro/romanian-semiconductor-forum-2026/",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Confirmed as industry panelist on IPCEI microelectronics implementation at the Romanian Semiconductor Forum 2026 in Bucharest.",
+    "en": "Confirmed as industry panelist on IPCEI microelectronics implementation at the Romanian Semiconductor Forum 2026 in Bucharest.",
+    "de": "Confirmed as industry panelist on IPCEI microelectronics implementation at the Romanian Semiconductor Forum 2026 in Bucharest."
+   },
+   "d": "2026-12-08",
+   "where": "",
+   "org": "Robert Bosch S.R.L. (Bosch Engineering Center Cluj & Jucu Plant)",
+   "status": "Potvrzen",
+   "src": "https://ro-chips.ro/romanian-semiconductor-forum-2026/",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Co-supporting the Romanian Semiconductor Forum 2026 in Bucharest with RO-SMARTSYS to align national R&I policy with EU Chips Act 2.0.",
+    "en": "Co-supporting the Romanian Semiconductor Forum 2026 in Bucharest with RO-SMARTSYS to align national R&I policy with EU Chips Act 2.0.",
+    "de": "Co-supporting the Romanian Semiconductor Forum 2026 in Bucharest with RO-SMARTSYS to align national R&I policy with EU Chips Act 2.0."
+   },
+   "d": "2026-12-08",
+   "where": "",
+   "org": "National Authority for Research (ANC / MCID – IFA)",
+   "status": "Potvrzen",
+   "src": "https://ro-chips.ro/romanian-semiconductor-forum-2026/",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Scheduled to present IPCEI 2 microelectronics funding opportunities for Romanian industry at the Romanian Semiconductor Forum 2026 in Bucharest.",
+    "en": "Scheduled to present IPCEI 2 microelectronics funding opportunities for Romanian industry at the Romanian Semiconductor Forum 2026 in Bucharest.",
+    "de": "Scheduled to present IPCEI 2 microelectronics funding opportunities for Romanian industry at the Romanian Semiconductor Forum 2026 in Bucharest."
+   },
+   "d": "2026-12-08",
+   "where": "",
+   "org": "Ministry of Economy & MIPE (IPCEI ME/CT Romania)",
+   "status": "Potvrzen",
+   "src": "https://ro-chips.ro/romanian-semiconductor-forum-2026/",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "DynaNIC will exhibit at SEMICON Japan in Tokyo on 9–11 December.",
+    "en": "DynaNIC will exhibit at SEMICON Japan in Tokyo on 9–11 December.",
+    "de": "DynaNIC will exhibit at SEMICON Japan in Tokyo on 9–11 December."
+   },
+   "d": "2026-12-09",
+   "where": "",
+   "org": "DynaNIC Semiconductor s.r.o.",
+   "status": "Potvrzen",
+   "src": "https://www.linkedin.com/company/dynanic/posts/",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Scheduled to host the 24-hour QubiTO Quantum Computing Hackathon 2026 in Turin featuring industry talks and quantum engineering challenges.",
+    "en": "Scheduled to host the 24-hour QubiTO Quantum Computing Hackathon 2026 in Turin featuring industry talks and quantum engineering challenges.",
+    "de": "Scheduled to host the 24-hour QubiTO Quantum Computing Hackathon 2026 in Turin featuring industry talks and quantum engineering challenges."
+   },
+   "d": "2026-12-11",
+   "where": "",
+   "org": "Politecnico di Torino (DET & Chilab)",
+   "status": "Potvrzen",
+   "src": "https://qubito.polito.it/hackathon/",
+   "own": true
+  }
+ ],
+ "sources": {
+  "Mycronic AB": "mycronic.com",
+  "iPronics Programmable Photonics S.L.": "ipronics.com",
+  "VDL Enabling Technologies Group (VDL ETG)": "vdletg.com",
+  "AlixLabs AB": "alixlabs.com",
+  "BeammWave AB": "beammwave.com",
+  "Axelera AI Italy (Bologna & Milan)": "axelera.ai",
+  "Axelera AI B.V.": "axelera.ai",
+  "NXP Semiconductors Ireland (Dublin)": "nxp.com",
+  "Siemens EDA GmbH": "eda.sw.siemens.com",
+  "NXP Semiconductors Romania S.R.L.": "nxp.com",
+  "Infineon Technologies Italia S.r.l.": "infineon.com",
+  "Kontron Slovakia s.r.o.": "kontron.com",
+  "Lauterbach GmbH": "lauterbach.com",
+  "AROBS Transilvania Software S.A.": "arobs.com",
+  "Nobleo Technology": "nobleo-technology.nl",
+  "PDF Solutions GmbH (DACH Office)": "pdf.com",
+  "KLA UK (SPTS Technologies Ltd. – Newport)": "spts.com",
+  "KLA Austria GmbH": "kla.com",
+  "KLA Italy S.r.l.": "kla.com",
+  "Lam Research AG (Villach)": "lamresearch.com",
+  "SEMSYSCO (Lam Research Salzburg)": "lamresearch.com",
+  "Lam Research Ireland Limited (Celbridge & Dublin)": "lamresearch.com",
+  "SUSS MicroTec SE": "suss.com",
+  "Applied Materials GmbH": "appliedmaterials.com",
+  "Technoprobe S.p.A.": "technoprobe.com",
+  "Red Pitaya d.o.o.": "redpitaya.com",
+  "Instrumentation Technologies d.o.o.": "i-tech.si",
+  "Nearfield Instruments B.V.": "nearfieldinstruments.com",
+  "Bruker Nano GmbH / Bruker Daltonics": "bruker.com",
+  "NenoVision s.r.o.": "nenovision.com",
+  "Edwards Vacuum Ireland (Atlas Copco Group)": "edwardsvacuum.com",
+  "Frencken Europe B.V.": "frenckengroup.com",
+  "MIRAI INTEX s.r.o.": "mirai-intex.com",
+  "DAS Environmental Expert GmbH": "das-ee.com",
+  "Advanced Mask Technology Center GmbH & Co.KG": "amtc-dresden.com",
+  "SOL Group (SOL S.p.A.)": "solgroup.com",
+  "Umicore N.V. (Electro-Optic Materials – Olen)": "umicore.com",
+  "UJP PRAHA a.s.": "ujp.cz",
+  "Siltronic AG": "siltronic.com",
+  "Silicon Box Italy S.r.l. (Novara)": "silicon-box.com",
+  "IQM Quantum Computers Plc": "meetiqm.com",
+  "Modulight Corporation": "modulight.com",
+  "InnaLabs Limited": "innalabs.com",
+  "Equal1 Laboratories Ireland Ltd.": "equal1.com",
+  "OEM International AB": "oem.se",
+  "Future Electronics Poland Sp. z o.o.": "futureelectronics.com",
+  "Sivers Semiconductors AB": "sivers-semiconductors.com",
+  "Future Electronics Portugal": "futureelectronics.com",
+  "Future Electronics Spain S.L.": "futureelectronics.com",
+  "Future Electronics Limited (UK – EMEA HQ)": "futureelectronics.com",
+  "H TEST a.s.": "htest.cz",
+  "Arrow Central Europe GmbH": "arrow.com",
+  "Bürklin Elektronik (Bürklin GmbH & Co. KG)": "buerklin.com",
+  "Kempower Oyj": "kempower.com",
+  "SECO S.p.A.": "seco.com",
+  "ESC Aerospace s.r.o.": "esc-aerospace.com",
+  "Sensoneo j.s.a.": "sensoneo.com",
+  "Bosch Car Multimedia Portugal, S.A. (Braga)": "bosch.pt",
+  "Flanders Make": "flandersmake.be",
+  "Swedish Chips Competence Centre (SCCC)": "sccc.se",
+  "IT4Innovations National Supercomputing Center (VŠB-TUO)": "it4i.cz",
+  "KIIP – Estonian Chip Competence Center (ECCC)": "kiip.ee",
+  "Polish Chips Competence Centre (PL-CCC / EU Chips Act Node)": "imif.lukasiewicz.gov.pl",
+  "Łukasiewicz Research Network – Institute of Microelectronics and Photonics (Łukasiewicz – IMiF)": "imif.lukasiewicz.gov.pl",
+  "FiCCC – Finnish Chips Competence Centre": "ficcc.eu",
+  "INL – International Iberian Nanotechnology Laboratory": "inl.int",
+  "Portuguese Chips Competence Centre (ChipsPT / EU Chips Act Node)": "ani.pt",
+  "imec Spain (Málaga 300mm R&D Fab Project)": "imec-int.com",
+  "I-C3 – Ireland's Chips Competence Centre": "ic3.ie",
+  "imec vzw": "imec-int.com",
+  "EuroCDP / imec.IC-link (European Chips Design Platform & DET)": "imeciclink.com",
+  "Silicon Austria Labs GmbH (SAL)": "silicon-austria-labs.com"
+ }
+}

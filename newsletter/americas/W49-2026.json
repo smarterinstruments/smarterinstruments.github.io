@@ -1,0 +1,633 @@
+{
+ "radar": "americas",
+ "scope": "americas",
+ "name": {
+  "cs": "Amerika",
+  "en": "Americas",
+  "de": "Amerika"
+ },
+ "radars": [
+  {
+   "id": "US",
+   "edition": "preview 1",
+   "updated": "2026-11-29",
+   "url": "https://smarterinstruments.github.io/us/"
+  }
+ ],
+ "edition": "W49/2026",
+ "updated": "2026-12-01",
+ "period_days": 31,
+ "radar_url": "https://smarterinstruments.github.io/",
+ "top": [
+  {
+   "id": "americas-W49-2026-001",
+   "radar": "americas",
+   "date": "2026-11-29",
+   "block": "invest",
+   "org": "TSMC Arizona Corporation",
+   "orgs": [
+    "TSMC Arizona Corporation"
+   ],
+   "country": "US",
+   "seg": "fab",
+   "url": "https://www.bbntimes.com/technology/tsmc-s-265-billion-us-chip-push-21-000-arizona-jobs-and-a-groundbreaking-that-redraws-the-ai-supply-map",
+   "source_kind": "press",
+   "source_name": "BBN Times",
+   "score": 18,
+   "top": true,
+   "lang": {
+    "cs": "Prepared groundbreaking for its expanded Phoenix semiconductor complex after raising total US investment commitments to USD 265 billion alongside CHIPS Act backing.",
+    "en": "Prepared groundbreaking for its expanded Phoenix semiconductor complex after raising total US investment commitments to USD 265 billion alongside CHIPS Act backing.",
+    "de": "Prepared groundbreaking for its expanded Phoenix semiconductor complex after raising total US investment commitments to USD 265 billion alongside CHIPS Act backing."
+   }
+  },
+  {
+   "id": "americas-W49-2026-013",
+   "radar": "americas",
+   "date": "2026-11-05",
+   "block": "finance",
+   "org": "Lam Research Corporation",
+   "orgs": [
+    "Lam Research Corporation"
+   ],
+   "country": "US",
+   "seg": "equipment",
+   "url": "https://newsroom.lamresearch.com/press-releases/",
+   "source_kind": "press",
+   "source_name": "Lam Research",
+   "score": 9,
+   "top": true,
+   "lang": {
+    "cs": "Authorized a USD 25 billion share repurchase program and quarterly dividend from its Fremont, California headquarters.",
+    "en": "Authorized a USD 25 billion share repurchase program and quarterly dividend from its Fremont, California headquarters.",
+    "de": "Authorized a USD 25 billion share repurchase program and quarterly dividend from its Fremont, California headquarters."
+   }
+  },
+  {
+   "id": "americas-W49-2026-014",
+   "radar": "americas",
+   "date": "2026-11-05",
+   "block": "finance",
+   "org": "Microchip Technology Incorporated",
+   "orgs": [
+    "Microchip Technology Incorporated"
+   ],
+   "country": "US",
+   "seg": "fab",
+   "url": "https://ir.microchip.com/news-events/press-releases/detail/1426/microchip-technology-announces-financial-results-for-second-quarter-of-fiscal-year-2027",
+   "source_kind": "press",
+   "source_name": "",
+   "score": 9,
+   "top": true,
+   "lang": {
+    "cs": "5. 11. 2026: Výsledky Q2 FY27 s tržbami 1,622 mld. USD (+42,2 % YoY) a hrubou marží 66,5 % taženou oživením v datacentrech a průmyslu.",
+    "en": "5 Nov 2026: Q2 FY27 results with revenue of $1.622 bn (+42.2% YoY) and a 66.5% gross margin driven by the recovery in data centres and industrial.",
+    "de": "5 Nov 2026: Q2 FY27 results with revenue of $1.622 bn (+42.2% YoY) and a 66.5% gross margin driven by the recovery in data centres and industrial."
+   }
+  },
+  {
+   "id": "americas-W49-2026-012",
+   "radar": "americas",
+   "date": "2026-11-09",
+   "block": "finance",
+   "org": "Onto Innovation Inc.",
+   "orgs": [
+    "Onto Innovation Inc."
+   ],
+   "country": "US",
+   "seg": "metrology",
+   "url": "https://investors.ontoinnovation.com/news/news-details/2026/Onto-Innovation-to-Report-Third-Quarter-2026-Financial-Results-on-November-9-2026/default.aspx",
+   "source_kind": "press",
+   "source_name": "",
+   "score": 9,
+   "top": true,
+   "lang": {
+    "cs": "9. 11. 2026 oznámila rekordní tržby za Q3 2026 ve výši 409,7 mil. USD (+87,8 % YoY), rekordní backlog přes 1,3 mld. USD a zdvojnásobení objednávek na inspekční platformu Dragonfly G5 pro rok 2027.",
+    "en": "On 9 Nov 2026 announced record Q3 2026 revenue of $409.7 m (+87.8% YoY), a record backlog above $1.3 bn and a doubling of orders for the Dragonfly G5 inspection platform for 2027.",
+    "de": "On 9 Nov 2026 announced record Q3 2026 revenue of $409.7 m (+87.8% YoY), a record backlog above $1.3 bn and a doubling of orders for the Dragonfly G5 inspection platform for 2027."
+   }
+  },
+  {
+   "id": "americas-W49-2026-011",
+   "radar": "americas",
+   "date": "2026-11-12",
+   "block": "invest",
+   "org": "Intel Corporation",
+   "orgs": [
+    "Intel Corporation",
+    "Applied Materials, Inc.",
+    "Besi North America Inc."
+   ],
+   "country": "US",
+   "seg": "fab",
+   "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026/",
+   "source_kind": "press",
+   "source_name": "Applied Materials",
+   "score": 9,
+   "top": true,
+   "lang": {
+    "cs": "Joined Applied Materials' Silicon Valley EPIC Center as a founding partner linking with its Hillsboro, Oregon campus on next-generation transistors and packaging.",
+    "en": "Joined Applied Materials' Silicon Valley EPIC Center as a founding partner linking with its Hillsboro, Oregon campus on next-generation transistors and packaging.",
+    "de": "Joined Applied Materials' Silicon Valley EPIC Center as a founding partner linking with its Hillsboro, Oregon campus on next-generation transistors and packaging."
+   }
+  }
+ ],
+ "segments": {
+  "design": [
+   {
+    "id": "americas-W49-2026-005",
+    "radar": "americas",
+    "date": "2026-11-17",
+    "block": "finance",
+    "org": "NVIDIA Corporation",
+    "orgs": [
+     "NVIDIA Corporation"
+    ],
+    "country": "US",
+    "seg": "design",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Oznámení výsledků za Q3 FY27 naplánováno na 17. 11. 2026 s výhledem tržeb 108 mld. USD (+90 % YoY); pokračující masivní nasazení architektury Blackwell a příprava Rubin.",
+     "en": "Q3 FY27 results scheduled for 17 Nov 2026 with revenue guidance of $108 bn (+90% YoY); continued large-scale deployment of the Blackwell architecture and preparation of Rubin.",
+     "de": "Q3 FY27 results scheduled for 17 Nov 2026 with revenue guidance of $108 bn (+90% YoY); continued large-scale deployment of the Blackwell architecture and preparation of Rubin."
+    }
+   },
+   {
+    "id": "americas-W49-2026-029",
+    "radar": "americas",
+    "date": "2026-11-01",
+    "block": "finance",
+    "org": "Advanced Micro Devices, Inc. (AMD)",
+    "orgs": [
+     "Advanced Micro Devices, Inc. (AMD)"
+    ],
+    "country": "US",
+    "seg": "design",
+    "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Rekordní tržby za Q3 2026 ve výši 13,4 mld. USD (+45 % YoY) tažené 97% růstem Data Center segmentu (8,5 mld. USD) díky čipům Instinct a EPYC; náběh platformy Helios.",
+     "en": "Record Q3 2026 revenue of $13.4 bn (+45% YoY) driven by 97% growth of the Data Center segment ($8.5 bn) on Instinct and EPYC chips; ramp of the Helios platform.",
+     "de": "Record Q3 2026 revenue of $13.4 bn (+45% YoY) driven by 97% growth of the Data Center segment ($8.5 bn) on Instinct and EPYC chips; ramp of the Helios platform."
+    }
+   },
+   {
+    "id": "americas-W49-2026-030",
+    "radar": "americas",
+    "date": "2026-11-01",
+    "block": "invest",
+    "org": "Broadcom Inc.",
+    "orgs": [
+     "Broadcom Inc."
+    ],
+    "country": "US",
+    "seg": "design",
+    "url": "https://www.broadcom.com/company/news",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Pokračující expanze zakázkových AI akcelerátorů (XPU) a 800G/1.6T síťové infrastruktury pro AI clustery na podzim 2026.",
+     "en": "Continued expansion of custom AI accelerators (XPU) and 800G/1.6T networking infrastructure for AI clusters in autumn 2026.",
+     "de": "Continued expansion of custom AI accelerators (XPU) and 800G/1.6T networking infrastructure for AI clusters in autumn 2026."
+    }
+   },
+   {
+    "id": "americas-W49-2026-028",
+    "radar": "americas",
+    "date": "2026-11-02",
+    "block": "finance",
+    "org": "Lattice Semiconductor Corporation",
+    "orgs": [
+     "Lattice Semiconductor Corporation"
+    ],
+    "country": "US",
+    "seg": "design",
+    "url": "https://www.nasdaq.com/press-release/lattice-semiconductor-reports-record-3q26-revenue-118-yoy-2026-11-02",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "2. 11. 2026 oznámila rekordní tržby za Q3 2026 ve výši 291,0 mil. USD (+118,3 % YoY, FPGA +90 % YoY) tažené AI datacentry, uvedla novou rodinu Mach-N2 FPGA, software Sentry 5.0 a oznámila spolupráci s Arm a AMD.",
+     "en": "On 2 Nov 2026 announced record Q3 2026 revenue of $291.0 m (+118.3% YoY, FPGA +90% YoY) driven by AI data centres, launched the new Mach-N2 FPGA family and Sentry 5.0 software and announced cooperation with Arm and AMD.",
+     "de": "On 2 Nov 2026 announced record Q3 2026 revenue of $291.0 m (+118.3% YoY, FPGA +90% YoY) driven by AI data centres, launched the new Mach-N2 FPGA family and Sentry 5.0 software and announced cooperation with Arm and AMD."
+    }
+   },
+   {
+    "id": "americas-W49-2026-021",
+    "radar": "americas",
+    "date": "2026-11-04",
+    "block": "finance",
+    "org": "Qualcomm Incorporated",
+    "orgs": [
+     "Qualcomm Incorporated"
+    ],
+    "country": "US",
+    "seg": "design",
+    "url": "https://s204.q4cdn.com/645488518/files/content_files/FY2026-4th-Quarter-Earnings-Release.pdf",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "4. 11. zveřejnila výsledky za FY26 s tržbami 43,1 mld. USD, rekordním čtvrtletím QCT Automotive nad 2 mld. USD (+89 % YoY) a vícegenerační dohodou s Amazonem pro AI datacentra.",
+     "en": "On 4 Nov published FY26 results with revenue of $43.1 bn, a record QCT Automotive quarter above $2 bn (+89% YoY) and a multi-generation agreement with Amazon for AI data centres.",
+     "de": "On 4 Nov published FY26 results with revenue of $43.1 bn, a record QCT Automotive quarter above $2 bn (+89% YoY) and a multi-generation agreement with Amazon for AI data centres."
+    }
+   }
+  ],
+  "equipment": [
+   {
+    "id": "americas-W49-2026-006",
+    "radar": "americas",
+    "date": "2026-11-17",
+    "block": "partner",
+    "org": "Applied Materials, Inc.",
+    "orgs": [
+     "Applied Materials, Inc."
+    ],
+    "country": "US",
+    "seg": "equipment",
+    "url": "https://semiconglobal.org/articles/kla-and-applied-materials-raise-2026-equipment-spending-outlook-on-ai-infrastructure-32",
+    "source_kind": "press",
+    "source_name": "Applied Materials | SEMICON GLOBAL",
+    "score": 6,
+    "top": true,
+    "lang": {
+     "cs": "Launched the VeritySEM 20 metrology system in Silicon Valley and expanded its collaborative EPIC Center partnership with Intel.",
+     "en": "Launched the VeritySEM 20 metrology system in Silicon Valley and expanded its collaborative EPIC Center partnership with Intel.",
+     "de": "Launched the VeritySEM 20 metrology system in Silicon Valley and expanded its collaborative EPIC Center partnership with Intel."
+    }
+   },
+   {
+    "id": "americas-W49-2026-008",
+    "radar": "americas",
+    "date": "2026-11-15",
+    "block": "finance",
+    "org": "Applied Materials, Inc.",
+    "orgs": [
+     "Applied Materials, Inc."
+    ],
+    "country": "US",
+    "seg": "equipment",
+    "url": "https://ir.appliedmaterials.com/news-releases",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "V listopadu 2026 vykázala rekordní čtvrtletní tržby Q4 FY26 ve výši 10,41 mld. USD, navýšila podíl v nizozemském Besi na ~20 % a rozšířila spolupráci s Intelem pro AI čipy.",
+     "en": "In November 2026 reported record Q4 FY26 quarterly revenue of $10.41 bn, raised its stake in the Dutch Besi to ~20% and extended the cooperation with Intel on AI chips.",
+     "de": "In November 2026 reported record Q4 FY26 quarterly revenue of $10.41 bn, raised its stake in the Dutch Besi to ~20% and extended the cooperation with Intel on AI chips."
+    }
+   },
+   {
+    "id": "americas-W49-2026-003",
+    "radar": "americas",
+    "date": "2026-11-23",
+    "block": "event",
+    "org": "Lam Research Corporation",
+    "orgs": [
+     "Lam Research Corporation"
+    ],
+    "country": "US",
+    "seg": "equipment",
+    "url": "https://newsroom.lamresearch.com/press-releases/",
+    "source_kind": "press",
+    "source_name": "Lam Research",
+    "score": 3,
+    "top": false,
+    "lang": {
+     "cs": "Partnered with the University at Albany CNSE to train US semiconductor engineers using Lam's Semiverse virtual nanoscale fabrication software.",
+     "en": "Partnered with the University at Albany CNSE to train US semiconductor engineers using Lam's Semiverse virtual nanoscale fabrication software.",
+     "de": "Partnered with the University at Albany CNSE to train US semiconductor engineers using Lam's Semiverse virtual nanoscale fabrication software."
+    }
+   }
+  ],
+  "metrology": [
+   {
+    "id": "americas-W49-2026-022",
+    "radar": "americas",
+    "date": "2026-11-03",
+    "block": "finance",
+    "org": "KLA Corporation",
+    "orgs": [
+     "KLA Corporation"
+    ],
+    "country": "US",
+    "seg": "metrology",
+    "url": "https://semiconglobal.org/articles/kla-and-applied-materials-raise-2026-equipment-spending-outlook-on-ai-infrastructure-32",
+    "source_kind": "press",
+    "source_name": "SEMICON GLOBAL",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Raised its 2026 semiconductor equipment spending outlook alongside Applied Materials due to surging AI metrology and inspection demand.",
+     "en": "Raised its 2026 semiconductor equipment spending outlook alongside Applied Materials due to surging AI metrology and inspection demand.",
+     "de": "Raised its 2026 semiconductor equipment spending outlook alongside Applied Materials due to surging AI metrology and inspection demand."
+    }
+   }
+  ],
+  "subsystems": [
+   {
+    "id": "americas-W49-2026-019",
+    "radar": "americas",
+    "date": "2026-11-04",
+    "block": "finance",
+    "org": "MKS Instruments, Inc.",
+    "orgs": [
+     "MKS Instruments, Inc."
+    ],
+    "country": "US",
+    "seg": "subsystems",
+    "url": "https://investor.mks.com/news-releases",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "4. 11. 2026 oznámila rekordní tržby za Q3 2026 ve výši 1,413 mld. USD (+54 % růst polovodičového segmentu YoY), spustila zpětný odkup akcií za 500 mil. USD a 19. 10. dokončila prodej divize Ophir Optics společnosti TTM Technologies.",
+     "en": "On 4 Nov 2026 announced record Q3 2026 revenue of $1.413 bn (+54% YoY growth of the semiconductor segment), launched a $500 m share buyback and on 19 Oct completed the sale of the Ophir Optics division to TTM Technologies.",
+     "de": "On 4 Nov 2026 announced record Q3 2026 revenue of $1.413 bn (+54% YoY growth of the semiconductor segment), launched a $500 m share buyback and on 19 Oct completed the sale of the Ophir Optics division to TTM Technologies."
+    }
+   }
+  ],
+  "materials": [
+   {
+    "id": "americas-W49-2026-020",
+    "radar": "americas",
+    "date": "2026-11-04",
+    "block": "finance",
+    "org": "Wolfspeed, Inc.",
+    "orgs": [
+     "Wolfspeed, Inc."
+    ],
+    "country": "US",
+    "seg": "materials",
+    "url": "https://www.wolfspeed.com/company/news-events/news/wolfspeed-inc-announces-date-of-fiscal-first-quarter-earnings-call-for-november-4-2026/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "4. 11. 2026: Výsledky Q1 FY27 (tržby 155 mil. USD, +3,6 % QoQ), rozšíření dodávek 200mm SiC waferů pro Infineon (15. 10.) a uvedení transparentního SiC pro AR/kvantum (29. 10.).",
+     "en": "4 Nov 2026: Q1 FY27 results (revenue $155 m, +3.6% QoQ), expanded supply of 200 mm SiC wafers to Infineon (15 Oct) and launch of transparent SiC for AR/quantum (29 Oct).",
+     "de": "4 Nov 2026: Q1 FY27 results (revenue $155 m, +3.6% QoQ), expanded supply of 200 mm SiC wafers to Infineon (15 Oct) and launch of transparent SiC for AR/quantum (29 Oct)."
+    }
+   }
+  ],
+  "fab": [
+   {
+    "id": "americas-W49-2026-027",
+    "radar": "americas",
+    "date": "2026-11-02",
+    "block": "finance",
+    "org": "ON Semiconductor Corporation (onsemi)",
+    "orgs": [
+     "ON Semiconductor Corporation (onsemi)"
+    ],
+    "country": "US",
+    "seg": "fab",
+    "url": "https://investor.onsemi.com/news-releases/news-release-details/onsemi-reports-third-quarter-2026-results/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "2. 11. 2026: Výsledky Q3 2026 (tržby 1,72 mld. USD, tržby pro AI datacentra +175 % YoY) a oznámení akvizice napájecího specialisty Ferric za 600 mil. USD.",
+     "en": "2 Nov 2026: Q3 2026 results (revenue $1.72 bn, AI data-centre revenue +175% YoY) and the announced $600 m acquisition of power specialist Ferric.",
+     "de": "2 Nov 2026: Q3 2026 results (revenue $1.72 bn, AI data-centre revenue +175% YoY) and the announced $600 m acquisition of power specialist Ferric."
+    }
+   },
+   {
+    "id": "americas-W49-2026-024",
+    "radar": "americas",
+    "date": "2026-11-03",
+    "block": "finance",
+    "org": "Skyworks Solutions, Inc.",
+    "orgs": [
+     "Skyworks Solutions, Inc."
+    ],
+    "country": "US",
+    "seg": "fab",
+    "url": "https://investors.skyworksinc.com/news-releases/news-release-details/skyworks-begins-new-chapter-following-qorvo-combination-reports",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "3. 11. 2026 oznámila výsledky za Q4 FY26 (samostatné tržby 1,046 mld. USD, kombinované zářijové tržby 1,983 mld. USD).",
+     "en": "On 3 Nov 2026 announced Q4 FY26 results (standalone revenue $1.046 bn, combined September revenue $1.983 bn).",
+     "de": "On 3 Nov 2026 announced Q4 FY26 results (standalone revenue $1.046 bn, combined September revenue $1.983 bn)."
+    }
+   },
+   {
+    "id": "americas-W49-2026-016",
+    "radar": "americas",
+    "date": "2026-11-04",
+    "block": "finance",
+    "org": "GlobalFoundries Inc.",
+    "orgs": [
+     "GlobalFoundries Inc."
+    ],
+    "country": "US",
+    "seg": "fab",
+    "url": "https://investors.gf.com/news-releases/news-release-details/globalfoundries-reports-third-quarter-2026-financial-results",
+    "source_kind": "press",
+    "source_name": "GlobalFoundries",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Reported Q3 2026 revenue of USD 1.899 billion from Malta, New York, highlighting US silicon interposer advanced packaging and optical connectivity growth.",
+     "en": "Reported Q3 2026 revenue of USD 1.899 billion from Malta, New York, highlighting US silicon interposer advanced packaging and optical connectivity growth.",
+     "de": "Reported Q3 2026 revenue of USD 1.899 billion from Malta, New York, highlighting US silicon interposer advanced packaging and optical connectivity growth."
+    }
+   },
+   {
+    "id": "americas-W49-2026-007",
+    "radar": "americas",
+    "date": "2026-11-17",
+    "block": "project",
+    "org": "Silex Microsystems USA (Pennsylvania Fab)",
+    "orgs": [
+     "Silex Microsystems USA (Pennsylvania Fab)"
+    ],
+    "country": "US",
+    "seg": "fab",
+    "url": "https://www.nasdaq.com/european-market-activity/shares/silex?id=TX7136056",
+    "source_kind": "press",
+    "source_name": "Nasdaq Europe | Nasdaq",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Announced receipt of Pennsylvania state support for establishing its U.S. MEMS foundry operations.",
+     "en": "Announced receipt of Pennsylvania state support for establishing its U.S. MEMS foundry operations.",
+     "de": "Announced receipt of Pennsylvania state support for establishing its U.S. MEMS foundry operations."
+    }
+   },
+   {
+    "id": "americas-W49-2026-023",
+    "radar": "americas",
+    "date": "2026-11-03",
+    "block": "partner",
+    "org": "Analog Devices, Inc. (ADI)",
+    "orgs": [
+     "Analog Devices, Inc. (ADI)"
+    ],
+    "country": "US",
+    "seg": "fab",
+    "url": "https://www.analog.com/en/newsroom/press-releases/2026/11-3-2026-ad-completes-acquisition-of-alif-semiconductor.html",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 6,
+    "top": false,
+    "lang": {
+     "cs": "3. 11. 2026: Dokončení hotovostní akvizice společnosti Alif Semiconductor za 1,35 mld. USD pro posílení portfolia AI-nativních mikrokontrolérů a Physical AI.",
+     "en": "3 Nov 2026: completed the $1.35 bn cash acquisition of Alif Semiconductor to strengthen the portfolio of AI-native microcontrollers and Physical AI.",
+     "de": "3 Nov 2026: completed the $1.35 bn cash acquisition of Alif Semiconductor to strengthen the portfolio of AI-native microcontrollers and Physical AI."
+    }
+   }
+  ],
+  "ecosystem": [
+   {
+    "id": "americas-W49-2026-025",
+    "radar": "americas",
+    "date": "2026-11-03",
+    "block": "finance",
+    "org": "Semiconductor Industry Association (SIA)",
+    "orgs": [
+     "Semiconductor Industry Association (SIA)"
+    ],
+    "country": "US",
+    "seg": "ecosystem",
+    "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-24-1-from-q2-2026-to-q3-2026/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "3. 11. 2026: Zpráva o globálních tržbách polovodičů za Q3 2026 ve výši rekordních 517,7 mld. USD (+24,1 % QoQ) a říjnová studie k odolnosti dodavatelských řetězců.",
+     "en": "3 Nov 2026: report on record global semiconductor sales of $517.7 bn in Q3 2026 (+24.1% QoQ) and an October study on supply-chain resilience.",
+     "de": "3 Nov 2026: report on record global semiconductor sales of $517.7 bn in Q3 2026 (+24.1% QoQ) and an October study on supply-chain resilience."
+    }
+   },
+   {
+    "id": "americas-W49-2026-009",
+    "radar": "americas",
+    "date": "2026-11-13",
+    "block": "award",
+    "org": "NIST – CHIPS for America (CPO & CHIPS R&D Office)",
+    "orgs": [
+     "NIST – CHIPS for America (CPO & CHIPS R&D Office)"
+    ],
+    "country": "US",
+    "seg": "ecosystem",
+    "url": "https://www.nist.gov/chips | https://www.nist.gov/news-events/news/2026/11/department-commerce-announces-finalization-chips-rd-award-atom-computing",
+    "source_kind": "press",
+    "source_name": "NIST | NIST",
+    "score": 6,
+    "top": false,
+    "lang": {
+     "cs": "Finalized a CHIPS for America R&D award with Atom Computing Inc. under the U.S. Department of Commerce CHIPS R&D program.",
+     "en": "Finalized a CHIPS for America R&D award with Atom Computing Inc. under the U.S. Department of Commerce CHIPS R&D program.",
+     "de": "Finalized a CHIPS for America R&D award with Atom Computing Inc. under the U.S. Department of Commerce CHIPS R&D program."
+    }
+   },
+   {
+    "id": "americas-W49-2026-002",
+    "radar": "americas",
+    "date": "2026-11-24",
+    "block": "event",
+    "org": "NIST – CHIPS for America (CPO & CHIPS R&D Office)",
+    "orgs": [
+     "NIST – CHIPS for America (CPO & CHIPS R&D Office)"
+    ],
+    "country": "US",
+    "seg": "ecosystem",
+    "url": "https://www.nist.gov/chips | https://www.nist.gov/news-events/news/2026/11/department-commerce-announces-finalization-chips-rd-award-atom-computing",
+    "source_kind": "press",
+    "source_name": "NIST | NIST",
+    "score": 6,
+    "top": false,
+    "lang": {
+     "cs": "Announced finalization of a CHIPS for America R&D award with Diraq advancing silicon quantum semiconductor technology.",
+     "en": "Announced finalization of a CHIPS for America R&D award with Diraq advancing silicon quantum semiconductor technology.",
+     "de": "Announced finalization of a CHIPS for America R&D award with Diraq advancing silicon quantum semiconductor technology."
+    }
+   },
+   {
+    "id": "americas-W49-2026-015",
+    "radar": "americas",
+    "date": "2026-11-05",
+    "block": "event",
+    "org": "Semiconductor Industry Association (SIA)",
+    "orgs": [
+     "Semiconductor Industry Association (SIA)"
+    ],
+    "country": "US",
+    "seg": "ecosystem",
+    "url": "https://www.semiconductors.org/news-events/latest-news/",
+    "source_kind": "press",
+    "source_name": "SIA",
+    "score": 3,
+    "top": false,
+    "lang": {
+     "cs": "Published global semiconductor industry sales data from Washington, D.C. highlighting sustained 2026 growth led by Americas AI and data-center demand.",
+     "en": "Published global semiconductor industry sales data from Washington, D.C. highlighting sustained 2026 growth led by Americas AI and data-center demand.",
+     "de": "Published global semiconductor industry sales data from Washington, D.C. highlighting sustained 2026 growth led by Americas AI and data-center demand."
+    }
+   }
+  ]
+ },
+ "calls": [],
+ "calendar": [
+  {
+   "n": "Photonics West 2027",
+   "d": "2027-01-15",
+   "when": "leden 2027",
+   "where": "San Francisco, USA",
+   "scope": "World",
+   "org": "SPIE",
+   "type": "fair",
+   "topic": {
+    "cs": "Fotonika",
+    "en": "Photonics"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  }
+ ],
+ "sources": {
+  "TSMC Arizona Corporation": "tsmc.com",
+  "Lam Research Corporation": "lamresearch.com",
+  "Microchip Technology Incorporated": "microchip.com",
+  "Onto Innovation Inc.": "ontoinnovation.com",
+  "Intel Corporation": "intel.com",
+  "Applied Materials, Inc.": "appliedmaterials.com",
+  "Besi North America Inc.": "besi.com",
+  "NVIDIA Corporation": "nvidia.com",
+  "Advanced Micro Devices, Inc. (AMD)": "amd.com",
+  "Broadcom Inc.": "broadcom.com",
+  "Lattice Semiconductor Corporation": "latticesemi.com",
+  "Qualcomm Incorporated": "qualcomm.com",
+  "KLA Corporation": "kla.com",
+  "MKS Instruments, Inc.": "mks.com",
+  "Wolfspeed, Inc.": "wolfspeed.com",
+  "ON Semiconductor Corporation (onsemi)": "onsemi.com",
+  "Skyworks Solutions, Inc.": "skyworksinc.com",
+  "GlobalFoundries Inc.": "gf.com",
+  "Silex Microsystems USA (Pennsylvania Fab)": "silexmicrosystems.com",
+  "Analog Devices, Inc. (ADI)": "analog.com",
+  "Semiconductor Industry Association (SIA)": "semiconductors.org",
+  "NIST – CHIPS for America (CPO & CHIPS R&D Office)": "nist.gov"
+ }
+}

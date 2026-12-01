@@ -1,5 +1,8 @@
 {
  "radar": "de-sn",
+ "scope": null,
+ "name": null,
+ "radars": [],
  "edition": "W46/2026",
  "updated": "2026-11-16",
  "period_days": 31,

@@ -1,0 +1,946 @@
+{
+ "radar": "asia",
+ "scope": "asia",
+ "name": {
+  "cs": "Asie",
+  "en": "Asia",
+  "de": "Asien"
+ },
+ "radars": [
+  {
+   "id": "IN",
+   "edition": "preview 1",
+   "updated": "2026-11-30",
+   "url": "https://smarterinstruments.github.io/in/"
+  },
+  {
+   "id": "IL",
+   "edition": "preview 1",
+   "updated": "2026-11-30",
+   "url": "https://smarterinstruments.github.io/il/"
+  },
+  {
+   "id": "CN",
+   "edition": "preview 1",
+   "updated": "2026-11-30",
+   "url": "https://smarterinstruments.github.io/cn/"
+  },
+  {
+   "id": "JP",
+   "edition": "preview 1",
+   "updated": "2026-11-30",
+   "url": "https://smarterinstruments.github.io/jp/"
+  },
+  {
+   "id": "TW",
+   "edition": "preview 2",
+   "updated": "2026-11-29",
+   "url": "https://smarterinstruments.github.io/tw/"
+  }
+ ],
+ "edition": "W49/2026",
+ "updated": "2026-12-01",
+ "period_days": 31,
+ "radar_url": "https://smarterinstruments.github.io/",
+ "top": [
+  {
+   "id": "asia-W49-2026-052",
+   "radar": "asia",
+   "date": "2026-11-24",
+   "block": "invest",
+   "org": "Organo Corporation",
+   "orgs": [
+    "Organo Corporation"
+   ],
+   "country": "JP",
+   "seg": "subsystems",
+   "url": "https://en.kabutan.com/jp/news/n202611240429",
+   "source_kind": "press",
+   "source_name": "Kabutan",
+   "score": 18,
+   "top": true,
+   "lang": {
+    "cs": "Shares surged over 12% in Tokyo as global AI semiconductor fab investment boosted demand for Organo's ultra-pure water (UPW) systems.",
+    "en": "Shares surged over 12% in Tokyo as global AI semiconductor fab investment boosted demand for Organo's ultra-pure water (UPW) systems.",
+    "de": "Shares surged over 12% in Tokyo as global AI semiconductor fab investment boosted demand for Organo's ultra-pure water (UPW) systems."
+   }
+  },
+  {
+   "id": "asia-W49-2026-001",
+   "radar": "asia",
+   "date": "2026-11-25",
+   "block": "invest",
+   "org": "QpiAI India Pvt. Ltd.",
+   "orgs": [
+    "QpiAI India Pvt. Ltd.",
+    "QNu Labs Pvt. Ltd."
+   ],
+   "country": "IN",
+   "seg": "fab",
+   "url": "https://analyticsindiamag.com/ai-features/indias-quantum-revolution-in-2026-wasnt-just-about-computing",
+   "source_kind": "press",
+   "source_name": "Analytics India Magazine",
+   "score": 18,
+   "top": true,
+   "lang": {
+    "cs": "Highlighted for opening a dedicated superconducting quantum-chip foundry in Bengaluru advancing India's indigenous quantum processor manufacturing.",
+    "en": "Highlighted for opening a dedicated superconducting quantum-chip foundry in Bengaluru advancing India's indigenous quantum processor manufacturing.",
+    "de": "Highlighted for opening a dedicated superconducting quantum-chip foundry in Bengaluru advancing India's indigenous quantum processor manufacturing."
+   }
+  },
+  {
+   "id": "asia-W49-2026-020",
+   "radar": "asia",
+   "date": "2026-11-25",
+   "block": "finance",
+   "org": "CXMT – ChangXin Memory Technologies, Inc.",
+   "orgs": [
+    "CXMT – ChangXin Memory Technologies, Inc."
+   ],
+   "country": "CN",
+   "seg": "fab",
+   "url": "https://cryptobriefing.com/cxmt-record-profit-china-memory-boom/",
+   "source_kind": "press",
+   "source_name": "CryptoBriefing",
+   "score": 18,
+   "top": true,
+   "lang": {
+    "cs": "Reported 9M 2026 revenue of CNY 269.02 billion (+738% YoY) and net profit of CNY 132.04 billion (~USD 19.7bn) from Hefei while advancing HBM3E risk production.",
+    "en": "Reported 9M 2026 revenue of CNY 269.02 billion (+738% YoY) and net profit of CNY 132.04 billion (~USD 19.7bn) from Hefei while advancing HBM3E risk production.",
+    "de": "Reported 9M 2026 revenue of CNY 269.02 billion (+738% YoY) and net profit of CNY 132.04 billion (~USD 19.7bn) from Hefei while advancing HBM3E risk production."
+   }
+  },
+  {
+   "id": "asia-W49-2026-021",
+   "radar": "asia",
+   "date": "2026-11-25",
+   "block": "finance",
+   "org": "YMTC – Yangtze Memory Technologies Corp.",
+   "orgs": [
+    "YMTC – Yangtze Memory Technologies Corp."
+   ],
+   "country": "CN",
+   "seg": "fab",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-chinas-memory-industry-in-2026-cxmt-and-ymtc-are-booming-but-hbm-remains-a-headache",
+   "source_kind": "press",
+   "source_name": "Tom's Hardware",
+   "score": 18,
+   "top": true,
+   "lang": {
+    "cs": "Ranked #3 globally in NAND flash bit shipments (16.5% share in Q2 2026) while equipping Wuhan Fab 3 for late-2026/2027 ramp and preparing for an IPO.",
+    "en": "Ranked #3 globally in NAND flash bit shipments (16.5% share in Q2 2026) while equipping Wuhan Fab 3 for late-2026/2027 ramp and preparing for an IPO.",
+    "de": "Ranked #3 globally in NAND flash bit shipments (16.5% share in Q2 2026) while equipping Wuhan Fab 3 for late-2026/2027 ramp and preparing for an IPO."
+   }
+  },
+  {
+   "id": "asia-W49-2026-022",
+   "radar": "asia",
+   "date": "2026-11-25",
+   "block": "finance",
+   "org": "Shanghai Iluvatar CoreX Semiconductor Co., Ltd.",
+   "orgs": [
+    "Shanghai Iluvatar CoreX Semiconductor Co., Ltd."
+   ],
+   "country": "CN",
+   "seg": "design",
+   "url": "https://admiralmarkets.com/education/articles/shares/iluvatar-corex-stock",
+   "source_kind": "press",
+   "source_name": "Burzovní svět | Admiral Markets",
+   "score": 18,
+   "top": true,
+   "lang": {
+    "cs": "Sought up to USD 850 million in follow-on capital as its post-IPO lockup expired following strong domestic AI compute demand.",
+    "en": "Sought up to USD 850 million in follow-on capital as its post-IPO lockup expired following strong domestic AI compute demand.",
+    "de": "Sought up to USD 850 million in follow-on capital as its post-IPO lockup expired following strong domestic AI compute demand."
+   }
+  }
+ ],
+ "segments": {
+  "design": [
+   {
+    "id": "asia-W49-2026-016",
+    "radar": "asia",
+    "date": "2026-11-27",
+    "block": "project",
+    "org": "Huawei HiSilicon Technologies Co., Ltd.",
+    "orgs": [
+     "Huawei HiSilicon Technologies Co., Ltd.",
+     "Biren Technology (Shanghai Biren Intelligent Technology)"
+    ],
+    "country": "CN",
+    "seg": "design",
+    "url": "https://finance.biggo.com/news/313a7d24-ed3d-4283-a6ae-acbd8b1e68f2",
+    "source_kind": "press",
+    "source_name": "BigGo Finance",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Led a surge across China's domestic AI computing supply chain as domestic Ascend accelerators and Chinese AI model developers deepened hardware-software co-design.",
+     "en": "Led a surge across China's domestic AI computing supply chain as domestic Ascend accelerators and Chinese AI model developers deepened hardware-software co-design.",
+     "de": "Led a surge across China's domestic AI computing supply chain as domestic Ascend accelerators and Chinese AI model developers deepened hardware-software co-design."
+    }
+   },
+   {
+    "id": "asia-W49-2026-017",
+    "radar": "asia",
+    "date": "2026-11-27",
+    "block": "project",
+    "org": "Cambricon Technologies Corporation Limited",
+    "orgs": [
+     "Cambricon Technologies Corporation Limited",
+     "Hygon Information Technology Co., Ltd."
+    ],
+    "country": "CN",
+    "seg": "design",
+    "url": "https://www.globaltimes.cn/page/202611/1375203.shtml",
+    "source_kind": "press",
+    "source_name": "Global Times",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Supported domestic AI model SenseNova Loop-9B on its SiYuan computing platform in Beijing as Chinese AI chip stocks rallied sharply.",
+     "en": "Supported domestic AI model SenseNova Loop-9B on its SiYuan computing platform in Beijing as Chinese AI chip stocks rallied sharply.",
+     "de": "Supported domestic AI model SenseNova Loop-9B on its SiYuan computing platform in Beijing as Chinese AI chip stocks rallied sharply."
+    }
+   },
+   {
+    "id": "asia-W49-2026-018",
+    "radar": "asia",
+    "date": "2026-11-27",
+    "block": "project",
+    "org": "Horizon Robotics (Beijing Horizon Robotics Technology)",
+    "orgs": [
+     "Horizon Robotics (Beijing Horizon Robotics Technology)"
+    ],
+    "country": "CN",
+    "seg": "design",
+    "url": "https://finance.biggo.com/news/b2450b62-d593-4ee7-862c-2dc1330830e6",
+    "source_kind": "press",
+    "source_name": "BigGo Finance",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Included in Morgan Stanley's updated China Humanoid Robot Value Chain Map citing H1 2026 edge-computing robotics chip deliveries.",
+     "en": "Included in Morgan Stanley's updated China Humanoid Robot Value Chain Map citing H1 2026 edge-computing robotics chip deliveries.",
+     "de": "Included in Morgan Stanley's updated China Humanoid Robot Value Chain Map citing H1 2026 edge-computing robotics chip deliveries."
+    }
+   },
+   {
+    "id": "asia-W49-2026-072",
+    "radar": "asia",
+    "date": "2026-11-13",
+    "block": "finance",
+    "org": "eMemory Technology Inc.",
+    "orgs": [
+     "eMemory Technology Inc."
+    ],
+    "country": "TW",
+    "seg": "design",
+    "url": "https://www.ememory.com.tw/en-US/News",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "13. 11. 2026 vykázala rekordní výsledky za Q3 2026 (tržby NT$ 1,21 mld., +27,1 % YoY; provozní marže 63,2 %) tažené 213% skokem příjmů z PUF bezpečnostních IP pro AI datacentra.",
+     "en": "13 Nov 2026: record Q3 2026 results (revenue NT$1.21 bn, +27.1% YoY; operating margin 63.2%) driven by a 213% jump in PUF security IP income for AI data centres.",
+     "de": "13 Nov 2026: record Q3 2026 results (revenue NT$1.21 bn, +27.1% YoY; operating margin 63.2%) driven by a 213% jump in PUF security IP income for AI data centres."
+    }
+   },
+   {
+    "id": "asia-W49-2026-026",
+    "radar": "asia",
+    "date": "2026-11-14",
+    "block": "finance",
+    "org": "Kunlunxin (Beijing) Technology Co., Ltd. (Baidu AI Chips)",
+    "orgs": [
+     "Kunlunxin (Beijing) Technology Co., Ltd. (Baidu AI Chips)"
+    ],
+    "country": "CN",
+    "seg": "design",
+    "url": "https://admiralmarkets.com/education/articles/shares/kunlunxin-ipo",
+    "source_kind": "press",
+    "source_name": "Admiral Markets",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Baidu's AI chip subsidiary Kunlunxin drew intense investor focus ahead of a planned public listing targeting a multi-billion-dollar AI-silicon valuation.",
+     "en": "Baidu's AI chip subsidiary Kunlunxin drew intense investor focus ahead of a planned public listing targeting a multi-billion-dollar AI-silicon valuation.",
+     "de": "Baidu's AI chip subsidiary Kunlunxin drew intense investor focus ahead of a planned public listing targeting a multi-billion-dollar AI-silicon valuation."
+    }
+   }
+  ],
+  "equipment": [
+   {
+    "id": "asia-W49-2026-051",
+    "radar": "asia",
+    "date": "2026-11-24",
+    "block": "project",
+    "org": "Canon Inc. (Semiconductor Equipment – NIL & Lithography)",
+    "orgs": [
+     "Canon Inc. (Semiconductor Equipment – NIL & Lithography)"
+    ],
+    "country": "JP",
+    "seg": "equipment",
+    "url": "https://global.canon/en/news/2026/20261124-2.html",
+    "source_kind": "press",
+    "source_name": "Canon Global",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Introduced the FPA-6300AS6 ArF dry lithography scanner in Tokyo—re-entering the ArF dry scanner market after 24 years—with sales starting December 2026.",
+     "en": "Introduced the FPA-6300AS6 ArF dry lithography scanner in Tokyo—re-entering the ArF dry scanner market after 24 years—with sales starting December 2026.",
+     "de": "Introduced the FPA-6300AS6 ArF dry lithography scanner in Tokyo—re-entering the ArF dry scanner market after 24 years—with sales starting December 2026."
+    }
+   },
+   {
+    "id": "asia-W49-2026-012",
+    "radar": "asia",
+    "date": "2026-11-05",
+    "block": "invest",
+    "org": "Lam Research Israel Ltd.",
+    "orgs": [
+     "Lam Research Israel Ltd.",
+     "Lam Research (Shanghai) Co., Ltd.",
+     "Lam Research Taiwan Co., Ltd."
+    ],
+    "country": "IL",
+    "seg": "equipment",
+    "url": "https://newsroom.lamresearch.com/press-releases/",
+    "source_kind": "press",
+    "source_name": "Lam Research",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Parent Lam Research authorized a USD 25 billion share repurchase program supporting global wafer-fab equipment operations including Israel.",
+     "en": "Parent Lam Research authorized a USD 25 billion share repurchase program supporting global wafer-fab equipment operations including Israel.",
+     "de": "Parent Lam Research authorized a USD 25 billion share repurchase program supporting global wafer-fab equipment operations including Israel."
+    }
+   },
+   {
+    "id": "asia-W49-2026-005",
+    "radar": "asia",
+    "date": "2026-11-16",
+    "block": "invest",
+    "org": "Applied Materials India Pvt. Ltd.",
+    "orgs": [
+     "Applied Materials India Pvt. Ltd."
+    ],
+    "country": "IN",
+    "seg": "equipment",
+    "url": "https://www.digitimes.com/news/a20261115VL200/applied-materials-india-investment-equipment-development-2027.html",
+    "source_kind": "press",
+    "source_name": "ANI News | DIGITIMES",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Targeted a 2027 groundbreaking for its proposed 140-acre semiconductor research campus in Bengaluru as the first phase of its USD 5 billion India plan.",
+     "en": "Targeted a 2027 groundbreaking for its proposed 140-acre semiconductor research campus in Bengaluru as the first phase of its USD 5 billion India plan.",
+     "de": "Targeted a 2027 groundbreaking for its proposed 140-acre semiconductor research campus in Bengaluru as the first phase of its USD 5 billion India plan."
+    }
+   },
+   {
+    "id": "asia-W49-2026-023",
+    "radar": "asia",
+    "date": "2026-11-24",
+    "block": "award",
+    "org": "Tokyo Electron (Shanghai) Limited",
+    "orgs": [
+     "Tokyo Electron (Shanghai) Limited",
+     "Tokyo Electron Limited (TEL)"
+    ],
+    "country": "CN",
+    "seg": "equipment",
+    "url": "https://www.tel.com/news/topics/2026/20261124_001.html",
+    "source_kind": "press",
+    "source_name": "Tokyo Electron",
+    "score": 12,
+    "top": false,
+    "lang": {
+     "cs": "Parent Tokyo Electron won the 2026 TSMC Excellent Performance Award while projecting ~90% FY2026 operating profit growth.",
+     "en": "Parent Tokyo Electron won the 2026 TSMC Excellent Performance Award while projecting ~90% FY2026 operating profit growth.",
+     "de": "Parent Tokyo Electron won the 2026 TSMC Excellent Performance Award while projecting ~90% FY2026 operating profit growth."
+    }
+   },
+   {
+    "id": "asia-W49-2026-037",
+    "radar": "asia",
+    "date": "2026-11-04",
+    "block": "finance",
+    "org": "NAURA Technology Group Co., Ltd.",
+    "orgs": [
+     "NAURA Technology Group Co., Ltd.",
+     "AMEC – Advanced Micro-Fabrication Equipment Inc. China",
+     "ACM Research (Shanghai), Inc.",
+     "Kingsemi Co., Ltd."
+    ],
+    "country": "CN",
+    "seg": "equipment",
+    "url": "https://www.trendforce.com/news/2026/11/04/news-chinas-chip-tool-3q26-earnings-diverge-naura-sales-up-just-1-acm-profit-sinks-86-whats-behind-the-divide/",
+    "source_kind": "press",
+    "source_name": "NineScrolls | TrendForce",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Reported 9M 2026 revenue of CNY 31.47 billion (+15.3% YoY) and net profit of CNY 5.39 billion in Beijing alongside Q3 revenue of CNY 11.31 billion.",
+     "en": "Reported 9M 2026 revenue of CNY 31.47 billion (+15.3% YoY) and net profit of CNY 5.39 billion in Beijing alongside Q3 revenue of CNY 11.31 billion.",
+     "de": "Reported 9M 2026 revenue of CNY 31.47 billion (+15.3% YoY) and net profit of CNY 5.39 billion in Beijing alongside Q3 revenue of CNY 11.31 billion."
+    }
+   }
+  ],
+  "metrology": [
+   {
+    "id": "asia-W49-2026-014",
+    "radar": "asia",
+    "date": "2026-11-03",
+    "block": "finance",
+    "org": "KLA Israel (Migdal HaEmek & Yavne)",
+    "orgs": [
+     "KLA Israel (Migdal HaEmek & Yavne)",
+     "KLA-Tencor Semiconductor Equipment Technology (Shanghai) Co., Ltd.",
+     "KLA Taiwan"
+    ],
+    "country": "IL",
+    "seg": "metrology",
+    "url": "https://semiconglobal.org/articles/kla-and-applied-materials-raise-2026-equipment-spending-outlook-on-ai-infrastructure-32",
+    "source_kind": "press",
+    "source_name": "SEMICON GLOBAL",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Parent KLA Corporation raised its 2026 semiconductor equipment spending outlook on surging AI metrology and inspection demand supporting Migdal HaEmek and Yavne operations.",
+     "en": "Parent KLA Corporation raised its 2026 semiconductor equipment spending outlook on surging AI metrology and inspection demand supporting Migdal HaEmek and Yavne operations.",
+     "de": "Parent KLA Corporation raised its 2026 semiconductor equipment spending outlook on surging AI metrology and inspection demand supporting Migdal HaEmek and Yavne operations."
+    }
+   }
+  ],
+  "subsystems": [
+   {
+    "id": "asia-W49-2026-073",
+    "radar": "asia",
+    "date": "2026-11-11",
+    "block": "finance",
+    "org": "Marketech International Corp. (MIC)",
+    "orgs": [
+     "Marketech International Corp. (MIC)"
+    ],
+    "country": "TW",
+    "seg": "subsystems",
+    "url": "https://www.micb2b.com/en/investors/finance/month/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "11. 11. 2026 zveřejnila výsledky za Q3 2026 při pokračující mezinárodní expanzi inženýrských kapacit (včetně evropské dceřiné pobočky v Drážďanech pro projekt ESMC).",
+     "en": "11 Nov 2026: Q3 2026 results amid continuing international expansion of engineering capacity (including a European subsidiary in Dresden for the ESMC project).",
+     "de": "11 Nov 2026: Q3 2026 results amid continuing international expansion of engineering capacity (including a European subsidiary in Dresden for the ESMC project)."
+    }
+   },
+   {
+    "id": "asia-W49-2026-056",
+    "radar": "asia",
+    "date": "2026-11-16",
+    "block": "finance",
+    "org": "Ferrotec Holdings Corporation",
+    "orgs": [
+     "Ferrotec Holdings Corporation"
+    ],
+    "country": "JP",
+    "seg": "subsystems",
+    "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4637998:0-ferrotec-ai-led-semiconductor-demand-lifted-results-fy-revenue-guidance-is-400-billion/",
+    "source_kind": "press",
+    "source_name": "TradingView / Ferrotec",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Reported interim revenue of JPY 294.9 billion and JPY 50.1 billion operating income on AI-led semiconductor demand, guiding FY revenue to JPY 400 billion.",
+     "en": "Reported interim revenue of JPY 294.9 billion and JPY 50.1 billion operating income on AI-led semiconductor demand, guiding FY revenue to JPY 400 billion.",
+     "de": "Reported interim revenue of JPY 294.9 billion and JPY 50.1 billion operating income on AI-led semiconductor demand, guiding FY revenue to JPY 400 billion."
+    }
+   },
+   {
+    "id": "asia-W49-2026-076",
+    "radar": "asia",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "Gudeng Precision Industrial Co., Ltd.",
+    "orgs": [
+     "Gudeng Precision Industrial Co., Ltd."
+    ],
+    "country": "TW",
+    "seg": "subsystems",
+    "url": "https://www.gudeng.com/en",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "10.–11. 11. 2026 schválila investici NT$ 1,42 mld. do výstavby nového závodu a oznámila rekordní 10měsíční tržby NT$ 7,70 mld. (+34 % YoY) při plném vytížení kapacit EUV podů.",
+     "en": "10–11 Nov 2026: approved a NT$1.42 bn investment in a new plant and reported record 10-month revenue of NT$7.70 bn (+34% YoY) with EUV pod capacity fully utilised.",
+     "de": "10–11 Nov 2026: approved a NT$1.42 bn investment in a new plant and reported record 10-month revenue of NT$7.70 bn (+34% YoY) with EUV pod capacity fully utilised."
+    }
+   },
+   {
+    "id": "asia-W49-2026-008",
+    "radar": "asia",
+    "date": "2026-11-23",
+    "block": "event",
+    "org": "Atlas Copco Israel Ltd.",
+    "orgs": [
+     "Atlas Copco Israel Ltd."
+    ],
+    "country": "IL",
+    "seg": "subsystems",
+    "url": "https://mb.cision.com/Main/90/4427851/4384265.pdf",
+    "source_kind": "press",
+    "source_name": "Atlas Copco Group",
+    "score": 3,
+    "top": false,
+    "lang": {
+     "cs": "Parent Atlas Copco Group agreed to acquire South Korean semiconductor pressure-control valve maker Novasen Co., Ltd., expanding vacuum capabilities served in Israel.",
+     "en": "Parent Atlas Copco Group agreed to acquire South Korean semiconductor pressure-control valve maker Novasen Co., Ltd., expanding vacuum capabilities served in Israel.",
+     "de": "Parent Atlas Copco Group agreed to acquire South Korean semiconductor pressure-control valve maker Novasen Co., Ltd., expanding vacuum capabilities served in Israel."
+    }
+   }
+  ],
+  "materials": [
+   {
+    "id": "asia-W49-2026-082",
+    "radar": "asia",
+    "date": "2026-11-03",
+    "block": "finance",
+    "org": "GlobalWafers Co., Ltd.",
+    "orgs": [
+     "GlobalWafers Co., Ltd."
+    ],
+    "country": "TW",
+    "seg": "materials",
+    "url": "https://www.sas-globalwafers.com/wp-content/uploads/2026/11/GWC_company_profile_20261103-EN.pdf",
+    "source_kind": "press",
+    "source_name": "GlobalWafers",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Reported Q3 2026 revenue of TWD 44.1 billion from Hsinchu with full wafer capacity utilization across all diameters and a TWD 6.0 H1 dividend.",
+     "en": "Reported Q3 2026 revenue of TWD 44.1 billion from Hsinchu with full wafer capacity utilization across all diameters and a TWD 6.0 H1 dividend.",
+     "de": "Reported Q3 2026 revenue of TWD 44.1 billion from Hsinchu with full wafer capacity utilization across all diameters and a TWD 6.0 H1 dividend."
+    }
+   },
+   {
+    "id": "asia-W49-2026-078",
+    "radar": "asia",
+    "date": "2026-11-06",
+    "block": "finance",
+    "org": "GlobalWafers Co., Ltd.",
+    "orgs": [
+     "GlobalWafers Co., Ltd."
+    ],
+    "country": "TW",
+    "seg": "materials",
+    "url": "https://www.saswafer.com/en/20261106-2/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "6.–12. 11. 2026: Výsledky Q3 2026 (tržby GWC NT$ 14,87 mld., mateřská SAS NT$ 20,88 mld., +9,4 % YoY); firma hlásí nedostatek 300mm waferů pro AI a investici Micronu 500 mil. USD.",
+     "en": "6–12 Nov 2026: Q3 2026 results (GWC revenue NT$14.87 bn, parent SAS NT$20.88 bn, +9.4% YoY); the company reports a shortage of 300 mm wafers for AI and a $500 m investment by Micron.",
+     "de": "6–12 Nov 2026: Q3 2026 results (GWC revenue NT$14.87 bn, parent SAS NT$20.88 bn, +9.4% YoY); the company reports a shortage of 300 mm wafers for AI and a $500 m investment by Micron."
+    }
+   },
+   {
+    "id": "asia-W49-2026-066",
+    "radar": "asia",
+    "date": "2026-11-08",
+    "block": "project",
+    "org": "SUMCO Corporation",
+    "orgs": [
+     "SUMCO Corporation"
+    ],
+    "country": "JP",
+    "seg": "materials",
+    "url": "https://fr.tradingview.com/news/urn:summary_document_slides:quartr.com:3974392:0-sumco-ai-driven-demand-lifts-wafer-shipments-operating-profit-seen-breaking-even-next-quarter/",
+    "source_kind": "press",
+    "source_name": "TradingView / SUMCO",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Reported AI-driven demand lifting 300mm silicon wafer shipments in Tokyo with operating profit projected to reach breakeven next quarter.",
+     "en": "Reported AI-driven demand lifting 300mm silicon wafer shipments in Tokyo with operating profit projected to reach breakeven next quarter.",
+     "de": "Reported AI-driven demand lifting 300mm silicon wafer shipments in Tokyo with operating profit projected to reach breakeven next quarter."
+    }
+   },
+   {
+    "id": "asia-W49-2026-062",
+    "radar": "asia",
+    "date": "2026-11-12",
+    "block": "project",
+    "org": "HOYA Corporation",
+    "orgs": [
+     "HOYA Corporation"
+    ],
+    "country": "JP",
+    "seg": "materials",
+    "url": "https://www.hoya.com/ir/2026/en/highlight/",
+    "source_kind": "press",
+    "source_name": "HOYA / TheElec | TheElec",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Confirmed construction of a new Singapore EUV mask-blank plant in its 2026 Integrated Report amid tight advanced-node EUV mask-blank supply.",
+     "en": "Confirmed construction of a new Singapore EUV mask-blank plant in its 2026 Integrated Report amid tight advanced-node EUV mask-blank supply.",
+     "de": "Confirmed construction of a new Singapore EUV mask-blank plant in its 2026 Integrated Report amid tight advanced-node EUV mask-blank supply."
+    }
+   },
+   {
+    "id": "asia-W49-2026-058",
+    "radar": "asia",
+    "date": "2026-11-13",
+    "block": "project",
+    "org": "Shin-Etsu Chemical Co., Ltd. (Shin-Etsu Handotai – SEH)",
+    "orgs": [
+     "Shin-Etsu Chemical Co., Ltd. (Shin-Etsu Handotai – SEH)"
+    ],
+    "country": "JP",
+    "seg": "materials",
+    "url": "https://finance.biggo.com/news/877b9d57-13cb-49ab-9e49-2157222c8830",
+    "source_kind": "press",
+    "source_name": "BigGo Finance",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Announced an additional JPY 50 billion share buyback program from Tokyo, expanding its combined repurchase authorization alongside JPY 250 billion previously announced.",
+     "en": "Announced an additional JPY 50 billion share buyback program from Tokyo, expanding its combined repurchase authorization alongside JPY 250 billion previously announced.",
+     "de": "Announced an additional JPY 50 billion share buyback program from Tokyo, expanding its combined repurchase authorization alongside JPY 250 billion previously announced."
+    }
+   }
+  ],
+  "fab": [
+   {
+    "id": "asia-W49-2026-048",
+    "radar": "asia",
+    "date": "2026-11-25",
+    "block": "finance",
+    "org": "KIOXIA Holdings Corporation",
+    "orgs": [
+     "KIOXIA Holdings Corporation"
+    ],
+    "country": "JP",
+    "seg": "fab",
+    "url": "https://www.businesswire.com/news/home/20261125991640/en/KIOXIA-GP2-Series-SSD-Delivers-New-Levels-of-Performance-for-GPU-Memory-Expansion",
+    "source_kind": "press",
+    "source_name": "Business Wire / KIOXIA | BigGo Finance",
+    "score": 18,
+    "top": true,
+    "lang": {
+     "cs": "Unveiled the KIOXIA GP2 Series enterprise SSD engineered to deliver breakthrough flash performance for AI GPU memory expansion.",
+     "en": "Unveiled the KIOXIA GP2 Series enterprise SSD engineered to deliver breakthrough flash performance for AI GPU memory expansion.",
+     "de": "Unveiled the KIOXIA GP2 Series enterprise SSD engineered to deliver breakthrough flash performance for AI GPU memory expansion."
+    }
+   },
+   {
+    "id": "asia-W49-2026-042",
+    "radar": "asia",
+    "date": "2026-11-30",
+    "block": "invest",
+    "org": "Micron Memory Japan, G.K. (Hiroshima DRAM / HBM Fab)",
+    "orgs": [
+     "Micron Memory Japan, G.K. (Hiroshima DRAM / HBM Fab)"
+    ],
+    "country": "JP",
+    "seg": "fab",
+    "url": "https://www.gate.com/news/detail/MU/micron-predicts-tighter-dram-supply-demand-in-2027-as-hiroshima-factory-25954099",
+    "source_kind": "press",
+    "source_name": "Gate.com / Micron",
+    "score": 18,
+    "top": true,
+    "lang": {
+     "cs": "Confirmed plans to begin equipment installation at its new Hiroshima DRAM expansion facility in H2 2028 amid tightening global DRAM supply-demand.",
+     "en": "Confirmed plans to begin equipment installation at its new Hiroshima DRAM expansion facility in H2 2028 amid tightening global DRAM supply-demand.",
+     "de": "Confirmed plans to begin equipment installation at its new Hiroshima DRAM expansion facility in H2 2028 amid tightening global DRAM supply-demand."
+    }
+   },
+   {
+    "id": "asia-W49-2026-043",
+    "radar": "asia",
+    "date": "2026-11-29",
+    "block": "project",
+    "org": "Ibiden Co., Ltd.",
+    "orgs": [
+     "Ibiden Co., Ltd."
+    ],
+    "country": "JP",
+    "seg": "fab",
+    "url": "https://www.morningstar.com/news/dow-jones/20261130682/ibiden-plans-107-billion-investment-to-boost-gpu-packaging-materials-capacity",
+    "source_kind": "press",
+    "source_name": "Morningstar / Dow Jones",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Announced a USD 1.07 billion capital investment plan from Ogaki to expand advanced IC packaging substrate production capacity for AI GPUs.",
+     "en": "Announced a USD 1.07 billion capital investment plan from Ogaki to expand advanced IC packaging substrate production capacity for AI GPUs.",
+     "de": "Announced a USD 1.07 billion capital investment plan from Ogaki to expand advanced IC packaging substrate production capacity for AI GPUs."
+    }
+   },
+   {
+    "id": "asia-W49-2026-044",
+    "radar": "asia",
+    "date": "2026-11-27",
+    "block": "partner",
+    "org": "KIOXIA Holdings Corporation",
+    "orgs": [
+     "KIOXIA Holdings Corporation"
+    ],
+    "country": "JP",
+    "seg": "fab",
+    "url": "https://finance.biggo.com/news/12cf466f-ad06-44c9-8c15-30aeb8a5832c",
+    "source_kind": "press",
+    "source_name": "Business Wire / KIOXIA | BigGo Finance",
+    "score": 12,
+    "top": true,
+    "lang": {
+     "cs": "Shares rebounded sharply on the Tokyo Stock Exchange following announcement of an AI storage technology collaboration with NVIDIA.",
+     "en": "Shares rebounded sharply on the Tokyo Stock Exchange following announcement of an AI storage technology collaboration with NVIDIA.",
+     "de": "Shares rebounded sharply on the Tokyo Stock Exchange following announcement of an AI storage technology collaboration with NVIDIA."
+    }
+   },
+   {
+    "id": "asia-W49-2026-074",
+    "radar": "asia",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "Taiwan Semiconductor Manufacturing Company Limited (TSMC)",
+    "orgs": [
+     "Taiwan Semiconductor Manufacturing Company Limited (TSMC)"
+    ],
+    "country": "TW",
+    "seg": "fab",
+    "url": "https://focustaiwan.tw/business/202611100014",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "10. 11. 2026: Rekordní říjnové tržby NT$ 586,89 mld. (~17,8 mld. USD, +59,7 % YoY) tažené náběhem 2nm výroby a AI poptávkou",
+     "en": "10 Nov 2026: record October revenue of NT$586.89 bn (~$17.8 bn, +59.7% YoY) driven by the 2 nm ramp and AI demand.",
+     "de": "10 Nov 2026: record October revenue of NT$586.89 bn (~$17.8 bn, +59.7% YoY) driven by the 2 nm ramp and AI demand."
+    }
+   }
+  ],
+  "distribution": [
+   {
+    "id": "asia-W49-2026-010",
+    "radar": "asia",
+    "date": "2026-11-11",
+    "block": "partner",
+    "org": "Future Electronics Israel Ltd.",
+    "orgs": [
+     "Future Electronics Israel Ltd.",
+     "WT Microelectronics Co., Ltd."
+    ],
+    "country": "IL",
+    "seg": "distribution",
+    "url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-expands-global-market-reach-through-strategic-agreement-with-wt-microelectronics/",
+    "source_kind": "press",
+    "source_name": "Sivers Semiconductors",
+    "score": 6,
+    "top": true,
+    "lang": {
+     "cs": "Parent group WT Microelectronics signed a global distribution agreement with Sweden's Sivers Semiconductors expanding photonics and mmWave chip availability in Israel.",
+     "en": "Parent group WT Microelectronics signed a global distribution agreement with Sweden's Sivers Semiconductors expanding photonics and mmWave chip availability in Israel.",
+     "de": "Parent group WT Microelectronics signed a global distribution agreement with Sweden's Sivers Semiconductors expanding photonics and mmWave chip availability in Israel."
+    }
+   }
+  ],
+  "ecosystem": [
+   {
+    "id": "asia-W49-2026-040",
+    "radar": "asia",
+    "date": "2026-11-01",
+    "block": "project",
+    "org": "Tsinghua University (School of Integrated Circuits)",
+    "orgs": [
+     "Tsinghua University (School of Integrated Circuits)"
+    ],
+    "country": "CN",
+    "seg": "ecosystem",
+    "url": "https://ieee-cas.org/files/ieeecass/2025-06/ISCAS%202026%20CFP.pdf",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Podzim 2026 – Fakulta integrovaných obvodů Tsinghua University vede národní výzkum neuromorfních AI čipů, pokročilých pamětí a programy výchovy inženýrů pro čínský polovodičový sektor.",
+     "en": "Autumn 2026 – Tsinghua's School of Integrated Circuits leads national research on neuromorphic AI chips and advanced memories and runs engineer-training programmes for the Chinese semiconductor sector.",
+     "de": "Autumn 2026 – Tsinghua's School of Integrated Circuits leads national research on neuromorphic AI chips and advanced memories and runs engineer-training programmes for the Chinese semiconductor sector."
+    }
+   },
+   {
+    "id": "asia-W49-2026-041",
+    "radar": "asia",
+    "date": "2026-11-01",
+    "block": "project",
+    "org": "Chinese Academy of Sciences – Institute of Microelectronics (IMECAS)",
+    "orgs": [
+     "Chinese Academy of Sciences – Institute of Microelectronics (IMECAS)"
+    ],
+    "country": "CN",
+    "seg": "ecosystem",
+    "url": "http://english.ime.cas.cn/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Říjen–listopad 2026 – IMECAS publikoval nové průlomy v oblasti odporových pamětí (RRAM), GAA nanodrátových tranzistorů a rozhraní GaN výkonových součástek.",
+     "en": "October–November 2026 – IMECAS published new advances in resistive memories (RRAM), GAA nanowire transistors and GaN power-device interfaces.",
+     "de": "October–November 2026 – IMECAS published new advances in resistive memories (RRAM), GAA nanowire transistors and GaN power-device interfaces."
+    }
+   },
+   {
+    "id": "asia-W49-2026-036",
+    "radar": "asia",
+    "date": "2026-11-05",
+    "block": "partner",
+    "org": "National Integrated Circuit Industry Investment Fund Phase III (Big Fund III)",
+    "orgs": [
+     "National Integrated Circuit Industry Investment Fund Phase III (Big Fund III)"
+    ],
+    "country": "CN",
+    "seg": "ecosystem",
+    "url": "https://www.digitimes.com/news/a20261105VL220/12-inch-equipment-big-fund-investment-manufacturing.html",
+    "source_kind": "press",
+    "source_name": "DIGITIMES",
+    "score": 6,
+    "top": false,
+    "lang": {
+     "cs": "Pivoted its CNY 344 billion sovereign investment strategy toward large-scale 12-inch wafer fabs and domestic semiconductor equipment acquisitions.",
+     "en": "Pivoted its CNY 344 billion sovereign investment strategy toward large-scale 12-inch wafer fabs and domestic semiconductor equipment acquisitions.",
+     "de": "Pivoted its CNY 344 billion sovereign investment strategy toward large-scale 12-inch wafer fabs and domestic semiconductor equipment acquisitions."
+    }
+   },
+   {
+    "id": "asia-W49-2026-084",
+    "radar": "asia",
+    "date": "2026-11-03",
+    "block": "event",
+    "org": "TSIA (Taiwan Semiconductor Industry Association)",
+    "orgs": [
+     "TSIA (Taiwan Semiconductor Industry Association)"
+    ],
+    "country": "TW",
+    "seg": "ecosystem",
+    "url": "https://www.taiwannews.com.tw/news/6471190",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 3,
+    "top": false,
+    "lang": {
+     "cs": "3. 11. 2026: Ministr NSTC Wu Cheng-wen na konferenci A-SSCC oznámil zahájení příprav nového velkého vědeckého parku v Tainanu v roce 2027 pro budoucí 1nm polovodičové faby.",
+     "en": "3 Nov 2026: the NSTC minister announced at the A-SSCC conference that preparations for a new large science park in Tainan for future 1 nm fabs start in 2027.",
+     "de": "3 Nov 2026: the NSTC minister announced at the A-SSCC conference that preparations for a new large science park in Tainan for future 1 nm fabs start in 2027."
+    }
+   },
+   {
+    "id": "asia-W49-2026-007",
+    "radar": "asia",
+    "date": "2026-11-06",
+    "block": "event",
+    "org": "India Semiconductor Mission (ISM – MeitY)",
+    "orgs": [
+     "India Semiconductor Mission (ISM – MeitY)"
+    ],
+    "country": "IN",
+    "seg": "ecosystem",
+    "url": "https://ism.gov.in/",
+    "source_kind": "press",
+    "source_name": "TimesTech | PIB India | India Semiconductor Mission",
+    "score": 3,
+    "top": false,
+    "lang": {
+     "cs": "Union Minister Ashwini Vaishnaw launched the Semicon 2.0 Web Application Portal and announced 12 approved applicants under the Electronics Components Manufacturing Scheme.",
+     "en": "Union Minister Ashwini Vaishnaw launched the Semicon 2.0 Web Application Portal and announced 12 approved applicants under the Electronics Components Manufacturing Scheme.",
+     "de": "Union Minister Ashwini Vaishnaw launched the Semicon 2.0 Web Application Portal and announced 12 approved applicants under the Electronics Components Manufacturing Scheme."
+    }
+   }
+  ]
+ },
+ "calls": [],
+ "calendar": [
+  {
+   "n": {
+    "cs": "Hosting SEMICON Japan 2026 at Tokyo Big Sight (December 9–11, 2026) convening the global semiconductor equipment, materials, and manufacturing supply chain.",
+    "en": "Hosting SEMICON Japan 2026 at Tokyo Big Sight (December 9–11, 2026) convening the global semiconductor equipment, materials, and manufacturing supply chain.",
+    "de": "Hosting SEMICON Japan 2026 at Tokyo Big Sight (December 9–11, 2026) convening the global semiconductor equipment, materials, and manufacturing supply chain."
+   },
+   "d": "2026-12-09",
+   "where": "",
+   "org": "SEMI Japan",
+   "status": "Potvrzen",
+   "src": "https://www.semiconjapan.org/en",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Scheduled to exhibit next-generation EUV photomasks, NIL templates, and TGV glass core substrates at SEMICON Japan 2026 at Tokyo Big Sight.",
+    "en": "Scheduled to exhibit next-generation EUV photomasks, NIL templates, and TGV glass core substrates at SEMICON Japan 2026 at Tokyo Big Sight.",
+    "de": "Scheduled to exhibit next-generation EUV photomasks, NIL templates, and TGV glass core substrates at SEMICON Japan 2026 at Tokyo Big Sight."
+   },
+   "d": "2026-12-09",
+   "where": "",
+   "org": "Dai Nippon Printing Co., Ltd. (DNP – Photomasks & Packaging)",
+   "status": "Potvrzen",
+   "src": "https://www.global.dnp/en/biz/event/semiconductors/SEMICON_JAPAN_26/",
+   "own": true
+  }
+ ],
+ "sources": {
+  "Organo Corporation": "organo.co.jp",
+  "QpiAI India Pvt. Ltd.": "qpiai.tech",
+  "QNu Labs Pvt. Ltd.": "qnulabs.com",
+  "CXMT – ChangXin Memory Technologies, Inc.": "cxmt.com",
+  "YMTC – Yangtze Memory Technologies Corp.": "ymtc.com",
+  "Shanghai Iluvatar CoreX Semiconductor Co., Ltd.": "iluvatar.com",
+  "Huawei HiSilicon Technologies Co., Ltd.": "hisilicon.com",
+  "Biren Technology (Shanghai Biren Intelligent Technology)": "birentech.com",
+  "Cambricon Technologies Corporation Limited": "cambricon.com",
+  "Hygon Information Technology Co., Ltd.": "hygon.cn",
+  "Horizon Robotics (Beijing Horizon Robotics Technology)": "horizon.auto",
+  "eMemory Technology Inc.": "ememory.com.tw",
+  "Kunlunxin (Beijing) Technology Co., Ltd. (Baidu AI Chips)": "kunlunxin.com.cn",
+  "Canon Inc. (Semiconductor Equipment – NIL & Lithography)": "global.canon",
+  "Lam Research Israel Ltd.": "lamresearch.com",
+  "Lam Research (Shanghai) Co., Ltd.": "lamresearch.com",
+  "Lam Research Taiwan Co., Ltd.": "lamresearch.com",
+  "Applied Materials India Pvt. Ltd.": "appliedmaterials.com",
+  "Tokyo Electron (Shanghai) Limited": "tel.com",
+  "Tokyo Electron Limited (TEL)": "tel.com",
+  "NAURA Technology Group Co., Ltd.": "naura.com",
+  "AMEC – Advanced Micro-Fabrication Equipment Inc. China": "amec-inc.com",
+  "ACM Research (Shanghai), Inc.": "acmrcsh.com",
+  "Kingsemi Co., Ltd.": "kingsemi.com",
+  "KLA Israel (Migdal HaEmek & Yavne)": "kla.com",
+  "KLA-Tencor Semiconductor Equipment Technology (Shanghai) Co., Ltd.": "kla.com",
+  "KLA Taiwan": "kla.com",
+  "Marketech International Corp. (MIC)": "micb2b.com",
+  "Ferrotec Holdings Corporation": "ferrotec.co.jp",
+  "Gudeng Precision Industrial Co., Ltd.": "gudeng.com",
+  "Atlas Copco Israel Ltd.": "atlascopco.com",
+  "GlobalWafers Co., Ltd.": "sas-globalwafers.com",
+  "SUMCO Corporation": "sumcosi.com",
+  "HOYA Corporation": "hoya.com",
+  "Shin-Etsu Chemical Co., Ltd. (Shin-Etsu Handotai – SEH)": "shinetsu.co.jp",
+  "KIOXIA Holdings Corporation": "kioxia.com",
+  "Micron Memory Japan, G.K. (Hiroshima DRAM / HBM Fab)": "jp.micron.com",
+  "Ibiden Co., Ltd.": "ibiden.com",
+  "Taiwan Semiconductor Manufacturing Company Limited (TSMC)": "tsmc.com",
+  "Future Electronics Israel Ltd.": "futureelectronics.com",
+  "WT Microelectronics Co., Ltd.": "wtmec.com",
+  "Tsinghua University (School of Integrated Circuits)": "tsinghua.edu.cn",
+  "Chinese Academy of Sciences – Institute of Microelectronics (IMECAS)": "english.ime.cas.cn",
+  "National Integrated Circuit Industry Investment Fund Phase III (Big Fund III)": "miit.gov.cn",
+  "TSIA (Taiwan Semiconductor Industry Association)": "tsia.org.tw",
+  "India Semiconductor Mission (ISM – MeitY)": "ism.gov.in"
+ }
+}

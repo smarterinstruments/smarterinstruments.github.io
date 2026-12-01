@@ -69,10 +69,13 @@ for _j in sorted((HUB / 'newsletter').glob('*/*.json')):
     _langs = [l for l in ('cs', 'en', 'de') if (_j.parent / f'{_ed}.{l}.html').exists()]
     _rid = {'cz': 'CZ', 'nl': 'NL', 'de-by': 'DE-BY', 'de-sn': 'DE-SN'}.get(_n['radar'], _n['radar'].upper())
     _reg = next((r for r in idx['regions'] if r['id'] == _rid), None)
-    _nls.append({'id': _n['radar'], 'rid': _rid, 'name': (_reg or {}).get('name') or {'cs': _rid, 'en': _rid, 'de': _rid}, 'edition': _n['edition'], 'updated': _n['updated'], 'days': _n['period_days'],
+    _scope = _n.get('scope')
+    _nls.append({'id': _n['radar'], 'scope': _scope, 'rid': '' if _scope else _rid, 'nRadars': len(_n.get('radars') or []), 'name': _n.get('name') or (_reg or {}).get('name') or {'cs': _rid, 'en': _rid, 'de': _rid}, 'edition': _n['edition'], 'updated': _n['updated'], 'days': _n['period_days'],
                  'radarUrl': _n.get('radar_url') or '', 'langs': _langs, 'base': f'newsletter/{_j.parent.name}/{_ed}', 'top': len(_n.get('top') or []), 'items': sum(len(v) for v in (_n.get('segments') or {}).values()),
                  'calls': len(_n.get('calls') or []), 'cal': len(_n.get('calendar') or []), 'segs': len(_n.get('segments') or {}), 'topFirst': ((_n.get('top') or [{}])[0].get('lang') or {}), 'topOrg': (_n.get('top') or [{}])[0].get('org') or ''})
-gr['newsletters'] = sorted(_nls, key=lambda n: n['updated'], reverse=True)
+_ORDER = {'world': 0, 'europe': 1, 'americas': 2, 'asia': 3}
+gr['newsletters'] = sorted(_nls, key=lambda n: (0 if n['scope'] else 1, _ORDER.get(n['scope'], 9), n['updated'] and -int(n['updated'].replace('-', ''))))
+gr['subscribeUrl'] = gr['meta'].get('subscribeUrl', '')
 js = seg('GR_JS'); assert js.count('/*__GR__*/') == 1; js = js.replace('/*__GR__*/', J(gr))
 
 # "How to read" – newest data per layer (period / source / date read), generated from the data files so the table cannot drift from the page

@@ -1,5 +1,8 @@
 {
  "radar": "cz",
+ "scope": null,
+ "name": null,
+ "radars": [],
  "edition": "preview 2",
  "updated": "2026-12-01",
  "period_days": 31,

@@ -1,5 +1,8 @@
 {
  "radar": "de-by",
+ "scope": null,
+ "name": null,
+ "radars": [],
  "edition": "W46/2026",
  "updated": "2026-11-16",
  "period_days": 31,
@@ -72,7 +75,7 @@
    }
   },
   {
-   "id": "de-by-W46-2026-056",
+   "id": "de-by-W46-2026-055",
    "radar": "de-by",
    "date": "2026-11-10",
    "block": "finance",
@@ -185,7 +188,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-106",
+    "id": "de-by-W46-2026-104",
     "radar": "de-by",
     "date": "2026-11-04",
     "block": "partner",
@@ -207,7 +210,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-121",
+    "id": "de-by-W46-2026-118",
     "radar": "de-by",
     "date": "2026-10-26",
     "block": "invest",
@@ -275,7 +278,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-098",
+    "id": "de-by-W46-2026-096",
     "radar": "de-by",
     "date": "2026-11-05",
     "block": "finance",
@@ -343,7 +346,7 @@
   ],
   "equipment": [
    {
-    "id": "de-by-W46-2026-055",
+    "id": "de-by-W46-2026-054",
     "radar": "de-by",
     "date": "2026-11-10",
     "block": "finance",
@@ -365,7 +368,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-058",
+    "id": "de-by-W46-2026-057",
     "radar": "de-by",
     "date": "2026-11-10",
     "block": "finance",
@@ -387,7 +390,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-054",
+    "id": "de-by-W46-2026-053",
     "radar": "de-by",
     "date": "2026-11-10",
     "block": "invest",
@@ -409,7 +412,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-057",
+    "id": "de-by-W46-2026-056",
     "radar": "de-by",
     "date": "2026-11-10",
     "block": "finance",
@@ -431,7 +434,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-125",
+    "id": "de-by-W46-2026-122",
     "radar": "de-by",
     "date": "2026-10-22",
     "block": "finance",
@@ -455,7 +458,7 @@
   ],
   "metrology": [
    {
-    "id": "de-by-W46-2026-061",
+    "id": "de-by-W46-2026-060",
     "radar": "de-by",
     "date": "2026-11-10",
     "block": "launch",
@@ -477,7 +480,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-107",
+    "id": "de-by-W46-2026-105",
     "radar": "de-by",
     "date": "2026-11-04",
     "block": "finance",
@@ -499,7 +502,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-059",
+    "id": "de-by-W46-2026-058",
     "radar": "de-by",
     "date": "2026-11-10",
     "block": "event",
@@ -521,7 +524,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-060",
+    "id": "de-by-W46-2026-059",
     "radar": "de-by",
     "date": "2026-11-10",
     "block": "event",
@@ -589,7 +592,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-120",
+    "id": "de-by-W46-2026-117",
     "radar": "de-by",
     "date": "2026-10-27",
     "block": "finance",
@@ -611,7 +614,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-102",
+    "id": "de-by-W46-2026-100",
     "radar": "de-by",
     "date": "2026-11-05",
     "block": "finance",
@@ -633,7 +636,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-067",
+    "id": "de-by-W46-2026-066",
     "radar": "de-by",
     "date": "2026-11-10",
     "block": "launch",
@@ -679,7 +682,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-115",
+    "id": "de-by-W46-2026-112",
     "radar": "de-by",
     "date": "2026-10-29",
     "block": "finance",
@@ -701,7 +704,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-116",
+    "id": "de-by-W46-2026-113",
     "radar": "de-by",
     "date": "2026-10-29",
     "block": "finance",
@@ -723,7 +726,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-105",
+    "id": "de-by-W46-2026-103",
     "radar": "de-by",
     "date": "2026-11-04",
     "block": "finance",
@@ -881,7 +884,7 @@
   ],
   "distribution": [
    {
-    "id": "de-by-W46-2026-075",
+    "id": "de-by-W46-2026-074",
     "radar": "de-by",
     "date": "2026-11-10",
     "block": "launch",
@@ -903,7 +906,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-077",
+    "id": "de-by-W46-2026-076",
     "radar": "de-by",
     "date": "2026-11-10",
     "block": "launch",
@@ -925,7 +928,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-078",
+    "id": "de-by-W46-2026-077",
     "radar": "de-by",
     "date": "2026-11-10",
     "block": "launch",
@@ -947,7 +950,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-093",
+    "id": "de-by-W46-2026-092",
     "radar": "de-by",
     "date": "2026-11-09",
     "block": "event",
@@ -969,7 +972,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-076",
+    "id": "de-by-W46-2026-075",
     "radar": "de-by",
     "date": "2026-11-10",
     "block": "media",
@@ -993,7 +996,7 @@
   ],
   "downstream": [
    {
-    "id": "de-by-W46-2026-103",
+    "id": "de-by-W46-2026-101",
     "radar": "de-by",
     "date": "2026-11-05",
     "block": "finance",
@@ -1015,7 +1018,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-074",
+    "id": "de-by-W46-2026-073",
     "radar": "de-by",
     "date": "2026-11-10",
     "block": "launch",
@@ -1037,7 +1040,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-073",
+    "id": "de-by-W46-2026-072",
     "radar": "de-by",
     "date": "2026-11-10",
     "block": "event",
@@ -1059,7 +1062,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-090",
+    "id": "de-by-W46-2026-089",
     "radar": "de-by",
     "date": "2026-11-10",
     "block": "media",
@@ -1105,7 +1108,7 @@
   ],
   "ecosystem": [
    {
-    "id": "de-by-W46-2026-084",
+    "id": "de-by-W46-2026-083",
     "radar": "de-by",
     "date": "2026-11-10",
     "block": "invest",
@@ -1149,7 +1152,7 @@
     }
    },
    {
-    "id": "de-by-W46-2026-083",
+    "id": "de-by-W46-2026-082",
     "radar": "de-by",
     "date": "2026-11-10",
     "block": "launch",

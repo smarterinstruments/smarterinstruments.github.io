@@ -4,7 +4,8 @@
 The radar stays the single source of truth; the newsletter is its export for a period. One generator for every radar of the family
 (country radars in the hub, Saxony, Bavaria, member radar): parameters differ, the template does not.
 
-usage: build_newsletter.py --radar <index.html or radar.json> [--id cz] [--days 7|31] [--lang cs,en,de] [--max 5] [--segment fab,design]
+usage: build_newsletter.py --radar <index.html or radar.json> [--id cz]
+       build_newsletter.py --scope world|europe|americas|asia [--to 2026-12-01]   (standard newsletters: every public radar of the scope merged) [--days 7|31] [--lang cs,en,de] [--max 5] [--segment fab,design]
                            [--calls tools/data/calls.json] [--events tools/data/gr_data.json] [--out out/newsletter]
 Outputs <out>/<id>/<edition>.<lang>.{md,html} and <edition>.json (newsletter_items.json model of the spec) + a checklist report.
 Rules baked in: items in our own words from the radar (no quotes), organisations and domains only (no personal data), forbidden-word
@@ -33,6 +34,45 @@ T = {
 BLOCK_W = {'invest': 3, 'finance': 3, 'project': 3, 'policy': 3, 'launch': 2, 'partner': 2, 'award': 2, 'event': 1, 'people': 1, 'media': 1, 'news': 1}
 SRC_W = {'press': 3, 'web': 3, 'cnsc': 3, 'member': 3, 'youtube': 2, 'linkedin': 2, 'chippening': 2, 'fair': 2}
 FORBIDDEN = re.compile(r'chipdiplo|\bceias\b|b2match', re.I)
+# names of persons are not allowed in radar items / newsletters (rule 1 Dec 2026): rough detector for the checklist – a title or role next to a capitalised name
+PERSON = re.compile(r'\b(?i:CEO|CFO|CTO|COO|CMO|chairman|chairwoman|president|vice[- ]president|managing director|director|founder|co-founder|professor|prof\.|dr\.|ing\.|ředitel|jednatel|předseda|Geschäftsführer|Vorstand)\b[^.;]{0,25}?\b((?:[A-ZÁ-Ž]\.\s+)?[A-ZÁ-Ž][a-zá-ž]+(?:-[A-ZÁ-Ž][a-zá-ž]+)?(?:\s+(?:van|von|de|da|del|di|le|la|du)\s+)?\s+[A-ZÁ-Ž][a-zá-ž]+)|\b((?:[A-ZÁ-Ž]\.\s+)?[A-ZÁ-Ž][a-zá-ž]+\s+(?:van|von|de|da|del|di|le|la|du)\s+[A-ZÁ-Ž][a-zá-ž]+),\s*(?i:former|interim|new|chief|head|VP|senior)')
+EUR_A2 = {'AT','BE','BG','CY','CZ','DE','DK','EE','ES','FI','FR','GR','HR','HU','IE','IT','LT','LU','LV','MT','NL','PL','PT','RO','SE','SI','SK','CH','NO','IS','LI','GB','UA','MD','RS','BA','ME','MK','AL','TR','DE-BY','DE-SN','DE-BW'}
+AMER_A2 = {'US','CA','MX','BR','AR','CL','CO'}
+ASIA_A2 = {'CN','JP','TW','KR','IN','IL','SG','MY','VN','TH','PH','ID','SA','AE','QA'}
+SCOPES = {
+ 'world':    {'name': {'cs': 'Svět', 'en': 'World', 'de': 'Welt'}, 'in': lambda a2: True, 'calls': True, 'ev': lambda w, sc: True},
+ 'europe':   {'name': {'cs': 'Evropa', 'en': 'Europe', 'de': 'Europa'}, 'in': lambda a2: a2 in EUR_A2, 'calls': True, 'ev': lambda w, sc: sc == 'EU' or any(w.endswith(', ' + c) for c in EUR_A2) or w == 'Europe'},
+ 'americas': {'name': {'cs': 'Amerika', 'en': 'Americas', 'de': 'Amerika'}, 'in': lambda a2: a2 in AMER_A2, 'calls': False, 'ev': lambda w, sc: any(x in w for x in ('USA', ', US', 'Canada', ', CA', 'Mexico', 'Brazil'))},
+ 'asia':     {'name': {'cs': 'Asie', 'en': 'Asia', 'de': 'Asien'}, 'in': lambda a2: a2 in ASIA_A2, 'calls': False, 'ev': lambda w, sc: any(w.endswith(', ' + c) or w == n for c, n in (('JP', 'Japan'), ('TW', 'Taiwan'), ('CN', 'China'), ('KR', 'Korea'), ('IN', 'India'), ('IL', 'Israel'), ('SG', 'Singapore'), ('MY', 'Malaysia')))},
+}
+SCOPE_TITLE = {'cs': 'Global and EU Semiconductor Value Chain Radar – {s}', 'en': 'Global and EU Semiconductor Value Chain Radar – {s}', 'de': 'Global and EU Semiconductor Value Chain Radar – {s}'}
+
+def load_scope(scope, hub, to):
+    """Merge every public radar of the scope (hub/global_index.json) into one radar-like dict: members, news, events, segments, types,
+    with a country code on every member; the sibling clones ../saxony-radar and ../bavaria-radar stand in for the two German radars."""
+    idx = json.loads((hub / 'global_index.json').read_text(encoding='utf-8'))
+    sib = {'DE-SN': hub.parent / 'saxony-radar' / 'index.html', 'DE-BY': hub.parent / 'bavaria-radar' / 'index.html'}
+    D = {'meta': {'edition': f"W{to.isocalendar()[1]:02d}/{to.year}", 'updated': to.isoformat(), 'title': {k: v.format(s=SCOPES[scope]['name'][k]) for k, v in SCOPE_TITLE.items()}, 'region': scope},
+         'members': [], 'news': [], 'events': [], 'segments': [], 'types': [], 'radars': []}
+    segs, types = {}, {}
+    for r in idx['regions']:
+        if not r.get('public') or not SCOPES[scope]['in'](r['id'] if r['id'].startswith('DE-') else r['a2']): continue
+        src = sib.get(r['id']) or (hub / r['id'].lower() / 'index.html')
+        if not src.exists(): continue
+        d = load_radar(src); rid = r['id']
+        D['radars'].append({'id': rid, 'edition': d['meta'].get('edition'), 'updated': d['meta'].get('updated'), 'url': r.get('url') or ''})
+        for m in d['members']:
+            m = dict(m); m['id'] = f"{rid}:{m['id']}"; m.setdefault('cc', r['a2']); D['members'].append(m)
+        for n in d.get('news', []):
+            n = dict(n); n['m'] = [f"{rid}:{x}" for x in (n.get('m') or [])]; D['news'].append(n)
+        for e in d.get('events', []):
+            e = dict(e); e['m'] = [f"{rid}:{x}" for x in (e.get('m') or [])]; D['events'].append(e)
+        for sg in d.get('segments', []): segs.setdefault(sg['id'], sg)
+        for ty in d.get('types', []): types.setdefault(ty['id'], ty)
+    order = ['design', 'software', 'equipment', 'metrology', 'subsystems', 'materials', 'fab', 'distribution', 'downstream', 'ecosystem']
+    D['segments'] = [segs[k] for k in order if k in segs] + [v for k, v in segs.items() if k not in order]
+    D['types'] = list(types.values())
+    return D
 
 def L(o, lang):
     return (o.get(lang) or o.get('en') or o.get('cs') or '') if isinstance(o, dict) else (o or '')
@@ -59,18 +99,26 @@ def domain(u):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--radar', required=True); ap.add_argument('--id', default=None); ap.add_argument('--days', type=int, default=31)
+    ap.add_argument('--radar', default=None); ap.add_argument('--scope', default=None, choices=list(SCOPES)); ap.add_argument('--to', default=None); ap.add_argument('--id', default=None); ap.add_argument('--days', type=int, default=31)
     ap.add_argument('--lang', default='cs,en'); ap.add_argument('--max', type=int, default=5); ap.add_argument('--segment', default='')
     ap.add_argument('--calls', default=str(pathlib.Path(__file__).parent / 'data' / 'calls.json')); ap.add_argument('--events', default=str(pathlib.Path(__file__).parent / 'data' / 'gr_data.json'))
     ap.add_argument('--out', default=str(pathlib.Path(__file__).parents[1] / 'out' / 'newsletter')); ap.add_argument('--radar-url', default='')
     a = ap.parse_args()
-    D = load_radar(a.radar); meta = D['meta']; rid = a.id or (meta.get('region') or 'radar').lower().replace('-', '_')
+    if not a.radar and not a.scope: ap.error('--radar or --scope is required')
+    HUB = pathlib.Path(__file__).parents[1]
+    if a.scope:
+        to = datetime.date.fromisoformat(a.to) if a.to else datetime.date.today()
+        D = load_scope(a.scope, HUB, to); a.radar_url = a.radar_url or 'https://smarterinstruments.github.io/'
+    else:
+        D = load_radar(a.radar)
+    meta = D['meta']; rid = a.id or (meta.get('region') or 'radar').lower().replace('-', '_')
+    SC = SCOPES.get(a.scope) if a.scope else None
     upd = datetime.date.fromisoformat(meta['updated']); since = upd - datetime.timedelta(days=a.days)
     radar_url = a.radar_url or (meta.get('hub', {}).get('card') if isinstance(meta.get('hub'), dict) else '') or ''
     members = {m['id']: m for m in D['members']}; segs = {s['id']: s for s in D['segments']}
     seg_filter = set(x for x in a.segment.split(',') if x)
     # items from news[] of the period: score = block weight × source priority × freshness (ring 1 = 2, ring 2 = 1)
-    items, seen = [], set()
+    items, seen, excluded = [], set(), []
     for n in D.get('news', []):
         try: d = datetime.date.fromisoformat(n['d'])
         except Exception: continue
@@ -79,6 +127,7 @@ def main():
         if not mids: continue
         m0 = members[mids[0]]
         if seg_filter and m0.get('s') not in seg_filter: continue
+        if any(PERSON.search(n.get(k) or '') for k in ('cs', 'en', 'de')): excluded.append((m0['n'], n['d'], (n.get('en') or n.get('cs') or '')[:70])); continue
         key = (n.get('en') or n.get('cs') or '')[:80].lower(); key2 = (n.get('u') or '', n['d']) if n.get('u') else None
         if key in seen or (key2 and key2 in seen):
             prev = next((x for x in items if x['_k'] in (key, key2)), None)
@@ -105,6 +154,7 @@ def main():
         C = json.loads(pathlib.Path(a.calls).read_text(encoding='utf-8'))
         for c in C['items']:
             if c.get('scope') == 'CZ' and rid != 'cz': continue
+            if SC and not SC['calls']: continue
             if c.get('d'):
                 dd = datetime.date.fromisoformat(c['d'])
                 if dd < upd or (dd - upd).days > 60: continue
@@ -114,6 +164,7 @@ def main():
         G = json.loads(pathlib.Path(a.events).read_text(encoding='utf-8'))
         for e in G['events']:
             if e.get('type') == 'call' or not e.get('d') or e.get('status') == 'Zrušeno': continue
+            if SC and not SC['ev'](L(e.get('where'), 'en') if isinstance(e.get('where'), dict) else (e.get('where') or ''), e.get('scope')): continue
             dd = datetime.date.fromisoformat(e['d'])
             if dd < upd or (dd - upd).days > 56: continue
             cal.append(e)
@@ -132,13 +183,13 @@ def main():
             srcs.setdefault(o, domain((mm or {}).get('url') or x['url']))
     out_dir = pathlib.Path(a.out) / rid; out_dir.mkdir(parents=True, exist_ok=True)
     ed = meta['edition'].replace('/', '-').replace(' ', '-')
-    nl = {'radar': rid, 'edition': meta['edition'], 'updated': meta['updated'], 'period_days': a.days, 'radar_url': radar_url, 'top': top, 'segments': {k: v for k, v in by_seg.items()}, 'calls': calls, 'calendar': cal, 'sources': srcs}
+    nl = {'radar': rid, 'scope': a.scope, 'name': (SC['name'] if SC else None), 'radars': D.get('radars', []), 'edition': meta['edition'], 'updated': meta['updated'], 'period_days': a.days, 'radar_url': radar_url, 'top': top, 'segments': {k: v for k, v in by_seg.items()}, 'calls': calls, 'calendar': cal, 'sources': srcs}
     (out_dir / f'{ed}.json').write_text(json.dumps(nl, ensure_ascii=False, indent=1), encoding='utf-8')
     report = []
     for lang in a.lang.split(','):
         t = T[lang]; radar_name = L(meta.get('title'), lang)
         period = (t['period_w'] if a.days <= 7 else t['period_m']).format(d=fdate(meta['updated'], lang))
-        subj = t['subject'].format(radar=radar_name, period=f"{meta['edition']} · {period}", top=title_of(top[0]['lang'][lang]) if top else '')
+        subj = t['subject'].format(radar=radar_name, period=f"{meta['edition']} · {period}", top=(top[0]['org'].split(' (')[0] + ': ' + title_of(top[0]['lang'][lang])) if top else '')
         utm = f"?utm_source=newsletter&utm_medium=email&utm_campaign={rid}-{ed}" if radar_url else ''
         def item_md(x):
             tag = L(next((ty for ty in D['types'] if ty['id'] == x['block']), {}), lang) or x['block']
@@ -180,8 +231,10 @@ def main():
         bad_mail = [m for m in re.findall(r'[\w.+-]+@[\w-]+\.[\w.]+', text) if m != 'info@semicz.cz']
         diacr = len(re.findall(r'[ěščřžůťďň]', text)) if lang != 'cs' else 0
         missing = [x['id'] for x in top + [r for rows in by_seg.values() for r in rows] if not x['url'] or not x['date']]
-        report.append(f"{lang}: subject='{subj}' · top {len(top)} · segments {len(by_seg)} · calls {len(calls)} · calendar {len(cal)} · sources {len(srcs)} · forbidden {len(FORBIDDEN.findall(text))} · personal e-mails {len(bad_mail)} · items without link/date {len(missing)} · diacritics(EN/DE) {diacr}")
+        persons = [m.group(0) for m in PERSON.finditer(text)]
+        report.append(f"{lang}: subject='{subj}' · top {len(top)} · segments {len(by_seg)} · calls {len(calls)} · calendar {len(cal)} · sources {len(srcs)} · forbidden {len(FORBIDDEN.findall(text))} · personal e-mails {len(bad_mail)} · items without link/date {len(missing)} · diacritics(EN/DE) {diacr} · names of persons (check) {len(persons)}" + (f" → {persons[:3]}" if persons else ''))
     print(f"newsletter {rid} {meta['edition']} → {out_dir}"); print('\n'.join(report))
+    if excluded: print(f"excluded {len(excluded)} item(s) naming persons (rule: organisations only): " + ' | '.join(f"{o} {d}: {t}" for o, d, t in excluded))
 
 if __name__ == '__main__':
     main()
