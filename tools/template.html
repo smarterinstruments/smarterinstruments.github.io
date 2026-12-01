@@ -600,13 +600,14 @@ function drawBadges(bs, G) {
 }
 
 // ---------- tooltip ----------
+// ESRA is mentioned only for European countries (EUR_A2 above); elsewhere nothing
 function esraLine(r, tr) {
-  const e = r.esra; if (!e) return '';
+  const e = r.esra; if (!e || !EUR_A2.has(r.a2)) return '';
   if (r.level === 'state') return e.member ? `<div class="seglist esra">${esc(tr.esraMember)}${e.role === 'initiator' ? ' · ' + esc(tr.esraInit) : ''} (${e.since})</div>` : '';
   if (!e.n) return `<div class="seglist esra">${esc(tr.esraNone)}</div>`;
   return `<div class="seglist esra">ESRA: ${e.n} ${esc(e.n === 1 ? tr.esraRegion : tr.esraRegions)} – ${esc(e.regions.join(', '))}</div>`;
 }
-function esraCountry(a2, tr) { const l = (IDX.esra && IDX.esra.byCountry[a2]) || []; return l.length ? `<div class="seglist esra">ESRA: ${l.length} ${esc(l.length === 1 ? tr.esraRegion : tr.esraRegions)} – ${esc(l.join(', '))}</div>` : `<div class="seglist esra">${esc(tr.esraNone)}</div>`; }
+function esraCountry(a2, tr) { if (!EUR_A2.has(a2)) return ''; const l = (IDX.esra && IDX.esra.byCountry[a2]) || []; return l.length ? `<div class="seglist esra">ESRA: ${l.length} ${esc(l.length === 1 ? tr.esraRegion : tr.esraRegions)} – ${esc(l.join(', '))}</div>` : `<div class="seglist esra">${esc(tr.esraNone)}</div>`; }
 function astLine(r, tr) { return r.ipcei_ast ? `<div class="seglist">${esc(tr.ipceiAst)}: <b>${fmt(r.ipcei_ast)}</b> · ${esc(tr.ipceiAstNote)}</div>` : ''; }
 function cccLine(a2, tr) { const cs = POINTS.points.filter(p => p.l === 'ccc' && p.a2 === a2); return cs.length ? `<div class="seglist" style="margin-top:4px"><b>${esc(tr.cccLine)}:</b> ${cs.map(c => esc(c.n) + (c.host ? ' (' + esc(c.host) + ')' : '')).join(' · ')}</div>` : ''; }
 const gmaps = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
