@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -322,7 +322,7 @@ if (!T[LANG]) LANG = 'en';
 let VIEW = q.get('view') ? (q.get('view') === 'europe' ? 'europe' : 'world') : (window.innerWidth < 640 ? 'europe' : 'world');
 let METRIC = ['orgs','active31','news','fte'].includes(q.get('metric')) ? q.get('metric') : 'orgs';
 let pinned = null;
-try { const th = localStorage.getItem('gr-theme'); if (th) document.documentElement.setAttribute('data-theme', th); } catch(e) {}
+try { const th = q.get('theme') || localStorage.getItem('gr-theme'); if (th === 'light' || th === 'dark') document.documentElement.setAttribute('data-theme', th); } catch(e) {}   // dark by default (decision 1 Dec 2026); ?theme=light|dark or the ◐ button override, the choice stays in this browser
 
 const SEG = Object.fromEntries(IDX.segments.map(s => [s.id, s]));
 const REG = IDX.regions.filter(r => r.status !== 'collecting');
