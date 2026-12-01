@@ -23,7 +23,7 @@
   color-scheme:dark;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}#h2cards,#aud,#howto,#about,#mapbox{scroll-margin-top:12px}.jump{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:13px;margin:4px 0 10px}.secnav{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:13px;margin:-2px 0 10px}.secnav a{color:var(--blue);font-weight:600;text-decoration:none;white-space:nowrap}.secnav a:hover{text-decoration:underline}.secnav span{color:var(--muted)}.jump span{color:var(--muted)}.jump a{color:var(--blue);font-weight:600;text-decoration:none;white-space:nowrap}.jump a:hover{text-decoration:underline}
+html{scroll-behavior:smooth;overflow-anchor:none}#h2cards,#aud,#howto,#about,#mapbox{scroll-margin-top:12px}.jump{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:13px;margin:4px 0 10px}.secnav{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:13px;margin:-2px 0 10px}.secnav a{color:var(--blue);font-weight:600;text-decoration:none;white-space:nowrap}.secnav a:hover{text-decoration:underline}.secnav span{color:var(--muted)}.jump span{color:var(--muted)}.jump a{color:var(--blue);font-weight:600;text-decoration:none;white-space:nowrap}.jump a:hover{text-decoration:underline}
 body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.4;font-size:15px;-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top,0px)}
 a{color:var(--blue)}
 .wrap{max-width:1180px;margin:0 auto;padding:18px 16px 40px}
@@ -136,7 +136,7 @@ footer a{color:var(--muted)}
   .hint{display:none}
 }
 .seglist.esra{color:var(--blue);font-weight:500}
-.esra{fill:url(#esraHatch);stroke:var(--esra);stroke-width:.9;pointer-events:none}:root{--esra:#E8590C;--esra-bg:rgba(232,89,12,.10)}#metric{display:none}.esra-toggle{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted);cursor:pointer;margin-left:10px}.esra-toggle i{width:14px;height:10px;display:inline-block;border:1px solid var(--esra);background:repeating-linear-gradient(45deg,var(--esra-bg),var(--esra-bg) 2px,var(--esra) 2px,var(--esra) 3px)}\n.zoomctl{position:absolute;right:10px;bottom:10px;display:flex;flex-direction:column;gap:4px;z-index:3}.zoomctl button{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:var(--card,#fff);color:var(--ink);font-size:17px;line-height:1;cursor:pointer;box-shadow:var(--shadow)}.zoomctl button:hover{border-color:var(--blue);color:var(--blue)}
+path.esra{fill:url(#esraHatch);stroke:var(--esra);stroke-width:.9;pointer-events:none}:root{--esra:#E8590C;--esra-bg:rgba(232,89,12,.10)}#metric{display:none}.esra-toggle{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted);cursor:pointer;margin-left:10px}.esra-toggle i{width:14px;height:10px;display:inline-block;border:1px solid var(--esra);background:repeating-linear-gradient(45deg,var(--esra-bg),var(--esra-bg) 2px,var(--esra) 2px,var(--esra) 3px)}\n.zoomctl{position:absolute;right:10px;bottom:10px;display:flex;flex-direction:column;gap:4px;z-index:3}.zoomctl button{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:var(--card,#fff);color:var(--ink);font-size:17px;line-height:1;cursor:pointer;box-shadow:var(--shadow)}.zoomctl button:hover{border-color:var(--blue);color:var(--blue)}
 .mapbox svg{touch-action:pan-y;cursor:grab}.mapbox svg.dragging{cursor:grabbing}.land,.state,.esra{vector-effect:non-scaling-stroke}
 .layers{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin-left:auto}.lt{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;color:var(--muted);cursor:pointer}.lt svg,.legend svg{width:14px;height:14px;flex:none}
 .poi{cursor:pointer}.poi .sh{stroke:#fff;stroke-width:calc(1.1px * var(--sw, 1))}.poi.hov .sh,.poi.open .sh{stroke:var(--ink);stroke-width:calc(1.6px * var(--sw, 1))}.poi.assoc .sh{fill-opacity:.55}
@@ -215,6 +215,7 @@ const T = {
     orgs: 'Organizace', active31: 'Aktivní za 31 dní', active31s: 'Aktivní 31 d', news: 'Zprávy', events: 'Termíny', ipcei: 'IPCEI', fte: 'FTE (součet známých)', fteShort: 'FTE', fteOf: (a, b) => `${a} z ${b} org. s údajem`, fteNote: 'FTE = zaměstnanci organizací v zemi radaru podle jeho ekonomického bloku (výroční zprávy, rejstříky, firemní stránky; ≈ odhady ze zdrojů, u skupin celkové počty). Nic se neodhaduje – organizace bez údaje se nepočítají.',
     regions: 'Sledované regiony', clickSite: 'Klik → web', plParts: n => `${n} účastníků (CORDIS)`, plOpen: 'Klik → zobrazit všechny lokality účastníků', plHide: 'Klik → skrýt lokality účastníků', plOff: n => `${n} mimo mapu`, plNote: 'Účastníci a sídla podle CORDIS; HQ = centrála organizace (pracoviště mohou být jinde). Web a CORDIS v panelu.', plWeb: 'Web', plClear: 'Skrýt vše', roleC: 'koordinátor', roleP: 'účastník', roleT: 'třetí strana', legendSite: 'partneři pilotní linky – klik na značku linky = zobrazit / skrýt', legendZoom: 'zoom: kolečko, pinch nebo + / − · posun mapy: táhněte se stisknutým levým tlačítkem myši (prstem, je‑li mapa zvětšená) · ⟲ = původní výřez', legendEsra: 'členský region ESRA (44 regionů, esra-org.eu)', esraToggle: 'ESRA regiony', esraMember: 'členský region ESRA', esraInit: 'iniciátor aliance', esraRegion: 'region', esraRegions: 'regiony', esraNone: 'ESRA: žádný členský region', ipceiAst: 'IPCEI AST', ipceiAstNote: 'vyhlédnuto k podpoře (BMWE, 30. 6. 2026), schválení Komise probíhá', updated: 'Aktualizace', edition: 'Edice', open: 'Živý radar', openCard: 'Karta regionu', clickCard: 'Klik → karta regionu a živý radar', repo: 'Data (GitHub)',
     notCovered: 'Zatím bez radaru', join: 'Zájem o zapojení země? info@semicz.cz',
+    esraHov: 'Region ESRA', esraClick: 'Klik → region v záložce Regiony ESRA · Ctrl+klik → živý radar', esraClickPoi: 'Otevřít region v záložce Regiony ESRA',
     hint: 'Najeďte na zemi · klik otevře živý radar · zoom kolečkem nebo + / −, posun tažením se stisknutým levým tlačítkem', clickOpen: 'Klik → plný radar', clickZoom: 'Klik → regionální radary', tapAgain: 'Klepněte znovu → otevřít',
     parentLine: n => `${n} regionální radary`, topSeg: 'Největší segmenty', verified: 'ověřeno', internal: 'interní náhled – zatím bez veřejné stránky',
     legendTracked: 'radar v provozu / náhled', legendPilot: 'interní pilot', legendParent: 'země s regionálními radary', legendNone: 'zatím bez radaru', legendCcc: 'členský stát s kompetenčním centrem (bez radaru)', cccLine: 'Kompetenční centrum Chips Act', legendCollect: 'sběr dat – dávky přijaty', h2collect: 'Ve sběru dat', collectLine: (n,b) => `${n} organizací ve ${b} dávkách`, collectNote: 'Dávky zpracovány do čistého sešitu; radar vznikne po doplnění zdrojů a validaci partnerem.', noAction: 'Radar zatím není otevřený', previewLine: 'Interní náhled radaru sestaven (rozcestník 32 zemí)', inCollect: 've sběru dat',
@@ -250,6 +251,7 @@ const T = {
     orgs: 'Organisations', active31: 'Active in 31 days', active31s: 'Active 31 d', news: 'News items', events: 'Dates', ipcei: 'IPCEI', fte: 'FTE (sum of known)', fteShort: 'FTE', fteOf: (a, b) => `${a} of ${b} orgs with a figure`, fteNote: 'FTE = headcount of the organisations in the radar\'s country per its economics block (annual reports, registers, company pages; ≈ estimates from the sources, group totals for groups). Nothing is estimated – organisations without a figure are not counted.',
     regions: 'Tracked regions', clickSite: 'Click → website', plParts: n => `${n} participants (CORDIS)`, plOpen: 'Click → show all participant sites', plHide: 'Click → hide participant sites', plOff: n => `${n} off map`, plNote: 'Participants and legal seats per CORDIS; HQ = organisation headquarters (operating institutes may be elsewhere). Website and CORDIS links in the panel.', plWeb: 'Website', plClear: 'Hide all', roleC: 'coordinator', roleP: 'participant', roleT: 'third party', legendSite: 'pilot-line partners – click a pilot-line marker to show / hide', legendZoom: 'zoom: wheel, pinch or + / − · pan: drag with the left mouse button held (one finger when zoomed) · ⟲ = reset', legendEsra: 'ESRA member region (44 regions, esra-org.eu)', esraToggle: 'ESRA regions', esraMember: 'ESRA member region', esraInit: 'initiator of the alliance', esraRegion: 'region', esraRegions: 'regions', esraNone: 'ESRA: no member region', ipceiAst: 'IPCEI AST', ipceiAstNote: 'earmarked for funding (BMWE, 30 Jun 2026), Commission approval pending', updated: 'Updated', edition: 'Edition', open: 'Live radar', openCard: 'Country card', clickCard: 'Click → country card & live radar', repo: 'Data (GitHub)',
     notCovered: 'No radar yet', join: 'Want your country in? info@semicz.cz',
+    esraHov: 'ESRA region', esraClick: 'Click → the region in the ESRA regions tab · Ctrl+click → live radar', esraClickPoi: 'Open the region in the ESRA regions tab',
     hint: 'Hover a country · click opens the live radar · zoom with the wheel or + / −, drag with the left button to pan', clickOpen: 'Click → full radar', clickZoom: 'Click → regional radars', tapAgain: 'Tap again → open',
     parentLine: n => `${n} regional radars`, topSeg: 'Largest segments', verified: 'verified', internal: 'internal preview – no public page yet',
     legendTracked: 'radar live / preview', legendPilot: 'internal pilot', legendParent: 'country with regional radars', legendNone: 'no radar yet', legendCcc: 'member state with a competence centre (no radar)', cccLine: 'Chips Act competence centre', legendCollect: 'data collection – batches received', h2collect: 'In data collection', collectLine: (n,b) => `${n} organisations in ${b} batches`, collectNote: 'Batches processed into a clean workbook; the radar follows once sources are added and a partner has validated.', noAction: 'Radar not open yet', previewLine: 'Internal radar preview built (hub of 32 countries)', inCollect: 'in data collection',
@@ -285,6 +287,7 @@ const T = {
     orgs: 'Organisationen', active31: 'Aktiv in 31 Tagen', active31s: 'Aktiv 31 T.', news: 'Meldungen', events: 'Termine', ipcei: 'IPCEI', fte: 'FTE (Summe bekannt)', fteShort: 'FTE', fteOf: (a, b) => `${a} von ${b} Org. mit Angabe`, fteNote: 'FTE = Beschäftigte der Organisationen im Land des Radars laut dessen Wirtschaftsblock (Geschäftsberichte, Register, Unternehmensseiten; ≈ Schätzungen aus den Quellen, bei Konzernen Gesamtzahlen). Nichts wird geschätzt – Organisationen ohne Angabe zählen nicht.',
     regions: 'Erfasste Regionen', clickSite: 'Klick → Website', plParts: n => `${n} Teilnehmer (CORDIS)`, plOpen: 'Klick → alle Teilnehmerstandorte zeigen', plHide: 'Klick → Teilnehmerstandorte ausblenden', plOff: n => `${n} außerhalb der Karte`, plNote: 'Teilnehmer und Rechtssitze laut CORDIS; HQ = Zentrale der Organisation (Institute können andernorts sitzen). Website und CORDIS im Panel.', plWeb: 'Website', plClear: 'Alle ausblenden', roleC: 'Koordinator', roleP: 'Teilnehmer', roleT: 'Dritte Partei', legendSite: 'Pilotlinien-Partner – Klick auf die Linienmarke = ein- / ausblenden', legendZoom: 'Zoom: Mausrad, Pinch oder + / − · Verschieben: mit gedrückter linker Maustaste ziehen (ein Finger, wenn vergrößert) · ⟲ = Ausgangsansicht', legendEsra: 'ESRA-Mitgliedsregion (44 Regionen, esra-org.eu)', esraToggle: 'ESRA-Regionen', esraMember: 'ESRA-Mitgliedsregion', esraInit: 'Initiator der Allianz', esraRegion: 'Region', esraRegions: 'Regionen', esraNone: 'ESRA: keine Mitgliedsregion', ipceiAst: 'IPCEI AST', ipceiAstNote: 'zur Förderung vorgesehen (BMWE, 30.06.2026), Genehmigung der Kommission läuft', updated: 'Aktualisiert', edition: 'Ausgabe', open: 'Live-Radar', openCard: 'Regionskarte', clickCard: 'Klick → Regionskarte & Live-Radar', repo: 'Daten (GitHub)',
     notCovered: 'Noch kein Radar', join: 'Interesse am eigenen Land? info@semicz.cz',
+    esraHov: 'ESRA-Region', esraClick: 'Klick → die Region im Tab ESRA-Regionen · Strg+Klick → Live-Radar', esraClickPoi: 'Region im Tab ESRA-Regionen öffnen',
     hint: 'Land überfahren · Klick öffnet den Live-Radar · Zoom mit Mausrad oder + / −, Ziehen mit gedrückter linker Taste verschiebt', clickOpen: 'Klick → vollständiger Radar', clickZoom: 'Klick → regionale Radare', tapAgain: 'Erneut tippen → öffnen',
     parentLine: n => `${n} regionale Radare`, topSeg: 'Größte Segmente', verified: 'verifiziert', internal: 'interne Vorschau – noch keine öffentliche Seite',
     legendTracked: 'Radar live / Vorschau', legendPilot: 'interner Pilot', legendParent: 'Land mit regionalen Radaren', legendNone: 'noch kein Radar', legendCcc: 'Mitgliedstaat mit Kompetenzzentrum (ohne Radar)', cccLine: 'Chips-Act-Kompetenzzentrum', legendCollect: 'Datenerhebung – Lieferungen eingegangen', h2collect: 'In Datenerhebung', collectLine: (n,b) => `${n} Organisationen in ${b} Lieferungen`, collectNote: 'Lieferungen in eine bereinigte Arbeitsmappe überführt; der Radar folgt nach Ergänzung der Quellen und Partnervalidierung.', noAction: 'Radar noch nicht geöffnet', previewLine: 'Interne Radar-Vorschau erstellt (Übersicht 32 Länder)', inCollect: 'in Datenerhebung',
@@ -650,29 +653,29 @@ function tipHtml(t) {
       <span class="st" style="background:${LCOL.cn}22;color:${LCOL.cn}">${esc(cz ? p.hostc : p.host)}</span>
       <div class="seglist" style="margin-top:6px">${esc(cz ? p.cityc : p.city)} · ${esc(cz ? p.chokec : p.choke)}</div>
       <div class="seglist">${esc(cnT.share)}: <b>${p.share == null ? '–' : p.share + ' %'}</b> · ${esc(cnT.routes)}: ${p.inN} ↓ / ${p.outN} ↑ · ${esc(cnT.lead)}: ${p.lead == null ? '–' : p.lead + ' ' + cnT.wk} · ${esc(cnT.util)}: ${p.util == null ? '–' : p.util + ' %'}</div>
-      ${linkRow(p, { act: true, label: (CN_OPEN[p.nid] ? cnT.hide : cnT.show) + ' · ' + cnT.tab })}`; }
+      ${esraHovLine(tr, true)}${linkRow(p, { act: true, label: (CN_OPEN[p.nid] ? cnT.hide : cnT.show) + ' · ' + cnT.tab })}`; }
     if (p.l === 'ipcei') { const ipT = tr.ip; const PS = { ME: ipT.me, MECT: ipT.mect, AST: ipT.ast }; const ms = p.members.slice(0, 9);
       return `<h4><span>${esc(p.city)}</span><span class="code">${esc(p.a2)}</span></h4>
       <span class="st" style="background:${LCOL.ipcei}22;color:${LCOL.ipcei}">IPCEI · ${esc(p.host)} · ${p.count} ${esc(ipT.orgs)}</span>
       ${ms.map(m => `<div class="seglist" style="margin-top:4px"><b>${esc(m.n)}</b>${m.approx ? ' ' + ipT.approxMark : ''}${m.note ? ' · ' + esc(LANG === 'cs' ? m.note.cs : m.note.en) : ''}<br>${m.progs.map(q => esc(PS[q.p]) + ' – ' + esc(ipT.role[q.role] || q.role)).join(' · ')}</div>`).join('')}
       ${p.count > ms.length ? `<div class="seglist">+ ${p.count - ms.length} …</div>` : ''}
-      <div class="seglist" style="margin-top:4px">${esc(ipT.approxNote)}</div>
+      <div class="seglist" style="margin-top:4px">${esc(ipT.approxNote)}</div>${esraHovLine(tr, true)}
       ${linkRow(p, { act: true, label: ipT.tab })}`; }
     if (p.sites) return `<h4><span>${esc(p.n)}</span><span class="code">${esc(p.a2)}</span></h4>
       <span class="st" style="background:${LCOL[p.l]}22;color:${LCOL[p.l]}">${esc(ln)}</span>
       <div class="seglist" style="margin-top:6px">${esc(LANG === 'cs' && p.hostc ? p.hostc : p.host)} · ${esc(p.city)}${p.note ? ' · ' + esc(LANG === 'cs' && p.notec ? p.notec : p.note) : ''}</div>
-      <div class="seglist">${esc(tr.plParts(p.sites.length))}${p.acronym && p.acronym !== p.n ? ' · ' + esc(p.acronym) : ''}</div>
+      <div class="seglist">${esc(tr.plParts(p.sites.length))}${p.acronym && p.acronym !== p.n ? ' · ' + esc(p.acronym) : ''}</div>${esraHovLine(tr, true)}
       ${linkRow(p, { act: true, label: PL_OPEN[p.id] ? tr.plHide : tr.plOpen })}`;
     return `<h4><span>${esc(p.n)}</span><span class="code">${esc(p.a2)}</span></h4>
       <span class="st" style="background:${LCOL[p.l]}22;color:${LCOL[p.l]}">${esc(ln)}</span>
-      <div class="seglist" style="margin-top:6px">${esc(LANG === 'cs' && p.hostc ? p.hostc : p.host)} · ${esc(p.city)}${p.note ? ' · ' + esc(LANG === 'cs' && p.notec ? p.notec : p.note) : ''}</div>
+      <div class="seglist" style="margin-top:6px">${esc(LANG === 'cs' && p.hostc ? p.hostc : p.host)} · ${esc(p.city)}${p.note ? ' · ' + esc(LANG === 'cs' && p.notec ? p.notec : p.note) : ''}</div>${esraHovLine(tr, true)}
       ${linkRow(p)}`;
   }
   if (t.kind === 'site') {
     const p = POINTS.points.find(x => x.id === t.pl); const q = p && p.sites && p.sites[t.i]; if (!q) return ''; const c = plColor(p.id);
     return `<h4><span>${esc(q.n)}</span><span class="code">${esc(q.a2)}</span></h4>
       <span class="st" style="background:${c}22;color:${c}">${esc(p.n)} · ${esc(tr['role' + q.role] || q.role)}</span>
-      <div class="seglist" style="margin-top:6px">${esc(q.city)}</div>`;
+      <div class="seglist" style="margin-top:6px">${esc(q.city)}</div>${esraHovLine(tr, true)}`;
   }
   if (t.kind === 'region') {
     const r = regById[t.id];
@@ -680,15 +683,15 @@ function tipHtml(t) {
       <span class="st collecting">${esc(IDX.statuses.collecting[LANG])}</span>
       <div class="nums"><span>${esc(tr.orgs)}</span><b>${fmt(r.orgs)}</b>${r.news ? `<span>${esc(tr.news)}</span><b>${fmt(r.news)}</b>` : ''}</div>
       <div class="seglist">${esc(tr.collectLine(fmt(r.orgs), r.batches))} · ${fd(r.updated)}</div>
-      ${esraLine(r, tr)}${cccLine(r.a2, tr)}
-      <div class="seglist" style="margin-top:4px">${r.url ? esc(tr.previewLine) : esc(tr.noAction)}</div>${(r.card || r.url) ? `<div class="act">${esc(pinned && pinned.touch ? tr.tapAgain : (r.card ? tr.clickCard : tr.clickOpen))} ↗</div>` : ''}`;
+      ${esraLine(r, tr)}${esraHovLine(tr)}${cccLine(r.a2, tr)}
+      <div class="seglist" style="margin-top:4px">${r.url ? esc(tr.previewLine) : esc(tr.noAction)}</div>${ESRA_HOV ? `<div class="act">${esc(tr.esraClick)}</div>` : (r.card || r.url) ? `<div class="act">${esc(pinned && pinned.touch ? tr.tapAgain : (r.card ? tr.clickCard : tr.clickOpen))} ↗</div>` : ''}`;
     return `<h4><span>${esc(r.name[LANG])}</span><span class="code">${r.id}</span></h4>
       <span class="st ${r.status}">${esc(IDX.statuses[r.status][LANG])}</span>
       <div class="nums"><span>${esc(tr.orgs)}</span><b>${fmt(r.orgs)}</b><span>${esc(tr.active31)}</span><b>${fmt(r.active31)}</b><span>${esc(tr.news)}</span><b>${fmt(r.news)}</b><span>${esc(tr.events)}</span><b>${fmt(r.events)}</b>${r.ipcei ? `<span>${esc(tr.ipcei)}</span><b>${fmt(r.ipcei)}</b>` : ''}</div>
       ${fteLine(r, tr)}${segBar(r, true)}
       <div class="seglist" style="margin-top:4px">${esc(tr.edition)} ${esc(r.edition)} · ${esc(tr.updated)} ${fd(r.updated)}</div>
-      ${astLine(r, tr)}${esraLine(r, tr)}${cccLine(r.a2, tr)}
-      ${(r.card || r.url) ? `<div class="act">${esc(pinned && pinned.touch ? tr.tapAgain : (r.card ? tr.clickCard : tr.clickOpen))} ↗</div>` : `<div class="seglist">${esc(tr.internal)}</div>`}`;
+      ${astLine(r, tr)}${esraLine(r, tr)}${esraHovLine(tr)}${cccLine(r.a2, tr)}
+      ${ESRA_HOV ? `<div class="act">${esc(tr.esraClick)}</div>` : (r.card || r.url) ? `<div class="act">${esc(pinned && pinned.touch ? tr.tapAgain : (r.card ? tr.clickCard : tr.clickOpen))} ↗</div>` : `<div class="seglist">${esc(tr.internal)}</div>`}`;
   }
   const rs = byA2[t.a2];
   const nm = countryName(t.a2);
@@ -708,8 +711,8 @@ function tipHtml(t) {
     <div class="nums"><span>${esc(tr.orgs)}</span><b>${fmt(sum(rs,'orgs'))}</b><span>${esc(tr.active31)}</span><b>${fmt(sum(rs,'active31'))}</b><span>${esc(tr.news)}</span><b>${fmt(sum(rs,'news'))}</b></div>
     ${sum(rs,'fteN') ? `<div class="seglist" title="${esc(tr.fteNote)}">${esc(tr.fteShort)} ≈ <b>${fmt(sum(rs,'fte'))}</b> · ${esc(tr.fteOf(fmt(sum(rs,'fteN')), fmt(sum(rs,'orgs'))))}</div>` : ''}
     <div class="sub">${rs.map(r => `<div><span>${esc(r.name[LANG])} <span class="code">${r.id}</span>${r.status === 'collecting' ? ` <span class="st collecting" style="margin:0">${esc(IDX.statuses.collecting[LANG])}</span>` : ''}</span><b>${fmt(r.status === 'collecting' ? r.orgs : r[METRIC])}</b></div>`).join('')}</div>
-    ${esraCountry(t.a2, tr)}
-    <div class="act">${esc(VIEW === 'world' ? tr.clickZoom : tr.clickOpen)} ↗</div>`;
+    ${esraCountry(t.a2, tr)}${esraHovLine(tr)}
+    <div class="act">${ESRA_HOV ? esc(tr.esraClick) : esc(VIEW === 'world' ? tr.clickZoom : tr.clickOpen) + ' ↗'}</div>`;
 }
 function showTip(t, x, y) {
   tip.innerHTML = tipHtml(t); tip.classList.add('on'); tip.classList.toggle('pin', !!pinned);
@@ -720,21 +723,35 @@ function showTip(t, x, y) {
   tip.style.left = lx + 'px'; tip.style.top = ly + 'px';
 }
 function hideTip() { tip.classList.remove('on'); tip.classList.remove('pin'); }
-tip.addEventListener('click', e => { const a = e.target.closest('a[data-act]'); if (!a) return; e.preventDefault(); const t0 = JSON.parse(a.dataset.t); pinned = null; hideTip(); activate(t0); });
+tip.addEventListener('click', e => { const ea = e.target.closest('a[data-esra]'); if (ea) { e.preventDefault(); pinned = null; hideTip(); if (window.grOpenEsraRegion) window.grOpenEsraRegion(ea.dataset.esra); return; } const a = e.target.closest('a[data-act]'); if (!a) return; e.preventDefault(); const t0 = JSON.parse(a.dataset.t); pinned = null; hideTip(); activate(t0); });
 function targetOf(e) { let n = e.target; while (n && n !== svg) { if (n.__t) return n; n = n.parentNode; } return null; }
+// ESRA region under the pointer (hatched layer on, Europe view): hit test on the region paths, shown in the hover card and used by click
+let ESRA_HOV = null;
+function esraAt(cx, cy) {
+  const eg = svg.querySelector('.esra-layer'); if (!eg) return null;
+  const pt = svg.createSVGPoint(); pt.x = cx; pt.y = cy;
+  for (const p of eg.querySelectorAll('path.esra')) {
+    try { const q = pt.matrixTransform(p.getScreenCTM().inverse()); if (p.isPointInFill(q)) { const id = p.dataset.id; const r = ESRA_GEO.regions.find(x => x.id === id); return r ? { id, name: (window.grEsraName && window.grEsraName(id, LANG)) || r.name, nuts: r.nuts || '', a2: r.a2 } : null; } } catch (err) {}
+  }
+  return null;
+}
+function esraHovLine(tr, link) { if (!ESRA_HOV) return ''; const nm = link ? `<a href="#" data-esra="${esc(ESRA_HOV.id)}" title="${esc(tr.esraClickPoi)}">${esc(ESRA_HOV.name)}</a>` : `<b>${esc(tr.esraHov)}: ${esc(ESRA_HOV.name)}</b>`; return `<div class="seglist esra">${link ? esc(tr.esraHov) + ': ' : ''}${nm} · ${esc(ESRA_HOV.id)}</div>`; }
 let hov = null;
 svg.addEventListener('pointermove', e => {
   if (e.pointerType === 'touch') return;
   if (pinned && pinned.click) return;   // click-pinned tooltip with links stays until a click elsewhere
   const n = targetOf(e);
   if (hov && hov !== n) { hov.classList.remove('hov'); hov = null; }
-  if (!n) { if (!pinned) hideTip(); return; }
+  if (!n) { ESRA_HOV = null; if (!pinned) hideTip(); return; }
   if (n.classList.contains('land') || n.classList.contains('state') || n.classList.contains('poi') || n.classList.contains('site')) { n.classList.add('hov'); hov = n; }
+  ESRA_HOV = esraAt(e.clientX, e.clientY);   // null when the ESRA layer is off or the pointer is outside every member region
   const r = box.getBoundingClientRect();
   pinned = null; showTip(n.__t, e.clientX - r.left, e.clientY - r.top);
 });
-svg.addEventListener('pointerleave', () => { if (hov) { hov.classList.remove('hov'); hov = null; } if (!pinned) hideTip(); });
-function activate(t) {
+svg.addEventListener('pointerleave', () => { if (hov) { hov.classList.remove('hov'); hov = null; } ESRA_HOV = null; if (!pinned) hideTip(); });
+function activate(t, ev) {
+  const eh = (ev && ev.clientX != null && (t.kind === 'region' || t.kind === 'country' || t.kind === 'group')) ? esraAt(ev.clientX, ev.clientY) : ESRA_HOV;
+  if (eh && (t.kind === 'region' || t.kind === 'country' || t.kind === 'group') && !(ev && (ev.ctrlKey || ev.metaKey))) { const id = eh.id; hideTip(); pinned = null; if (window.grOpenEsraRegion) window.grOpenEsraRegion(id); return; }
   if (t.kind === 'poi') { const p = POINTS.points.find(x => x.id === t.id); if (p && p.l === 'cn') { if (CN_OPEN[p.nid]) delete CN_OPEN[p.nid]; else CN_OPEN[p.nid] = true; renderPois(); hideTip(); pinned = null; return; } if (p && p.l === 'ipcei') { hideTip(); pinned = null; if (window.grOpenIpcei) window.grOpenIpcei(p.a2, p.members[0] && p.members[0].oid); return; } if (p && p.sites) { togglePl(p.id); hideTip(); pinned = null; return; } if (p && p.u) window.open(p.u, '_blank', 'noopener'); return; }
   if (t.kind === 'site') return;
   if (t.kind === 'region') { const r = regById[t.id]; const u = r.card || r.url; if (u) window.open(u, '_blank', 'noopener'); return; }
@@ -749,7 +766,7 @@ svg.addEventListener('click', e => {
   if (Date.now() - lastTouch < 800) return; // handled by the touch path below
   const n = targetOf(e); if (!n) { pinned = null; hideTip(); return; }
   if (n.__t.kind === 'poi') { const key = JSON.stringify(n.__t); if (pinned && pinned.key === key) { pinned = null; hideTip(); return; } const r = box.getBoundingClientRect(); pinned = { key, click: true }; showTip(n.__t, e.clientX - r.left, e.clientY - r.top); return; }
-  activate(n.__t);
+  activate(n.__t, e);
 });
 // touch: first tap shows the tooltip, second tap on the same target opens
 svg.addEventListener('pointerup', e => {
