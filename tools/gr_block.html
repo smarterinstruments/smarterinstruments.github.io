@@ -428,10 +428,10 @@ function renderNav(){ const t=gt(); const nav=document.getElementById('gtabs'); 
   document.getElementById('gt-map').classList.toggle('on', gtab==='map'); TABS.filter(k=>k!=='map').forEach(k=>document.getElementById('gt-'+k).classList.toggle('on', gtab===k)); }
 function tabSubNav(el){ const t=gt(); const hs0=[...el.querySelectorAll('h2')]; const hs=hs0.length>=2?hs0:[]; const name=h=>{ const n=[...h.childNodes].find(x=>x.nodeType===3&&x.textContent.trim()); return (n?n.textContent:h.textContent).trim(); };
   hs.forEach((h,i)=>{ h.id='sec-'+gtab+'-'+i; });
-  // the tab's own menu replaces the page menu of the map: "← Map" first, then the tab's sections
-  const sub=document.createElement('nav'); sub.className='jump gr-sub'; sub.innerHTML=`<a href="#mapbox" data-sec="#mapbox">← ${gesc(t.tabs.map)}</a>`+(hs.length?`<span>${gesc(t.inTab)}</span>`+hs.map(h=>`<a href="#${h.id}" data-sub="${h.id}">${gesc(name(h))} ↓</a>`).join(''):'');
+  // the tab's own menu replaces the page menu of the map (the Map itself is in the permanent tab bar)
+  if(!hs.length) return;   // a tab with a single section needs no menu (the Map is in the permanent tab bar)
+  const sub=document.createElement('nav'); sub.className='jump gr-sub'; sub.innerHTML=`<span>${gesc(t.inTab)}</span>`+hs.map(h=>`<a href="#${h.id}" data-sub="${h.id}">${gesc(name(h))} ↓</a>`).join('');
   el.insertAdjacentElement('afterbegin', sub);
-  sub.querySelector('[data-sec]').onclick=e=>{ e.preventDefault(); goSec('#mapbox'); };
   const scrollTo=id=>{ const x=document.getElementById(id); if(x) x.scrollIntoView({behavior:'smooth',block:'start'}); };
   sub.querySelectorAll('[data-sub]').forEach(a=>a.onclick=e=>{ e.preventDefault(); scrollTo(a.dataset.sub); });
   hs.forEach((h,i)=>{ const prev=hs[i-1], next=hs[i+1]; const nav=document.createElement('nav'); nav.className='secnav'; nav.innerHTML=`<a href="#" data-top="1">↑ ${gesc(t.tabTop)}</a>`+(prev?`<a href="#${prev.id}" data-sub="${prev.id}">← ${gesc(name(prev))}</a>`:'')+(next?`<a href="#${next.id}" data-sub="${next.id}">${gesc(name(next))} →</a>`:''); nav.querySelector('[data-top]').onclick=e=>{ e.preventDefault(); window.scrollTo({top:0,behavior:'smooth'}); }; nav.querySelectorAll('[data-sub]').forEach(a=>a.onclick=e=>{ e.preventDefault(); scrollTo(a.dataset.sub); }); h.insertAdjacentElement('afterend', nav); }); }
