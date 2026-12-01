@@ -1,0 +1,765 @@
+{
+ "read": "2026-12-01",
+ "note": {
+  "cs": "Jen veřejné zdroje (stránky programů, zadávací dokumentace, TED). Stav termínu: Potvrzen = termín z oficiální stránky programu · Typický termín – ověřit = odvozen z předchozích ročníků · Ověřit = oznámeno, datum ještě nezveřejněno · Průběžně = bez uzávěrky. Sloupec „Podpora v ČR“ = kdo pomůže českým žadatelům (CSC = Czech Semiconductor Centre, národní kompetenční centrum Chips Act; CNSC = Czech National Semiconductor Cluster).",
+  "en": "Public sources only (programme pages, call documents, TED). Date status: Confirmed = date from the official programme page · Typical date – verify = derived from previous editions · Verify = announced, date not yet published · Ongoing = no deadline. Column “Support in CZ” = who helps Czech applicants (CSC = Czech Semiconductor Centre, the national Chips Act competence centre; CNSC = Czech National Semiconductor Cluster)."
+ },
+ "progs": {
+  "chipsju": {
+   "cs": "Chips JU",
+   "en": "Chips JU"
+  },
+  "eurocdp": {
+   "cs": "EuroCDP Grant (FSTP)",
+   "en": "EuroCDP Grant (FSTP)"
+  },
+  "eic": {
+   "cs": "EIC – Horizon Europe",
+   "en": "EIC – Horizon Europe"
+  },
+  "fames": {
+   "cs": "Pilotní linky – open access",
+   "en": "Pilot lines – open access"
+  },
+  "ted": {
+   "cs": "TED – tendry pilotních linek",
+   "en": "TED – pilot-line tenders"
+  },
+  "mpo": {
+   "cs": "MPO (ČR)",
+   "en": "MPO (Czechia)"
+  },
+  "tacr": {
+   "cs": "TA ČR",
+   "en": "TA ČR (Czech Technology Agency)"
+  }
+ },
+ "items": [
+  {
+   "id": "chipsju-ai1-sg-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-01",
+   "n": {
+    "cs": "Chips JU – AI chip demonstrators (DIGITAL-JU-CHIPS-2026-AI1-SG)",
+    "en": "Chips JU – AI chip demonstrators (DIGITAL-JU-CHIPS-2026-AI1-SG)"
+   },
+   "who": {
+    "cs": "konsorcia (Digital Europe, jednoduchý grant)",
+    "en": "consortia (Digital Europe, simple grant)"
+   },
+   "amount": {
+    "cs": "10 mil. EUR",
+    "en": "EUR 10 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "chipsju-ai-gfp-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-01",
+   "n": {
+    "cs": "Chips JU – AI compute evaluation & deployment platform (DIGITAL-JU-CHIPS-2026-AI-GfP)",
+    "en": "Chips JU – AI compute evaluation & deployment platform (DIGITAL-JU-CHIPS-2026-AI-GfP)"
+   },
+   "who": {
+    "cs": "konsorcia (grant na zadávání zakázek)",
+    "en": "consortia (grant for procurement)"
+   },
+   "amount": {
+    "cs": "70 mil. EUR",
+    "en": "EUR 70 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "chipsju-sg-japan-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-08",
+   "n": {
+    "cs": "Chips JU – spolupráce EU–Japonsko (SG-JAPAN)",
+    "en": "Chips JU – EU–Japan cooperation (SG-JAPAN)"
+   },
+   "who": {
+    "cs": "konsorcia s japonskými partnery",
+    "en": "consortia with Japanese partners"
+   },
+   "amount": {
+    "cs": "5 mil. EUR",
+    "en": "EUR 5 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "chipsju-2027-upcoming",
+   "prog": "chipsju",
+   "kind": "info",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "Chips JU – výzvy 2027 (pracovní program 2027)",
+    "en": "Chips JU – 2027 calls (work programme 2027)"
+   },
+   "who": {
+    "cs": "stav 1. 12. 2026: stránka Chips JU neuvádí žádné plánované výzvy",
+    "en": "as of 1 Dec 2026 the Chips JU page lists no planned calls"
+   },
+   "amount": {
+    "cs": "–",
+    "en": "–"
+   },
+   "help": {
+    "cs": "CSC – sledování pracovního programu",
+    "en": "CSC – work-programme watch"
+   },
+   "status": "Ověřit",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "eurocdp-grant-c1",
+   "prog": "eurocdp",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": "2027-01-12",
+   "time": "17:00 CET",
+   "open": "2026-11-04",
+   "n": {
+    "cs": "EuroCDP Grant (FSTP) – 1. uzávěrka",
+    "en": "EuroCDP Grant (FSTP) – 1st cut-off"
+   },
+   "who": {
+    "cs": "jeden fabless MSP z EU/zemí HE navrhující vlastní čip (bez konsorcií)",
+    "en": "a single EU/HE-associated fabless SME designing its own chip (no consortia)"
+   },
+   "amount": {
+    "cs": "50 mil. EUR v 1. uzávěrce · Level 1 do 100 tis. EUR (100 %) · Level 2 do 8 mil. EUR (35 %, veřejné zdroje max. 70 %)",
+    "en": "EUR 50 m in the 1st cut-off · Level 1 up to EUR 100 k (100 %) · Level 2 up to EUR 8 m (35 %, public funding max. 70 %)"
+   },
+   "help": {
+    "cs": "CSC/CNSC – kontrola způsobilosti, checklist dokladů, kontakt na DET; národní dofinancování Level 2 – CNSC jedná s MPO (NPS)",
+    "en": "CSC/CNSC – eligibility check, document checklist, DET contact; national top-up for Level 2 – CNSC in talks with MPO (NPS)"
+   },
+   "status": "Potvrzen",
+   "src": "https://eurocdp.eu/grant"
+  },
+  {
+   "id": "eurocdp-grant-c1-results",
+   "prog": "eurocdp",
+   "kind": "results",
+   "scope": "EU",
+   "d": "2027-03-01",
+   "n": {
+    "cs": "EuroCDP Grant – výsledky 1. uzávěrky (orientačně)",
+    "en": "EuroCDP Grant – results of the 1st cut-off (indicative)"
+   },
+   "who": {
+    "cs": "žadatelé 1. uzávěrky",
+    "en": "applicants of the 1st cut-off"
+   },
+   "amount": {
+    "cs": "–",
+    "en": "–"
+   },
+   "help": {
+    "cs": "CNSC – podnět MPO k dofinancování podle hodnocení",
+    "en": "CNSC – proposal to MPO for top-up linked to the evaluation"
+   },
+   "status": "Ověřit",
+   "src": "https://eurocdp.eu/grant"
+  },
+  {
+   "id": "eurocdp-grant-next",
+   "prog": "eurocdp",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "EuroCDP Grant – další uzávěrky 2027 (nejméně 4 ročně; data zveřejní EuroCDP)",
+    "en": "EuroCDP Grant – further 2027 cut-offs (at least 4 a year; dates to be published by EuroCDP)"
+   },
+   "who": {
+    "cs": "fabless MSP; projekty Level 2 s národním dofinancováním reálně od 2. pol. 2027",
+    "en": "fabless SMEs; Level 2 projects with a national top-up realistically from H2 2027"
+   },
+   "amount": {
+    "cs": "poslední hodnocení milníku 28. 2. 2029, konec akce 31. 8. 2029",
+    "en": "last milestone evaluation 28 Feb 2029, end of action 31 Aug 2029"
+   },
+   "help": {
+    "cs": "CSC/CNSC – „EuroCDP Grant readiness“ pro české MSP",
+    "en": "CSC/CNSC – “EuroCDP Grant readiness” for Czech SMEs"
+   },
+   "status": "Průběžně",
+   "src": "https://eurocdp.eu/grant"
+  },
+  {
+   "id": "eic-acc-2027-1",
+   "prog": "eic",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": "2027-01-20",
+   "n": {
+    "cs": "EIC Accelerator 2027 – uzávěrka úplné žádosti 1/4 (Open + Challenges)",
+    "en": "EIC Accelerator 2027 – full application cut-off 1/4 (Open + Challenges)"
+   },
+   "who": {
+    "cs": "start-upy a MSP (krátká žádost průběžně)",
+    "en": "start-ups and SMEs (short application any time)"
+   },
+   "amount": {
+    "cs": "Open 428 mil. EUR · Challenges 150 mil. EUR · grant do 2,5 mil. EUR + investice",
+    "en": "Open EUR 428 m · Challenges EUR 150 m · grant up to EUR 2.5 m + investment"
+   },
+   "help": {
+    "cs": "CSC/CNSC – konzultace; TA ČR SIGMA DC1 (plug-in pro Seal of Excellence)",
+    "en": "CSC/CNSC – advice; TA ČR SIGMA DC1 (plug-in for Seal of Excellence)"
+   },
+   "status": "Potvrzen",
+   "src": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+  },
+  {
+   "id": "eic-acc-2027-2",
+   "prog": "eic",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": "2027-03-17",
+   "n": {
+    "cs": "EIC Accelerator 2027 – uzávěrka úplné žádosti 2/4",
+    "en": "EIC Accelerator 2027 – full application cut-off 2/4"
+   },
+   "who": {
+    "cs": "start-upy a MSP",
+    "en": "start-ups and SMEs"
+   },
+   "amount": {
+    "cs": "viz 1/4",
+    "en": "see 1/4"
+   },
+   "help": {
+    "cs": "CSC/CNSC – konzultace",
+    "en": "CSC/CNSC – advice"
+   },
+   "status": "Potvrzen",
+   "src": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+  },
+  {
+   "id": "eic-acc-2027-3",
+   "prog": "eic",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": "2027-09-01",
+   "n": {
+    "cs": "EIC Accelerator 2027 – uzávěrka úplné žádosti 3/4",
+    "en": "EIC Accelerator 2027 – full application cut-off 3/4"
+   },
+   "who": {
+    "cs": "start-upy a MSP",
+    "en": "start-ups and SMEs"
+   },
+   "amount": {
+    "cs": "viz 1/4",
+    "en": "see 1/4"
+   },
+   "help": {
+    "cs": "CSC/CNSC – konzultace",
+    "en": "CSC/CNSC – advice"
+   },
+   "status": "Potvrzen",
+   "src": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+  },
+  {
+   "id": "eic-acc-2027-4",
+   "prog": "eic",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": "2027-11-04",
+   "n": {
+    "cs": "EIC Accelerator 2027 – uzávěrka úplné žádosti 4/4",
+    "en": "EIC Accelerator 2027 – full application cut-off 4/4"
+   },
+   "who": {
+    "cs": "start-upy a MSP",
+    "en": "start-ups and SMEs"
+   },
+   "amount": {
+    "cs": "viz 1/4",
+    "en": "see 1/4"
+   },
+   "help": {
+    "cs": "CSC/CNSC – konzultace",
+    "en": "CSC/CNSC – advice"
+   },
+   "status": "Potvrzen",
+   "src": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+  },
+  {
+   "id": "eic-pf-open-2027-s1",
+   "prog": "eic",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2027-02-25",
+   "n": {
+    "cs": "EIC Pathfinder Open 2027 – 1. stupeň",
+    "en": "EIC Pathfinder Open 2027 – stage 1"
+   },
+   "who": {
+    "cs": "výzkumná konsorcia (dvoustupňové hodnocení)",
+    "en": "research consortia (two-stage evaluation)"
+   },
+   "amount": {
+    "cs": "166 mil. EUR",
+    "en": "EUR 166 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace pro výzkumné organizace",
+    "en": "CSC – advice for research organisations"
+   },
+   "status": "Potvrzen",
+   "src": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en"
+  },
+  {
+   "id": "eic-pf-open-2027-s2",
+   "prog": "eic",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2027-09-16",
+   "n": {
+    "cs": "EIC Pathfinder Open 2027 – 2. stupeň",
+    "en": "EIC Pathfinder Open 2027 – stage 2"
+   },
+   "who": {
+    "cs": "konsorcia vybraná v 1. stupni",
+    "en": "consortia selected in stage 1"
+   },
+   "amount": {
+    "cs": "viz 1. stupeň",
+    "en": "see stage 1"
+   },
+   "help": {
+    "cs": "CSC – konzultace pro výzkumné organizace",
+    "en": "CSC – advice for research organisations"
+   },
+   "status": "Potvrzen",
+   "src": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en"
+  },
+  {
+   "id": "eic-pf-challenges-2027",
+   "prog": "eic",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2027-09-29",
+   "n": {
+    "cs": "EIC Pathfinder Challenges 2027",
+    "en": "EIC Pathfinder Challenges 2027"
+   },
+   "who": {
+    "cs": "výzkumná konsorcia i jednotliví žadatelé podle výzvy",
+    "en": "research consortia and single applicants as per challenge"
+   },
+   "amount": {
+    "cs": "82 mil. EUR",
+    "en": "EUR 82 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace pro výzkumné organizace",
+    "en": "CSC – advice for research organisations"
+   },
+   "status": "Potvrzen",
+   "src": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en"
+  },
+  {
+   "id": "fames-open-access-2027",
+   "prog": "fames",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2027-03-15",
+   "n": {
+    "cs": "FAMES – Open-Access Call 2027 (FD-SOI, GaN, pokročilé pouzdření)",
+    "en": "FAMES – Open-Access Call 2027 (FD-SOI, GaN, advanced packaging)"
+   },
+   "who": {
+    "cs": "firmy a výzkumné organizace z EU (přístup k pilotní lince)",
+    "en": "EU companies and research organisations (pilot-line access)"
+   },
+   "amount": {
+    "cs": "přístup k technologiím linky; podmínky podle výzvy",
+    "en": "access to the line's technologies; terms per call"
+   },
+   "help": {
+    "cs": "CSC – navedení uživatelů na pilotní linky",
+    "en": "CSC – user navigation to pilot lines"
+   },
+   "status": "Typický termín – ověřit",
+   "src": "https://fames-pilot-line.eu/"
+  },
+  {
+   "id": "ted-chipsju-tenders",
+   "prog": "ted",
+   "kind": "tender",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "TED – zakázky pilotních linek Chips JU (zařízení, metrologie, infrastruktura)",
+    "en": "TED – Chips JU pilot-line procurements (equipment, metrology, infrastructure)"
+   },
+   "who": {
+    "cs": "dodavatelé zařízení a služeb; 81 oznámení s textem „Chips JU“ (54 soutěží; SAL 40 aktivních) – stav 17. 11. 2026",
+    "en": "equipment and service suppliers; 81 notices mentioning “Chips JU” (54 competitions; SAL 40 active) – as of 17 Nov 2026"
+   },
+   "amount": {
+    "cs": "průběžně; aktivní oznámení viz TED (fulltext „Chips JU“)",
+    "en": "rolling; active notices on TED (full-text “Chips JU”)"
+   },
+   "help": {
+    "cs": "CNSC – tender radar pilotních linek a matice linka × dodavatel (týdenní přehled v přípravě)",
+    "en": "CNSC – pilot-line tender radar and line × supplier matrix (weekly digest in preparation)"
+   },
+   "status": "Průběžně",
+   "src": "https://ted.europa.eu/en/search/result?FT=%22Chips%20JU%22&search-scope=ACTIVE"
+  },
+  {
+   "id": "mpo-ipcei-mect-fid-2026",
+   "prog": "mpo",
+   "kind": "call",
+   "scope": "CZ",
+   "d": "2026-11-30",
+   "open": "2026-09-10",
+   "n": {
+    "cs": "MPO – Výzva IPCEI ME/CT – FID (první průmyslové nasazení)",
+    "en": "MPO – IPCEI ME/CT – FID call (first industrial deployment)"
+   },
+   "who": {
+    "cs": "projekty IPCEI ME/CT z notifikace SA.101141 realizující fázi VaV v NPO",
+    "en": "IPCEI ME/CT projects under notification SA.101141 already running the R&D phase (NRRP)"
+   },
+   "amount": {
+    "cs": "112 mil. Kč",
+    "en": "CZK 112 m"
+   },
+   "help": {
+    "cs": "CNSC – koordinace účastníků IPCEI (ICP)",
+    "en": "CNSC – coordination of IPCEI participants (ICP)"
+   },
+   "status": "Potvrzen",
+   "src": "https://mpo.gov.cz/cz/podnikani/dotace-a-podpora-podnikani/vyzva-ipcei-me-ct-_-fid--294449"
+  },
+  {
+   "id": "mpo-ipcei-ast-eoi-2026",
+   "prog": "mpo",
+   "kind": "call",
+   "scope": "CZ",
+   "d": "2026-01-31",
+   "n": {
+    "cs": "MPO – výzva k vyjádření zájmu o účast v IPCEI AST (prodloužena do 31. 1. 2026)",
+    "en": "MPO – call for expressions of interest in IPCEI AST (extended to 31 Jan 2026)"
+   },
+   "who": {
+    "cs": "firmy a výzkumné organizace v pokročilých polovodičových technologiích",
+    "en": "companies and research organisations in advanced semiconductor technologies"
+   },
+   "amount": {
+    "cs": "–",
+    "en": "–"
+   },
+   "help": {
+    "cs": "CNSC – koordinace účastníků IPCEI (ICP)",
+    "en": "CNSC – coordination of IPCEI participants (ICP)"
+   },
+   "status": "Potvrzen",
+   "src": "https://mpo.gov.cz/cz/prumysl/zpracovatelsky-prumysl/vyzva-k_vyjadreni-zajmu-o-ucast-v_evropskych-projektech-ipcei-ast-_-v_oblasti-pokrocilych-polovodicovych-technologii---prodlouzena-do-31--1--2026---290441/"
+  },
+  {
+   "id": "tacr-prodef-pp1-2026",
+   "prog": "tacr",
+   "kind": "call",
+   "scope": "CZ",
+   "d": "2027-01-28",
+   "open": "2026-11-26",
+   "n": {
+    "cs": "TA ČR + MPO – PRODEF, podprogram 1: národní dofinancování českých účastníků projektů EDF 2022–2025",
+    "en": "TA ČR + MPO – PRODEF sub-programme 1: national co-financing of Czech participants in EDF projects 2022–2025"
+   },
+   "who": {
+    "cs": "čeští účastníci úspěšných projektů Evropského obranného fondu (až 50 % českého podílu)",
+    "en": "Czech participants in successful European Defence Fund projects (up to 50 % of the Czech share)"
+   },
+   "amount": {
+    "cs": "40 mil. Kč",
+    "en": "CZK 40 m"
+   },
+   "help": {
+    "cs": "CNSC – informace pro členy v obranné elektronice",
+    "en": "CNSC – information for members in defence electronics"
+   },
+   "status": "Potvrzen",
+   "src": "https://tacr.cz/en/prodef-programme"
+  },
+  {
+   "id": "tacr-trend-17-2027",
+   "prog": "tacr",
+   "kind": "call",
+   "scope": "CZ",
+   "d": null,
+   "n": {
+    "cs": "TA ČR – TREND, 17. veřejná soutěž, PP1 (2027)",
+    "en": "TA ČR – TREND, 17th public competition, sub-programme 1 (2027)"
+   },
+   "who": {
+    "cs": "podniky s výzkumnými organizacemi; termín podle předběžného harmonogramu 2027",
+    "en": "companies with research organisations; date per the preliminary 2027 schedule"
+   },
+   "amount": {
+    "cs": "–",
+    "en": "–"
+   },
+   "help": {
+    "cs": "CNSC – konzultace k zaměření na polovodiče",
+    "en": "CNSC – advice on the semiconductor focus"
+   },
+   "status": "Ověřit",
+   "src": "https://tacr.gov.cz/wp-content/uploads/documents/2026/03/11/1773233372_harmonogram%20vs_2026-2027.pdf"
+  },
+  {
+   "id": "tacr-sigma-dc4-2027",
+   "prog": "tacr",
+   "kind": "call",
+   "scope": "CZ",
+   "d": null,
+   "n": {
+    "cs": "TA ČR – SIGMA DC4 mezinárodní výzvy 2027 (CHIST-ERA IV, QuantERA III, M-ERA.NET 4, CET)",
+    "en": "TA ČR – SIGMA DC4 international calls 2027 (CHIST-ERA IV, QuantERA III, M-ERA.NET 4, CET)"
+   },
+   "who": {
+    "cs": "čeští partneři mezinárodních konsorcií; termíny podle předběžného harmonogramu 2027",
+    "en": "Czech partners of international consortia; dates per the preliminary 2027 schedule"
+   },
+   "amount": {
+    "cs": "–",
+    "en": "–"
+   },
+   "help": {
+    "cs": "CSC – konzultace pro výzkumné organizace",
+    "en": "CSC – advice for research organisations"
+   },
+   "status": "Ověřit",
+   "src": "https://tacr.gov.cz/wp-content/uploads/documents/2026/03/11/1773233372_harmonogram%20vs_2026-2027.pdf"
+  },
+  {
+   "id": "tacr-sigma-dc1-2027",
+   "prog": "tacr",
+   "kind": "call",
+   "scope": "CZ",
+   "d": null,
+   "n": {
+    "cs": "TA ČR – SIGMA DC1 Podpora komercializace VaVaI+ 2027 (plug-in EIC Accelerator)",
+    "en": "TA ČR – SIGMA DC1 Commercialisation support 2027 (EIC Accelerator plug-in)"
+   },
+   "who": {
+    "cs": "podniky se Seal of Excellence z EIC Accelerator; termín podle předběžného harmonogramu 2027",
+    "en": "companies holding an EIC Accelerator Seal of Excellence; date per the preliminary 2027 schedule"
+   },
+   "amount": {
+    "cs": "–",
+    "en": "–"
+   },
+   "help": {
+    "cs": "CSC/CNSC – konzultace",
+    "en": "CSC/CNSC – advice"
+   },
+   "status": "Ověřit",
+   "src": "https://tacr.gov.cz/wp-content/uploads/documents/2026/03/11/1773233372_harmonogram%20vs_2026-2027.pdf"
+  },
+  {
+   "id": "chipsju-ecs-2027-open",
+   "prog": "chipsju",
+   "kind": "opening",
+   "scope": "EU",
+   "d": "2027-02-03",
+   "n": {
+    "cs": "Chips JU ECS R&I výzvy 2027 – otevření (typický termín)",
+    "en": "Chips JU ECS R&I calls 2027 – opening (typical date)"
+   },
+   "who": {
+    "cs": "konsorcia ECS (IA/RIA, národní spolufinancování)",
+    "en": "ECS consortia (IA/RIA, national co-funding)"
+   },
+   "amount": {
+    "cs": "podle pracovního programu 2027",
+    "en": "per the 2027 work programme"
+   },
+   "help": {
+    "cs": "CSC – konzultace; MŠMT/MPO národní spolufinancování",
+    "en": "CSC – advice; MŠMT/MPO national co-funding"
+   },
+   "status": "Typický termín – ověřit",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "chipsju-ecs-2027-po",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2027-05-07",
+   "n": {
+    "cs": "Chips JU ECS R&I 2027 – Project Outline (typický termín)",
+    "en": "Chips JU ECS R&I 2027 – Project Outline (typical date)"
+   },
+   "who": {
+    "cs": "konsorcia ECS",
+    "en": "ECS consortia"
+   },
+   "amount": {
+    "cs": "podle pracovního programu 2027",
+    "en": "per the 2027 work programme"
+   },
+   "help": {
+    "cs": "CSC – konzultace",
+    "en": "CSC – advice"
+   },
+   "status": "Typický termín – ověřit",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "chipsju-cfe-2027-open",
+   "prog": "chipsju",
+   "kind": "opening",
+   "scope": "EU",
+   "d": "2027-07-07",
+   "n": {
+    "cs": "Chips JU – Chips for Europe + Resilience 2027 – otevření (typický termín)",
+    "en": "Chips JU – Chips for Europe + Resilience 2027 – opening (typical date)"
+   },
+   "who": {
+    "cs": "konsorcia (Digital Europe)",
+    "en": "consortia (Digital Europe)"
+   },
+   "amount": {
+    "cs": "podle pracovního programu 2027",
+    "en": "per the 2027 work programme"
+   },
+   "help": {
+    "cs": "CSC – konzultace",
+    "en": "CSC – advice"
+   },
+   "status": "Typický termín – ověřit",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "chipsju-ecs-2027-fp",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2027-09-17",
+   "n": {
+    "cs": "Chips JU ECS R&I 2027 – Full Proposal (typický termín)",
+    "en": "Chips JU ECS R&I 2027 – Full Proposal (typical date)"
+   },
+   "who": {
+    "cs": "konsorcia ECS po Project Outline",
+    "en": "ECS consortia after the Project Outline"
+   },
+   "amount": {
+    "cs": "podle pracovního programu 2027",
+    "en": "per the 2027 work programme"
+   },
+   "help": {
+    "cs": "CSC – konzultace",
+    "en": "CSC – advice"
+   },
+   "status": "Typický termín – ověřit",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  }
+ ],
+ "sources": [
+  [
+   {
+    "cs": "Chips JU – Open and upcoming calls",
+    "en": "Chips JU – Open and upcoming calls"
+   },
+   "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  ],
+  [
+   {
+    "cs": "EuroCDP – Grant (FSTP) open call",
+    "en": "EuroCDP – Grant (FSTP) open call"
+   },
+   "https://eurocdp.eu/grant"
+  ],
+  [
+   {
+    "cs": "EIC Accelerator – work programme 2027 dates",
+    "en": "EIC Accelerator – work programme 2027 dates"
+   },
+   "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+  ],
+  [
+   {
+    "cs": "EIC Pathfinder – work programme 2027 dates",
+    "en": "EIC Pathfinder – work programme 2027 dates"
+   },
+   "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en"
+  ],
+  [
+   {
+    "cs": "FAMES pilot line",
+    "en": "FAMES pilot line"
+   },
+   "https://fames-pilot-line.eu/"
+  ],
+  [
+   {
+    "cs": "TED – search “Chips JU”, active notices",
+    "en": "TED – search “Chips JU”, active notices"
+   },
+   "https://ted.europa.eu/en/search/result?FT=%22Chips%20JU%22&search-scope=ACTIVE"
+  ],
+  [
+   {
+    "cs": "MPO – Výzva IPCEI ME/CT – FID",
+    "en": "MPO – IPCEI ME/CT – FID call"
+   },
+   "https://mpo.gov.cz/cz/podnikani/dotace-a-podpora-podnikani/vyzva-ipcei-me-ct-_-fid--294449"
+  ],
+  [
+   {
+    "cs": "MPO – výzva k vyjádření zájmu IPCEI AST",
+    "en": "MPO – call for expressions of interest, IPCEI AST"
+   },
+   "https://mpo.gov.cz/cz/prumysl/zpracovatelsky-prumysl/vyzva-k_vyjadreni-zajmu-o-ucast-v_evropskych-projektech-ipcei-ast-_-v_oblasti-pokrocilych-polovodicovych-technologii---prodlouzena-do-31--1--2026---290441/"
+  ],
+  [
+   {
+    "cs": "TA ČR – program PRODEF",
+    "en": "TA ČR – PRODEF programme"
+   },
+   "https://tacr.cz/en/prodef-programme"
+  ],
+  [
+   {
+    "cs": "TA ČR – předběžný harmonogram veřejných soutěží 2026–2027",
+    "en": "TA ČR – preliminary schedule of public competitions 2026–2027"
+   },
+   "https://tacr.gov.cz/wp-content/uploads/documents/2026/03/11/1773233372_harmonogram%20vs_2026-2027.pdf"
+  ]
+ ]
+}

@@ -52,6 +52,7 @@ def seg(name):
 gr = json.loads((DATA / 'gr_data.json').read_text(encoding='utf-8'))
 gr['atlas'] = json.loads((DATA / 'atlas.json').read_text(encoding='utf-8'))   # Silicon Atlas critical nodes, routes, scenarios (tools/make_atlas.py)
 gr['ipcei'] = json.loads((DATA / 'ipcei.json').read_text(encoding='utf-8'))   # IPCEI participants from public lists (tools/make_ipcei.py)
+gr['calls'] = json.loads((DATA / 'calls.json').read_text(encoding='utf-8'))   # calls, cut-offs and tenders with deadlines (programme pages, call documents, TED)
 js = seg('GR_JS'); assert js.count('/*__GR__*/') == 1; js = js.replace('/*__GR__*/', J(gr))
 
 # "How to read" – newest data per layer (period / source / date read), generated from the data files so the table cannot drift from the page
@@ -108,6 +109,10 @@ HOWTO = [
   'period': L3('kola financování do 11/2026; EIC Accelerator / Transition / STEP Scale Up 2021–2026', 'funding rounds to Nov 2026; EIC Accelerator / Transition / STEP Scale Up 2021–2026', 'Finanzierungsrunden bis 11/2026; EIC Accelerator / Transition / STEP Scale Up 2021–2026'),
   'src': L3('Tiskové zprávy o kolech, eic.ec.europa.eu, CORDIS (u každé položky odkaz)', 'Funding-round press releases, eic.ec.europa.eu, CORDIS (link on every item)', 'Pressemitteilungen zu Runden, eic.ec.europa.eu, CORDIS (Link bei jedem Eintrag)'),
   'read': gr['meta']['updated']},
+ {'layer': L3(f"Výzvy a tendry ({len(gr['calls']['items'])} položek) – uzávěrky Chips JU, EuroCDP Grant, EIC, TED, MPO, TA ČR", f"Calls & tenders ({len(gr['calls']['items'])} items) – deadlines of Chips JU, EuroCDP Grant, EIC, TED, MPO, TA ČR", f"Ausschreibungen ({len(gr['calls']['items'])} Einträge) – Fristen von Chips JU, EuroCDP Grant, EIC, TED, MPO, TA ČR"),
+  'period': L3('otevřené a plánované výzvy 12/2026–2027', 'open and planned calls Dec 2026–2027', 'offene und geplante Aufrufe 12/2026–2027'),
+  'src': L3('Stránky programů a zadávací dokumentace (Chips JU, eurocdp.eu, eic.ec.europa.eu, mpo.gov.cz, tacr.gov.cz), TED', 'Programme pages and call documents (Chips JU, eurocdp.eu, eic.ec.europa.eu, mpo.gov.cz, tacr.gov.cz), TED', 'Programmseiten und Ausschreibungsunterlagen (Chips JU, eurocdp.eu, eic.ec.europa.eu, mpo.gov.cz, tacr.gov.cz), TED'),
+  'read': gr['calls'].get('read')},
  {'layer': L3('Top movers (regiony podle investic) a kalendář akcí', 'Top movers (regions by investment) and event calendar', 'Top Movers (Regionen nach Investitionen) und Veranstaltungskalender'),
   'period': L3(f"oznámené investice 2020–2026; akce do {evMax}", f"announced investment 2020–2026; events to {evMax}", f"angekündigte Investitionen 2020–2026; Veranstaltungen bis {evMax}"),
   'src': L3('Vládní a firemní oznámení, SEMI; weby pořadatelů', 'Government and company announcements, SEMI; organisers\' websites', 'Regierungs- und Unternehmensankündigungen, SEMI; Websites der Veranstalter'),
