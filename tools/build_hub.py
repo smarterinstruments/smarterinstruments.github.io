@@ -52,7 +52,9 @@ def seg(name):
 gr = json.loads((DATA / 'gr_data.json').read_text(encoding='utf-8'))
 gr['atlas'] = json.loads((DATA / 'atlas.json').read_text(encoding='utf-8'))   # Silicon Atlas critical nodes, routes, scenarios (tools/make_atlas.py)
 gr['ipcei'] = json.loads((DATA / 'ipcei.json').read_text(encoding='utf-8'))   # IPCEI participants from public lists (tools/make_ipcei.py)
-gr['calls'] = json.loads((DATA / 'calls.json').read_text(encoding='utf-8'))   # calls, cut-offs and tenders with deadlines (programme pages, call documents, TED)
+gr['calls'] = json.loads((DATA / 'calls.json').read_text(encoding='utf-8'))
+import shutil; shutil.copyfile(DATA / 'orgs_index.json', HUB / 'orgs_index.json')   # cross-radar organisation index, fetched by the Organisations tab on first use (tools/make_orgs_index.py)
+ogi = json.loads((DATA / 'orgs_index.json').read_text(encoding='utf-8'))   # calls, cut-offs and tenders with deadlines (programme pages, call documents, TED)
 js = seg('GR_JS'); assert js.count('/*__GR__*/') == 1; js = js.replace('/*__GR__*/', J(gr))
 
 # "How to read" – newest data per layer (period / source / date read), generated from the data files so the table cannot drift from the page
@@ -109,6 +111,10 @@ HOWTO = [
   'period': L3('kola financování do 11/2026; EIC Accelerator / Transition / STEP Scale Up 2021–2026', 'funding rounds to Nov 2026; EIC Accelerator / Transition / STEP Scale Up 2021–2026', 'Finanzierungsrunden bis 11/2026; EIC Accelerator / Transition / STEP Scale Up 2021–2026'),
   'src': L3('Tiskové zprávy o kolech, eic.ec.europa.eu, CORDIS (u každé položky odkaz)', 'Funding-round press releases, eic.ec.europa.eu, CORDIS (link on every item)', 'Pressemitteilungen zu Runden, eic.ec.europa.eu, CORDIS (Link bei jedem Eintrag)'),
   'read': gr['meta']['updated']},
+ {'layer': L3(f"Index organizací ({len(ogi['orgs'])}) napříč {len(ogi['regions'])} veřejnými radary – hledání podle kódu taxonomie, export CSV", f"Organisation index ({len(ogi['orgs'])}) across {len(ogi['regions'])} public radars – search by taxonomy code, CSV export", f"Organisationsindex ({len(ogi['orgs'])}) über {len(ogi['regions'])} öffentliche Radare – Suche nach Taxonomie-Code, CSV-Export"),
+  'period': L3('edice jednotlivých radarů (viz karty)', 'editions of the individual radars (see cards)', 'Ausgaben der einzelnen Radare (siehe Karten)'),
+  'src': L3('Data zveřejněná v radarech (veřejné kanály organizací, výzkum CNSC)', 'Data published in the radars (organisations\' public channels, CNSC research)', 'In den Radaren veröffentlichte Daten (öffentliche Kanäle der Organisationen, CNSC-Recherche)'),
+  'read': ogi.get('read')},
  {'layer': L3(f"Výzvy a tendry ({len(gr['calls']['items'])} položek) – uzávěrky Chips JU, EuroCDP Grant, EIC, TED, MPO, TA ČR", f"Calls & tenders ({len(gr['calls']['items'])} items) – deadlines of Chips JU, EuroCDP Grant, EIC, TED, MPO, TA ČR", f"Ausschreibungen ({len(gr['calls']['items'])} Einträge) – Fristen von Chips JU, EuroCDP Grant, EIC, TED, MPO, TA ČR"),
   'period': L3('otevřené a plánované výzvy 12/2026–2027', 'open and planned calls Dec 2026–2027', 'offene und geplante Aufrufe 12/2026–2027'),
   'src': L3('Stránky programů a zadávací dokumentace (Chips JU, eurocdp.eu, eic.ec.europa.eu, mpo.gov.cz, tacr.gov.cz), TED', 'Programme pages and call documents (Chips JU, eurocdp.eu, eic.ec.europa.eu, mpo.gov.cz, tacr.gov.cz), TED', 'Programmseiten und Ausschreibungsunterlagen (Chips JU, eurocdp.eu, eic.ec.europa.eu, mpo.gov.cz, tacr.gov.cz), TED'),
