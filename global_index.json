@@ -151,7 +151,10 @@
      "Pilsen",
      "Zlín"
     ]
-   }
+   },
+   "fte": 6840,
+   "fteN": 6,
+   "fteE": 5
   },
   {
    "id": "DE-SN",
@@ -256,7 +259,10 @@
    "esra": {
     "member": true,
     "since": 2023
-   }
+   },
+   "fte": 100485,
+   "fteN": 118,
+   "fteE": 118
   },
   {
    "id": "RO",
@@ -303,7 +309,10 @@
    "esra": {
     "n": 0,
     "regions": []
-   }
+   },
+   "fte": 56510,
+   "fteN": 44,
+   "fteE": 44
   },
   {
    "id": "HU",
@@ -385,7 +394,10 @@
     "regions": [
      "Bratislava"
     ]
-   }
+   },
+   "fte": 28605,
+   "fteN": 36,
+   "fteE": 36
   },
   {
    "id": "SI",
@@ -433,7 +445,10 @@
    "esra": {
     "n": 0,
     "regions": []
-   }
+   },
+   "fte": 14890,
+   "fteN": 39,
+   "fteE": 39
   },
   {
    "id": "CA",
@@ -582,7 +597,10 @@
    "esra": {
     "n": 0,
     "regions": []
-   }
+   },
+   "fte": 547825,
+   "fteN": 78,
+   "fteE": 78
   },
   {
    "id": "IL",
@@ -629,7 +647,10 @@
    "esra": {
     "n": 0,
     "regions": []
-   }
+   },
+   "fte": 75260,
+   "fteN": 60,
+   "fteE": 60
   },
   {
    "id": "LT",
@@ -708,7 +729,10 @@
    "esra": {
     "n": 0,
     "regions": []
-   }
+   },
+   "fte": 12855,
+   "fteN": 35,
+   "fteE": 35
   },
   {
    "id": "LV",
@@ -871,7 +895,10 @@
     "regions": [
      "Pomerania"
     ]
-   }
+   },
+   "fte": 78310,
+   "fteN": 57,
+   "fteE": 57
   },
   {
    "id": "DK",
@@ -989,7 +1016,10 @@
      "Tampere",
      "Oulu"
     ]
-   }
+   },
+   "fte": 34945,
+   "fteN": 53,
+   "fteE": 52
   },
   {
    "id": "SE",
@@ -1040,7 +1070,10 @@
      "Östergötland",
      "Skåne"
     ]
-   }
+   },
+   "fte": 71592,
+   "fteN": 57,
+   "fteE": 56
   },
   {
    "id": "PT",
@@ -1090,7 +1123,10 @@
      "Centro",
      "Norte"
     ]
-   }
+   },
+   "fte": 37280,
+   "fteN": 46,
+   "fteE": 46
   },
   {
    "id": "ES",
@@ -1143,7 +1179,10 @@
      "Madrid",
      "Valencia"
     ]
-   }
+   },
+   "fte": 70060,
+   "fteN": 63,
+   "fteE": 61
   },
   {
    "id": "CH",
@@ -1260,7 +1299,10 @@
     "regions": [
      "Wales"
     ]
-   }
+   },
+   "fte": 153156,
+   "fteN": 80,
+   "fteE": 80
   },
   {
    "id": "JP",
@@ -1307,7 +1349,10 @@
    "esra": {
     "n": 0,
     "regions": []
-   }
+   },
+   "fte": 969285,
+   "fteN": 104,
+   "fteE": 103
   },
   {
    "id": "KR",
@@ -1388,7 +1433,10 @@
    "esra": {
     "n": 0,
     "regions": []
-   }
+   },
+   "fte": 146960,
+   "fteN": 45,
+   "fteE": 45
   },
   {
    "id": "TW",
@@ -1434,7 +1482,10 @@
    "esra": {
     "n": 0,
     "regions": []
-   }
+   },
+   "fte": 2700,
+   "fteN": 2,
+   "fteE": 2
   },
   {
    "id": "AT",
@@ -1485,7 +1536,10 @@
      "Carinthia",
      "Styria"
     ]
-   }
+   },
+   "fte": 21905,
+   "fteN": 10,
+   "fteE": 10
   },
   {
    "id": "DE-BW",
@@ -1571,7 +1625,10 @@
      "Piemonte",
      "Sicily"
     ]
-   }
+   },
+   "fte": 12540,
+   "fteN": 9,
+   "fteE": 7
   },
   {
    "id": "IE",
@@ -1621,7 +1678,10 @@
     "regions": [
      "Ireland"
     ]
-   }
+   },
+   "fte": 43625,
+   "fteN": 55,
+   "fteE": 55
   },
   {
    "id": "FR",
@@ -1671,7 +1731,10 @@
      "Occitanie",
      "Région SUD – Provence-Alpes-Côte d'Azur"
     ]
-   }
+   },
+   "fte": 187310,
+   "fteN": 100,
+   "fteE": 100
   },
   {
    "id": "BE",
@@ -1721,7 +1784,10 @@
     "regions": [
      "Flanders"
     ]
-   }
+   },
+   "fte": 58095,
+   "fteN": 67,
+   "fteE": 67
   },
   {
    "id": "NL",
@@ -1773,7 +1839,10 @@
      "North Brabant",
      "Overijssel"
     ]
-   }
+   },
+   "fte": 92455,
+   "fteN": 105,
+   "fteE": 105
   }
  ],
  "esra": {
