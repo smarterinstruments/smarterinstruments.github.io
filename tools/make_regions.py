@@ -25,6 +25,18 @@ KRAJE = [('CZ010', 'Hlavní město Praha', 'Prague', 'Prag'), ('CZ020', 'Středo
          ('CZ051', 'Liberecký kraj', 'Liberec', 'Liberec'), ('CZ052', 'Královéhradecký kraj', 'Hradec Králové', 'Hradec Králové'), ('CZ053', 'Pardubický kraj', 'Pardubice', 'Pardubice'),
          ('CZ063', 'Kraj Vysočina', 'Vysočina', 'Vysočina'), ('CZ064', 'Jihomoravský kraj', 'South Moravia', 'Südmähren'), ('CZ071', 'Olomoucký kraj', 'Olomouc', 'Olomouc'),
          ('CZ072', 'Zlínský kraj', 'Zlín', 'Zlín'), ('CZ080', 'Moravskoslezský kraj', 'Moravia-Silesia', 'Mährisch-Schlesien')]
+NL_CITY = {'Eindhoven': 'NL41', 'Veldhoven': 'NL41', 'Son': 'NL41', 'Helmond': 'NL41', 'Breda': 'NL41', 'Tilburg': 'NL41', 'Hapert': 'NL41', 'Best': 'NL41',
+           'Enschede': 'NL21', 'Almelo': 'NL21', 'Borne': 'NL21', 'Zwolle': 'NL21', 'Haaksbergen': 'NL21', 'Hengelo': 'NL21', 'Deventer': 'NL21',
+           'Delft': 'NL33', 'Rotterdam': 'NL33', 'Schiedam': 'NL33', 'Den Haag': 'NL33', 'The Hague': 'NL33', 'Barendrecht': 'NL33', 'Rijswijk': 'NL33',
+           'Zwijndrecht': 'NL33', 'Alblasserdam': 'NL33', 'Leiden': 'NL33', 'Dordrecht': 'NL33',
+           'Nijmegen': 'NL22', 'Duiven': 'NL22', 'Culemborg': 'NL22', 'Ruurlo': 'NL22', 'Apeldoorn': 'NL22', 'Vaassen': 'NL22', 'Arnhem': 'NL22', 'Ede': 'NL22', 'Wageningen': 'NL22',
+           'Almere': 'NL23', 'Lelystad': 'NL23', 'Utrecht': 'NL31', 'Houten': 'NL31', 'Amersfoort': 'NL31', 'Amsterdam': 'NL32', 'Alkmaar': 'NL32', 'Haarlem': 'NL32',
+           'Groningen': 'NL11', 'Leeuwarden': 'NL12', 'Assen': 'NL13', 'Emmen': 'NL13', 'Middelburg': 'NL34', 'Maastricht': 'NL42', 'Venlo': 'NL42', 'Heerlen': 'NL42', 'Sittard': 'NL42'}
+PROVINCES = [('NL11', 'Groningen', 'Groningen', 'Groningen'), ('NL12', 'Frísko', 'Friesland', 'Friesland'), ('NL13', 'Drenthe', 'Drenthe', 'Drenthe'),
+             ('NL21', 'Overijssel', 'Overijssel', 'Overijssel'), ('NL22', 'Gelderland', 'Gelderland', 'Gelderland'), ('NL23', 'Flevoland', 'Flevoland', 'Flevoland'),
+             ('NL31', 'Utrecht', 'Utrecht', 'Utrecht'), ('NL32', 'Severní Holandsko', 'North Holland', 'Nordholland'), ('NL33', 'Jižní Holandsko', 'South Holland', 'Südholland'),
+             ('NL34', 'Zeeland', 'Zeeland', 'Zeeland'), ('NL41', 'Severní Brabantsko', 'North Brabant', 'Nordbrabant'), ('NL42', 'Limburg', 'Limburg', 'Limburg')]
+COUNTRIES = [('CZ', KRAJE, CZ_CITY, 'CZ'), ('NL', PROVINCES, NL_CITY, 'NL')]   # (country code, regions, city → region, radar id)
 ESRA_CS = {'DE1': 'Bádensko-Württembersko', 'DE2': 'Bavorsko', 'DE6': 'Hamburk', 'DE7': 'Hesensko', 'DE9': 'Dolní Sasko', 'DEA': 'Severní Porýní-Vestfálsko', 'DEC': 'Sársko', 'DED': 'Sasko',
            'DEE': 'Sasko-Anhaltsko', 'DEF': 'Šlesvicko-Holštýnsko', 'DEG': 'Durynsko', 'ES61': 'Andalusie', 'ES21': 'Baskicko', 'ES51': 'Katalánsko', 'ES30': 'Madrid', 'ES52': 'Valencie',
            'FRK': 'Auvergne-Rhône-Alpes', 'FR1': 'Île-de-France', 'FRJ': 'Occitanie', 'FRL': 'Région SUD – Provence-Alpes-Côte d\'Azur', 'NL23': 'Flevoland', 'NL22': 'Gelderland',
@@ -74,29 +86,32 @@ def main():
         regions.append({'id': r['id'], 'a2': r['a2'], 'name': {'cs': ESRA_CS.get(r['id'], r['name']), 'en': r['name'], 'de': ESRA_DE.get(r['id'], r['name'])}, 'nuts': r.get('nuts') or '',
                         'pts': {k: v for k, v in lay.items() if v}})
     esra_ids = {r['id'] for r in esra['regions']}
-    cz = []
-    unknown = collections.Counter()
-    for kid, cs, en, de in KRAJE:
-        orgs = []
-        for o in ogi['orgs']:
-            if o['r'] != 'CZ': continue
-            city = re.sub(r'\s*\(CZ\)$', '', o['city'])
-            k = CZ_CITY.get(city)
-            if not k: unknown[city] += 1; continue
-            if k == kid: orgs.append({'id': o['id'], 'n': o['n'], 's': o['s'], 'code': o['code'], 'n31': o['n31'], 'last': o['last'], 'li': bool(o['li']), 'ipcei': o['ipcei']})
-        lay = {k: [] for k in LAYERS}
-        for q in pts:
-            if q.get('a2') == 'CZ' and q['l'] in lay and CZ_CITY.get(q.get('city') or '') == kid:
-                if not any(z['n'] == q['n'] for z in lay[q['l']]): lay[q['l']].append(pt_rec(q))
-        seg = collections.Counter(o['s'] for o in orgs)
-        orgs.sort(key=lambda o: (-o['n31'], '' if o['last'] else '~', (o['last'] and ''.join(chr(255 - ord(c)) for c in o['last'])) or '', o['n']))   # most items first, then latest activity, then name
-        cz.append({'id': kid, 'name': {'cs': cs, 'en': en, 'de': de}, 'esra': kid in esra_ids, 'orgs': orgs, 'seg': dict(seg), 'active': sum(1 for o in orgs if o['n31'] > 0),
-                   'li': sum(1 for o in orgs if o['li']), 'ipcei': sum(1 for o in orgs if o['ipcei']), 'pts': {k: v for k, v in lay.items() if v}})
-    out = {'read': datetime.date.today().isoformat(), 'esraRead': esra.get('read'), 'esraUrl': esra.get('url'), 'czEdition': ogi['regions'].get('CZ', {}).get('edition'), 'czUpdated': ogi['regions'].get('CZ', {}).get('updated'),
-           'czUrl': ogi['regions'].get('CZ', {}).get('url'), 'esra': regions, 'cz': cz}
+    countries, unknown = [], collections.Counter()
+    for cc, REGS, CITY, rid in COUNTRIES:
+        cards = []
+        for kid, cs, en, de in REGS:
+            orgs = []
+            for o in ogi['orgs']:
+                if o['r'] != rid: continue
+                city = re.sub(r'\s*\(' + cc + r'\)$', '', o['city'])
+                k = CITY.get(city)
+                if not k: unknown[cc + ':' + city] += 1; continue
+                if k == kid: orgs.append({'id': o['id'], 'n': o['n'], 's': o['s'], 'code': o['code'], 'n31': o['n31'], 'last': o['last'], 'li': bool(o['li']), 'ipcei': o['ipcei']})
+            lay = {k: [] for k in LAYERS}
+            for q in pts:
+                if q.get('a2') == cc and q['l'] in lay and CITY.get(q.get('city') or '') == kid:
+                    if not any(z['n'] == q['n'] for z in lay[q['l']]): lay[q['l']].append(pt_rec(q))
+            seg = collections.Counter(o['s'] for o in orgs)
+            orgs.sort(key=lambda o: (-o['n31'], '' if o['last'] else '~', (o['last'] and ''.join(chr(255 - ord(c)) for c in o['last'])) or '', o['n']))   # most items first, then latest activity, then name
+            cards.append({'id': kid, 'name': {'cs': cs, 'en': en, 'de': de}, 'esra': kid in esra_ids, 'orgs': orgs, 'seg': dict(seg), 'active': sum(1 for o in orgs if o['n31'] > 0),
+                          'li': sum(1 for o in orgs if o['li']), 'ipcei': sum(1 for o in orgs if o['ipcei']), 'pts': {k: v for k, v in lay.items() if v}})
+        reg = ogi['regions'].get(rid, {})
+        countries.append({'cc': cc, 'name': reg.get('name', {'cs': cc, 'en': cc, 'de': cc}), 'edition': reg.get('edition'), 'updated': reg.get('updated'), 'url': reg.get('url'), 'regions': cards})
+    cz = countries[0]['regions']
+    out = {'read': datetime.date.today().isoformat(), 'esraRead': esra.get('read'), 'esraUrl': esra.get('url'), 'esra': regions, 'countries': countries}
     (DATA / 'regions.json').write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     nz = sum(1 for r in regions if r['pts'])
-    print(f"regions.json: {len(regions)} ESRA regions ({nz} with Chips Act points), {len(cz)} Czech regions with {sum(len(c['orgs']) for c in cz)} organisations; unmapped CZ cities: {dict(unknown)}")
+    print(f"regions.json: {len(regions)} ESRA regions ({nz} with Chips Act points); " + '; '.join(f"{c['cc']}: {sum(1 for r in c['regions'] if r['orgs'])} regions with {sum(len(r['orgs']) for r in c['regions'])} organisations" for c in countries) + f"; unmapped cities: {dict(unknown)}")
     for r in regions:
         if r['pts']: print(' ', r['id'], r['name']['en'], {k: len(v) for k, v in r['pts'].items()})
 
