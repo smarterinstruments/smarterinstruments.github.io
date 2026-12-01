@@ -7,7 +7,7 @@ Reads the data embedded in the published radar pages (<script id="radar-data">),
     the committed data/orgs_index.json then keeps their last rows)
 Writes tools/data/orgs_index.json: {read, regions: {id: {name, edition, updated, url}}, codes: {code: {cs,en,de,seg}}, orgs: [...]}.
 Public data only: organisation names, cities, websites, LinkedIn company pages, YouTube channels, taxonomy codes, IPCEI programmes from
-public lists, last public activity date – no personal data.
+public lists, last public activity date, headcount (fte = in the radar's region, fteG = global; from the radar's economics block, estimates flagged) – no personal data.
 """
 import json, re, sys, datetime, pathlib
 
@@ -22,11 +22,49 @@ try:
 except Exception:  # fall back to the codes stored in the previous index
     CODE, DE_CODE = None, None
 
+FTE_NUM = re.compile(r'(?<![\d.,])(\d{1,3}(?:[ \u00a0,.]\d{3})+|\d+(?:[.,]\d+)?)\s*(k\b|tis\.?|thousand|mil\.?|million|mio\.?|mld\.?|billion)?', re.I)
+YEAR = re.compile(r'^(19|20)\d\d$')
+def fte_of(v):
+    """First headcount figure of an economics text ("~350 (estimate)", "~120 (Bavaria) / ~400 (DE)", "1,600", "3 500", "1.5k") → int or None.
+    Text before the first "/" only (the regional figure); figures inside parentheses are skipped (years, group totals); words only ("several
+    thousand") give None – nothing is estimated here, the organisation is shown without a figure."""
+    if isinstance(v, dict): v = v.get('en') or v.get('cs') or v.get('de') or ''
+    if not v: return None
+    v = v.split('/')[0]
+    v = re.sub(r'\([^)]*\)', ' ', v)
+    for m in FTE_NUM.finditer(v):
+        raw, unit = m.group(1), (m.group(2) or '').lower()
+        num = raw.replace('\u00a0', ' ')
+        if re.fullmatch(r'\d{1,3}(?:[ ,.]\d{3})+', num): n = float(re.sub(r'[ ,.]', '', num))
+        else: n = float(num.replace(',', '.'))
+        if unit.startswith(('k', 'tis', 'thousand')): n *= 1000
+        elif unit.startswith(('mil', 'mio')): n *= 1_000_000
+        elif unit.startswith(('mld', 'billion')): return None
+        if YEAR.match(raw) and not unit: continue
+        n = int(round(n))
+        return n if n > 0 else None
+    return None
+
 def embedded(path):
     html = path.read_text(encoding='utf-8')
     m = re.search(r'<script[^>]*id="radar-data"[^>]*>(.*?)</script>', html, re.S)
     if not m: raise SystemExit(f'no radar-data in {path}')
     return json.loads(m.group(1).replace('<\\/', '</'))
+
+def fte_fields(m):
+    """fte = headcount in the radar's region/country (eco.emp_by), fteG = global (eco.emp_g); fteE = marked as an estimate in the source text or
+    the economics block is not verified. Figures come from the radar's economics block (annual reports, registers, company pages as collected
+    in the research batches) – never estimated by the index."""
+    e = m.get('eco') or {}
+    if not isinstance(e, dict): return {}
+    out = {}
+    a, g = fte_of(e.get('emp_by')), fte_of(e.get('emp_g'))
+    if a is None and g is None: return out
+    if a is not None: out['fte'] = a
+    if g is not None: out['fteG'] = g
+    txt = ' '.join(str((x.get('en') if isinstance(x, dict) else x) or '') for x in (e.get('emp_by'), e.get('emp_g')))
+    if '~' in txt or re.search(r'estim|est\.|approx|odhad|ca\.|cca', txt, re.I) or (e.get('rel') and e.get('rel') != 'verified'): out['fteE'] = 1
+    return out
 
 def main():
     idx = json.loads((HUB / 'global_index.json').read_text(encoding='utf-8'))
@@ -62,11 +100,15 @@ def main():
             orgs.append({'r': rid, 'cc': m.get('cc') or rid[:2], 'id': m['id'], 'n': m['n'], **({'nn': nn} if nn else {}), 'short': m.get('short') or m['n'], 'city': m.get('city') or '',
                          'code': m.get('code') or '', 'codes2': m.get('codes2') or '', 's': m.get('s') or '', 'url': m.get('url') or '',
                          'li': li, 'yt': yt, 'ipcei': ' · '.join(dict.fromkeys(ip)), 'otype': m.get('otype') or '',
-                         'ver': bool(m.get('verified')), 'last': last.get(m['id'], ''), 'n31': n31.get(m['id'], 0)})
+                         'ver': bool(m.get('verified')), 'last': last.get(m['id'], ''), 'n31': n31.get(m['id'], 0), **fte_fields(m)})
     if CODE:
         codes = {k: {'cs': v[0], 'en': v[1], 'de': DE_CODE.get(k, v[1]), 'seg': v[2]} for k, v in CODE.items()}
     else:
         codes = prev.get('codes', {})
+    for rid, reg in regions.items():
+        rows = [o for o in orgs if o['r'] == rid]
+        with_fte = [o for o in rows if o.get('fte') is not None]
+        reg['fte'] = sum(o['fte'] for o in with_fte); reg['fteN'] = len(with_fte); reg['fteE'] = sum(1 for o in with_fte if o.get('fteE'))
     orgs.sort(key=lambda o: (o['r'], o['n'].lower()))
     out = {'read': datetime.date.today().isoformat(), 'regions': regions, 'codes': codes, 'orgs': orgs}
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')

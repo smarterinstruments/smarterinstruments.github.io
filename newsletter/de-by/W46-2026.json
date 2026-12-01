@@ -1,0 +1,1574 @@
+{
+ "radar": "de-by",
+ "edition": "W46/2026",
+ "updated": "2026-11-16",
+ "period_days": 31,
+ "radar_url": "https://smarterinstruments.github.io/Bavaria-Radar/",
+ "top": [
+  {
+   "id": "de-by-W46-2026-037",
+   "radar": "de-by",
+   "date": "2026-11-10",
+   "block": "invest",
+   "org": "Siemens EDA GmbH",
+   "orgs": [
+    "Siemens EDA GmbH"
+   ],
+   "country": "DE",
+   "seg": "design",
+   "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:8c89b67e-37c0-4853-9006-97944fc8dd3a/HQCOPR202611097495EN.pdf",
+   "source_kind": "web",
+   "source_name": "assets.new.siemens.com",
+   "score": 18,
+   "top": true,
+   "lang": {
+    "cs": "Siemens oznámil v Mnichově plánovanou akvizici bavorského specialisty na debug/trace nástroje Lauterbach (Höhenkirchen) za účelem propojení hardwarově asistované verifikace EDA s embedded SW debugem do jednoho shift-left workflow.",
+    "en": "Siemens announced in Munich the planned acquisition of the Bavarian debug/trace specialist Lauterbach (Höhenkirchen) to combine hardware-assisted EDA verification with embedded software debugging in a single shift-left workflow.",
+    "de": "Siemens kündigte in München die geplante Übernahme des bayerischen Debug-/Trace-Spezialisten Lauterbach (Höhenkirchen) an, um hardwaregestützte EDA-Verifikation und Embedded-Software-Debugging in einem Shift-Left-Workflow zu vereinen."
+   }
+  },
+  {
+   "id": "de-by-W46-2026-047",
+   "radar": "de-by",
+   "date": "2026-11-10",
+   "block": "invest",
+   "org": "Lauterbach GmbH",
+   "orgs": [
+    "Lauterbach GmbH"
+   ],
+   "country": "DE",
+   "seg": "software",
+   "url": "https://www.lauterbach.com/press-releases/lauterbach-signs-agreement-to-be-acquired-by-siemens",
+   "source_kind": "press",
+   "source_name": "Lauterbach Press Releases",
+   "score": 18,
+   "top": true,
+   "lang": {
+    "cs": "Podpis dohody o akvizici mnichovským koncernem Siemens AG – propojení debugovacích a trace nástrojů TRACE32 se Siemens EDA verifikací (uzavření v H1 2027).",
+    "en": "Signing of an acquisition agreement with Munich-based Siemens AG – linking the TRACE32 debug and trace tools with Siemens EDA verification (closing in H1 2027).",
+    "de": "Unterzeichnung einer Übernahmevereinbarung mit dem Münchner Konzern Siemens AG – Verbindung der Debug- und Trace-Werkzeuge TRACE32 mit der Siemens-EDA-Verifikation (Abschluss im 1. Halbjahr 2027)."
+   }
+  },
+  {
+   "id": "de-by-W46-2026-052",
+   "radar": "de-by",
+   "date": "2026-11-10",
+   "block": "finance",
+   "org": "SUSS MicroTec SE",
+   "orgs": [
+    "SUSS MicroTec SE"
+   ],
+   "country": "DE",
+   "seg": "equipment",
+   "url": "https://www.suss.com/en/news/corporate-news/2026/suss-reports-first-nine-months-2026-results-record-order-book-of-601-million-provides-strong-visibility",
+   "source_kind": "press",
+   "source_name": "SUSS MicroTec Corporate News / EQS",
+   "score": 18,
+   "top": true,
+   "lang": {
+    "cs": "Dne 5. 11. 2026 vykázala rekordní knihu objednávek 601 mil. EUR za 9M 2026; 27. 10. 2026 oznámila přesun sériové výroby z Garchingu do Sternenfelsu a tchajwanského Zhubei (Garching zůstává sídlem a R&D centrem) a 9. 11. uvedla čistič fotomasek ASC9500.",
+    "en": "On 5 Nov 2026 a record order backlog of EUR 601 million for 9M 2026; on 27 Oct 2026 announced the relocation of series production from Garching to Sternenfels and Zhubei, Taiwan (Garching remains the headquarters and R&D centre); on 9 Nov launched the ASC9500 photomask cleaner.",
+    "de": "Am 5. 11. 2026 Rekord-Auftragsbestand von 601 Mio. EUR nach 9M 2026; am 27. 10. 2026 Ankündigung der Verlagerung der Serienfertigung von Garching nach Sternenfels und ins taiwanesische Zhubei (Garching bleibt Sitz und F&E-Zentrum); am 9. 11. Einführung des Fotomaskenreinigers ASC9500."
+   }
+  },
+  {
+   "id": "de-by-W46-2026-056",
+   "radar": "de-by",
+   "date": "2026-11-10",
+   "block": "finance",
+   "org": "Applied Materials GmbH",
+   "orgs": [
+    "Applied Materials GmbH"
+   ],
+   "country": "DE",
+   "seg": "equipment",
+   "url": "https://www.appliedmaterials.com/us/en/newsroom/press-releases/111226-applied-materials-announces-fourth-qtr-fiscal-year-end-2026-results.html",
+   "source_kind": "press",
+   "source_name": "Applied Materials Newsroom",
+   "score": 18,
+   "top": true,
+   "lang": {
+    "cs": "Dne 12. 11. 2026 reportovala rekordní čtvrtletní tržby 10,41 mld. USD (+53 % meziročně) a celoroční tržby 34,45 mld. USD za FY26; v říjnu zároveň otevřela miliardové inovační centrum EPIC (již 15 výzkumných partnerů) a navýšila strategický podíl v Besi (26. 10.).",
+    "en": "On 12 Nov 2026 reported record quarterly revenue of USD 10.41 billion (+53% year on year) and full-year FY26 revenue of USD 34.45 billion; in October opened the billion-dollar EPIC innovation centre (already 15 research partners) and increased its strategic stake in Besi (26 Oct).",
+    "de": "Am 12. 11. 2026 Rekord-Quartalsumsatz von 10,41 Mrd. USD (+53 % gegenüber Vorjahr) und Jahresumsatz von 34,45 Mrd. USD für FY26; im Oktober Eröffnung des milliardenschweren Innovationszentrums EPIC (bereits 15 Forschungspartner) und Aufstockung der strategischen Beteiligung an Besi (26. 10.)."
+   }
+  },
+  {
+   "id": "de-by-W46-2026-014",
+   "radar": "de-by",
+   "date": "2026-11-11",
+   "block": "invest",
+   "org": "Semikron Danfoss Elektronik GmbH & Co. KG",
+   "orgs": [
+    "Semikron Danfoss Elektronik GmbH & Co. KG"
+   ],
+   "country": "DE",
+   "seg": "fab",
+   "url": "https://www.danfoss.com/en/about-danfoss/news-and-events/",
+   "source_kind": "press",
+   "source_name": "Danfoss News & Events",
+   "score": 18,
+   "top": true,
+   "lang": {
+    "cs": "Zásadní transakce oznámená 11. 11. 2026: investiční společnost Fidelium Partners se stává většinovým vlastníkem společného podniku pro divizi automobilových výkonových modulů (Automotive Power Module business) vyčleněnou ze Semikron Danfoss.",
+    "en": "Major transaction announced on 11 Nov 2026: investment firm Fidelium Partners becomes majority owner of a joint venture for the Automotive Power Module business carved out of Semikron Danfoss.",
+    "de": "Wesentliche Transaktion, bekannt gegeben am 11. 11. 2026: Die Investmentgesellschaft Fidelium Partners wird Mehrheitseigentümer eines Joint Ventures für die aus Semikron Danfoss ausgegliederte Sparte Automotive-Leistungsmodule (Automotive Power Module Business)."
+   }
+  }
+ ],
+ "segments": {
+  "design": [
+   {
+    "id": "de-by-W46-2026-028",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "Wolfspeed Germany GmbH (R&D / Design)",
+    "orgs": [
+     "Wolfspeed Germany GmbH (R&D / Design)"
+    ],
+    "country": "DE",
+    "seg": "design",
+    "url": "https://www.wolfspeed.com/company/news-events/",
+    "source_kind": "press",
+    "source_name": "Wolfspeed News & Events",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Rozšířila dlouhodobou smlouvu s mnichovským Infineonem o dodávky 200mm SiC waferů (15. 10.), komerčně uvedla transparentní SiC substráty pro AR a kvantové výpočty (29. 10.) a zveřejnila výsledky za Q1 FY27 (4. 11.).",
+     "en": "Extended its long-term supply agreement with Munich-based Infineon for 200 mm SiC wafers (15 Oct), commercially launched transparent SiC substrates for AR and quantum computing (29 Oct) and published Q1 FY27 results (4 Nov).",
+     "de": "Erweiterung des langfristigen Liefervertrags mit Infineon (München) für 200-mm-SiC-Wafer (15. 10.), kommerzielle Einführung transparenter SiC-Substrate für AR und Quantencomputing (29. 10.) und Veröffentlichung der Q1-FY27-Ergebnisse (4. 11.)."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-038",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "Cadence Design Systems GmbH",
+    "orgs": [
+     "Cadence Design Systems GmbH"
+    ],
+    "country": "DE",
+    "seg": "design",
+    "url": "https://newsroom.cadence.com/overview/default.aspx",
+    "source_kind": "press",
+    "source_name": "newsroom.cadence.com",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Společnost uvedla novou platformu OrCAD Xplore pro propojení návrhu a dodavatelského řetězce komponent (10. 11.), ohlásila rekordní nevyřízené zakázky 8,2 mld. USD v Q3 2026 a potřetí zvýšila celoroční výhled (26. 10.).",
+     "en": "Launch of the new OrCAD Xplore platform linking design with the component supply chain (10 Nov), a record backlog of USD 8.2 billion in Q3 2026 and a third increase in full-year guidance (26 Oct).",
+     "de": "Einführung der neuen Plattform OrCAD Xplore zur Verknüpfung von Design und Bauteil-Lieferkette (10. 11.), Rekord-Auftragsbestand von 8,2 Mrd. USD im Q3 2026 und dritte Anhebung der Jahresprognose (26. 10.)."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-044",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "Wolfspeed Germany GmbH (R&D / Design)",
+    "orgs": [
+     "Wolfspeed Germany GmbH (R&D / Design)"
+    ],
+    "country": "DE",
+    "seg": "design",
+    "url": "https://www.wolfspeed.com/company/news-events/news/",
+    "source_kind": "press",
+    "source_name": "Wolfspeed Newsroom",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Zveřejnění výsledků za Q1 FY27 (4. 11., tržby 155 mil. USD) a komerční uvedení transparentního karbidu křemíku (SiC) pro AR brýle a kvantové počítače (29. 10.).",
+     "en": "Q1 FY27 results published (4 Nov, revenue USD 155 million) and commercial launch of transparent silicon carbide (SiC) for AR glasses and quantum computers (29 Oct).",
+     "de": "Veröffentlichung der Q1-FY27-Ergebnisse (4. 11., Umsatz 155 Mio. USD) und kommerzielle Einführung von transparentem Siliziumkarbid (SiC) für AR-Brillen und Quantencomputer (29. 10.)."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-106",
+    "radar": "de-by",
+    "date": "2026-11-04",
+    "block": "partner",
+    "org": "Synopsys GmbH (Munich)",
+    "orgs": [
+     "Synopsys GmbH (Munich)"
+    ],
+    "country": "DE",
+    "seg": "design",
+    "url": "https://news.synopsys.com/2026-11-04-Synopsys-Expands-Access-to-Advanced-Chip-Design-Capabilities-Through-European-Chips-Design-Platform",
+    "source_kind": "press",
+    "source_name": "news.synopsys.com",
+    "score": 6,
+    "top": true,
+    "lang": {
+     "cs": "Synopsys podepsal dohodu s European Chips Joint Undertaking (Chips JU) o zpřístupnění svého EDA portfolia evropským polovodičovým start-upům a SME prostřednictvím platformy EuroCDP; dále rozšířil agentní AI systém AgentEngineer a platformu Autopilot.",
+     "en": "Synopsys signed an agreement with the European Chips Joint Undertaking (Chips JU) to make its EDA portfolio available to European semiconductor start-ups and SMEs via the EuroCDP platform; it also expanded its agentic AI system AgentEngineer and the Autopilot platform.",
+     "de": "Synopsys unterzeichnete eine Vereinbarung mit dem European Chips Joint Undertaking (Chips JU), um sein EDA-Portfolio europäischen Halbleiter-Start-ups und KMU über die Plattform EuroCDP zugänglich zu machen; zudem Ausbau des agentischen KI-Systems AgentEngineer und der Plattform Autopilot."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-121",
+    "radar": "de-by",
+    "date": "2026-10-26",
+    "block": "invest",
+    "org": "Codasip GmbH",
+    "orgs": [
+     "Codasip GmbH"
+    ],
+    "country": "DE",
+    "seg": "design",
+    "url": "https://www.jonpeddie.com/news/onsemi-picks-up-codasips-low-end-risc-v-business-for-14-5-million/",
+    "source_kind": "press",
+    "source_name": "jonpeddie.com",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Strategický obrat směrem ke kyberneticky odolným SoC a bezpečnostní architektuře CHERI RISC-V: firma prodala svou divizi základních low-end RISC-V procesorových jader společnosti onsemi za 14,5 mil. USD a soustředí se na bezpečnostní IP a nástroj Codasip Studio.",
+     "en": "Strategic pivot to cyber-resilient SoCs and the CHERI RISC-V security architecture: the company sold its basic low-end RISC-V processor core line to onsemi for USD 14.5 million and is focusing on security IP and the Codasip Studio tool.",
+     "de": "Strategische Neuausrichtung auf cyberresiliente SoCs und die Sicherheitsarchitektur CHERI RISC-V: Das Unternehmen verkaufte seine Sparte einfacher Low-End-RISC-V-Prozessorkerne für 14,5 Mio. USD an onsemi und konzentriert sich auf Sicherheits-IP und das Werkzeug Codasip Studio."
+    }
+   }
+  ],
+  "software": [
+   {
+    "id": "de-by-W46-2026-005",
+    "radar": "de-by",
+    "date": "2026-11-15",
+    "block": "launch",
+    "org": "Lauterbach GmbH",
+    "orgs": [
+     "Lauterbach GmbH"
+    ],
+    "country": "DE",
+    "seg": "software",
+    "url": "https://www.youtube.com/watch?v=CAfZRInCzS8",
+    "source_kind": "youtube",
+    "source_name": "YouTube",
+    "score": 8,
+    "top": true,
+    "lang": {
+     "cs": "Osm nových videí k TRACE32 AI: jednotkové testy, profilování AUTOSAR, analýza hard faultů, automatizační skripty, sestavení Zephyr RTOS na heterogenních RISC-V jádrech a použití z VS Code či Claude Code.",
+     "en": "Eight new videos on TRACE32 AI: unit testing, AUTOSAR profiling, hard-fault root-cause analysis, automation scripts, building Zephyr RTOS on heterogeneous RISC-V cores and use from VS Code or Claude Code.",
+     "de": "Acht neue Videos zu TRACE32 AI: Unit-Tests, AUTOSAR-Profiling, Hard-Fault-Ursachenanalyse, Automatisierungsskripte, Aufbau eines Zephyr RTOS auf heterogenen RISC-V-Kernen und Nutzung aus VS Code oder Claude Code."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-046",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "launch",
+    "org": "camLine GmbH",
+    "orgs": [
+     "camLine GmbH"
+    ],
+    "country": "DE",
+    "seg": "software",
+    "url": "https://www.elisaindustriq.com/resources/events/meet-camline-at-semicon-europe-2026",
+    "source_kind": "web",
+    "source_name": "camLine / Elisa Industriq Events",
+    "score": 12,
+    "top": false,
+    "lang": {
+     "cs": "Představení nových agentních AI funkcí (camLine AI Agents) v rámci výrobních systémů SPACE, SQM, CDM a MES na stánku Silicon Saxony na SEMICON Europa 2026 v Mnichově.",
+     "en": "Presentation of new agentic AI features (camLine AI Agents) within the SPACE, SQM, CDM and MES manufacturing systems at the Silicon Saxony stand at SEMICON Europa 2026 in Munich.",
+     "de": "Vorstellung neuer agentischer KI-Funktionen (camLine AI Agents) in den Fertigungssystemen SPACE, SQM, CDM und MES am Stand von Silicon Saxony auf der SEMICON Europa 2026 in München."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-098",
+    "radar": "de-by",
+    "date": "2026-11-05",
+    "block": "finance",
+    "org": "PDF Solutions GmbH (DACH Office)",
+    "orgs": [
+     "PDF Solutions GmbH (DACH Office)"
+    ],
+    "country": "DE",
+    "seg": "software",
+    "url": "https://www.pdf.com/resources/pdf-solutions-reports-third-quarter-2026-financial-results/",
+    "source_kind": "press",
+    "source_name": "PDF Solutions Press Releases",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Rekordní kvartální tržby v Q3 2026 ve výši 68,3 mil. USD (+20 % meziročně) a nasazení nové AI-nativní analytické architektury Exensio Aurora pro výrobní data ve fabech.",
+     "en": "Record quarterly revenue of USD 68.3 million in Q3 2026 (+20% year on year) and deployment of the new AI-native analytics architecture Exensio Aurora for fab manufacturing data.",
+     "de": "Rekord-Quartalsumsatz von 68,3 Mio. USD im Q3 2026 (+20 % gegenüber Vorjahr) und Einführung der neuen KI-nativen Analysearchitektur Exensio Aurora für Fertigungsdaten in Fabs."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-045",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "event",
+    "org": "GenISys GmbH",
+    "orgs": [
+     "GenISys GmbH"
+    ],
+    "country": "DE",
+    "seg": "software",
+    "url": "https://www.genisys-gmbh.com/events-detail/semicon-europa-2026.html",
+    "source_kind": "fair",
+    "source_name": "GenISys Events / SEMICON Europa 2026",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Prezentace litografického softwaru BEAMER (3D PEC pro greyscale litografii) a automatizované SEM metrologie ProSEM na společném stánku LAB 14 na SEMICON Europa 2026 v Mnichově.",
+     "en": "Presentation of the BEAMER lithography software (3D PEC for greyscale lithography) and ProSEM automated SEM metrology at the joint LAB 14 stand at SEMICON Europa 2026 in Munich.",
+     "de": "Präsentation der Lithografiesoftware BEAMER (3D-PEC für Graustufenlithografie) und der automatisierten SEM-Metrologie ProSEM am Gemeinschaftsstand LAB 14 auf der SEMICON Europa 2026 in München."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-048",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "event",
+    "org": "TASKING Germany GmbH",
+    "orgs": [
+     "TASKING Germany GmbH"
+    ],
+    "country": "DE",
+    "seg": "software",
+    "url": "https://electronica.de/en/trade-fair/",
+    "source_kind": "fair",
+    "source_name": "TASKING / electronica 2026",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Prezentace certifikovaných kompilátorů (ISO 26262) a vývojových nástrojů pro automobilové MCU architektury (TriCore/AURIX, Arm, RISC-V) na veletrhu electronica 2026 v Mnichově.",
+     "en": "Presentation of certified compilers (ISO 26262) and development tools for automotive MCU architectures (TriCore/AURIX, Arm, RISC-V) at electronica 2026 in Munich.",
+     "de": "Präsentation zertifizierter Compiler (ISO 26262) und Entwicklungswerkzeuge für Automotive-MCU-Architekturen (TriCore/AURIX, Arm, RISC-V) auf der electronica 2026 in München."
+    }
+   }
+  ],
+  "equipment": [
+   {
+    "id": "de-by-W46-2026-055",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "Lam Research GmbH",
+    "orgs": [
+     "Lam Research GmbH"
+    ],
+    "country": "DE",
+    "seg": "equipment",
+    "url": "https://investor.lamresearch.com/",
+    "source_kind": "press",
+    "source_name": "Lam Research Investor Relations",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Dne 21. 10. 2026 oznámila silné výsledky za zářijové čtvrtletí (Q1 FY27) tažené poptávkou po leptacích a depozičních nástrojích pro HBM/AI čipy; následně 5. 11. schválila program zpětného odkupu akcií v objemu 25 mld. USD a 12. 11. založila 15mil. STEM partnerství s LEGO Education.",
+     "en": "On 21 Oct 2026 strong September-quarter (Q1 FY27) results driven by demand for etch and deposition tools for HBM/AI chips; on 5 Nov approved a USD 25 billion share buyback programme and on 12 Nov launched a 15-million STEM partnership with LEGO Education.",
+     "de": "Am 21. 10. 2026 starke Ergebnisse für das Septemberquartal (Q1 FY27), getragen von der Nachfrage nach Ätz- und Depositionsanlagen für HBM-/KI-Chips; am 5. 11. Aktienrückkaufprogramm über 25 Mrd. USD genehmigt und am 12. 11. eine MINT-Partnerschaft über 15 Mio. mit LEGO Education gestartet."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-058",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "Oxford Instruments GmbH (Plasma Technology)",
+    "orgs": [
+     "Oxford Instruments GmbH (Plasma Technology)"
+    ],
+    "country": "DE",
+    "seg": "equipment",
+    "url": "https://www.oxinst.com/news/",
+    "source_kind": "press",
+    "source_name": "Oxford Instruments Newsroom",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Zveřejnění pololetních výsledků (H1 FY27) dne 10. 11. 2026 s výrazným růstem objednávek v divizi Advanced Technologies díky plazmovým procesům pro složené polovodiče v datacentrech; v tentýž den uvedla i nový NMR software X-Spin.",
+     "en": "H1 FY27 results published on 10 Nov 2026 with strong order growth in the Advanced Technologies division thanks to plasma processes for compound semiconductors in data centres; the same day it launched the new X-Spin NMR software.",
+     "de": "Veröffentlichung der Halbjahresergebnisse (H1 FY27) am 10. 11. 2026 mit deutlichem Auftragswachstum in der Sparte Advanced Technologies dank Plasmaprozessen für Verbindungshalbleiter in Rechenzentren; am selben Tag Einführung der neuen NMR-Software X-Spin."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-054",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "invest",
+    "org": "InnoLas Semiconductor GmbH",
+    "orgs": [
+     "InnoLas Semiconductor GmbH"
+    ],
+    "country": "DE",
+    "seg": "equipment",
+    "url": "https://innolas-semiconductor.com/en/category/allgemein-en/",
+    "source_kind": "fair",
+    "source_name": "SEMICON Europa 2026 / InnoLas News",
+    "score": 12,
+    "top": false,
+    "lang": {
+     "cs": "Prezentace laserových systémů pro značení a třídění waferů na domácím veletrhu SEMICON Europa 2026 v Mnichově (stánek B1521) po nedávném rozšíření výrobních kapacit o novou dceřinou společnost v chorvatském Karlovaci.",
+     "en": "Presentation of laser systems for wafer marking and sorting at the home trade fair SEMICON Europa 2026 in Munich (stand B1521) following the recent capacity expansion with a new subsidiary in Karlovac, Croatia.",
+     "de": "Präsentation von Lasersystemen für Waferbeschriftung und -sortierung auf der Heimmesse SEMICON Europa 2026 in München (Stand B1521) nach der jüngsten Kapazitätserweiterung um eine neue Tochtergesellschaft im kroatischen Karlovac."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-057",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "Tokyo Electron Europe Limited (German Branch)",
+    "orgs": [
+     "Tokyo Electron Europe Limited (German Branch)"
+    ],
+    "country": "DE",
+    "seg": "equipment",
+    "url": "https://www.tel.com/news/event/2026/20261102_001.html",
+    "source_kind": "fair",
+    "source_name": "Tokyo Electron News Room",
+    "score": 12,
+    "top": false,
+    "lang": {
+     "cs": "Platinový sponzor SEMICON Europa 2026 v Mnichově (10.–13. 11., přednáška o AI senzorové analytice v HVM na TechARENA 12. 11.); dříve 28.–30. 10. zveřejnila pololetní výsledky za FY27 a zvýšila prozatímní dividendu na 415 JPY na akcii.",
+     "en": "Platinum sponsor of SEMICON Europa 2026 in Munich (10–13 Nov, talk on AI sensor analytics in HVM at TechARENA on 12 Nov); earlier, on 28–30 Oct, published H1 FY27 results and raised the interim dividend to JPY 415 per share.",
+     "de": "Platin-Sponsor der SEMICON Europa 2026 in München (10.–13. 11., Vortrag zu KI-Sensoranalytik in der HVM auf der TechARENA am 12. 11.); zuvor am 28.–30. 10. Halbjahresergebnisse FY27 veröffentlicht und Zwischendividende auf 415 JPY je Aktie erhöht."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-125",
+    "radar": "de-by",
+    "date": "2026-10-22",
+    "block": "finance",
+    "org": "FormFactor GmbH",
+    "orgs": [
+     "FormFactor GmbH"
+    ],
+    "country": "DE",
+    "seg": "equipment",
+    "url": "https://www.formfactor.com/company/news-events/press-releases/",
+    "source_kind": "press",
+    "source_name": "formfactor.com",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "FormFactor oznámil 28. 10. silné výsledky za Q3 2026 (tržby i marže nad horní hranicí odhadů), otevřel 22. 10. nový výrobní závod v Farmers Branch pro pokročilé probe karty (v návaznosti na spolupráci s Teradyne z 12. 10.) a 9. 11. vydal zprávu o udržitelnosti.",
+     "en": "FormFactor reported strong Q3 2026 results on 28 Oct (revenue and margin above the top of guidance), opened a new plant in Farmers Branch for advanced probe cards on 22 Oct (following the Teradyne collaboration of 12 Oct) and published its sustainability report on 9 Nov.",
+     "de": "FormFactor meldete am 28. 10. starke Q3-2026-Ergebnisse (Umsatz und Marge über dem oberen Ende der Prognose), eröffnete am 22. 10. ein neues Werk in Farmers Branch für fortschrittliche Probecards (im Anschluss an die Zusammenarbeit mit Teradyne vom 12. 10.) und veröffentlichte am 9. 11. seinen Nachhaltigkeitsbericht."
+    }
+   }
+  ],
+  "metrology": [
+   {
+    "id": "de-by-W46-2026-061",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "launch",
+    "org": "confovis GmbH",
+    "orgs": [
+     "confovis GmbH"
+    ],
+    "country": "DE",
+    "seg": "metrology",
+    "url": "https://www.confovis.com/en/news/confovis-selected-by-tier-1-chipmakers-and-institutions",
+    "source_kind": "press",
+    "source_name": "confovis Press Release",
+    "score": 12,
+    "top": false,
+    "lang": {
+     "cs": "Dne 10. 11. 2026 při zahájení SEMICON Europa v Mnichově oznámila firma zakázky na systémy WAFERinspect od předních evropských IDM výrobců a pilotních linek EU Chips Act (imec, Fraunhofer IZM, VTT) a uvedla nové vysokonumerické objektivy (NA 0,70 a 0,95) a technologii IR-SIM pro inspekci fotonických čipů a lepených waferů.",
+     "en": "At the opening of SEMICON Europa in Munich on 10 Nov 2026 the company announced orders for WAFERinspect systems from leading European IDMs and EU Chips Act pilot lines (imec, Fraunhofer IZM, VTT) and introduced new high-NA objectives (NA 0.70 and 0.95) and IR-SIM technology for inspecting photonic chips and bonded wafers.",
+     "de": "Zur Eröffnung der SEMICON Europa in München am 10. 11. 2026 gab das Unternehmen Aufträge für WAFERinspect-Systeme führender europäischer IDMs und EU-Chips-Act-Pilotlinien (imec, Fraunhofer IZM, VTT) bekannt und stellte neue hochnumerische Objektive (NA 0,70 und 0,95) sowie die IR-SIM-Technologie für die Inspektion photonischer Chips und gebondeter Wafer vor."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-107",
+    "radar": "de-by",
+    "date": "2026-11-04",
+    "block": "finance",
+    "org": "Bruker Nano GmbH / Bruker Daltonics",
+    "orgs": [
+     "Bruker Nano GmbH / Bruker Daltonics"
+    ],
+    "country": "DE",
+    "seg": "metrology",
+    "url": "https://www.nasdaq.com/press-release/bruker-reports-third-quarter-2026-financial-results-2026-11-04",
+    "source_kind": "press",
+    "source_name": "Bruker Q3 2026 Earnings Release",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Mateřská Bruker Corporation zveřejnila 4. 11. 2026 výsledky za Q3 2026 (tržby 874 mil. USD, +24,4 % non-GAAP EPS) a zdůraznila silný nárůst objednávek polovodičové metrologie pro AI paměti a advanced packaging (divize Bruker Nano dosáhla 770 mil. USD za 9M 2026).",
+     "en": "Parent company Bruker Corporation published Q3 2026 results on 4 Nov 2026 (revenue USD 874 million, +24.4% non-GAAP EPS) and highlighted strong order growth in semiconductor metrology for AI memory and advanced packaging (the Bruker Nano division reached USD 770 million for 9M 2026).",
+     "de": "Die Muttergesellschaft Bruker Corporation veröffentlichte am 4. 11. 2026 die Q3-2026-Ergebnisse (Umsatz 874 Mio. USD, +24,4 % Non-GAAP-EPS) und hob den starken Auftragszuwachs in der Halbleitermetrologie für KI-Speicher und Advanced Packaging hervor (Sparte Bruker Nano erreichte 770 Mio. USD nach 9M 2026)."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-059",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "event",
+    "org": "Attocube Systems AG",
+    "orgs": [
+     "Attocube Systems AG"
+    ],
+    "country": "DE",
+    "seg": "metrology",
+    "url": "https://www.attocube.com/en/contact/exhibitions",
+    "source_kind": "fair",
+    "source_name": "attocube Exhibitions & Events",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Účast na domácím veletrhu SEMICON Europa 2026 v Mnichově (10.–13. 11., stánek B0516) s prezentací nanopolohovacích a kryogenních analytických systémů; předcházelo tomu odborné online webinarium o kryogenní NV mikroskopii (22. 10. 2026).",
+     "en": "Participation in the home trade fair SEMICON Europa 2026 in Munich (10–13 Nov, stand B0516) presenting nanopositioning and cryogenic analytical systems; preceded by an online technical webinar on cryogenic NV microscopy (22 Oct 2026).",
+     "de": "Teilnahme an der Heimmesse SEMICON Europa 2026 in München (10.–13. 11., Stand B0516) mit Nanopositionier- und kryogenen Analysesystemen; zuvor ein Online-Fachwebinar zur kryogenen NV-Mikroskopie (22. 10. 2026)."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-060",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "event",
+    "org": "Park Systems Europe GmbH",
+    "orgs": [
+     "Park Systems Europe GmbH"
+    ],
+    "country": "DE",
+    "seg": "metrology",
+    "url": "https://parksystems.com/en/news-events/events/details.semicon-europe_Germany_2026",
+    "source_kind": "fair",
+    "source_name": "Park Systems Events",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Na veletrhu SEMICON Europa 2026 v Mnichově (10.–13. 11. 2026, stánek C1-501) předvedla společnost portfolio plně automatizovaných mikroskopů atomárních sil (AFM) pro metrologii front-end výroby waferů a analýzu defektů.",
+     "en": "At SEMICON Europa 2026 in Munich (10–13 Nov 2026, stand C1-501) the company showed its portfolio of fully automated atomic force microscopes (AFM) for front-end wafer metrology and defect analysis.",
+     "de": "Auf der SEMICON Europa 2026 in München (10.–13. 11. 2026, Stand C1-501) zeigte das Unternehmen sein Portfolio vollautomatisierter Rasterkraftmikroskope (AFM) für die Metrologie der Front-End-Waferfertigung und Defektanalyse."
+    }
+   }
+  ],
+  "subsystems": [
+   {
+    "id": "de-by-W46-2026-031",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "JENOPTIK Optical Systems GmbH (Bavaria)",
+    "orgs": [
+     "JENOPTIK Optical Systems GmbH (Bavaria)"
+    ],
+    "country": "DE",
+    "seg": "subsystems",
+    "url": "https://www.jenoptik.com/news/pressreleases/2026/11/10/results-of-the-first-nine-months-2026",
+    "source_kind": "press",
+    "source_name": "Jenoptik Press Release",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Rekordní příjem objednávek (1,10 mld. EUR za 9M, +41,4 % meziročně) a zvýšení celoročního cíle EBITDA marže na cca 22 %. Hlavním tahounem byl segment Semiconductor & Advanced Manufacturing (tržby 367,4 mil. EUR, +16,7 %) díky silné poptávce z litografie a inspekce waferů.",
+     "en": "Record order intake (EUR 1.10 billion over nine months, +41.4% year on year) and an increase in the full-year EBITDA margin target to around 22%. The main driver was the Semiconductor & Advanced Manufacturing segment (sales EUR 367.4 million, +16.7%) on strong demand from lithography and wafer inspection.",
+     "de": "Rekord-Auftragseingang (1,10 Mrd. EUR nach neun Monaten, +41,4 % gegenüber Vorjahr) und Anhebung des Jahresziels für die EBITDA-Marge auf rund 22 %. Haupttreiber war das Segment Semiconductor & Advanced Manufacturing (Umsatz 367,4 Mio. EUR, +16,7 %) dank starker Nachfrage aus Lithografie und Waferinspektion."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-015",
+    "radar": "de-by",
+    "date": "2026-11-11",
+    "block": "finance",
+    "org": "PILLAR (Nippon Pillar Packing Europe)",
+    "orgs": [
+     "PILLAR (Nippon Pillar Packing Europe)"
+    ],
+    "country": "DE",
+    "seg": "subsystems",
+    "url": "https://www.tipranks.com/news/company-announcements/pillar-revises-fiscal-2027-forecasts-resolves-3-for-1-share-split",
+    "source_kind": "press",
+    "source_name": "tipranks.com",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Mateřská společnost PILLAR Corporation (Nippon Pillar Packing) zvýšila 11. 11. celoroční finanční výhled pro FY2027 díky oživení poptávky po polovodičových fluidních komponentách (PFA armatury a těsnění) a schválila štěpení akcií 3:1 od ledna 2027.",
+     "en": "Parent company PILLAR Corporation (Nippon Pillar Packing) raised its full-year FY2027 outlook on 11 Nov on recovering demand for semiconductor fluid components (PFA fittings and seals) and approved a 3-for-1 stock split from January 2027.",
+     "de": "Die Muttergesellschaft PILLAR Corporation (Nippon Pillar Packing) hob am 11. 11. die Jahresprognose für FY2027 dank der wieder anziehenden Nachfrage nach Halbleiter-Fluidkomponenten (PFA-Armaturen und Dichtungen) an und beschloss einen Aktiensplit 3:1 ab Januar 2027."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-120",
+    "radar": "de-by",
+    "date": "2026-10-27",
+    "block": "finance",
+    "org": "HAM-LET Germany GmbH (UCT Fluid Solutions)",
+    "orgs": [
+     "HAM-LET Germany GmbH (UCT Fluid Solutions)"
+    ],
+    "country": "DE",
+    "seg": "subsystems",
+    "url": "https://www.prnewswire.com/news-releases/ultra-clean-reports-third-quarter-2026-financial-results-302921159.html",
+    "source_kind": "press",
+    "source_name": "prnewswire.com",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Mateřská skupina Ultra Clean Holdings (UCT, vlastník značky HAM-LET) oznámila 27. 10. rekordní čtvrtletní tržby za Q3 2026 ve výši 759 mil. USD (+49 % meziročně) tažené poptávkou po UHP plynových a kapalinových rozvodech pro AI čipy a zvýšila výhled na Q4.",
+     "en": "Parent group Ultra Clean Holdings (UCT, owner of the HAM-LET brand) reported on 27 Oct record quarterly revenue of USD 759 million for Q3 2026 (+49% year on year), driven by demand for UHP gas and liquid delivery systems for AI chips, and raised its Q4 outlook.",
+     "de": "Die Muttergesellschaft Ultra Clean Holdings (UCT, Eigentümer der Marke HAM-LET) meldete am 27. 10. einen Rekord-Quartalsumsatz von 759 Mio. USD für Q3 2026 (+49 % gegenüber Vorjahr), getragen von der Nachfrage nach UHP-Gas- und Flüssigkeitsverteilsystemen für KI-Chips, und hob die Q4-Prognose an."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-102",
+    "radar": "de-by",
+    "date": "2026-11-05",
+    "block": "finance",
+    "org": "SGL Carbon SE",
+    "orgs": [
+     "SGL Carbon SE"
+    ],
+    "country": "DE",
+    "seg": "subsystems",
+    "url": "https://www.sglcarbon.com/en/newsroom/news/press-report/business-performance-in-q3-2026-supports-an-upward-revision-of-the-full-year-earnings-forecast/",
+    "source_kind": "press",
+    "source_name": "SGL Carbon Newsroom",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "5. 11. 2026 zveřejnila výsledky za Q3 / 9M 2026 a zvýšila celoroční výhled upraveného zisku EBITDA: klíčová divize Graphite Solutions (dodávající grafitové a SiC komponenty pro polovodiče) zvýšila tržby o 10 % na 358,3 mil. EUR a EBITDA o 23,5 % na 71,9 mil. EUR.",
+     "en": "On 5 Nov 2026 it published Q3/9M 2026 results and raised its full-year adjusted EBITDA outlook: the core Graphite Solutions division (graphite and SiC components for semiconductors) increased sales by 10% to EUR 358.3 million and EBITDA by 23.5% to EUR 71.9 million.",
+     "de": "Am 5. 11. 2026 Veröffentlichung der Q3-/9M-2026-Ergebnisse und Anhebung der Jahresprognose für das bereinigte EBITDA: Die Kernsparte Graphite Solutions (Graphit- und SiC-Komponenten für Halbleiter) steigerte den Umsatz um 10 % auf 358,3 Mio. EUR und das EBITDA um 23,5 % auf 71,9 Mio. EUR."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-067",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "launch",
+    "org": "Pfeiffer Vacuum GmbH (Bavaria Office)",
+    "orgs": [
+     "Pfeiffer Vacuum GmbH (Bavaria Office)"
+    ],
+    "country": "DE",
+    "seg": "subsystems",
+    "url": "https://www.pfeiffervacuum.com/no/en/company/news-media/complete-fab-solutions-at-semicon-europa-2026.html",
+    "source_kind": "fair",
+    "source_name": "pfeiffervacuum.com",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Pfeiffer Vacuum+Fab Solutions (skupina Busch Group) vystavoval na SEMICON Europa 2026 v Mnichově (hala B1, stánek B1640) integrovaná vakuová a abatement řešení od čistých prostor po čištění odpadních plynů pro zvýšení výtěžnosti a udržitelnosti fabů.",
+     "en": "Pfeiffer Vacuum+Fab Solutions (Busch Group) exhibited at SEMICON Europa 2026 in Munich (hall B1, stand B1640) integrated vacuum and abatement solutions from cleanroom to exhaust-gas treatment to raise fab yield and sustainability.",
+     "de": "Pfeiffer Vacuum+Fab Solutions (Busch Group) stellte auf der SEMICON Europa 2026 in München (Halle B1, Stand B1640) integrierte Vakuum- und Abatement-Lösungen vom Reinraum bis zur Abgasreinigung zur Steigerung von Ausbeute und Nachhaltigkeit der Fabs aus."
+    }
+   }
+  ],
+  "materials": [
+   {
+    "id": "de-by-W46-2026-017",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "Rogers Germany GmbH (curamik®)",
+    "orgs": [
+     "Rogers Germany GmbH (curamik®)"
+    ],
+    "country": "DE",
+    "seg": "materials",
+    "url": "https://www.rogerscorp.com/tradeshows/2026/electronica",
+    "source_kind": "fair",
+    "source_name": "Rogers Corporation Events & News",
+    "score": 12,
+    "top": false,
+    "lang": {
+     "cs": "Vystavovatel na veletrhu electronica 2026 v Mnichově (10.–13. 11. 2026) s prezentací výkonových keramických substrátů curamik® a vysokofrekvenčních materiálů; 27. 10. 2026 zveřejnila mateřská skupina výsledky za Q3 2026.",
+     "en": "Exhibitor at electronica 2026 in Munich (10–13 Nov 2026) presenting curamik® power ceramic substrates and high-frequency materials; on 27 Oct 2026 the parent group published its Q3 2026 results.",
+     "de": "Aussteller auf der electronica 2026 in München (10.–13. 11. 2026) mit curamik®-Leistungskeramiksubstraten und Hochfrequenzmaterialien; am 27. 10. 2026 veröffentlichte die Muttergesellschaft die Q3-2026-Ergebnisse."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-115",
+    "radar": "de-by",
+    "date": "2026-10-29",
+    "block": "finance",
+    "org": "Wacker Chemie AG",
+    "orgs": [
+     "Wacker Chemie AG"
+    ],
+    "country": "DE",
+    "seg": "materials",
+    "url": "https://www.wacker.com/cms/media/en/documents/pressrelease-pdf/pm2026/wacker_q3_2026.pdf",
+    "source_kind": "press",
+    "source_name": "Wacker Chemie Q3 2026 Press Release",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Výsledky za Q3 2026: meziroční skok EBITDA na 217 mil. EUR (z 112 mil. EUR v Q3 2025) a dvouciferný růst objemu dodávek hyperčistého polovodičového polykřemíku z Burghausenu; dopad úsporného programu PACE.",
+     "en": "Q3 2026 results: EBITDA jumped year on year to EUR 217 million (from EUR 112 million in Q3 2025) with double-digit growth in shipments of hyper-pure semiconductor polysilicon from Burghausen; impact of the PACE savings programme.",
+     "de": "Q3-2026-Ergebnisse: EBITDA sprang im Jahresvergleich auf 217 Mio. EUR (von 112 Mio. EUR im Q3 2025), zweistelliges Wachstum der Liefermengen an hyperreinem Halbleiter-Polysilizium aus Burghausen; Wirkung des Sparprogramms PACE."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-116",
+    "radar": "de-by",
+    "date": "2026-10-29",
+    "block": "finance",
+    "org": "Linde GmbH (Linde Engineering / Gases)",
+    "orgs": [
+     "Linde GmbH (Linde Engineering / Gases)"
+    ],
+    "country": "DE",
+    "seg": "materials",
+    "url": "https://www.linde.com/news-and-media/2026/linde-reports-third-quarter-2026-results",
+    "source_kind": "press",
+    "source_name": "Linde News & Media",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Oznámení finančních výsledků za Q3 2026 (29. 10. 2026) a zakázky pro Linde Engineering (15. 10. 2026) na EPC realizaci velkokapacitní jednotky zachytávání uhlíku (200 tis. tun CO2 ročně) ve Švédsku.",
+     "en": "Announcement of Q3 2026 financial results (29 Oct 2026) and of a Linde Engineering contract (15 Oct 2026) for the EPC delivery of a large-scale carbon-capture unit (200,000 t CO2 per year) in Sweden.",
+     "de": "Bekanntgabe der Q3-2026-Finanzergebnisse (29. 10. 2026) und eines Auftrags für Linde Engineering (15. 10. 2026) zur EPC-Realisierung einer großen CO2-Abscheidungsanlage (200.000 t CO2 pro Jahr) in Schweden."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-105",
+    "radar": "de-by",
+    "date": "2026-11-04",
+    "block": "finance",
+    "org": "Siltronic AG",
+    "orgs": [
+     "Siltronic AG"
+    ],
+    "country": "DE",
+    "seg": "materials",
+    "url": "https://www.siltronic.com/en/press/press-releases/siltronic-slightly-raises-sales-guidance-for-2026-higher-demand-drives-volume-development-in-q3-2026.html",
+    "source_kind": "press",
+    "source_name": "Siltronic Press Release & Q3 Presentation",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Zveřejnění výsledků za Q3 2026 (tržby +10,5 % mezikvartálně na 355,4 mil. EUR díky poptávce po 300mm waferech pro AI) a mírné zvýšení celoročního výhledu tržeb pro FY 2026; v říjnu získala ocenění Intel EPIC Supplier Award.",
+     "en": "Q3 2026 results published (sales up 10.5% quarter on quarter to EUR 355.4 million on demand for 300 mm wafers for AI) with a slight increase in the full-year 2026 sales outlook; in October the company received the Intel EPIC Supplier Award.",
+     "de": "Veröffentlichung der Q3-2026-Ergebnisse (Umsatz +10,5 % gegenüber dem Vorquartal auf 355,4 Mio. EUR dank der Nachfrage nach 300-mm-Wafern für KI) und leichte Anhebung der Umsatzprognose für das Geschäftsjahr 2026; im Oktober erhielt das Unternehmen den Intel EPIC Supplier Award."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-018",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "launch",
+    "org": "CeramTec GmbH (Divize Elektronika)",
+    "orgs": [
+     "CeramTec GmbH (Divize Elektronika)"
+    ],
+    "country": "DE",
+    "seg": "materials",
+    "url": "https://www.ceramtec-group.com/en/news-events/news-overview/detail/ceramics-for-semiconductor-manufacturing-at-semicon-europa",
+    "source_kind": "fair",
+    "source_name": "CeramTec News & Events",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Prezentace portfolia vysoce výkonné technické keramiky pro polovodičovou výrobu na veletrhu SEMICON Europa 2026 v Mnichově (10.–13. 11. 2026, hala C2, stánek 335).",
+     "en": "Presentation of its high-performance technical ceramics portfolio for semiconductor manufacturing at SEMICON Europa 2026 in Munich (10–13 Nov 2026, hall C2, stand 335).",
+     "de": "Präsentation des Portfolios an Hochleistungs-Technischer-Keramik für die Halbleiterfertigung auf der SEMICON Europa 2026 in München (10.–13. 11. 2026, Halle C2, Stand 335)."
+    }
+   }
+  ],
+  "fab": [
+   {
+    "id": "de-by-W46-2026-024",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "Renesas Electronics Europe GmbH (pobočka Mnichov)",
+    "orgs": [
+     "Renesas Electronics Europe GmbH (pobočka Mnichov)"
+    ],
+    "country": "DE",
+    "seg": "fab",
+    "url": "https://www.renesas.com/en/about/newsroom/news-search",
+    "source_kind": "press",
+    "source_name": "Renesas Newsroom",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Zveřejnila výsledky za Q3 2026 a výhled růstu tržeb díky AI datacentrům (29. 10.), uvedla nový průmyslový mikroprocesor RZ/T2N pro robotiku (5. 11.) a spustila portál Xplore Developer Hub v rámci platformy Renesas 365 (10. 11.).",
+     "en": "Q3 2026 results published with an outlook of revenue growth from AI data centres (29 Oct), launch of the new RZ/T2N industrial microprocessor for robotics (5 Nov) and launch of the Xplore Developer Hub portal within the Renesas 365 platform (10 Nov).",
+     "de": "Veröffentlichung der Q3-2026-Ergebnisse mit Ausblick auf Umsatzwachstum durch KI-Rechenzentren (29. 10.), Einführung des neuen Industrie-Mikroprozessors RZ/T2N für Robotik (5. 11.) und Start des Portals Xplore Developer Hub innerhalb der Plattform Renesas 365 (10. 11.)."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-025",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "Analog Devices GmbH (Německá centrála)",
+    "orgs": [
+     "Analog Devices GmbH (Německá centrála)"
+    ],
+    "country": "DE",
+    "seg": "fab",
+    "url": "https://investor.analog.com/press-releases",
+    "source_kind": "press",
+    "source_name": "Analog Devices Investor Relations",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Dokončila akvizici společnosti Alif Semiconductor (3. 11.), čímž propojila své analogové a napájecí portfolio s AI-nativními mikrokontroléry Alif; oznámila zveřejnění výsledků za Q4 FY26 na 24. listopadu 2026.",
+     "en": "Completed the acquisition of Alif Semiconductor (3 Nov), linking its analog and power portfolio with Alif's AI-native microcontrollers; Q4 FY26 results scheduled for release on 24 November 2026.",
+     "de": "Abschluss der Übernahme von Alif Semiconductor (3. 11.), wodurch das Analog- und Power-Portfolio mit den KI-nativen Mikrocontrollern von Alif verbunden wird; Veröffentlichung der Q4-FY26-Ergebnisse für den 24. November 2026 angekündigt."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-026",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "Microchip Technology Germany GmbH",
+    "orgs": [
+     "Microchip Technology Germany GmbH"
+    ],
+    "country": "DE",
+    "seg": "fab",
+    "url": "https://ir.microchip.com/news-events/press-releases",
+    "source_kind": "press",
+    "source_name": "Microchip Press Releases",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Reportovala výsledky za Q2 FY27 spolu s dokončením akvizic Hailo (edge AI akcelerátory) a Vorago Technologies (rad-hard čipy) a uvedla řešení EtherCAT/TSN pro PolarFire FPGA a vysokorychlostní kapacitní digitizér pro robotické hmatové senzory (10. 11.).",
+     "en": "Reported Q2 FY27 results together with the completed acquisitions of Hailo (edge AI accelerators) and Vorago Technologies (rad-hard chips) and launched EtherCAT/TSN solutions for PolarFire FPGAs and a high-speed capacitive digitiser for robotic tactile sensors (10 Nov).",
+     "de": "Q2-FY27-Ergebnisse zusammen mit dem Abschluss der Übernahmen von Hailo (Edge-KI-Beschleuniger) und Vorago Technologies (strahlungsharte Chips); Einführung von EtherCAT/TSN-Lösungen für PolarFire-FPGAs und eines schnellen kapazitiven Digitalisierers für robotische Tastsensoren (10. 11.)."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-036",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "Elmos Semiconductor SE (München)",
+    "orgs": [
+     "Elmos Semiconductor SE (München)"
+    ],
+    "country": "DE",
+    "seg": "fab",
+    "url": "https://www.elmos.com/english/about-elmos/newsroom/press-releases/news/elmos-continues-profitable-growth-and-strong-cash-generation-in-the-third-quarter-of-2026.html",
+    "source_kind": "press",
+    "source_name": "Elmos Newsroom",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Silné výsledky za Q3 2026: tržby vzrostly o 18,4 % na 166,7 mil. EUR, provozní EBIT stoupl o 29,2 % na 41,0 mil. EUR (marže 24,6 %). Firma potvrdila celoroční růst tržeb o 12 % ± 2 p.b. a zdůraznila expanzi z automotive do průmyslové robotiky.",
+     "en": "Strong Q3 2026 results: sales up 18.4% to EUR 166.7 million, operating EBIT up 29.2% to EUR 41.0 million (24.6% margin). The company confirmed full-year sales growth of 12% ± 2 percentage points and highlighted its expansion from automotive into industrial robotics.",
+     "de": "Starke Q3-2026-Ergebnisse: Umsatz +18,4 % auf 166,7 Mio. EUR, operatives EBIT +29,2 % auf 41,0 Mio. EUR (Marge 24,6 %). Das Unternehmen bestätigte ein Jahresumsatzwachstum von 12 % ± 2 Prozentpunkten und betonte die Expansion vom Automotive-Bereich in die Industrierobotik."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-019",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "Infineon Technologies AG",
+    "orgs": [
+     "Infineon Technologies AG"
+    ],
+    "country": "DE",
+    "seg": "fab",
+    "url": "https://www.powersemiconductorsweekly.com/2026/10/14/infineon-to-showcase-power-semiconductor-and-physical-ai-technologies-at-electronica-2026/",
+    "source_kind": "fair",
+    "source_name": "Infineon News & electronica 2026",
+    "score": 12,
+    "top": true,
+    "lang": {
+     "cs": "Zveřejnění rekordních výsledků za Q4 a celý FY 2026 (tržby 16,35 mld. EUR, +12 % YoY, výhled ~20 mld. EUR pro FY27 díky AI datacentrům) a rozsáhlá expozice na electronica 2026 v Mnichově (Physical AI, robotika, SDV a napájení AI datacenter).",
+     "en": "Record Q4 and full-year 2026 results (revenue EUR 16.35 billion, +12% year on year, outlook of ~EUR 20 billion for FY27 driven by AI data centres) and a large presence at electronica 2026 in Munich (Physical AI, robotics, SDV and AI data-centre power).",
+     "de": "Rekordergebnisse für Q4 und das Geschäftsjahr 2026 (Umsatz 16,35 Mrd. EUR, +12 % gegenüber Vorjahr, Ausblick ~20 Mrd. EUR für FY27 dank KI-Rechenzentren) und großer Auftritt auf der electronica 2026 in München (Physical AI, Robotik, SDV und Stromversorgung von KI-Rechenzentren)."
+    }
+   }
+  ],
+  "distribution": [
+   {
+    "id": "de-by-W46-2026-075",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "launch",
+    "org": "Arrow Central Europe GmbH",
+    "orgs": [
+     "Arrow Central Europe GmbH"
+    ],
+    "country": "DE",
+    "seg": "distribution",
+    "url": "https://news.arrow.com/news-releases/news-details/2026/Arrow-Electronics-brings-AI-robotics-and-edge-applications-to-electronica-2026/default.aspx",
+    "source_kind": "fair",
+    "source_name": "Arrow Electronics Newsroom",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Prezentace živých technologických ukázek pro AI, robotiku a edge computing na veletrhu electronica 2026 v Mnichově (stánky C4.420/421) včetně autonomního vozidla, elektrostatického uchopovače, AI brýlí pro nevidomé a Supply Chain Intelligence Centra.",
+     "en": "Live technology demos on AI, robotics and edge computing at electronica 2026 in Munich (stands C4.420/421), including an autonomous vehicle, an electrostatic gripper, AI glasses for the blind and a Supply Chain Intelligence Center.",
+     "de": "Live-Technologiedemos zu KI, Robotik und Edge Computing auf der electronica 2026 in München (Stände C4.420/421), darunter ein autonomes Fahrzeug, ein elektrostatischer Greifer, KI-Brillen für Blinde und ein Supply Chain Intelligence Center."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-077",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "launch",
+    "org": "Bürklin Elektronik (Bürklin GmbH & Co. KG)",
+    "orgs": [
+     "Bürklin Elektronik (Bürklin GmbH & Co. KG)"
+    ],
+    "country": "DE",
+    "seg": "distribution",
+    "url": "https://www.buerklin.com/en/exhibition-dates/",
+    "source_kind": "fair",
+    "source_name": "Bürklin Elektronik Web",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Účast na domácím veletrhu electronica 2026 v Mnichově s prezentací rozšířeného portfolia polovodičových a elektromechanických součástek a rychlé logistiky pro německé a evropské vývojáře.",
+     "en": "Participation in the home trade fair electronica 2026 in Munich presenting an expanded portfolio of semiconductor and electromechanical components and fast logistics for German and European developers.",
+     "de": "Teilnahme an der Heimmesse electronica 2026 in München mit einem erweiterten Portfolio an Halbleiter- und elektromechanischen Bauteilen und schneller Logistik für deutsche und europäische Entwickler."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-078",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "launch",
+    "org": "Spezial-Electronic GmbH",
+    "orgs": [
+     "Spezial-Electronic GmbH"
+    ],
+    "country": "DE",
+    "seg": "distribution",
+    "url": "https://electronica.de/en/",
+    "source_kind": "fair",
+    "source_name": "electronica 2026 Exhibitor Directory",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Odborná účast na mnichovském veletrhu electronica 2026 se zaměřením na design-in podporu pro embedded moduly, senzory, bezdrátovou konektivitu a výkonovou elektroniku.",
+     "en": "Technical participation in electronica 2026 in Munich focused on design-in support for embedded modules, sensors, wireless connectivity and power electronics.",
+     "de": "Fachliche Teilnahme an der Münchner electronica 2026 mit Fokus auf Design-in-Support für Embedded-Module, Sensoren, drahtlose Konnektivität und Leistungselektronik."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-093",
+    "radar": "de-by",
+    "date": "2026-11-09",
+    "block": "event",
+    "org": "Avnet Silica / EBV Elektronik",
+    "orgs": [
+     "Avnet Silica / EBV Elektronik"
+    ],
+    "country": "DE",
+    "seg": "distribution",
+    "url": "https://www.avnet.com/silica/resources/training-and-events/event/electronica-2026/",
+    "source_kind": "fair",
+    "source_name": "Avnet Silica / EBV Newsroom",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Masivní prezentace 'Avnet City' na veletrhu electronica 2026 v Mnichově (Hala B5, stánek 103) a pořádání exkluzivního CEO Roundtable (9. 11., ICM) s šéfy Infineon, NXP a STMicroelectronics na téma škálování AI z cloudu do fyzického světa.",
+     "en": "Major “Avnet City” presence at electronica 2026 in Munich (hall B5, stand 103) and hosting of an exclusive CEO Roundtable (9 Nov, ICM) with the heads of Infineon, NXP and STMicroelectronics on scaling AI from the cloud into the physical world.",
+     "de": "Großauftritt „Avnet City“ auf der electronica 2026 in München (Halle B5, Stand 103) und Ausrichtung eines exklusiven CEO Roundtable (9. 11., ICM) mit den Chefs von Infineon, NXP und STMicroelectronics zur Skalierung von KI aus der Cloud in die physische Welt."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-076",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "media",
+    "org": "Mouser Electronics Germany",
+    "orgs": [
+     "Mouser Electronics Germany"
+    ],
+    "country": "DE",
+    "seg": "distribution",
+    "url": "https://cz.mouser.com/cs/newsroom/publicrelations-emea-electronica-2026final",
+    "source_kind": "youtube",
+    "source_name": "Mouser Newsroom / YouTube",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Expozice zaměřená na humanoidní robotiku, interaktivní inženýrské výzvy a prezentaci startupů v programu Elektor Fast Forward (Hala B4) na veletrhu electronica 2026 v Mnichově doplněná o podzimní video sérii k veletrhu.",
+     "en": "Exhibition focused on humanoid robotics, interactive engineering challenges and start-up presentations in the Elektor Fast Forward programme (hall B4) at electronica 2026 in Munich, complemented by an autumn video series on the show.",
+     "de": "Messeauftritt mit Fokus auf humanoide Robotik, interaktive Engineering-Challenges und Start-up-Präsentationen im Programm Elektor Fast Forward (Halle B4) auf der electronica 2026 in München, ergänzt um eine herbstliche Videoserie zur Messe."
+    }
+   }
+  ],
+  "downstream": [
+   {
+    "id": "de-by-W46-2026-103",
+    "radar": "de-by",
+    "date": "2026-11-05",
+    "block": "finance",
+    "org": "Kontron Europe GmbH",
+    "orgs": [
+     "Kontron Europe GmbH"
+    ],
+    "country": "DE",
+    "seg": "downstream",
+    "url": "https://www.kontron.com/en/group/investors",
+    "source_kind": "press",
+    "source_name": "Kontron Investor Relations",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "5. 11. 2026 zveřejnila Kontron AG výsledky za 9M 2026: tržby dosáhly 1 102,9 mil. EUR, upravený zisk EBITDA vzrostl na 151,0 mil. EUR a rekordní nevyřízené objednávky (backlog) dosáhly 2,75 mld. EUR; firma potvrdila celoroční výhled.",
+     "en": "On 5 Nov 2026 Kontron AG published 9M 2026 results: revenue of EUR 1,102.9 million, adjusted EBITDA up to EUR 151.0 million and a record order backlog of EUR 2.75 billion; the company confirmed its full-year outlook.",
+     "de": "Am 5. 11. 2026 veröffentlichte die Kontron AG die 9M-2026-Ergebnisse: Umsatz 1.102,9 Mio. EUR, bereinigtes EBITDA auf 151,0 Mio. EUR gestiegen und Rekord-Auftragsbestand von 2,75 Mrd. EUR; das Unternehmen bestätigte die Jahresprognose."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-074",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "launch",
+    "org": "TQ-Systems GmbH",
+    "orgs": [
+     "TQ-Systems GmbH"
+    ],
+    "country": "DE",
+    "seg": "downstream",
+    "url": "https://www.tq-group.com/en/company/trade-fairs-events/electronica/",
+    "source_kind": "fair",
+    "source_name": "TQ-Group News / electronica",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "10.–13. 11. 2026 představila skupina TQ-Group na mnichovském veletrhu electronica 2026 (Hala A1, stánek 421) embedded moduly, bezrámové servomotory TQ-RoboDrive a společnou ukázku inteligentní robotiky s platformou TIAGo Pro (PAL Robotics).",
+     "en": "From 10–13 Nov 2026 TQ-Group presented embedded modules, TQ-RoboDrive frameless servo motors and a joint intelligent-robotics demo with the TIAGo Pro platform (PAL Robotics) at electronica 2026 in Munich (hall A1, stand 421).",
+     "de": "Vom 10.–13. 11. 2026 präsentierte die TQ-Group auf der Münchner electronica 2026 (Halle A1, Stand 421) Embedded-Module, rahmenlose Servomotoren TQ-RoboDrive und eine gemeinsame Demonstration intelligenter Robotik mit der Plattform TIAGo Pro (PAL Robotics)."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-073",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "event",
+    "org": "Zollner Elektronik AG",
+    "orgs": [
+     "Zollner Elektronik AG"
+    ],
+    "country": "DE",
+    "seg": "downstream",
+    "url": "https://www.zollner-electronics.com/en/about-us/events",
+    "source_kind": "fair",
+    "source_name": "Zollner Events",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "10.–13. 11. 2026 vystavoval největší německý poskytovatel EMS na domácím veletrhu electronica 2026 v Mnichově (Hala A1, stánek 159) s prezentací komplexních výrobních služeb E2MS pro průmyslovou elektroniku, medicínu a polovodičová zařízení.",
+     "en": "From 10–13 Nov 2026 Germany's largest EMS provider exhibited at the home trade fair electronica 2026 in Munich (hall A1, stand 159), presenting its comprehensive E²MS manufacturing services for industrial electronics, medical technology and semiconductor equipment.",
+     "de": "Vom 10.–13. 11. 2026 stellte der größte deutsche EMS-Dienstleister auf der Heimmesse electronica 2026 in München (Halle A1, Stand 159) seine umfassenden E²MS-Fertigungsdienstleistungen für Industrieelektronik, Medizintechnik und Halbleiteranlagen vor."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-090",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "media",
+    "org": "Kontron Europe GmbH",
+    "orgs": [
+     "Kontron Europe GmbH"
+    ],
+    "country": "DE",
+    "seg": "downstream",
+    "url": "https://www.youtube.com/watch?v=nTfFQjIeyYo",
+    "source_kind": "youtube",
+    "source_name": "YouTube",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Dvě videa k senzorové fúzi s AI (demo a aplikace s Intelem); 12. 11. video k řadě základních desek pro kritické aplikace.",
+     "en": "Two videos on AI sensor fusion (demo and an application with Intel); on 12 Nov a video on the motherboard suite for critical applications.",
+     "de": "Zwei Videos zur KI-Sensorfusion (Demo und eine Anwendung mit Intel); am 12. 11. ein Video zur Mainboard-Suite für kritische Anwendungen."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-009",
+    "radar": "de-by",
+    "date": "2026-11-13",
+    "block": "media",
+    "org": "TQ-Systems GmbH",
+    "orgs": [
+     "TQ-Systems GmbH"
+    ],
+    "country": "DE",
+    "seg": "downstream",
+    "url": "https://www.youtube.com/watch?v=ejYB_Yo0nd8",
+    "source_kind": "youtube",
+    "source_name": "YouTube",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Série videí TQ-E²MS z electronica 2026: elektronická výroba „Made in Germany“, akreditovaná zkušební laboratoř, zajištění dostupnosti součástek; 9. 11. video k novému kompaktnímu embedded SBC MBa62LxxO-S.",
+     "en": "TQ-E²MS video series from electronica 2026: electronics manufacturing “Made in Germany”, the accredited test lab, securing component availability; on 9 Nov a video on the new compact embedded SBC MBa62LxxO-S.",
+     "de": "Videoserie TQ-E²MS von der electronica 2026: Elektronikfertigung „Made in Germany“, das akkreditierte Prüflabor, Sicherung der Bauteilverfügbarkeit; am 9. 11. ein Video zum neuen kompakten Embedded-SBC MBa62LxxO-S."
+    }
+   }
+  ],
+  "ecosystem": [
+   {
+    "id": "de-by-W46-2026-084",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "invest",
+    "org": "Technische Universität München (TUM) – Mikroelektronik & Walter Schottky Institut",
+    "orgs": [
+     "Technische Universität München (TUM) – Mikroelektronik & Walter Schottky Institut"
+    ],
+    "country": "DE",
+    "seg": "ecosystem",
+    "url": "https://www.tum.de/en/news-and-events/all-news/press-releases/details/tum-strengthens-cutting-edge-research-with-the-center-for-quantum-engineering",
+    "source_kind": "press",
+    "source_name": "tum.de",
+    "score": 18,
+    "top": false,
+    "lang": {
+     "cs": "Slavnostní otevření nového institutu Center for Quantum Engineering (ZQE) v Garchingu (19. 10., investice Svobodného státu Bavorsko 35 mil. EUR) a spolupořádání třídenního hackathonu SEMICON Europa × TUM Venture Labs Hackathon 2026 v Mnichově (10.–12. 11.) s partnery Infineon, Advantest a Quantum Diamonds.",
+     "en": "Ceremonial opening of the new Center for Quantum Engineering (ZQE) in Garching (19 Oct, EUR 35 million investment by the Free State of Bavaria) and co-hosting of the three-day SEMICON Europa × TUM Venture Labs Hackathon 2026 in Munich (10–12 Nov) with partners Infineon, Advantest and Quantum Diamonds.",
+     "de": "Feierliche Eröffnung des neuen Center for Quantum Engineering (ZQE) in Garching (19. 10., Investition des Freistaats Bayern von 35 Mio. EUR) und Mitausrichtung des dreitägigen SEMICON Europa × TUM Venture Labs Hackathon 2026 in München (10.–12. 11.) mit den Partnern Infineon, Advantest und Quantum Diamonds."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-007",
+    "radar": "de-by",
+    "date": "2026-11-13",
+    "block": "launch",
+    "org": "Ludwig-Maximilians-Universität München (LMU)",
+    "orgs": [
+     "Ludwig-Maximilians-Universität München (LMU)"
+    ],
+    "country": "DE",
+    "seg": "ecosystem",
+    "url": "https://www.physik.lmu.de/en/latest-news/news-overview/",
+    "source_kind": "press",
+    "source_name": "physik.lmu.de",
+    "score": 12,
+    "top": false,
+    "lang": {
+     "cs": "Oznámení průlomové platformy pro kvantové sítě ve spolupráci s Max Planck Institute of Quantum Optics (13. 11.), která kombinuje rozhraní mezi jednotlivými atomy a světlem s řízenou interakcí atomů pro budoucí fotonicky propojené kvantové procesory.",
+     "en": "Announcement of a breakthrough quantum-network platform in cooperation with the Max Planck Institute of Quantum Optics (13 Nov) that combines single-atom–light interfaces with controlled atom–atom interaction for future photonically linked quantum processors.",
+     "de": "Bekanntgabe einer bahnbrechenden Plattform für Quantennetzwerke in Zusammenarbeit mit dem Max-Planck-Institut für Quantenoptik (13. 11.), die Schnittstellen zwischen einzelnen Atomen und Licht mit kontrollierter Atom-Atom-Wechselwirkung für künftige photonisch vernetzte Quantenprozessoren verbindet."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-083",
+    "radar": "de-by",
+    "date": "2026-11-10",
+    "block": "launch",
+    "org": "Fraunhofer AISEC (Angewandte und Integrierte Sicherheit)",
+    "orgs": [
+     "Fraunhofer AISEC (Angewandte und Integrierte Sicherheit)"
+    ],
+    "country": "DE",
+    "seg": "ecosystem",
+    "url": "https://www.fraunhofer.de/en/events/fraunhofer-at-trade-fairs/2026/Fraunhofer-at-electronica-2026.html",
+    "source_kind": "fair",
+    "source_name": "fraunhofer.de",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Prezentace řešení pro hardwarovou kybernetickou odolnost, bezpečný chip design a post-kvantovou kryptografii na společném stánku Fraunhofer (Hala C5, stánek 241) na veletrhu electronica 2026 v Mnichově (více než 60 exponátů napříč 6 ústavy).",
+     "en": "Presentation of solutions for hardware cyber-resilience, secure chip design and post-quantum cryptography at the joint Fraunhofer stand (hall C5, stand 241) at electronica 2026 in Munich (more than 60 exhibits from 6 institutes).",
+     "de": "Präsentation von Lösungen für Hardware-Cyberresilienz, sicheres Chipdesign und Post-Quanten-Kryptografie am Fraunhofer-Gemeinschaftsstand (Halle C5, Stand 241) auf der electronica 2026 in München (über 60 Exponate aus 6 Instituten)."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-010",
+    "radar": "de-by",
+    "date": "2026-11-12",
+    "block": "award",
+    "org": "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)",
+    "orgs": [
+     "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)"
+    ],
+    "country": "DE",
+    "seg": "ecosystem",
+    "url": "https://www.i-meet.tf.fau.de/",
+    "source_kind": "fair",
+    "source_name": "i-meet.tf.fau.de",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Zisk prestižního evropského grantu ERC Synergy Grant pro projekt ODDITY pod vedením prof. Christopha Brabce (i-MEET / FAU, oznámeno 12. 11.) pro návrh nových materiálů pro elektroniku; pořádání FAU Innovation Days (26.–30. 10.) včetně prohlídek mikroskopie CorMic a AI modelování materiálů.",
+     "en": "Award of the prestigious European ERC Synergy Grant for the ODDITY project led by Prof. Christoph Brabec (i-MEET / FAU, announced 12 Nov) on designing new materials for electronics; hosting of the FAU Innovation Days (26–30 Oct) including tours of the CorMic microscopy and AI materials modelling.",
+     "de": "Gewinn des renommierten europäischen ERC Synergy Grant für das Projekt ODDITY unter Leitung von Prof. Christoph Brabec (i-MEET / FAU, bekannt gegeben am 12. 11.) zum Entwurf neuer Materialien für die Elektronik; Ausrichtung der FAU Innovation Days (26.–30. 10.) mit Führungen durch die CorMic-Mikroskopie und KI-Materialmodellierung."
+    }
+   },
+   {
+    "id": "de-by-W46-2026-016",
+    "radar": "de-by",
+    "date": "2026-11-11",
+    "block": "event",
+    "org": "Ostbayerische Technische Hochschule Regensburg (OTH Regensburg)",
+    "orgs": [
+     "Ostbayerische Technische Hochschule Regensburg (OTH Regensburg)"
+    ],
+    "country": "DE",
+    "seg": "ecosystem",
+    "url": "https://www.oth-regensburg.de/en/news",
+    "source_kind": "press",
+    "source_name": "oth-regensburg.de",
+    "score": 6,
+    "top": false,
+    "lang": {
+     "cs": "Oznámení nového navazujícího magisterského programu Car IT and Electronics ve spolupráci s TH Deggendorf (11. 11.) a zahájení zimního cyklu Kolloquium Mikrosystemtechnik/Sensorik (od 16. 10.) zaměřeného na miniaturizované tepelné a vakuové/plynové senzory a mikrofluidiku.",
+     "en": "Announcement of the new master's programme Car IT and Electronics in cooperation with TH Deggendorf (11 Nov) and start of the winter cycle of the Kolloquium Mikrosystemtechnik/Sensorik (from 16 Oct) on miniaturised thermal and vacuum/gas sensors and microfluidics.",
+     "de": "Ankündigung des neuen Masterstudiengangs Car IT and Electronics in Zusammenarbeit mit der TH Deggendorf (11. 11.) und Start des Winterzyklus des Kolloquiums Mikrosystemtechnik/Sensorik (ab 16. 10.) zu miniaturisierten thermischen und Vakuum-/Gassensoren sowie Mikrofluidik."
+    }
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "chipsju-ai1-sg-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-01",
+   "n": {
+    "cs": "Chips JU – AI chip demonstrators (DIGITAL-JU-CHIPS-2026-AI1-SG)",
+    "en": "Chips JU – AI chip demonstrators (DIGITAL-JU-CHIPS-2026-AI1-SG)"
+   },
+   "who": {
+    "cs": "konsorcia (Digital Europe, jednoduchý grant)",
+    "en": "consortia (Digital Europe, simple grant)"
+   },
+   "amount": {
+    "cs": "10 mil. EUR",
+    "en": "EUR 10 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "chipsju-ai-gfp-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-01",
+   "n": {
+    "cs": "Chips JU – AI compute evaluation & deployment platform (DIGITAL-JU-CHIPS-2026-AI-GfP)",
+    "en": "Chips JU – AI compute evaluation & deployment platform (DIGITAL-JU-CHIPS-2026-AI-GfP)"
+   },
+   "who": {
+    "cs": "konsorcia (grant na zadávání zakázek)",
+    "en": "consortia (grant for procurement)"
+   },
+   "amount": {
+    "cs": "70 mil. EUR",
+    "en": "EUR 70 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "chipsju-sg-japan-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-08",
+   "n": {
+    "cs": "Chips JU – spolupráce EU–Japonsko (SG-JAPAN)",
+    "en": "Chips JU – EU–Japan cooperation (SG-JAPAN)"
+   },
+   "who": {
+    "cs": "konsorcia s japonskými partnery",
+    "en": "consortia with Japanese partners"
+   },
+   "amount": {
+    "cs": "5 mil. EUR",
+    "en": "EUR 5 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "eurocdp-grant-c1",
+   "prog": "eurocdp",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": "2027-01-12",
+   "time": "17:00 CET",
+   "open": "2026-11-04",
+   "n": {
+    "cs": "EuroCDP Grant (FSTP) – 1. uzávěrka",
+    "en": "EuroCDP Grant (FSTP) – 1st cut-off"
+   },
+   "who": {
+    "cs": "jeden fabless MSP z EU/zemí HE navrhující vlastní čip (bez konsorcií)",
+    "en": "a single EU/HE-associated fabless SME designing its own chip (no consortia)"
+   },
+   "amount": {
+    "cs": "50 mil. EUR v 1. uzávěrce · Level 1 do 100 tis. EUR (100 %) · Level 2 do 8 mil. EUR (35 %, veřejné zdroje max. 70 %)",
+    "en": "EUR 50 m in the 1st cut-off · Level 1 up to EUR 100 k (100 %) · Level 2 up to EUR 8 m (35 %, public funding max. 70 %)"
+   },
+   "help": {
+    "cs": "CSC/CNSC – kontrola způsobilosti, checklist dokladů, kontakt na DET; národní dofinancování Level 2 – CNSC jedná s MPO (NPS)",
+    "en": "CSC/CNSC – eligibility check, document checklist, DET contact; national top-up for Level 2 – CNSC in talks with MPO (NPS)"
+   },
+   "status": "Potvrzen",
+   "src": "https://eurocdp.eu/grant"
+  },
+  {
+   "id": "chipsju-2027-upcoming",
+   "prog": "chipsju",
+   "kind": "info",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "Chips JU – výzvy 2027 (pracovní program 2027)",
+    "en": "Chips JU – 2027 calls (work programme 2027)"
+   },
+   "who": {
+    "cs": "stav 1. 12. 2026: stránka Chips JU neuvádí žádné plánované výzvy",
+    "en": "as of 1 Dec 2026 the Chips JU page lists no planned calls"
+   },
+   "amount": {
+    "cs": "–",
+    "en": "–"
+   },
+   "help": {
+    "cs": "CSC – sledování pracovního programu",
+    "en": "CSC – work-programme watch"
+   },
+   "status": "Ověřit",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "eurocdp-grant-next",
+   "prog": "eurocdp",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "EuroCDP Grant – další uzávěrky 2027 (nejméně 4 ročně; data zveřejní EuroCDP)",
+    "en": "EuroCDP Grant – further 2027 cut-offs (at least 4 a year; dates to be published by EuroCDP)"
+   },
+   "who": {
+    "cs": "fabless MSP; projekty Level 2 s národním dofinancováním reálně od 2. pol. 2027",
+    "en": "fabless SMEs; Level 2 projects with a national top-up realistically from H2 2027"
+   },
+   "amount": {
+    "cs": "poslední hodnocení milníku 28. 2. 2029, konec akce 31. 8. 2029",
+    "en": "last milestone evaluation 28 Feb 2029, end of action 31 Aug 2029"
+   },
+   "help": {
+    "cs": "CSC/CNSC – „EuroCDP Grant readiness“ pro české MSP",
+    "en": "CSC/CNSC – “EuroCDP Grant readiness” for Czech SMEs"
+   },
+   "status": "Průběžně",
+   "src": "https://eurocdp.eu/grant"
+  },
+  {
+   "id": "ted-chipsju-tenders",
+   "prog": "ted",
+   "kind": "tender",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "TED – zakázky pilotních linek Chips JU (zařízení, metrologie, infrastruktura)",
+    "en": "TED – Chips JU pilot-line procurements (equipment, metrology, infrastructure)"
+   },
+   "who": {
+    "cs": "dodavatelé zařízení a služeb; 81 oznámení s textem „Chips JU“ (54 soutěží; SAL 40 aktivních) – stav 17. 11. 2026",
+    "en": "equipment and service suppliers; 81 notices mentioning “Chips JU” (54 competitions; SAL 40 active) – as of 17 Nov 2026"
+   },
+   "amount": {
+    "cs": "průběžně; aktivní oznámení viz TED (fulltext „Chips JU“)",
+    "en": "rolling; active notices on TED (full-text “Chips JU”)"
+   },
+   "help": {
+    "cs": "CNSC – tender radar pilotních linek a matice linka × dodavatel (týdenní přehled v přípravě)",
+    "en": "CNSC – pilot-line tender radar and line × supplier matrix (weekly digest in preparation)"
+   },
+   "status": "Průběžně",
+   "src": "https://ted.europa.eu/en/search/result?FT=%22Chips%20JU%22&search-scope=ACTIVE"
+  }
+ ],
+ "calendar": [
+  {
+   "n": {
+    "cs": "DVCon Europe 2026, Mnichov – konference o návrhu a verifikaci",
+    "en": "DVCon Europe 2026, Munich – design and verification conference",
+    "de": "DVCon Europe 2026, München – Konferenz zu Entwurf und Verifikation"
+   },
+   "d": "2026-11-17",
+   "where": "",
+   "org": "IC-Design Noris GmbH",
+   "status": "Potvrzen",
+   "src": "",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Präzisionsmesse 2026 – Micro-Epsilon vystavuje",
+    "en": "Präzisionsmesse 2026 – Micro-Epsilon exhibits",
+    "de": "Präzisionsmesse 2026 – Micro-Epsilon stellt aus"
+   },
+   "d": "2026-11-18",
+   "where": "",
+   "org": "Micro-Epsilon Messtechnik GmbH & Co. KG",
+   "status": "Potvrzen",
+   "src": "",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "TSMC OIP Europe 2026, Mnichov – fórum designového ekosystému",
+    "en": "TSMC OIP Europe 2026, Munich – design ecosystem forum",
+    "de": "TSMC OIP Europe 2026, München – Forum des Designökosystems"
+   },
+   "d": "2026-11-24",
+   "where": "",
+   "org": "TSMC European Design Center (EUDC)",
+   "status": "Potvrzen",
+   "src": "",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Microchip: výsledky za Q4 FY26",
+    "en": "Microchip: Q4 FY26 results",
+    "de": "Microchip: Ergebnisse Q4 FY26"
+   },
+   "d": "2026-11-24",
+   "where": "",
+   "org": "Microchip Technology Germany GmbH",
+   "status": "Potvrzen",
+   "src": "",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "SPS 2026, Norimberk – veletrh automatizace",
+    "en": "SPS 2026, Nuremberg – automation trade fair",
+    "de": "SPS 2026, Nürnberg – Automatisierungsmesse"
+   },
+   "d": "2026-11-24",
+   "where": "",
+   "org": "Micro-Epsilon Messtechnik GmbH & Co. KG, Sensirion AG (München), Sensorik-Bayern GmbH (Strategische Partnerschaft Sensorik)",
+   "status": "Potvrzen",
+   "src": "",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Strategiedialog Automotive Regensburg 2026, TechBase Regensburg",
+    "en": "Strategiedialog Automotive Regensburg 2026, TechBase Regensburg",
+    "de": "Strategiedialog Automotive Regensburg 2026, TechBase Regensburg"
+   },
+   "d": "2026-11-25",
+   "where": "",
+   "org": "Sensorik-Bayern GmbH (Strategische Partnerschaft Sensorik)",
+   "status": "Potvrzen",
+   "src": "",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Fokusgruppe Energiespeicher, Erlangen (Fraunhofer IISB)",
+    "en": "Fokusgruppe Energiespeicher, Erlangen (Fraunhofer IISB)",
+    "de": "Fokusgruppe Energiespeicher, Erlangen (Fraunhofer IISB)"
+   },
+   "d": "2026-11-25",
+   "where": "",
+   "org": "Fraunhofer IISB (Integrierte Systeme und Bauelementetechnologie)",
+   "status": "Potvrzen",
+   "src": "",
+   "own": true
+  },
+  {
+   "n": "EFECS 2026",
+   "d": "2026-12-02",
+   "end": "2026-12-03",
+   "when": "2.–3. 12. 2026",
+   "where": "Helsinki, FI",
+   "scope": "EU",
+   "org": "Chips JU + AENEAS/EPoSS/INSIDE",
+   "type": "conference",
+   "topic": {
+    "cs": "ECS komunita, program Chips JU",
+    "en": "ECS community, Chips JU programme"
+   },
+   "status": "Potvrzen",
+   "src": "https://efecs.eu/"
+  },
+  {
+   "n": "Chips Think Tank #10 – China's Semiconductor Rise",
+   "d": "2026-12-17",
+   "when": "17. 12. 2026",
+   "where": "online",
+   "scope": "World",
+   "org": "Blumorpho",
+   "type": "webinar",
+   "topic": {
+    "cs": "Geopolitika, Čína",
+    "en": "Geopolitics, China"
+   },
+   "status": "Potvrzen",
+   "src": ""
+  }
+ ],
+ "sources": {
+  "Siemens EDA GmbH": "eda.sw.siemens.com",
+  "Lauterbach GmbH": "lauterbach.com",
+  "SUSS MicroTec SE": "suss.com",
+  "Applied Materials GmbH": "appliedmaterials.com",
+  "Semikron Danfoss Elektronik GmbH & Co. KG": "semikron-danfoss.com",
+  "Wolfspeed Germany GmbH (R&D / Design)": "wolfspeed.com",
+  "Cadence Design Systems GmbH": "cadence.com",
+  "Synopsys GmbH (Munich)": "synopsys.com",
+  "Codasip GmbH": "codasip.com",
+  "camLine GmbH": "elisaindustriq.com",
+  "PDF Solutions GmbH (DACH Office)": "pdf.com",
+  "GenISys GmbH": "genisys-gmbh.com",
+  "TASKING Germany GmbH": "tasking.com",
+  "Lam Research GmbH": "lamresearch.com",
+  "Oxford Instruments GmbH (Plasma Technology)": "oxinst.com",
+  "InnoLas Semiconductor GmbH": "innolas-semiconductor.com",
+  "Tokyo Electron Europe Limited (German Branch)": "tel.com",
+  "FormFactor GmbH": "formfactor.com",
+  "confovis GmbH": "confovis.com",
+  "Bruker Nano GmbH / Bruker Daltonics": "bruker.com",
+  "Attocube Systems AG": "attocube.com",
+  "Park Systems Europe GmbH": "parksystems.com",
+  "JENOPTIK Optical Systems GmbH (Bavaria)": "jenoptik.com",
+  "PILLAR (Nippon Pillar Packing Europe)": "pillar.co.jp",
+  "HAM-LET Germany GmbH (UCT Fluid Solutions)": "uct.com",
+  "SGL Carbon SE": "sglcarbon.com",
+  "Pfeiffer Vacuum GmbH (Bavaria Office)": "pfeiffer-vacuum.com",
+  "Rogers Germany GmbH (curamik®)": "rogerscorp.com",
+  "Wacker Chemie AG": "wacker.com",
+  "Linde GmbH (Linde Engineering / Gases)": "linde-gas.de",
+  "Siltronic AG": "siltronic.com",
+  "CeramTec GmbH (Divize Elektronika)": "ceramtec-group.com",
+  "Renesas Electronics Europe GmbH (pobočka Mnichov)": "renesas.com",
+  "Analog Devices GmbH (Německá centrála)": "analog.com",
+  "Microchip Technology Germany GmbH": "microchip.com",
+  "Elmos Semiconductor SE (München)": "elmos.com",
+  "Infineon Technologies AG": "infineon.com",
+  "Arrow Central Europe GmbH": "arrow.com",
+  "Bürklin Elektronik (Bürklin GmbH & Co. KG)": "buerklin.com",
+  "Spezial-Electronic GmbH": "spezial.com",
+  "Avnet Silica / EBV Elektronik": "avnet.com",
+  "Mouser Electronics Germany": "mouser.de",
+  "Kontron Europe GmbH": "kontron.com",
+  "TQ-Systems GmbH": "tq-group.com",
+  "Zollner Elektronik AG": "zollner-electronics.com",
+  "Technische Universität München (TUM) – Mikroelektronik & Walter Schottky Institut": "tum.de",
+  "Ludwig-Maximilians-Universität München (LMU)": "lmu.de",
+  "Fraunhofer AISEC (Angewandte und Integrierte Sicherheit)": "aisec.fraunhofer.de",
+  "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)": "fau.de",
+  "Ostbayerische Technische Hochschule Regensburg (OTH Regensburg)": "oth-regensburg.de"
+ }
+}

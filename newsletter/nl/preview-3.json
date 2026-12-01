@@ -1,0 +1,1077 @@
+{
+ "radar": "nl",
+ "edition": "preview 3",
+ "updated": "2026-11-29",
+ "period_days": 31,
+ "radar_url": "https://smarterinstruments.github.io/nl/",
+ "top": [
+  {
+   "id": "nl-preview-3-003",
+   "radar": "nl",
+   "date": "2026-11-25",
+   "block": "invest",
+   "org": "VDL Enabling Technologies Group (VDL ETG)",
+   "orgs": [
+    "VDL Enabling Technologies Group (VDL ETG)"
+   ],
+   "country": "NL",
+   "seg": "subsystems",
+   "url": "https://www.edb.gov.sg/news-and-insights/dutch-high-tech-equipment-maker-vdl-etg-opens-new-facility-in-singapore",
+   "source_kind": "press",
+   "source_name": "EDB Singapore",
+   "score": 18,
+   "top": true,
+   "lang": {
+    "cs": "Opened a new semiconductor wafer-fab equipment manufacturing facility in Singapore to scale global production alongside its Eindhoven headquarters.",
+    "en": "Opened a new semiconductor wafer-fab equipment manufacturing facility in Singapore to scale global production alongside its Eindhoven headquarters.",
+    "de": "Opened a new semiconductor wafer-fab equipment manufacturing facility in Singapore to scale global production alongside its Eindhoven headquarters."
+   }
+  },
+  {
+   "id": "nl-preview-3-004",
+   "radar": "nl",
+   "date": "2026-11-25",
+   "block": "project",
+   "org": "Axelera AI B.V.",
+   "orgs": [
+    "Axelera AI B.V."
+   ],
+   "country": "NL",
+   "seg": "design",
+   "url": "https://ioplus.nl/en/posts/axelera-ai-in-talks-to-raise-400-million-more-",
+   "source_kind": "press",
+   "source_name": "DARE / DutchStartup | IO+",
+   "score": 18,
+   "top": false,
+   "lang": {
+    "cs": "Entered talks in Eindhoven to raise approximately USD 400 million in new growth capital to scale production of its AI inference chips.",
+    "en": "Entered talks in Eindhoven to raise approximately USD 400 million in new growth capital to scale production of its AI inference chips.",
+    "de": "Entered talks in Eindhoven to raise approximately USD 400 million in new growth capital to scale production of its AI inference chips."
+   }
+  },
+  {
+   "id": "nl-preview-3-002",
+   "radar": "nl",
+   "date": "2026-11-28",
+   "block": "project",
+   "org": "Qblox B.V.",
+   "orgs": [
+    "Qblox B.V."
+   ],
+   "country": "NL",
+   "seg": "fab",
+   "url": "https://quantumcomputingreport.com/equal1-and-qblox-selected-for-european-innovation-council-step-scale-up-equity-program/",
+   "source_kind": "press",
+   "source_name": "Qblox | Quantum Computing Report",
+   "score": 18,
+   "top": false,
+   "lang": {
+    "cs": "Selected by the European Innovation Council (EIC) STEP Scale-Up equity program in Delft to accelerate European quantum control hardware scaling.",
+    "en": "Selected by the European Innovation Council (EIC) STEP Scale-Up equity program in Delft to accelerate European quantum control hardware scaling.",
+    "de": "Selected by the European Innovation Council (EIC) STEP Scale-Up equity program in Delft to accelerate European quantum control hardware scaling."
+   }
+  },
+  {
+   "id": "nl-preview-3-025",
+   "radar": "nl",
+   "date": "2026-11-10",
+   "block": "finance",
+   "org": "Nexperia B.V.",
+   "orgs": [
+    "Nexperia B.V."
+   ],
+   "country": "NL",
+   "seg": "fab",
+   "url": "https://www.nexperia.com/about/news-events/press-releases/Statement-from-Nexperia-12-11-26",
+   "source_kind": "press",
+   "source_name": "",
+   "score": 9,
+   "top": true,
+   "lang": {
+    "cs": "10. 11. 2026 vystoupení prozatímního CEO Stefana Tilgera na electronica 2026 v Mnichově k výsledkům Q3 2026",
+    "en": "10 Nov 2026: interim CEO Stefan Tilger spoke at electronica 2026 in Munich on the Q3 2026 results",
+    "de": "10 Nov 2026: interim CEO Stefan Tilger spoke at electronica 2026 in Munich on the Q3 2026 results"
+   }
+  },
+  {
+   "id": "nl-preview-3-026",
+   "radar": "nl",
+   "date": "2026-11-10",
+   "block": "finance",
+   "org": "VDL Enabling Technologies Group (VDL ETG)",
+   "orgs": [
+    "VDL Enabling Technologies Group (VDL ETG)"
+   ],
+   "country": "NL",
+   "seg": "subsystems",
+   "url": "https://www.edb.gov.sg/news-and-insights/dutch-high-tech-equipment-maker-vdl-etg-opens-new-facility-in-singapore",
+   "source_kind": "press",
+   "source_name": "",
+   "score": 9,
+   "top": true,
+   "lang": {
+    "cs": "10. 11. 2026: Slavnostní otevření nového inženýrského a výrobního centra SQ1 v Singapuru s cílem zdvojnásobit tamní tržby na 1 mld. SGD",
+    "en": "10 Nov 2026: official opening of the new SQ1 engineering and manufacturing centre in Singapore, aiming to double sales there to SGD 1 bn",
+    "de": "10 Nov 2026: official opening of the new SQ1 engineering and manufacturing centre in Singapore, aiming to double sales there to SGD 1 bn"
+   }
+  }
+ ],
+ "segments": {
+  "design": [
+   {
+    "id": "nl-preview-3-005",
+    "radar": "nl",
+    "date": "2026-11-19",
+    "block": "finance",
+    "org": "NXP Semiconductors N.V.",
+    "orgs": [
+     "NXP Semiconductors N.V."
+    ],
+    "country": "NL",
+    "seg": "design",
+    "url": "https://www.nxp.com/company/about-nxp/newsroom/NW-DIVIDEN-ANNOUNCE-Q4-2026",
+    "source_kind": "press",
+    "source_name": "NXP Semiconductors | NXP Semiconductors | NXP Semiconductors",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Declared its Q4 2026 interim quarterly dividend of USD 1.014 per ordinary share payable in January 2027.",
+     "en": "Declared its Q4 2026 interim quarterly dividend of USD 1.014 per ordinary share payable in January 2027.",
+     "de": "Declared its Q4 2026 interim quarterly dividend of USD 1.014 per ordinary share payable in January 2027."
+    }
+   },
+   {
+    "id": "nl-preview-3-050",
+    "radar": "nl",
+    "date": "2026-11-04",
+    "block": "finance",
+    "org": "Axelera AI B.V.",
+    "orgs": [
+     "Axelera AI B.V."
+    ],
+    "country": "NL",
+    "seg": "design",
+    "url": "https://www.storagenewsletter.com/2026/11/16/the-european-fabless-semiconductor-association-was-formally-launched-in-brussels-semiconductor-veteran-paul-de-bot-named-its-first-president/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "4. 11. 2026 spoluzaložení první celoevropské asociace European Fabless Semiconductor Association (EFSA) v Bruselu; v říjnu 2026 oznámení cíle IPO v Severní Americe do 3–5 let a expanze do Mexika.",
+     "en": "4 Nov 2026: co-founded the first pan-European fabless association, the European Fabless Semiconductor Association (EFSA), in Brussels; in October 2026 announced the goal of a North American IPO within 3–5 years and an expansion to Mexico",
+     "de": "4 Nov 2026: co-founded the first pan-European fabless association, the European Fabless Semiconductor Association (EFSA), in Brussels; in October 2026 announced the goal of a North American IPO within 3–5 years and an expansion to Mexico"
+    }
+   },
+   {
+    "id": "nl-preview-3-048",
+    "radar": "nl",
+    "date": "2026-11-05",
+    "block": "project",
+    "org": "Innatera Nanosystems B.V.",
+    "orgs": [
+     "Innatera Nanosystems B.V."
+    ],
+    "country": "NL",
+    "seg": "design",
+    "url": "https://www.prnewswire.com/news-releases/innatera-rolls-out-neuromorphic-developer-program-with-new-portal-and-evaluation-hardware-on-digikey-302930756.html",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "5. 11. 2026 spuštění programu Neuromorphic Developer Program a zahájení prodeje vývojových kitů Pulsar přes DigiKey v EU",
+     "en": "5 Nov 2026: launch of the Neuromorphic Developer Program and start of Pulsar development-kit sales via DigiKey in the EU",
+     "de": "5 Nov 2026: launch of the Neuromorphic Developer Program and start of Pulsar development-kit sales via DigiKey in the EU"
+    }
+   },
+   {
+    "id": "nl-preview-3-030",
+    "radar": "nl",
+    "date": "2026-11-10",
+    "block": "project",
+    "org": "Bruco Integrated Circuits B.V.",
+    "orgs": [
+     "Bruco Integrated Circuits B.V."
+    ],
+    "country": "NL",
+    "seg": "design",
+    "url": "https://thequantuminsider.com/2026/11/10/quix-quantum-leads-national-mission-100-qubit-photonic-quantum-computer/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "10. 11. 2026 zapojení do národní mise PhotonDelta pod vedením QuiX Quantum na vývoj univerzálního fotonického kvantového počítače (100+ qubitů) – vývoj řídicích flip-chip ASIC s latencí pod 10 ns.",
+     "en": "10 Nov 2026: joined the national PhotonDelta mission led by QuiX Quantum to develop a universal photonic quantum computer (100+ qubits) – developing flip-chip control ASICs with sub-10 ns latency",
+     "de": "10 Nov 2026: joined the national PhotonDelta mission led by QuiX Quantum to develop a universal photonic quantum computer (100+ qubits) – developing flip-chip control ASICs with sub-10 ns latency"
+    }
+   },
+   {
+    "id": "nl-preview-3-038",
+    "radar": "nl",
+    "date": "2026-11-09",
+    "block": "partner",
+    "org": "NXP Semiconductors N.V.",
+    "orgs": [
+     "NXP Semiconductors N.V."
+    ],
+    "country": "NL",
+    "seg": "design",
+    "url": "https://www.nxp.com/company/about-nxp/newsroom/NW-NXP-ANNOUNCES-CONFERENCE-CALL-3Q-2026",
+    "source_kind": "press",
+    "source_name": "NXP Semiconductors | NXP Semiconductors | NXP Semiconductors",
+    "score": 6,
+    "top": false,
+    "lang": {
+     "cs": "Unveiled a Unified Robotics Platform from Eindhoven to accelerate Trusted Physical AI deployment across industrial and autonomous systems.",
+     "en": "Unveiled a Unified Robotics Platform from Eindhoven to accelerate Trusted Physical AI deployment across industrial and autonomous systems.",
+     "de": "Unveiled a Unified Robotics Platform from Eindhoven to accelerate Trusted Physical AI deployment across industrial and autonomous systems."
+    }
+   }
+  ],
+  "software": [
+   {
+    "id": "nl-preview-3-055",
+    "radar": "nl",
+    "date": "2026-11-04",
+    "block": "project",
+    "org": "Nobleo Technology",
+    "orgs": [
+     "Nobleo Technology"
+    ],
+    "country": "NL",
+    "seg": "software",
+    "url": "https://nobleo-technology.nl/news/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Koncem října a 4. 11. 2026 publikoval tým Nobleo sérii odborných studií o vysokorychlostním skenování transparentních waferů, sjednocování defektních map napříč metrologickými nástroji a AI predikci fotonických vazebních mřížek.",
+     "en": "Late October and 4 Nov 2026: the Nobleo team published a series of technical studies on high-speed scanning of transparent wafers, unifying defect maps across metrology tools and AI prediction of photonic grating couplers",
+     "de": "Late October and 4 Nov 2026: the Nobleo team published a series of technical studies on high-speed scanning of transparent wafers, unifying defect maps across metrology tools and AI prediction of photonic grating couplers"
+    }
+   },
+   {
+    "id": "nl-preview-3-036",
+    "radar": "nl",
+    "date": "2026-11-10",
+    "block": "event",
+    "org": "ICT Group",
+    "orgs": [
+     "ICT Group"
+    ],
+    "country": "NL",
+    "seg": "software",
+    "url": "https://www.ict.eu/en/newsroom/news/ict-group-semicon-europa-2026",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 3,
+    "top": false,
+    "lang": {
+     "cs": "10.–13. 11. 2026: hlavní technologický partner oficiálního High Tech NL Partner Pavilionu na veletrhu SEMICON Europa 2026 v Mnichově se zaměřením na řídicí SW pro semicon OEM.",
+     "en": "10–13 Nov 2026: main technology partner of the official High Tech NL Partner Pavilion at SEMICON Europa 2026 in Munich, focused on control software for semicon OEMs",
+     "de": "10–13 Nov 2026: main technology partner of the official High Tech NL Partner Pavilion at SEMICON Europa 2026 in Munich, focused on control software for semicon OEMs"
+    }
+   },
+   {
+    "id": "nl-preview-3-011",
+    "radar": "nl",
+    "date": "2026-11-15",
+    "block": "event",
+    "org": "TOPIC Embedded Systems",
+    "orgs": [
+     "TOPIC Embedded Systems"
+    ],
+    "country": "NL",
+    "seg": "software",
+    "url": "https://topic.nl/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 3,
+    "top": false,
+    "lang": {
+     "cs": "Listopad 2026: prezentace vysokorychlostních FPGA a embedded řídicích platforem pro polovodičovou metrologii a robotiku v rámci podzimních akcí Brainport & Precision Fair.",
+     "en": "November 2026: presented high-speed FPGA and embedded control platforms for semiconductor metrology and robotics at the autumn Brainport events and the Precision Fair",
+     "de": "November 2026: presented high-speed FPGA and embedded control platforms for semiconductor metrology and robotics at the autumn Brainport events and the Precision Fair"
+    }
+   }
+  ],
+  "equipment": [
+   {
+    "id": "nl-preview-3-017",
+    "radar": "nl",
+    "date": "2026-11-12",
+    "block": "invest",
+    "org": "Orange Quantum Systems B.V. (OrangeQS)",
+    "orgs": [
+     "Orange Quantum Systems B.V. (OrangeQS)"
+    ],
+    "country": "NL",
+    "seg": "equipment",
+    "url": "https://qbn.world/orangeqs-appoints-raj-badoni-as-chief-commercial-officer-to-drive-its-next-phase-of-growth/",
+    "source_kind": "press",
+    "source_name": "QBN",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "Appointed a new Chief Commercial Officer in Delft to drive international commercial expansion of its automated quantum chip test systems.",
+     "en": "Appointed a new Chief Commercial Officer in Delft to drive international commercial expansion of its automated quantum chip test systems.",
+     "de": "Appointed a new Chief Commercial Officer in Delft to drive international commercial expansion of its automated quantum chip test systems."
+    }
+   },
+   {
+    "id": "nl-preview-3-019",
+    "radar": "nl",
+    "date": "2026-11-11",
+    "block": "project",
+    "org": "ASM International N.V.",
+    "orgs": [
+     "ASM International N.V."
+    ],
+    "country": "NL",
+    "seg": "equipment",
+    "url": "https://www.asm.com/press-releases/3400458",
+    "source_kind": "press",
+    "source_name": "ASM International",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Commenced a EUR 300 million common share buyback program from its Almere headquarters.",
+     "en": "Commenced a EUR 300 million common share buyback program from its Almere headquarters.",
+     "de": "Commenced a EUR 300 million common share buyback program from its Almere headquarters."
+    }
+   },
+   {
+    "id": "nl-preview-3-012",
+    "radar": "nl",
+    "date": "2026-11-12",
+    "block": "project",
+    "org": "BE Semiconductor Industries N.V. (Besi)",
+    "orgs": [
+     "BE Semiconductor Industries N.V. (Besi)"
+    ],
+    "country": "NL",
+    "seg": "equipment",
+    "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026/",
+    "source_kind": "press",
+    "source_name": "Besi | Applied Materials",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Joined Applied Materials' EPIC Center as an innovation partner to expand hybrid bonding and next-generation interconnect co-innovation.",
+     "en": "Joined Applied Materials' EPIC Center as an innovation partner to expand hybrid bonding and next-generation interconnect co-innovation.",
+     "de": "Joined Applied Materials' EPIC Center as an innovation partner to expand hybrid bonding and next-generation interconnect co-innovation."
+    }
+   },
+   {
+    "id": "nl-preview-3-066",
+    "radar": "nl",
+    "date": "2026-11-01",
+    "block": "launch",
+    "org": "IMS (Integrated Mechanization Solutions)",
+    "orgs": [
+     "IMS (Integrated Mechanization Solutions)"
+    ],
+    "country": "NL",
+    "seg": "equipment",
+    "url": "https://ims-nl.com/news-updates/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 6,
+    "top": false,
+    "lang": {
+     "cs": "Podzim 2026: představení nových řešení vysokorychlostní vizuální inspekce mikrokomponent pod 1 mm a automatizované montáže pro pokročilou mikroelektroniku a fotoniku.",
+     "en": "Autumn 2026: presented new high-speed visual inspection of sub-millimetre micro-components and automated assembly for advanced microelectronics and photonics",
+     "de": "Autumn 2026: presented new high-speed visual inspection of sub-millimetre micro-components and automated assembly for advanced microelectronics and photonics"
+    }
+   },
+   {
+    "id": "nl-preview-3-060",
+    "radar": "nl",
+    "date": "2026-11-02",
+    "block": "launch",
+    "org": "ITEC B.V.",
+    "orgs": [
+     "ITEC B.V."
+    ],
+    "country": "NL",
+    "seg": "equipment",
+    "url": "https://www.nexperia.com/about/news-events/press-releases/Statement-from-Nexperia-12-11-26",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 6,
+    "top": false,
+    "lang": {
+     "cs": "2.–16. 11. 2026: Zásadní právní vývoj v Nizozemsku – soud v Haagu a Enterprise Chamber v Amsterdamu vydaly dodatečná ochranná opatření pro Nexperia B.V. a dceřinou jednotku ITEC vůči Wingtechu",
+     "en": "2–16 Nov 2026: major legal developments in the Netherlands – the court in The Hague and the Enterprise Chamber in Amsterdam issued additional protective measures for Nexperia B.V. and its subsidiary ITEC against Wingtech",
+     "de": "2–16 Nov 2026: major legal developments in the Netherlands – the court in The Hague and the Enterprise Chamber in Amsterdam issued additional protective measures for Nexperia B.V. and its subsidiary ITEC against Wingtech"
+    }
+   }
+  ],
+  "metrology": [
+   {
+    "id": "nl-preview-3-063",
+    "radar": "nl",
+    "date": "2026-11-01",
+    "block": "finance",
+    "org": "Nearfield Instruments B.V.",
+    "orgs": [
+     "Nearfield Instruments B.V."
+    ],
+    "country": "NL",
+    "seg": "metrology",
+    "url": "https://metrology.news/nearfield-raises-380m-to-advance-ai-era-semiconductor-metrology/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Podzim 2026: Budování nových aplikačních center excelence a rozšiřování výrobních kapacit v Rotterdamu a Eindhovenu z prostředků rekordního kola Series D (380 mil. USD); aktivní účast na SEMICON Europa 2026",
+     "en": "Autumn 2026: building new application centres of excellence and expanding production capacity in Rotterdam and Eindhoven from the record USD 380 m Series D round; active presence at SEMICON Europa 2026",
+     "de": "Autumn 2026: building new application centres of excellence and expanding production capacity in Rotterdam and Eindhoven from the record USD 380 m Series D round; active presence at SEMICON Europa 2026"
+    }
+   },
+   {
+    "id": "nl-preview-3-031",
+    "radar": "nl",
+    "date": "2026-11-10",
+    "block": "event",
+    "org": "Thermo Fisher Scientific (Eindhoven)",
+    "orgs": [
+     "Thermo Fisher Scientific (Eindhoven)"
+    ],
+    "country": "NL",
+    "seg": "metrology",
+    "url": "https://www.thermofisher.com/cz/en/home/electron-microscopy.html",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 3,
+    "top": false,
+    "lang": {
+     "cs": "10.–13. 11. 2026: Prezentace nejnovějších TEM a DualBeam™ FIB-SEM systémů pro analýzu 2nm a GAA čipů na veletrhu SEMICON Europa 2026 v Mnichově",
+     "en": "10–13 Nov 2026: presented the latest TEM and DualBeam FIB-SEM systems for 2 nm and GAA chip analysis at SEMICON Europa 2026 in Munich",
+     "de": "10–13 Nov 2026: presented the latest TEM and DualBeam FIB-SEM systems for 2 nm and GAA chip analysis at SEMICON Europa 2026 in Munich"
+    }
+   }
+  ],
+  "subsystems": [
+   {
+    "id": "nl-preview-3-022",
+    "radar": "nl",
+    "date": "2026-11-11",
+    "block": "finance",
+    "org": "Frencken Europe B.V.",
+    "orgs": [
+     "Frencken Europe B.V."
+    ],
+    "country": "NL",
+    "seg": "subsystems",
+    "url": "http://frenckengroup.listedcompany.com/financials.html",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "11. 11. 2026: Zveřejnění výsledků za 3. čtvrtletí / 9M 2026 potvrzující oživení polovodičového segmentu ve 2. pololetí a pokračující rozšiřování čistoprostorových kapacit směrem k cíli 1 mld. SGD obratu do roku 2028.",
+     "en": "11 Nov 2026: Q3 / 9M 2026 results confirming the recovery of the semiconductor segment in the second half and continued expansion of cleanroom capacity towards the SGD 1 bn sales target by 2028",
+     "de": "11 Nov 2026: Q3 / 9M 2026 results confirming the recovery of the semiconductor segment in the second half and continued expansion of cleanroom capacity towards the SGD 1 bn sales target by 2028"
+    }
+   },
+   {
+    "id": "nl-preview-3-065",
+    "radar": "nl",
+    "date": "2026-11-01",
+    "block": "invest",
+    "org": "Mecal High-Tech / Systems",
+    "orgs": [
+     "Mecal High-Tech / Systems"
+    ],
+    "country": "NL",
+    "seg": "subsystems",
+    "url": "https://mecal-hts.com/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Říjen–listopad 2026: rozšíření nasazení aktivních antivibračních platforem Hummingbird pro sub-nanometrovou mikroskopii a litografii a realizace plánu dekarbonizace výroby ve Veldhovenu.",
+     "en": "October–November 2026: wider deployment of the Hummingbird active anti-vibration platforms for sub-nanometre microscopy and lithography and implementation of the decarbonisation plan for production in Veldhoven",
+     "de": "October–November 2026: wider deployment of the Hummingbird active anti-vibration platforms for sub-nanometre microscopy and lithography and implementation of the decarbonisation plan for production in Veldhoven"
+    }
+   },
+   {
+    "id": "nl-preview-3-067",
+    "radar": "nl",
+    "date": "2026-11-01",
+    "block": "project",
+    "org": "LouwersHanique",
+    "orgs": [
+     "LouwersHanique"
+    ],
+    "country": "NL",
+    "seg": "subsystems",
+    "url": "https://www.louwershanique.com/news-events",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Podzim 2026: zprovoznění nových automatizovaných optických montážních linek v Hapertu pro vysoce přesné skleněné a keramické komponenty litografických a vakuových systémů.",
+     "en": "Autumn 2026: commissioned new automated optical assembly lines in Hapert for high-precision glass and ceramic components of lithography and vacuum systems",
+     "de": "Autumn 2026: commissioned new automated optical assembly lines in Hapert for high-precision glass and ceramic components of lithography and vacuum systems"
+    }
+   },
+   {
+    "id": "nl-preview-3-068",
+    "radar": "nl",
+    "date": "2026-11-01",
+    "block": "invest",
+    "org": "Settels Savenije Group of Companies",
+    "orgs": [
+     "Settels Savenije Group of Companies"
+    ],
+    "country": "NL",
+    "seg": "subsystems",
+    "url": "https://www.sttls.nl/company-news",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Říjen–listopad 2026: rozšiřování kapacit pro 3D integraci, bonding a čistoprostorovou montáž v Eindhovenu pod vedením rozšířeného představenstva (včetně A. de Villierse, bývalého VP R&D Tokyo Electron).",
+     "en": "October–November 2026: expanding capacity for 3D integration, bonding and cleanroom assembly in Eindhoven under an enlarged board (including A. de Villiers, former VP R&D at Tokyo Electron)",
+     "de": "October–November 2026: expanding capacity for 3D integration, bonding and cleanroom assembly in Eindhoven under an enlarged board (including A. de Villiers, former VP R&D at Tokyo Electron)"
+    }
+   },
+   {
+    "id": "nl-preview-3-070",
+    "radar": "nl",
+    "date": "2026-11-01",
+    "block": "project",
+    "org": "Valk Welding",
+    "orgs": [
+     "Valk Welding"
+    ],
+    "country": "NL",
+    "seg": "subsystems",
+    "url": "https://www.valkwelding.com/en/news",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "Na podzim 2026 prezentovala firma nové automatizované robotické buňky s pokročilým senzorovým naváděním pro přesnou výrobu rámů a dílů v evropském high-tech strojírenství.",
+     "en": "In autumn 2026 the company presented new automated robotic cells with advanced sensor guidance for precision production of frames and parts in European high-tech engineering",
+     "de": "In autumn 2026 the company presented new automated robotic cells with advanced sensor guidance for precision production of frames and parts in European high-tech engineering"
+    }
+   }
+  ],
+  "fab": [
+   {
+    "id": "nl-preview-3-071",
+    "radar": "nl",
+    "date": "2026-10-30",
+    "block": "finance",
+    "org": "Signify N.V. (Novio Tech Campus Nijmegen)",
+    "orgs": [
+     "Signify N.V. (Novio Tech Campus Nijmegen)"
+    ],
+    "country": "NL",
+    "seg": "fab",
+    "url": "https://www.floseek.com/news/signify-circular-lighting-business-case-repair-2026",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "30. 10. 2026 zveřejnění studie cirkulárního osvětlení ve spolupráci s Oxfordem a publikace výsledků za Q3 2026 se zaměřením na úsporné LED a připojené systémy.",
+     "en": "30 Oct 2026: published a circular-lighting study with Oxford and the Q3 2026 results, focused on energy-saving LEDs and connected systems",
+     "de": "30 Oct 2026: published a circular-lighting study with Oxford and the Q3 2026 results, focused on energy-saving LEDs and connected systems"
+    }
+   },
+   {
+    "id": "nl-preview-3-053",
+    "radar": "nl",
+    "date": "2026-11-04",
+    "block": "project",
+    "org": "QuiX Quantum B.V.",
+    "orgs": [
+     "QuiX Quantum B.V."
+    ],
+    "country": "NL",
+    "seg": "fab",
+    "url": "https://www.quixquantum.com/news/quix-quantum-advances-europes-industrial-quantum-computing-ambitions",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "4. 11. zapojení do evropské pilotní linky P4Q za 50 mil. EUR.",
+     "en": "4 Nov: joined the EUR 50 m European P4Q pilot line",
+     "de": "4 Nov: joined the EUR 50 m European P4Q pilot line"
+    }
+   },
+   {
+    "id": "nl-preview-3-044",
+    "radar": "nl",
+    "date": "2026-11-05",
+    "block": "invest",
+    "org": "SMART Photonics B.V.",
+    "orgs": [
+     "SMART Photonics B.V."
+    ],
+    "country": "NL",
+    "seg": "fab",
+    "url": "https://smartphotonics.nl/knowledge-hub/smart-photonics-partners-with-globalfoundries",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "5. 11. 2026 prezentace fotonických technologií s TNO na festivalu GLOW 2026 v Eindhovenu; rozjezd společné otevřené foundry platformy s GlobalFoundries pro kombinaci křemíkové a InP fotoniky.",
+     "en": "5 Nov 2026: photonics technologies presented with TNO at the GLOW 2026 festival in Eindhoven; start of a joint open foundry platform with GlobalFoundries combining silicon and InP photonics",
+     "de": "5 Nov 2026: photonics technologies presented with TNO at the GLOW 2026 festival in Eindhoven; start of a joint open foundry platform with GlobalFoundries combining silicon and InP photonics"
+    }
+   },
+   {
+    "id": "nl-preview-3-028",
+    "radar": "nl",
+    "date": "2026-11-10",
+    "block": "finance",
+    "org": "QuiX Quantum B.V.",
+    "orgs": [
+     "QuiX Quantum B.V."
+    ],
+    "country": "NL",
+    "seg": "fab",
+    "url": "https://www.quixquantum.com/news/quix-quantum-advances-europes-industrial-quantum-computing-ambitions",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "10.–12. 11. 2026 zisk národní mise PhotonDelta (Phase II) na vývoj 100+ qubitového fotonického kvantového počítače do roku 2028 se 7 nizozemskými partnery",
+     "en": "10–12 Nov 2026: won the national PhotonDelta mission (Phase II) to develop a 100+ qubit photonic quantum computer by 2028 with seven Dutch partners",
+     "de": "10–12 Nov 2026: won the national PhotonDelta mission (Phase II) to develop a 100+ qubit photonic quantum computer by 2028 with seven Dutch partners"
+    }
+   },
+   {
+    "id": "nl-preview-3-020",
+    "radar": "nl",
+    "date": "2026-11-11",
+    "block": "project",
+    "org": "Nexperia B.V.",
+    "orgs": [
+     "Nexperia B.V."
+    ],
+    "country": "NL",
+    "seg": "fab",
+    "url": "https://www.nexperia.com/about/news-events/press-releases/Statement-from-Nexperia-12-11-26",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "11. 11. dodatečná předběžná opatření soudu v Amsterdamu (penále až 300 mil. EUR) na ochranu nizozemské centrály.",
+     "en": "11 Nov: additional interim measures by the Amsterdam court (penalties up to EUR 300 m) to protect the Dutch headquarters",
+     "de": "11 Nov: additional interim measures by the Amsterdam court (penalties up to EUR 300 m) to protect the Dutch headquarters"
+    }
+   }
+  ],
+  "ecosystem": [
+   {
+    "id": "nl-preview-3-016",
+    "radar": "nl",
+    "date": "2026-11-12",
+    "block": "finance",
+    "org": "QuTech (TU Delft & TNO)",
+    "orgs": [
+     "QuTech (TU Delft & TNO)"
+    ],
+    "country": "NL",
+    "seg": "ecosystem",
+    "url": "https://qutech.nl/newsroom/news/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": true,
+    "lang": {
+     "cs": "12. 11. 2026 zisk prestižního evropského grantu ERC Synergy Grant pro výzkum spinových qubitů",
+     "en": "12 Nov 2026: awarded a prestigious ERC Synergy Grant for spin-qubit research",
+     "de": "12 Nov 2026: awarded a prestigious ERC Synergy Grant for spin-qubit research"
+    }
+   },
+   {
+    "id": "nl-preview-3-001",
+    "radar": "nl",
+    "date": "2026-11-28",
+    "block": "launch",
+    "org": "QuTech (TU Delft & TNO)",
+    "orgs": [
+     "QuTech (TU Delft & TNO)"
+    ],
+    "country": "NL",
+    "seg": "ecosystem",
+    "url": "https://quantumcomputingreport.com/qutech-launches-quantum-systems-integration-unit-to-build-open-architecture-superconducting-systems/",
+    "source_kind": "press",
+    "source_name": "Quantum Computing Report",
+    "score": 12,
+    "top": false,
+    "lang": {
+     "cs": "Launched a Quantum Systems Integration Unit in Delft under the HectoQubit/2 program uniting TNO, QuantWare, Qblox, Delft Circuits, and OrangeQS.",
+     "en": "Launched a Quantum Systems Integration Unit in Delft under the HectoQubit/2 program uniting TNO, QuantWare, Qblox, Delft Circuits, and OrangeQS.",
+     "de": "Launched a Quantum Systems Integration Unit in Delft under the HectoQubit/2 program uniting TNO, QuantWare, Qblox, Delft Circuits, and OrangeQS."
+    }
+   },
+   {
+    "id": "nl-preview-3-021",
+    "radar": "nl",
+    "date": "2026-11-11",
+    "block": "partner",
+    "org": "Eindhoven University of Technology (TU/e – Casimir Institute)",
+    "orgs": [
+     "Eindhoven University of Technology (TU/e – Casimir Institute)"
+    ],
+    "country": "NL",
+    "seg": "ecosystem",
+    "url": "https://bits-chips.com/article/eindhoven-munich-and-dresden-partner-to-launch-chip-startup-network/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 6,
+    "top": true,
+    "lang": {
+     "cs": "11.–12. 11. 2026 podpis memoranda na SEMICON Europa s TU München a Drážďany o vzniku start-up sítě European Future Chips Launchpad",
+     "en": "11–12 Nov 2026: signed a memorandum at SEMICON Europa with TU München and TU Dresden on the European Future Chips Launchpad start-up network",
+     "de": "11–12 Nov 2026: signed a memorandum at SEMICON Europa with TU München and TU Dresden on the European Future Chips Launchpad start-up network"
+    }
+   },
+   {
+    "id": "nl-preview-3-061",
+    "radar": "nl",
+    "date": "2026-11-02",
+    "block": "project",
+    "org": "Brainport Development N.V.",
+    "orgs": [
+     "Brainport Development N.V."
+    ],
+    "country": "NL",
+    "seg": "ecosystem",
+    "url": "https://ioplus.nl/en/posts/eindhoven-munich-dresden-unite-to-grow-chip-startups",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "2. 11. 2026 uspořádání Brainport Quantum Day 2026 v Prodrive Technologies",
+     "en": "2 Nov 2026: hosted Brainport Quantum Day 2026 at Prodrive Technologies",
+     "de": "2 Nov 2026: hosted Brainport Quantum Day 2026 at Prodrive Technologies"
+    }
+   },
+   {
+    "id": "nl-preview-3-051",
+    "radar": "nl",
+    "date": "2026-11-04",
+    "block": "finance",
+    "org": "Eindhoven University of Technology (TU/e – Casimir Institute)",
+    "orgs": [
+     "Eindhoven University of Technology (TU/e – Casimir Institute)"
+    ],
+    "country": "NL",
+    "seg": "ecosystem",
+    "url": "https://bits-chips.com/article/eindhoven-munich-and-dresden-partner-to-launch-chip-startup-network/",
+    "source_kind": "press",
+    "source_name": "",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "4. 11. zisk grantu 950 tis. EUR na ekologické atomární leptání (ALE).",
+     "en": "4 Nov: EUR 950k grant for green atomic layer etching (ALE)",
+     "de": "4 Nov: EUR 950k grant for green atomic layer etching (ALE)"
+    }
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "chipsju-ai1-sg-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-01",
+   "n": {
+    "cs": "Chips JU – AI chip demonstrators (DIGITAL-JU-CHIPS-2026-AI1-SG)",
+    "en": "Chips JU – AI chip demonstrators (DIGITAL-JU-CHIPS-2026-AI1-SG)"
+   },
+   "who": {
+    "cs": "konsorcia (Digital Europe, jednoduchý grant)",
+    "en": "consortia (Digital Europe, simple grant)"
+   },
+   "amount": {
+    "cs": "10 mil. EUR",
+    "en": "EUR 10 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "chipsju-ai-gfp-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-01",
+   "n": {
+    "cs": "Chips JU – AI compute evaluation & deployment platform (DIGITAL-JU-CHIPS-2026-AI-GfP)",
+    "en": "Chips JU – AI compute evaluation & deployment platform (DIGITAL-JU-CHIPS-2026-AI-GfP)"
+   },
+   "who": {
+    "cs": "konsorcia (grant na zadávání zakázek)",
+    "en": "consortia (grant for procurement)"
+   },
+   "amount": {
+    "cs": "70 mil. EUR",
+    "en": "EUR 70 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "chipsju-sg-japan-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-08",
+   "n": {
+    "cs": "Chips JU – spolupráce EU–Japonsko (SG-JAPAN)",
+    "en": "Chips JU – EU–Japan cooperation (SG-JAPAN)"
+   },
+   "who": {
+    "cs": "konsorcia s japonskými partnery",
+    "en": "consortia with Japanese partners"
+   },
+   "amount": {
+    "cs": "5 mil. EUR",
+    "en": "EUR 5 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "eurocdp-grant-c1",
+   "prog": "eurocdp",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": "2027-01-12",
+   "time": "17:00 CET",
+   "open": "2026-11-04",
+   "n": {
+    "cs": "EuroCDP Grant (FSTP) – 1. uzávěrka",
+    "en": "EuroCDP Grant (FSTP) – 1st cut-off"
+   },
+   "who": {
+    "cs": "jeden fabless MSP z EU/zemí HE navrhující vlastní čip (bez konsorcií)",
+    "en": "a single EU/HE-associated fabless SME designing its own chip (no consortia)"
+   },
+   "amount": {
+    "cs": "50 mil. EUR v 1. uzávěrce · Level 1 do 100 tis. EUR (100 %) · Level 2 do 8 mil. EUR (35 %, veřejné zdroje max. 70 %)",
+    "en": "EUR 50 m in the 1st cut-off · Level 1 up to EUR 100 k (100 %) · Level 2 up to EUR 8 m (35 %, public funding max. 70 %)"
+   },
+   "help": {
+    "cs": "CSC/CNSC – kontrola způsobilosti, checklist dokladů, kontakt na DET; národní dofinancování Level 2 – CNSC jedná s MPO (NPS)",
+    "en": "CSC/CNSC – eligibility check, document checklist, DET contact; national top-up for Level 2 – CNSC in talks with MPO (NPS)"
+   },
+   "status": "Potvrzen",
+   "src": "https://eurocdp.eu/grant"
+  },
+  {
+   "id": "eic-acc-2027-1",
+   "prog": "eic",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": "2027-01-20",
+   "n": {
+    "cs": "EIC Accelerator 2027 – uzávěrka úplné žádosti 1/4 (Open + Challenges)",
+    "en": "EIC Accelerator 2027 – full application cut-off 1/4 (Open + Challenges)"
+   },
+   "who": {
+    "cs": "start-upy a MSP (krátká žádost průběžně)",
+    "en": "start-ups and SMEs (short application any time)"
+   },
+   "amount": {
+    "cs": "Open 428 mil. EUR · Challenges 150 mil. EUR · grant do 2,5 mil. EUR + investice",
+    "en": "Open EUR 428 m · Challenges EUR 150 m · grant up to EUR 2.5 m + investment"
+   },
+   "help": {
+    "cs": "CSC/CNSC – konzultace; TA ČR SIGMA DC1 (plug-in pro Seal of Excellence)",
+    "en": "CSC/CNSC – advice; TA ČR SIGMA DC1 (plug-in for Seal of Excellence)"
+   },
+   "status": "Potvrzen",
+   "src": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+  },
+  {
+   "id": "chipsju-2027-upcoming",
+   "prog": "chipsju",
+   "kind": "info",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "Chips JU – výzvy 2027 (pracovní program 2027)",
+    "en": "Chips JU – 2027 calls (work programme 2027)"
+   },
+   "who": {
+    "cs": "stav 1. 12. 2026: stránka Chips JU neuvádí žádné plánované výzvy",
+    "en": "as of 1 Dec 2026 the Chips JU page lists no planned calls"
+   },
+   "amount": {
+    "cs": "–",
+    "en": "–"
+   },
+   "help": {
+    "cs": "CSC – sledování pracovního programu",
+    "en": "CSC – work-programme watch"
+   },
+   "status": "Ověřit",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "eurocdp-grant-next",
+   "prog": "eurocdp",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "EuroCDP Grant – další uzávěrky 2027 (nejméně 4 ročně; data zveřejní EuroCDP)",
+    "en": "EuroCDP Grant – further 2027 cut-offs (at least 4 a year; dates to be published by EuroCDP)"
+   },
+   "who": {
+    "cs": "fabless MSP; projekty Level 2 s národním dofinancováním reálně od 2. pol. 2027",
+    "en": "fabless SMEs; Level 2 projects with a national top-up realistically from H2 2027"
+   },
+   "amount": {
+    "cs": "poslední hodnocení milníku 28. 2. 2029, konec akce 31. 8. 2029",
+    "en": "last milestone evaluation 28 Feb 2029, end of action 31 Aug 2029"
+   },
+   "help": {
+    "cs": "CSC/CNSC – „EuroCDP Grant readiness“ pro české MSP",
+    "en": "CSC/CNSC – “EuroCDP Grant readiness” for Czech SMEs"
+   },
+   "status": "Průběžně",
+   "src": "https://eurocdp.eu/grant"
+  },
+  {
+   "id": "ted-chipsju-tenders",
+   "prog": "ted",
+   "kind": "tender",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "TED – zakázky pilotních linek Chips JU (zařízení, metrologie, infrastruktura)",
+    "en": "TED – Chips JU pilot-line procurements (equipment, metrology, infrastructure)"
+   },
+   "who": {
+    "cs": "dodavatelé zařízení a služeb; 81 oznámení s textem „Chips JU“ (54 soutěží; SAL 40 aktivních) – stav 17. 11. 2026",
+    "en": "equipment and service suppliers; 81 notices mentioning “Chips JU” (54 competitions; SAL 40 active) – as of 17 Nov 2026"
+   },
+   "amount": {
+    "cs": "průběžně; aktivní oznámení viz TED (fulltext „Chips JU“)",
+    "en": "rolling; active notices on TED (full-text “Chips JU”)"
+   },
+   "help": {
+    "cs": "CNSC – tender radar pilotních linek a matice linka × dodavatel (týdenní přehled v přípravě)",
+    "en": "CNSC – pilot-line tender radar and line × supplier matrix (weekly digest in preparation)"
+   },
+   "status": "Průběžně",
+   "src": "https://ted.europa.eu/en/search/result?FT=%22Chips%20JU%22&search-scope=ACTIVE"
+  }
+ ],
+ "calendar": [
+  {
+   "n": "EFECS 2026",
+   "d": "2026-12-02",
+   "end": "2026-12-03",
+   "when": "2.–3. 12. 2026",
+   "where": "Helsinki, FI",
+   "scope": "EU",
+   "org": "Chips JU + AENEAS/EPoSS/INSIDE",
+   "type": "conference",
+   "topic": {
+    "cs": "ECS komunita, program Chips JU",
+    "en": "ECS community, Chips JU programme"
+   },
+   "status": "Potvrzen",
+   "src": "https://efecs.eu/"
+  },
+  {
+   "n": "Chips Think Tank #10 – China's Semiconductor Rise",
+   "d": "2026-12-17",
+   "when": "17. 12. 2026",
+   "where": "online",
+   "scope": "World",
+   "org": "Blumorpho",
+   "type": "webinar",
+   "topic": {
+    "cs": "Geopolitika, Čína",
+    "en": "Geopolitics, China"
+   },
+   "status": "Potvrzen",
+   "src": ""
+  },
+  {
+   "n": "Photonics West 2027",
+   "d": "2027-01-15",
+   "when": "leden 2027",
+   "where": "San Francisco, USA",
+   "scope": "World",
+   "org": "SPIE",
+   "type": "fair",
+   "topic": {
+    "cs": "Fotonika",
+    "en": "Photonics"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  }
+ ],
+ "sources": {
+  "VDL Enabling Technologies Group (VDL ETG)": "vdletg.com",
+  "Axelera AI B.V.": "axelera.ai",
+  "Qblox B.V.": "qblox.com",
+  "Nexperia B.V.": "nexperia.com",
+  "NXP Semiconductors N.V.": "nxp.com",
+  "Innatera Nanosystems B.V.": "innatera.com",
+  "Bruco Integrated Circuits B.V.": "bruco-ic.com",
+  "Nobleo Technology": "nobleo-technology.nl",
+  "ICT Group": "ict.eu",
+  "TOPIC Embedded Systems": "topic.nl",
+  "Orange Quantum Systems B.V. (OrangeQS)": "orangeqs.com",
+  "ASM International N.V.": "asm.com",
+  "BE Semiconductor Industries N.V. (Besi)": "besi.com",
+  "IMS (Integrated Mechanization Solutions)": "ims-nl.com",
+  "ITEC B.V.": "itecequipment.com",
+  "Nearfield Instruments B.V.": "nearfieldinstruments.com",
+  "Thermo Fisher Scientific (Eindhoven)": "thermofisher.com",
+  "Frencken Europe B.V.": "frenckengroup.com",
+  "Mecal High-Tech / Systems": "mecal-hts.com",
+  "LouwersHanique": "louwershanique.com",
+  "Settels Savenije Group of Companies": "sttls.nl",
+  "Valk Welding": "valkwelding.com",
+  "Signify N.V. (Novio Tech Campus Nijmegen)": "signify.com",
+  "QuiX Quantum B.V.": "quixquantum.com",
+  "SMART Photonics B.V.": "smartphotonics.nl",
+  "QuTech (TU Delft & TNO)": "qutech.nl",
+  "Eindhoven University of Technology (TU/e – Casimir Institute)": "tue.nl",
+  "Brainport Development N.V.": "brainporteindhoven.com"
+ }
+}

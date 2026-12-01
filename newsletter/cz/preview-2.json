@@ -1,0 +1,1423 @@
+{
+ "radar": "cz",
+ "edition": "preview 2",
+ "updated": "2026-12-01",
+ "period_days": 31,
+ "radar_url": "https://smarterinstruments.github.io/cz/",
+ "top": [
+  {
+   "id": "cz-preview-2-007",
+   "radar": "cz",
+   "date": "2026-11-30",
+   "block": "invest",
+   "org": "IT4Innovations National Supercomputing Center (VŠB-TUO)",
+   "orgs": [
+    "IT4Innovations National Supercomputing Center (VŠB-TUO)"
+   ],
+   "country": "CZ",
+   "seg": "ecosystem",
+   "url": "https://www.linkedin.com/company/it4innovations/posts/",
+   "source_kind": "linkedin",
+   "source_name": "LinkedIn",
+   "score": 12,
+   "top": true,
+   "lang": {
+    "cs": "IT4Innovations will host CLARA, a CZK 225 m supercomputer for AI research, large scientific datasets and simulations, by June 2027 as part of the international CLARA Center combining supercomputing, AI and quantum technologies.",
+    "en": "IT4Innovations will host CLARA, a CZK 225 m supercomputer for AI research, large scientific datasets and simulations, by June 2027 as part of the international CLARA Center combining supercomputing, AI and quantum technologies.",
+    "de": "IT4Innovations will host CLARA, a CZK 225 m supercomputer for AI research, large scientific datasets and simulations, by June 2027 as part of the international CLARA Center combining supercomputing, AI and quantum technologies."
+   }
+  },
+  {
+   "id": "cz-preview-2-036",
+   "radar": "cz",
+   "date": "2026-11-24",
+   "block": "partner",
+   "org": "MIRAI INTEX s.r.o.",
+   "orgs": [
+    "MIRAI INTEX s.r.o."
+   ],
+   "country": "CZ",
+   "seg": "subsystems",
+   "url": "https://www.linkedin.com/company/mirai-intex/posts/",
+   "source_kind": "linkedin",
+   "source_name": "LinkedIn",
+   "score": 8,
+   "top": true,
+   "lang": {
+    "cs": "MIRAI INTEX air-cycle refrigeration (air as refrigerant) was integrated into the HOF FTU blood-plasma freezer developed with HOF Sonderanlagenbau and Refolution Industriekälte in Germany.",
+    "en": "MIRAI INTEX air-cycle refrigeration (air as refrigerant) was integrated into the HOF FTU blood-plasma freezer developed with HOF Sonderanlagenbau and Refolution Industriekälte in Germany.",
+    "de": "MIRAI INTEX air-cycle refrigeration (air as refrigerant) was integrated into the HOF FTU blood-plasma freezer developed with HOF Sonderanlagenbau and Refolution Industriekälte in Germany."
+   }
+  },
+  {
+   "id": "cz-preview-2-038",
+   "radar": "cz",
+   "date": "2026-11-24",
+   "block": "partner",
+   "org": "Palacký University Olomouc (UP)",
+   "orgs": [
+    "Palacký University Olomouc (UP)"
+   ],
+   "country": "CZ",
+   "seg": "ecosystem",
+   "url": "https://www.linkedin.com/school/univerzita-palack%C3%A9ho-v-olomouci/posts/",
+   "source_kind": "linkedin",
+   "source_name": "LinkedIn",
+   "score": 8,
+   "top": true,
+   "lang": {
+    "cs": "Palacký University Olomouc was chosen by the partner rectors to coordinate the Aurora European university alliance for the 2027–2029 project period.",
+    "en": "Palacký University Olomouc was chosen by the partner rectors to coordinate the Aurora European university alliance for the 2027–2029 project period.",
+    "de": "Palacký University Olomouc was chosen by the partner rectors to coordinate the Aurora European university alliance for the 2027–2029 project period."
+   }
+  },
+  {
+   "id": "cz-preview-2-020",
+   "radar": "cz",
+   "date": "2026-11-26",
+   "block": "partner",
+   "org": "onsemi Czech Republic, s.r.o. (Rožnov)",
+   "orgs": [
+    "onsemi Czech Republic, s.r.o. (Rožnov)",
+    "VSB – Technical University of Ostrava (VŠB-TUO)"
+   ],
+   "country": "CZ",
+   "seg": "fab",
+   "url": "https://www.linkedin.com/showcase/onsemi-czechia/posts/",
+   "source_kind": "linkedin",
+   "source_name": "LinkedIn",
+   "score": 8,
+   "top": true,
+   "lang": {
+    "cs": "onsemi Czechia highlighted its partnership with VSB – Technical University of Ostrava, whose new Semiconductor Section links materials science and electronics expertise across the university for joint education, research and innovation in semiconductors.",
+    "en": "onsemi Czechia highlighted its partnership with VSB – Technical University of Ostrava, whose new Semiconductor Section links materials science and electronics expertise across the university for joint education, research and innovation in semiconductors.",
+    "de": "onsemi Czechia highlighted its partnership with VSB – Technical University of Ostrava, whose new Semiconductor Section links materials science and electronics expertise across the university for joint education, research and innovation in semiconductors."
+   }
+  },
+  {
+   "id": "cz-preview-2-009",
+   "radar": "cz",
+   "date": "2026-11-28",
+   "block": "partner",
+   "org": "DynaNIC Semiconductor s.r.o.",
+   "orgs": [
+    "DynaNIC Semiconductor s.r.o."
+   ],
+   "country": "CZ",
+   "seg": "design",
+   "url": "https://www.linkedin.com/company/dynanic/posts/",
+   "source_kind": "linkedin",
+   "source_name": "LinkedIn",
+   "score": 8,
+   "top": true,
+   "lang": {
+    "cs": "DynaNIC presented with Brno University of Technology at the CHESS Technology Transfer Day in Brno: a hardware-accelerated post-quantum network encryptor developed at the university and brought into practice by DynaNIC, shown as an example of academia-to-industry transfer.",
+    "en": "DynaNIC presented with Brno University of Technology at the CHESS Technology Transfer Day in Brno: a hardware-accelerated post-quantum network encryptor developed at the university and brought into practice by DynaNIC, shown as an example of academia-to-industry transfer.",
+    "de": "DynaNIC presented with Brno University of Technology at the CHESS Technology Transfer Day in Brno: a hardware-accelerated post-quantum network encryptor developed at the university and brought into practice by DynaNIC, shown as an example of academia-to-industry transfer."
+   }
+  }
+ ],
+ "segments": {
+  "design": [
+   {
+    "id": "cz-preview-2-012",
+    "radar": "cz",
+    "date": "2026-11-27",
+    "block": "launch",
+    "org": "Tropic Square s.r.o.",
+    "orgs": [
+     "Tropic Square s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "design",
+    "url": "https://www.linkedin.com/company/tropic-square/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Tropic Square published a security advisory on an electromagnetic side-channel weakness of the TROPIC01 chip found in an internal audit with NinjaLab: the theoretical attack needs a decapsulated chip and months of effort and is fully mitigated by firmware 2.1.0.",
+     "en": "Tropic Square published a security advisory on an electromagnetic side-channel weakness of the TROPIC01 chip found in an internal audit with NinjaLab: the theoretical attack needs a decapsulated chip and months of effort and is fully mitigated by firmware 2.1.0.",
+     "de": "Tropic Square published a security advisory on an electromagnetic side-channel weakness of the TROPIC01 chip found in an internal audit with NinjaLab: the theoretical attack needs a decapsulated chip and months of effort and is fully mitigated by firmware 2.1.0."
+    }
+   },
+   {
+    "id": "cz-preview-2-031",
+    "radar": "cz",
+    "date": "2026-11-24",
+    "block": "event",
+    "org": "Tropic Square s.r.o.",
+    "orgs": [
+     "Tropic Square s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "design",
+    "url": "https://www.linkedin.com/company/tropic-square/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Tropic Square took TROPIC01 development kits and evaluation boards to SPS Nuremberg (24–26 November) to discuss hardware roots of trust for CRA-compliant designs.",
+     "en": "Tropic Square took TROPIC01 development kits and evaluation boards to SPS Nuremberg (24–26 November) to discuss hardware roots of trust for CRA-compliant designs.",
+     "de": "Tropic Square took TROPIC01 development kits and evaluation boards to SPS Nuremberg (24–26 November) to discuss hardware roots of trust for CRA-compliant designs."
+    }
+   },
+   {
+    "id": "cz-preview-2-024",
+    "radar": "cz",
+    "date": "2026-11-25",
+    "block": "event",
+    "org": "ASICentrum spol. s r.o. (EM Microelectronic)",
+    "orgs": [
+     "ASICentrum spol. s r.o. (EM Microelectronic)"
+    ],
+    "country": "CZ",
+    "seg": "design",
+    "url": "https://www.linkedin.com/company/asicentrum/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "ASICentrum presented a conference paper on integrating a Python validation framework into SystemVerilog UVM testbenches through DPI-C.",
+     "en": "ASICentrum presented a conference paper on integrating a Python validation framework into SystemVerilog UVM testbenches through DPI-C.",
+     "de": "ASICentrum presented a conference paper on integrating a Python validation framework into SystemVerilog UVM testbenches through DPI-C."
+    }
+   },
+   {
+    "id": "cz-preview-2-019",
+    "radar": "cz",
+    "date": "2026-11-26",
+    "block": "event",
+    "org": "Tropic Square s.r.o.",
+    "orgs": [
+     "Tropic Square s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "design",
+    "url": "https://www.linkedin.com/company/tropic-square/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Tropic Square presented TROPIC01 at a demo table of the PROTO ROBOT meetup in Brno (26 November) as a security chip protecting a robot's keys against physical tampering.",
+     "en": "Tropic Square presented TROPIC01 at a demo table of the PROTO ROBOT meetup in Brno (26 November) as a security chip protecting a robot's keys against physical tampering.",
+     "de": "Tropic Square presented TROPIC01 at a demo table of the PROTO ROBOT meetup in Brno (26 November) as a security chip protecting a robot's keys against physical tampering."
+    }
+   },
+   {
+    "id": "cz-preview-2-013",
+    "radar": "cz",
+    "date": "2026-11-27",
+    "block": "media",
+    "org": "Braiins Systems s.r.o.",
+    "orgs": [
+     "Braiins Systems s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "design",
+    "url": "https://www.linkedin.com/company/braiins/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Braiins published an FAQ on a Stratum V1 hashrate-hijacking attack on bitcoin miners, which it detected and traced together with other mining-industry teams; it is distinct from the fleet-management breach two weeks earlier.",
+     "en": "Braiins published an FAQ on a Stratum V1 hashrate-hijacking attack on bitcoin miners, which it detected and traced together with other mining-industry teams; it is distinct from the fleet-management breach two weeks earlier.",
+     "de": "Braiins published an FAQ on a Stratum V1 hashrate-hijacking attack on bitcoin miners, which it detected and traced together with other mining-industry teams; it is distinct from the fleet-management breach two weeks earlier."
+    }
+   }
+  ],
+  "software": [
+   {
+    "id": "cz-preview-2-032",
+    "radar": "cz",
+    "date": "2026-11-24",
+    "block": "award",
+    "org": "edhouse s.r.o.",
+    "orgs": [
+     "edhouse s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "software",
+    "url": "https://www.linkedin.com/company/edhouse-s-r-o-/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Edhouse took third place in the Fair Employer of the Zlín Region 2026 award (category 51–250 employees).",
+     "en": "Edhouse took third place in the Fair Employer of the Zlín Region 2026 award (category 51–250 employees).",
+     "de": "Edhouse took third place in the Fair Employer of the Zlín Region 2026 award (category 51–250 employees)."
+    }
+   },
+   {
+    "id": "cz-preview-2-081",
+    "radar": "cz",
+    "date": "2026-11-01",
+    "block": "launch",
+    "org": "Smarter Instruments s.r.o.",
+    "orgs": [
+     "Smarter Instruments s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "software",
+    "url": "https://smarterinstruments.github.io/CNSC-Radar/",
+    "source_kind": "press",
+    "source_name": "CNSC Radar",
+    "score": 6,
+    "top": false,
+    "lang": {
+     "cs": "Smarter Instruments released a new edition of the CNSC Member Activity Radar (W43/2026) with the public offer of products, services and training of all cluster members.",
+     "en": "Smarter Instruments released a new edition of the CNSC Member Activity Radar (W43/2026) with the public offer of products, services and training of all cluster members.",
+     "de": "Smarter Instruments released a new edition of the CNSC Member Activity Radar (W43/2026) with the public offer of products, services and training of all cluster members."
+    }
+   },
+   {
+    "id": "cz-preview-2-049",
+    "radar": "cz",
+    "date": "2026-11-17",
+    "block": "launch",
+    "org": "Mycroft Mind, a.s.",
+    "orgs": [
+     "Mycroft Mind, a.s."
+    ],
+    "country": "CZ",
+    "seg": "software",
+    "url": "https://www.linkedin.com/company/mycroftmind/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Mycroft Mind presented the VE MIND Energy Portfolio Simulator, built with VE SOLAR to support PV and battery-storage decisions from real operating data, for the first time in public at Bold Future in the Prague Congress Centre.",
+     "en": "Mycroft Mind presented the VE MIND Energy Portfolio Simulator, built with VE SOLAR to support PV and battery-storage decisions from real operating data, for the first time in public at Bold Future in the Prague Congress Centre.",
+     "de": "Mycroft Mind presented the VE MIND Energy Portfolio Simulator, built with VE SOLAR to support PV and battery-storage decisions from real operating data, for the first time in public at Bold Future in the Prague Congress Centre."
+    }
+   },
+   {
+    "id": "cz-preview-2-064",
+    "radar": "cz",
+    "date": "2026-11-10",
+    "block": "event",
+    "org": "edhouse s.r.o.",
+    "orgs": [
+     "edhouse s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "software",
+    "url": "https://www.linkedin.com/company/edhouse-s-r-o-/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn – edhouse",
+    "score": 2,
+    "top": false,
+    "lang": {
+     "cs": "edhouse presented at the 5th Brno Embedded AI Community meetup (AI Days, BUT Market Center) on neural networks on microcontrollers.",
+     "en": "edhouse presented at the 5th Brno Embedded AI Community meetup (AI Days, BUT Market Center) on neural networks on microcontrollers.",
+     "de": "edhouse presented at the 5th Brno Embedded AI Community meetup (AI Days, BUT Market Center) on neural networks on microcontrollers."
+    }
+   },
+   {
+    "id": "cz-preview-2-065",
+    "radar": "cz",
+    "date": "2026-11-10",
+    "block": "event",
+    "org": "TechSoft Engineering, spol. s r.o.",
+    "orgs": [
+     "TechSoft Engineering, spol. s r.o."
+    ],
+    "country": "CZ",
+    "seg": "software",
+    "url": "https://www.linkedin.com/company/techsoft-engineering-s.r.o/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 2,
+    "top": false,
+    "lang": {
+     "cs": "TechSoft Engineering ran a webinar on PCB signal-integrity analysis with Ansys SIwave; a webinar on Ansys simulation for rail vehicles followed on 25 November.",
+     "en": "TechSoft Engineering ran a webinar on PCB signal-integrity analysis with Ansys SIwave; a webinar on Ansys simulation for rail vehicles followed on 25 November.",
+     "de": "TechSoft Engineering ran a webinar on PCB signal-integrity analysis with Ansys SIwave; a webinar on Ansys simulation for rail vehicles followed on 25 November."
+    }
+   }
+  ],
+  "equipment": [
+   {
+    "id": "cz-preview-2-003",
+    "radar": "cz",
+    "date": "2026-11-30",
+    "block": "launch",
+    "org": "UNITES Systems a.s.",
+    "orgs": [
+     "UNITES Systems a.s."
+    ],
+    "country": "CZ",
+    "seg": "equipment",
+    "url": "https://www.linkedin.com/company/unites-systems-a-s-cz/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "UNITES Systems presented a realised in-line flasher-handler project (6TL AR302) that takes boards from the production line, programs the firmware without an operator and records every operation for full traceability.",
+     "en": "UNITES Systems presented a realised in-line flasher-handler project (6TL AR302) that takes boards from the production line, programs the firmware without an operator and records every operation for full traceability.",
+     "de": "UNITES Systems presented a realised in-line flasher-handler project (6TL AR302) that takes boards from the production line, programs the firmware without an operator and records every operation for full traceability."
+    }
+   },
+   {
+    "id": "cz-preview-2-080",
+    "radar": "cz",
+    "date": "2026-11-02",
+    "block": "partner",
+    "org": "UNITES Systems a.s.",
+    "orgs": [
+     "UNITES Systems a.s."
+    ],
+    "country": "CZ",
+    "seg": "equipment",
+    "url": "https://www.linkedin.com/company/unites-systems-a-s-cz/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn – UNITES Systems",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "UNITES Systems engineers completed advanced training on Test Research, Inc. in-circuit testers in Taiwan and visited TAITRONICS & AIoT Taiwan.",
+     "en": "UNITES Systems engineers completed advanced training on Test Research, Inc. in-circuit testers in Taiwan and visited TAITRONICS & AIoT Taiwan.",
+     "de": "UNITES Systems engineers completed advanced training on Test Research, Inc. in-circuit testers in Taiwan and visited TAITRONICS & AIoT Taiwan."
+    }
+   }
+  ],
+  "metrology": [
+   {
+    "id": "cz-preview-2-052",
+    "radar": "cz",
+    "date": "2026-11-17",
+    "block": "partner",
+    "org": "NenoVision s.r.o.",
+    "orgs": [
+     "NenoVision s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "metrology",
+    "url": "https://www.linkedin.com/company/nenovision/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 4,
+    "top": true,
+    "lang": {
+     "cs": "NenoVision tested LiteScope on JEOL FIB-SEM and SEM instruments at JEOL Asia in Singapore with its regional partner, a first step towards offering AFM-in-SEM on JEOL microscopes in Asia.",
+     "en": "NenoVision tested LiteScope on JEOL FIB-SEM and SEM instruments at JEOL Asia in Singapore with its regional partner, a first step towards offering AFM-in-SEM on JEOL microscopes in Asia.",
+     "de": "NenoVision tested LiteScope on JEOL FIB-SEM and SEM instruments at JEOL Asia in Singapore with its regional partner, a first step towards offering AFM-in-SEM on JEOL microscopes in Asia."
+    }
+   },
+   {
+    "id": "cz-preview-2-034",
+    "radar": "cz",
+    "date": "2026-11-24",
+    "block": "launch",
+    "org": "DELONG INSTRUMENTS a.s.",
+    "orgs": [
+     "DELONG INSTRUMENTS a.s."
+    ],
+    "country": "CZ",
+    "seg": "metrology",
+    "url": "https://www.linkedin.com/company/delong-instruments/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Delong Instruments demonstrated the newly automated STEM annular-dark-field mode of the LVEM 25E on fine precipitates in an aerospace Al-Cu-Li-Mg alloy.",
+     "en": "Delong Instruments demonstrated the newly automated STEM annular-dark-field mode of the LVEM 25E on fine precipitates in an aerospace Al-Cu-Li-Mg alloy.",
+     "de": "Delong Instruments demonstrated the newly automated STEM annular-dark-field mode of the LVEM 25E on fine precipitates in an aerospace Al-Cu-Li-Mg alloy."
+    }
+   },
+   {
+    "id": "cz-preview-2-001",
+    "radar": "cz",
+    "date": "2026-12-01",
+    "block": "launch",
+    "org": "TESCAN GROUP, a.s.",
+    "orgs": [
+     "TESCAN GROUP, a.s."
+    ],
+    "country": "CZ",
+    "seg": "metrology",
+    "url": "https://www.linkedin.com/company/tescan-group/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Tescan launched a cryo-EM solution for its TENSOR 4D-STEM instrument: stepwise cryo-3D electron diffraction combined with 4D-STEM mapping at each tilt angle extends diffraction analysis to beam-sensitive crystalline materials under cryogenic conditions.",
+     "en": "Tescan launched a cryo-EM solution for its TENSOR 4D-STEM instrument: stepwise cryo-3D electron diffraction combined with 4D-STEM mapping at each tilt angle extends diffraction analysis to beam-sensitive crystalline materials under cryogenic conditions.",
+     "de": "Tescan launched a cryo-EM solution for its TENSOR 4D-STEM instrument: stepwise cryo-3D electron diffraction combined with 4D-STEM mapping at each tilt angle extends diffraction analysis to beam-sensitive crystalline materials under cryogenic conditions."
+    }
+   },
+   {
+    "id": "cz-preview-2-070",
+    "radar": "cz",
+    "date": "2026-11-06",
+    "block": "award",
+    "org": "TESCAN GROUP, a.s.",
+    "orgs": [
+     "TESCAN GROUP, a.s."
+    ],
+    "country": "CZ",
+    "seg": "metrology",
+    "url": "https://www.linkedin.com/company/tescan-group/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn – Tescan Group",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "A Tescan PhD fellow at the University of Connecticut received the Best Student Presentation Award at IMAPS 2026 in Boston.",
+     "en": "A Tescan PhD fellow at the University of Connecticut received the Best Student Presentation Award at IMAPS 2026 in Boston.",
+     "de": "A Tescan PhD fellow at the University of Connecticut received the Best Student Presentation Award at IMAPS 2026 in Boston."
+    }
+   },
+   {
+    "id": "cz-preview-2-026",
+    "radar": "cz",
+    "date": "2026-11-25",
+    "block": "event",
+    "org": "TESCAN GROUP, a.s.",
+    "orgs": [
+     "TESCAN GROUP, a.s."
+    ],
+    "country": "CZ",
+    "seg": "metrology",
+    "url": "https://www.linkedin.com/company/tescan-group/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn – Tescan Group",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Tescan held an online webinar \"Materials Science Core Facility: How CEITEC Nano Serves Research Needs\".",
+     "en": "Tescan held an online webinar \"Materials Science Core Facility: How CEITEC Nano Serves Research Needs\".",
+     "de": "Tescan held an online webinar \"Materials Science Core Facility: How CEITEC Nano Serves Research Needs\"."
+    }
+   }
+  ],
+  "subsystems": [
+   {
+    "id": "cz-preview-2-004",
+    "radar": "cz",
+    "date": "2026-11-30",
+    "block": "award",
+    "org": "CRYTUR, spol. s r.o.",
+    "orgs": [
+     "CRYTUR, spol. s r.o."
+    ],
+    "country": "CZ",
+    "seg": "subsystems",
+    "url": "https://www.linkedin.com/company/crytur-spol-s-r-o-/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Research combining Crytur detector technology with in-situ electron-microscope observation of bronze transformations at high temperature, carried out with the Institute of Scientific Instruments of the CAS, won an award in the International Metallographic Contest 2026.",
+     "en": "Research combining Crytur detector technology with in-situ electron-microscope observation of bronze transformations at high temperature, carried out with the Institute of Scientific Instruments of the CAS, won an award in the International Metallographic Contest 2026.",
+     "de": "Research combining Crytur detector technology with in-situ electron-microscope observation of bronze transformations at high temperature, carried out with the Institute of Scientific Instruments of the CAS, won an award in the International Metallographic Contest 2026."
+    }
+   },
+   {
+    "id": "cz-preview-2-035",
+    "radar": "cz",
+    "date": "2026-11-24",
+    "block": "event",
+    "org": "Streicher, spol. s r.o. Plzeň",
+    "orgs": [
+     "Streicher, spol. s r.o. Plzeň"
+    ],
+    "country": "CZ",
+    "seg": "subsystems",
+    "url": "https://www.linkedin.com/company/streicher-spol-s-r-o-plze%C5%88/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Streicher summed up a November of trade fairs: SEMICON Europa in Munich, Pragovac in Prague, Space Tech Expo Europe in Bremen and the Precision Fair in 's-Hertogenbosch.",
+     "en": "Streicher summed up a November of trade fairs: SEMICON Europa in Munich, Pragovac in Prague, Space Tech Expo Europe in Bremen and the Precision Fair in 's-Hertogenbosch.",
+     "de": "Streicher summed up a November of trade fairs: SEMICON Europa in Munich, Pragovac in Prague, Space Tech Expo Europe in Bremen and the Precision Fair in 's-Hertogenbosch."
+    }
+   },
+   {
+    "id": "cz-preview-2-027",
+    "radar": "cz",
+    "date": "2026-11-25",
+    "block": "event",
+    "org": "HiLASE Centre (Institute of Physics, Czech Academy of Sciences)",
+    "orgs": [
+     "HiLASE Centre (Institute of Physics, Czech Academy of Sciences)"
+    ],
+    "country": "CZ",
+    "seg": "subsystems",
+    "url": "https://www.linkedin.com/company/hilase-centre/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "The LASER-PRO Excellence Hub coordinated by HiLASE contributed to the 23rd Czech Days for European Research (CZEDER) with a review of 15 years of HiLASE and the role of cohesion funding in building research infrastructure.",
+     "en": "The LASER-PRO Excellence Hub coordinated by HiLASE contributed to the 23rd Czech Days for European Research (CZEDER) with a review of 15 years of HiLASE and the role of cohesion funding in building research infrastructure.",
+     "de": "The LASER-PRO Excellence Hub coordinated by HiLASE contributed to the 23rd Czech Days for European Research (CZEDER) with a review of 15 years of HiLASE and the role of cohesion funding in building research infrastructure."
+    }
+   },
+   {
+    "id": "cz-preview-2-022",
+    "radar": "cz",
+    "date": "2026-11-26",
+    "block": "event",
+    "org": "HiLASE Centre (Institute of Physics, Czech Academy of Sciences)",
+    "orgs": [
+     "HiLASE Centre (Institute of Physics, Czech Academy of Sciences)"
+    ],
+    "country": "CZ",
+    "seg": "subsystems",
+    "url": "https://www.linkedin.com/company/hilase-centre/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "HiLASE hosted a delegation of Luxembourg's space sector in Dolní Břežany to discuss space laser technologies: debris removal, optical communications and optical systems for space applications.",
+     "en": "HiLASE hosted a delegation of Luxembourg's space sector in Dolní Břežany to discuss space laser technologies: debris removal, optical communications and optical systems for space applications.",
+     "de": "HiLASE hosted a delegation of Luxembourg's space sector in Dolní Břežany to discuss space laser technologies: debris removal, optical communications and optical systems for space applications."
+    }
+   },
+   {
+    "id": "cz-preview-2-075",
+    "radar": "cz",
+    "date": "2026-11-05",
+    "block": "event",
+    "org": "HiLASE Centre (Institute of Physics, Czech Academy of Sciences)",
+    "orgs": [
+     "HiLASE Centre (Institute of Physics, Czech Academy of Sciences)"
+    ],
+    "country": "CZ",
+    "seg": "subsystems",
+    "url": "https://www.linkedin.com/company/hilase-centre/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 2,
+    "top": false,
+    "lang": {
+     "cs": "During Czech Space Week HiLASE discussed the OMLET project and next steps for laser technologies in space with the European Space Agency.",
+     "en": "During Czech Space Week HiLASE discussed the OMLET project and next steps for laser technologies in space with the European Space Agency.",
+     "de": "During Czech Space Week HiLASE discussed the OMLET project and next steps for laser technologies in space with the European Space Agency."
+    }
+   }
+  ],
+  "materials": [
+   {
+    "id": "cz-preview-2-005",
+    "radar": "cz",
+    "date": "2026-11-30",
+    "block": "project",
+    "org": "UJP PRAHA a.s.",
+    "orgs": [
+     "UJP PRAHA a.s."
+    ],
+    "country": "CZ",
+    "seg": "materials",
+    "url": "https://www.linkedin.com/company/ujp/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 12,
+    "top": false,
+    "lang": {
+     "cs": "UJP PRAHA serviced its TERASIX radiotherapy unit at the Dharmais National Cancer Hospital in Jakarta three years after installation, together with its Indonesian partner.",
+     "en": "UJP PRAHA serviced its TERASIX radiotherapy unit at the Dharmais National Cancer Hospital in Jakarta three years after installation, together with its Indonesian partner.",
+     "de": "UJP PRAHA serviced its TERASIX radiotherapy unit at the Dharmais National Cancer Hospital in Jakarta three years after installation, together with its Indonesian partner."
+    }
+   },
+   {
+    "id": "cz-preview-2-015",
+    "radar": "cz",
+    "date": "2026-11-27",
+    "block": "event",
+    "org": "UJP PRAHA a.s.",
+    "orgs": [
+     "UJP PRAHA a.s."
+    ],
+    "country": "CZ",
+    "seg": "materials",
+    "url": "https://www.linkedin.com/company/ujp/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "UJP PRAHA hosted the international space-nuclear community of the ANTS 2026 conference at its facilities and presented its technologies for nuclear energy in space applications.",
+     "en": "UJP PRAHA hosted the international space-nuclear community of the ANTS 2026 conference at its facilities and presented its technologies for nuclear energy in space applications.",
+     "de": "UJP PRAHA hosted the international space-nuclear community of the ANTS 2026 conference at its facilities and presented its technologies for nuclear energy in space applications."
+    }
+   },
+   {
+    "id": "cz-preview-2-042",
+    "radar": "cz",
+    "date": "2026-11-22",
+    "block": "event",
+    "org": "UJP PRAHA a.s.",
+    "orgs": [
+     "UJP PRAHA a.s."
+    ],
+    "country": "CZ",
+    "seg": "materials",
+    "url": "https://www.linkedin.com/company/ujp/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn – UJP",
+    "score": 2,
+    "top": false,
+    "lang": {
+     "cs": "UJP PRAHA partnered the ANTS 2026 conference on nuclear technologies for space in Prague (22–25 November, ENS and ESA).",
+     "en": "UJP PRAHA partnered the ANTS 2026 conference on nuclear technologies for space in Prague (22–25 November, ENS and ESA).",
+     "de": "UJP PRAHA partnered the ANTS 2026 conference on nuclear technologies for space in Prague (22–25 November, ENS and ESA)."
+    }
+   }
+  ],
+  "fab": [
+   {
+    "id": "cz-preview-2-069",
+    "radar": "cz",
+    "date": "2026-11-06",
+    "block": "invest",
+    "org": "onsemi Czech Republic, s.r.o. (Rožnov)",
+    "orgs": [
+     "onsemi Czech Republic, s.r.o. (Rožnov)"
+    ],
+    "country": "CZ",
+    "seg": "fab",
+    "url": "https://www.onsemi.com/company/newsroom/news-and-insights/onsemi-and-czech-ministry-of-industry-and-trade-agree-to-conclude-sic-expansion-project-reaffirm-partnership",
+    "source_kind": "press",
+    "source_name": "onsemi newsroom",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "onsemi and the Czech Ministry of Industry and Trade agreed to conclude the project to expand silicon-carbide production at the Rožnov site (up to USD 2 bn, announced June 2024); existing Si and SiC manufacturing continues and onsemi expects continued investment and hiring in Rožnov and Brno.",
+     "en": "onsemi and the Czech Ministry of Industry and Trade agreed to conclude the project to expand silicon-carbide production at the Rožnov site (up to USD 2 bn, announced June 2024); existing Si and SiC manufacturing continues and onsemi expects continued investment and hiring in Rožnov and Brno.",
+     "de": "onsemi and the Czech Ministry of Industry and Trade agreed to conclude the project to expand silicon-carbide production at the Rožnov site (up to USD 2 bn, announced June 2024); existing Si and SiC manufacturing continues and onsemi expects continued investment and hiring in Rožnov and Brno."
+    }
+   },
+   {
+    "id": "cz-preview-2-082",
+    "radar": "cz",
+    "date": "2026-11-01",
+    "block": "project",
+    "org": "Advacam s.r.o.",
+    "orgs": [
+     "Advacam s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "fab",
+    "url": "https://www.linkedin.com/company/widepix-s-r-o-/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn – Advacam",
+    "score": 6,
+    "top": false,
+    "lang": {
+     "cs": "Advacam's detector technology is part of the space-radiation measurements on the Artemis II lunar mission, as featured in Czech media.",
+     "en": "Advacam's detector technology is part of the space-radiation measurements on the Artemis II lunar mission, as featured in Czech media.",
+     "de": "Advacam's detector technology is part of the space-radiation measurements on the Artemis II lunar mission, as featured in Czech media."
+    }
+   },
+   {
+    "id": "cz-preview-2-050",
+    "radar": "cz",
+    "date": "2026-11-17",
+    "block": "project",
+    "org": "onsemi Czech Republic, s.r.o. (Rožnov)",
+    "orgs": [
+     "onsemi Czech Republic, s.r.o. (Rožnov)"
+    ],
+    "country": "CZ",
+    "seg": "fab",
+    "url": "https://www.linkedin.com/showcase/onsemi-czechia/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 6,
+    "top": false,
+    "lang": {
+     "cs": "onsemi Czechia cooperates with 19 secondary schools and 11 universities in Czechia and abroad: lectures by its experts, internships and supervision of bachelor and master theses.",
+     "en": "onsemi Czechia cooperates with 19 secondary schools and 11 universities in Czechia and abroad: lectures by its experts, internships and supervision of bachelor and master theses.",
+     "de": "onsemi Czechia cooperates with 19 secondary schools and 11 universities in Czechia and abroad: lectures by its experts, internships and supervision of bachelor and master theses."
+    }
+   },
+   {
+    "id": "cz-preview-2-077",
+    "radar": "cz",
+    "date": "2026-11-04",
+    "block": "partner",
+    "org": "Advacam s.r.o.",
+    "orgs": [
+     "Advacam s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "fab",
+    "url": "https://www.linkedin.com/company/widepix-s-r-o-/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn – Advacam",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Advacam's sister company ADVASPACE Radiation Data signed a memorandum of understanding with the satellite maker Spacemanic during Czech Space Week on particle-detector payloads.",
+     "en": "Advacam's sister company ADVASPACE Radiation Data signed a memorandum of understanding with the satellite maker Spacemanic during Czech Space Week on particle-detector payloads.",
+     "de": "Advacam's sister company ADVASPACE Radiation Data signed a memorandum of understanding with the satellite maker Spacemanic during Czech Space Week on particle-detector payloads."
+    }
+   },
+   {
+    "id": "cz-preview-2-074",
+    "radar": "cz",
+    "date": "2026-11-05",
+    "block": "partner",
+    "org": "Advacam s.r.o.",
+    "orgs": [
+     "Advacam s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "fab",
+    "url": "https://www.linkedin.com/company/widepix-s-r-o-/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "ADVACAM's sister company ADVASPACE signed a memorandum of understanding with Spacemanic during Czech Space Week to combine its particle-detection technology with Spacemanic's nanosatellite platforms.",
+     "en": "ADVACAM's sister company ADVASPACE signed a memorandum of understanding with Spacemanic during Czech Space Week to combine its particle-detection technology with Spacemanic's nanosatellite platforms.",
+     "de": "ADVACAM's sister company ADVASPACE signed a memorandum of understanding with Spacemanic during Czech Space Week to combine its particle-detection technology with Spacemanic's nanosatellite platforms."
+    }
+   }
+  ],
+  "distribution": [
+   {
+    "id": "cz-preview-2-037",
+    "radar": "cz",
+    "date": "2026-11-24",
+    "block": "launch",
+    "org": "H TEST a.s.",
+    "orgs": [
+     "H TEST a.s."
+    ],
+    "country": "CZ",
+    "seg": "distribution",
+    "url": "https://www.linkedin.com/company/h-test/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "H TEST introduced the Keysight XR3 oscilloscopes to the Czech market: 1U units with 4 analogue and 16 digital channels, 14-bit converters, up to 1 GHz bandwidth and 3.2 GSa/s, for measurement systems with hundreds of synchronised channels.",
+     "en": "H TEST introduced the Keysight XR3 oscilloscopes to the Czech market: 1U units with 4 analogue and 16 digital channels, 14-bit converters, up to 1 GHz bandwidth and 3.2 GSa/s, for measurement systems with hundreds of synchronised channels.",
+     "de": "H TEST introduced the Keysight XR3 oscilloscopes to the Czech market: 1U units with 4 analogue and 16 digital channels, 14-bit converters, up to 1 GHz bandwidth and 3.2 GSa/s, for measurement systems with hundreds of synchronised channels."
+    }
+   }
+  ],
+  "downstream": [
+   {
+    "id": "cz-preview-2-025",
+    "radar": "cz",
+    "date": "2026-11-25",
+    "block": "project",
+    "org": "ESC Aerospace s.r.o.",
+    "orgs": [
+     "ESC Aerospace s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "downstream",
+    "url": "https://www.linkedin.com/company/esc-aerospace/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 12,
+    "top": false,
+    "lang": {
+     "cs": "ESC Aerospace is commissioning the motor EGSE it developed for the Space Rider programme, including connection and testing of flight stepper motors.",
+     "en": "ESC Aerospace is commissioning the motor EGSE it developed for the Space Rider programme, including connection and testing of flight stepper motors.",
+     "de": "ESC Aerospace is commissioning the motor EGSE it developed for the Space Rider programme, including connection and testing of flight stepper motors."
+    }
+   },
+   {
+    "id": "cz-preview-2-028",
+    "radar": "cz",
+    "date": "2026-11-25",
+    "block": "award",
+    "org": "Foxconn CZ s.r.o.",
+    "orgs": [
+     "Foxconn CZ s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "downstream",
+    "url": "https://www.linkedin.com/company/foxconn_czech/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Foxconn was again voted the most desired employer of 2026 by students in the Pardubice Region.",
+     "en": "Foxconn was again voted the most desired employer of 2026 by students in the Pardubice Region.",
+     "de": "Foxconn was again voted the most desired employer of 2026 by students in the Pardubice Region."
+    }
+   },
+   {
+    "id": "cz-preview-2-043",
+    "radar": "cz",
+    "date": "2026-11-20",
+    "block": "event",
+    "org": "ESC Aerospace s.r.o.",
+    "orgs": [
+     "ESC Aerospace s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "downstream",
+    "url": "https://www.linkedin.com/company/esc-aerospace/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 2,
+    "top": false,
+    "lang": {
+     "cs": "ESC Aerospace exhibited at the Czech national booth at Space Tech Expo Europe in Bremen (18–20 November), organised with the Czech Space Alliance.",
+     "en": "ESC Aerospace exhibited at the Czech national booth at Space Tech Expo Europe in Bremen (18–20 November), organised with the Czech Space Alliance.",
+     "de": "ESC Aerospace exhibited at the Czech national booth at Space Tech Expo Europe in Bremen (18–20 November), organised with the Czech Space Alliance."
+    }
+   }
+  ],
+  "ecosystem": [
+   {
+    "id": "cz-preview-2-006",
+    "radar": "cz",
+    "date": "2026-11-30",
+    "block": "project",
+    "org": "Technical University of Liberec (TUL)",
+    "orgs": [
+     "Technical University of Liberec (TUL)"
+    ],
+    "country": "CZ",
+    "seg": "ecosystem",
+    "url": "https://www.linkedin.com/school/technical-university-of-liberec/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 12,
+    "top": false,
+    "lang": {
+     "cs": "Researchers of CXI TUL and the Faculty of Mechanical Engineering of the Technical University of Liberec developed, with the company Kovo Staněk, a new approach to industrial blasting and surface treatment.",
+     "en": "Researchers of CXI TUL and the Faculty of Mechanical Engineering of the Technical University of Liberec developed, with the company Kovo Staněk, a new approach to industrial blasting and surface treatment.",
+     "de": "Researchers of CXI TUL and the Faculty of Mechanical Engineering of the Technical University of Liberec developed, with the company Kovo Staněk, a new approach to industrial blasting and surface treatment."
+    }
+   },
+   {
+    "id": "cz-preview-2-072",
+    "radar": "cz",
+    "date": "2026-11-06",
+    "block": "invest",
+    "org": "Ministry of Industry and Trade of the Czech Republic (MPO)",
+    "orgs": [
+     "Ministry of Industry and Trade of the Czech Republic (MPO)"
+    ],
+    "country": "CZ",
+    "seg": "ecosystem",
+    "url": "https://semiconductor-today.com/news_items/2026/nov/onsemi-091126.shtml",
+    "source_kind": "press",
+    "source_name": "Semiconductor Today",
+    "score": 9,
+    "top": false,
+    "lang": {
+     "cs": "The Ministry confirmed with onsemi that the planned SiC expansion in Rožnov (EUR 450 m state aid approved by the Commission in November 2025) will not proceed; the Ministry stressed that existing production continues and that onsemi keeps developing R&D in Czechia.",
+     "en": "The Ministry confirmed with onsemi that the planned SiC expansion in Rožnov (EUR 450 m state aid approved by the Commission in November 2025) will not proceed; the Ministry stressed that existing production continues and that onsemi keeps developing R&D in Czechia.",
+     "de": "The Ministry confirmed with onsemi that the planned SiC expansion in Rožnov (EUR 450 m state aid approved by the Commission in November 2025) will not proceed; the Ministry stressed that existing production continues and that onsemi keeps developing R&D in Czechia."
+    }
+   },
+   {
+    "id": "cz-preview-2-039",
+    "radar": "cz",
+    "date": "2026-11-24",
+    "block": "award",
+    "org": "Institute of Physics of the Czech Academy of Sciences (FZU)",
+    "orgs": [
+     "Institute of Physics of the Czech Academy of Sciences (FZU)"
+    ],
+    "country": "CZ",
+    "seg": "ecosystem",
+    "url": "https://www.linkedin.com/company/institute-of-physics-of-the-czech-academy-of-sciences/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "An FZU physicist was included in Clarivate's Highly Cited Researchers 2026 list for the fifth time.",
+     "en": "An FZU physicist was included in Clarivate's Highly Cited Researchers 2026 list for the fifth time.",
+     "de": "An FZU physicist was included in Clarivate's Highly Cited Researchers 2026 list for the fifth time."
+    }
+   },
+   {
+    "id": "cz-preview-2-040",
+    "radar": "cz",
+    "date": "2026-11-24",
+    "block": "launch",
+    "org": "AMIRES s.r.o.",
+    "orgs": [
+     "AMIRES s.r.o."
+    ],
+    "country": "CZ",
+    "seg": "ecosystem",
+    "url": "https://www.linkedin.com/company/amires-s-rl/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "PIXEurope services opened: with the PIXEurope Gateway, companies, SMEs and start-ups get a single entry point to the photonic pilot line – consultancy, collaborative R&D, prototyping and multi-project-wafer runs and training (AMIRES is a PIXEurope partner).",
+     "en": "PIXEurope services opened: with the PIXEurope Gateway, companies, SMEs and start-ups get a single entry point to the photonic pilot line – consultancy, collaborative R&D, prototyping and multi-project-wafer runs and training (AMIRES is a PIXEurope partner).",
+     "de": "PIXEurope services opened: with the PIXEurope Gateway, companies, SMEs and start-ups get a single entry point to the photonic pilot line – consultancy, collaborative R&D, prototyping and multi-project-wafer runs and training (AMIRES is a PIXEurope partner)."
+    }
+   },
+   {
+    "id": "cz-preview-2-029",
+    "radar": "cz",
+    "date": "2026-11-25",
+    "block": "award",
+    "org": "Palacký University Olomouc (UP)",
+    "orgs": [
+     "Palacký University Olomouc (UP)"
+    ],
+    "country": "CZ",
+    "seg": "ecosystem",
+    "url": "https://www.linkedin.com/school/univerzita-palack%C3%A9ho-v-olomouci/posts/",
+    "source_kind": "linkedin",
+    "source_name": "LinkedIn",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Palacký University Olomouc ranked 22nd of 155 universities in the first THE Central & Eastern Europe Spotlight 2026 ranking.",
+     "en": "Palacký University Olomouc ranked 22nd of 155 universities in the first THE Central & Eastern Europe Spotlight 2026 ranking.",
+     "de": "Palacký University Olomouc ranked 22nd of 155 universities in the first THE Central & Eastern Europe Spotlight 2026 ranking."
+    }
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "chipsju-ai1-sg-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-01",
+   "n": {
+    "cs": "Chips JU – AI chip demonstrators (DIGITAL-JU-CHIPS-2026-AI1-SG)",
+    "en": "Chips JU – AI chip demonstrators (DIGITAL-JU-CHIPS-2026-AI1-SG)"
+   },
+   "who": {
+    "cs": "konsorcia (Digital Europe, jednoduchý grant)",
+    "en": "consortia (Digital Europe, simple grant)"
+   },
+   "amount": {
+    "cs": "10 mil. EUR",
+    "en": "EUR 10 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "chipsju-ai-gfp-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-01",
+   "n": {
+    "cs": "Chips JU – AI compute evaluation & deployment platform (DIGITAL-JU-CHIPS-2026-AI-GfP)",
+    "en": "Chips JU – AI compute evaluation & deployment platform (DIGITAL-JU-CHIPS-2026-AI-GfP)"
+   },
+   "who": {
+    "cs": "konsorcia (grant na zadávání zakázek)",
+    "en": "consortia (grant for procurement)"
+   },
+   "amount": {
+    "cs": "70 mil. EUR",
+    "en": "EUR 70 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "chipsju-sg-japan-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-08",
+   "n": {
+    "cs": "Chips JU – spolupráce EU–Japonsko (SG-JAPAN)",
+    "en": "Chips JU – EU–Japan cooperation (SG-JAPAN)"
+   },
+   "who": {
+    "cs": "konsorcia s japonskými partnery",
+    "en": "consortia with Japanese partners"
+   },
+   "amount": {
+    "cs": "5 mil. EUR",
+    "en": "EUR 5 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "eurocdp-grant-c1",
+   "prog": "eurocdp",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": "2027-01-12",
+   "time": "17:00 CET",
+   "open": "2026-11-04",
+   "n": {
+    "cs": "EuroCDP Grant (FSTP) – 1. uzávěrka",
+    "en": "EuroCDP Grant (FSTP) – 1st cut-off"
+   },
+   "who": {
+    "cs": "jeden fabless MSP z EU/zemí HE navrhující vlastní čip (bez konsorcií)",
+    "en": "a single EU/HE-associated fabless SME designing its own chip (no consortia)"
+   },
+   "amount": {
+    "cs": "50 mil. EUR v 1. uzávěrce · Level 1 do 100 tis. EUR (100 %) · Level 2 do 8 mil. EUR (35 %, veřejné zdroje max. 70 %)",
+    "en": "EUR 50 m in the 1st cut-off · Level 1 up to EUR 100 k (100 %) · Level 2 up to EUR 8 m (35 %, public funding max. 70 %)"
+   },
+   "help": {
+    "cs": "CSC/CNSC – kontrola způsobilosti, checklist dokladů, kontakt na DET; národní dofinancování Level 2 – CNSC jedná s MPO (NPS)",
+    "en": "CSC/CNSC – eligibility check, document checklist, DET contact; national top-up for Level 2 – CNSC in talks with MPO (NPS)"
+   },
+   "status": "Potvrzen",
+   "src": "https://eurocdp.eu/grant"
+  },
+  {
+   "id": "eic-acc-2027-1",
+   "prog": "eic",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": "2027-01-20",
+   "n": {
+    "cs": "EIC Accelerator 2027 – uzávěrka úplné žádosti 1/4 (Open + Challenges)",
+    "en": "EIC Accelerator 2027 – full application cut-off 1/4 (Open + Challenges)"
+   },
+   "who": {
+    "cs": "start-upy a MSP (krátká žádost průběžně)",
+    "en": "start-ups and SMEs (short application any time)"
+   },
+   "amount": {
+    "cs": "Open 428 mil. EUR · Challenges 150 mil. EUR · grant do 2,5 mil. EUR + investice",
+    "en": "Open EUR 428 m · Challenges EUR 150 m · grant up to EUR 2.5 m + investment"
+   },
+   "help": {
+    "cs": "CSC/CNSC – konzultace; TA ČR SIGMA DC1 (plug-in pro Seal of Excellence)",
+    "en": "CSC/CNSC – advice; TA ČR SIGMA DC1 (plug-in for Seal of Excellence)"
+   },
+   "status": "Potvrzen",
+   "src": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+  },
+  {
+   "id": "tacr-prodef-pp1-2026",
+   "prog": "tacr",
+   "kind": "call",
+   "scope": "CZ",
+   "d": "2027-01-28",
+   "open": "2026-11-26",
+   "n": {
+    "cs": "TA ČR + MPO – PRODEF, podprogram 1: národní dofinancování českých účastníků projektů EDF 2022–2025",
+    "en": "TA ČR + MPO – PRODEF sub-programme 1: national co-financing of Czech participants in EDF projects 2022–2025"
+   },
+   "who": {
+    "cs": "čeští účastníci úspěšných projektů Evropského obranného fondu (až 50 % českého podílu)",
+    "en": "Czech participants in successful European Defence Fund projects (up to 50 % of the Czech share)"
+   },
+   "amount": {
+    "cs": "40 mil. Kč",
+    "en": "CZK 40 m"
+   },
+   "help": {
+    "cs": "CNSC – informace pro členy v obranné elektronice",
+    "en": "CNSC – information for members in defence electronics"
+   },
+   "status": "Potvrzen",
+   "src": "https://tacr.cz/en/prodef-programme"
+  },
+  {
+   "id": "chipsju-2027-upcoming",
+   "prog": "chipsju",
+   "kind": "info",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "Chips JU – výzvy 2027 (pracovní program 2027)",
+    "en": "Chips JU – 2027 calls (work programme 2027)"
+   },
+   "who": {
+    "cs": "stav 1. 12. 2026: stránka Chips JU neuvádí žádné plánované výzvy",
+    "en": "as of 1 Dec 2026 the Chips JU page lists no planned calls"
+   },
+   "amount": {
+    "cs": "–",
+    "en": "–"
+   },
+   "help": {
+    "cs": "CSC – sledování pracovního programu",
+    "en": "CSC – work-programme watch"
+   },
+   "status": "Ověřit",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "eurocdp-grant-next",
+   "prog": "eurocdp",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "EuroCDP Grant – další uzávěrky 2027 (nejméně 4 ročně; data zveřejní EuroCDP)",
+    "en": "EuroCDP Grant – further 2027 cut-offs (at least 4 a year; dates to be published by EuroCDP)"
+   },
+   "who": {
+    "cs": "fabless MSP; projekty Level 2 s národním dofinancováním reálně od 2. pol. 2027",
+    "en": "fabless SMEs; Level 2 projects with a national top-up realistically from H2 2027"
+   },
+   "amount": {
+    "cs": "poslední hodnocení milníku 28. 2. 2029, konec akce 31. 8. 2029",
+    "en": "last milestone evaluation 28 Feb 2029, end of action 31 Aug 2029"
+   },
+   "help": {
+    "cs": "CSC/CNSC – „EuroCDP Grant readiness“ pro české MSP",
+    "en": "CSC/CNSC – “EuroCDP Grant readiness” for Czech SMEs"
+   },
+   "status": "Průběžně",
+   "src": "https://eurocdp.eu/grant"
+  },
+  {
+   "id": "ted-chipsju-tenders",
+   "prog": "ted",
+   "kind": "tender",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "TED – zakázky pilotních linek Chips JU (zařízení, metrologie, infrastruktura)",
+    "en": "TED – Chips JU pilot-line procurements (equipment, metrology, infrastructure)"
+   },
+   "who": {
+    "cs": "dodavatelé zařízení a služeb; 81 oznámení s textem „Chips JU“ (54 soutěží; SAL 40 aktivních) – stav 17. 11. 2026",
+    "en": "equipment and service suppliers; 81 notices mentioning “Chips JU” (54 competitions; SAL 40 active) – as of 17 Nov 2026"
+   },
+   "amount": {
+    "cs": "průběžně; aktivní oznámení viz TED (fulltext „Chips JU“)",
+    "en": "rolling; active notices on TED (full-text “Chips JU”)"
+   },
+   "help": {
+    "cs": "CNSC – tender radar pilotních linek a matice linka × dodavatel (týdenní přehled v přípravě)",
+    "en": "CNSC – pilot-line tender radar and line × supplier matrix (weekly digest in preparation)"
+   },
+   "status": "Průběžně",
+   "src": "https://ted.europa.eu/en/search/result?FT=%22Chips%20JU%22&search-scope=ACTIVE"
+  },
+  {
+   "id": "tacr-trend-17-2027",
+   "prog": "tacr",
+   "kind": "call",
+   "scope": "CZ",
+   "d": null,
+   "n": {
+    "cs": "TA ČR – TREND, 17. veřejná soutěž, PP1 (2027)",
+    "en": "TA ČR – TREND, 17th public competition, sub-programme 1 (2027)"
+   },
+   "who": {
+    "cs": "podniky s výzkumnými organizacemi; termín podle předběžného harmonogramu 2027",
+    "en": "companies with research organisations; date per the preliminary 2027 schedule"
+   },
+   "amount": {
+    "cs": "–",
+    "en": "–"
+   },
+   "help": {
+    "cs": "CNSC – konzultace k zaměření na polovodiče",
+    "en": "CNSC – advice on the semiconductor focus"
+   },
+   "status": "Ověřit",
+   "src": "https://tacr.gov.cz/wp-content/uploads/documents/2026/03/11/1773233372_harmonogram%20vs_2026-2027.pdf"
+  },
+  {
+   "id": "tacr-sigma-dc4-2027",
+   "prog": "tacr",
+   "kind": "call",
+   "scope": "CZ",
+   "d": null,
+   "n": {
+    "cs": "TA ČR – SIGMA DC4 mezinárodní výzvy 2027 (CHIST-ERA IV, QuantERA III, M-ERA.NET 4, CET)",
+    "en": "TA ČR – SIGMA DC4 international calls 2027 (CHIST-ERA IV, QuantERA III, M-ERA.NET 4, CET)"
+   },
+   "who": {
+    "cs": "čeští partneři mezinárodních konsorcií; termíny podle předběžného harmonogramu 2027",
+    "en": "Czech partners of international consortia; dates per the preliminary 2027 schedule"
+   },
+   "amount": {
+    "cs": "–",
+    "en": "–"
+   },
+   "help": {
+    "cs": "CSC – konzultace pro výzkumné organizace",
+    "en": "CSC – advice for research organisations"
+   },
+   "status": "Ověřit",
+   "src": "https://tacr.gov.cz/wp-content/uploads/documents/2026/03/11/1773233372_harmonogram%20vs_2026-2027.pdf"
+  },
+  {
+   "id": "tacr-sigma-dc1-2027",
+   "prog": "tacr",
+   "kind": "call",
+   "scope": "CZ",
+   "d": null,
+   "n": {
+    "cs": "TA ČR – SIGMA DC1 Podpora komercializace VaVaI+ 2027 (plug-in EIC Accelerator)",
+    "en": "TA ČR – SIGMA DC1 Commercialisation support 2027 (EIC Accelerator plug-in)"
+   },
+   "who": {
+    "cs": "podniky se Seal of Excellence z EIC Accelerator; termín podle předběžného harmonogramu 2027",
+    "en": "companies holding an EIC Accelerator Seal of Excellence; date per the preliminary 2027 schedule"
+   },
+   "amount": {
+    "cs": "–",
+    "en": "–"
+   },
+   "help": {
+    "cs": "CSC/CNSC – konzultace",
+    "en": "CSC/CNSC – advice"
+   },
+   "status": "Ověřit",
+   "src": "https://tacr.gov.cz/wp-content/uploads/documents/2026/03/11/1773233372_harmonogram%20vs_2026-2027.pdf"
+  }
+ ],
+ "calendar": [
+  {
+   "n": "EFECS 2026",
+   "d": "2026-12-02",
+   "end": "2026-12-03",
+   "when": "2.–3. 12. 2026",
+   "where": "Helsinki, FI",
+   "scope": "EU",
+   "org": "Chips JU + AENEAS/EPoSS/INSIDE",
+   "type": "conference",
+   "topic": {
+    "cs": "ECS komunita, program Chips JU",
+    "en": "ECS community, Chips JU programme"
+   },
+   "status": "Potvrzen",
+   "src": "https://efecs.eu/"
+  },
+  {
+   "n": {
+    "cs": "AMIRES moderates a side event of EQTC in Dublin presenting seven European quantum pilot lines and their testing and fabrication services in one session.",
+    "en": "AMIRES moderates a side event of EQTC in Dublin presenting seven European quantum pilot lines and their testing and fabrication services in one session.",
+    "de": "AMIRES moderates a side event of EQTC in Dublin presenting seven European quantum pilot lines and their testing and fabrication services in one session."
+   },
+   "d": "2026-12-02",
+   "where": "",
+   "org": "AMIRES s.r.o.",
+   "status": "Potvrzen",
+   "src": "https://www.linkedin.com/company/amires-s-rl/posts/",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "CzechInvest organises the 3rd National Spin-off Day at the University of Hradec Králové on 2 December with the Industrial Property Office and the Technology Incubation project.",
+    "en": "CzechInvest organises the 3rd National Spin-off Day at the University of Hradec Králové on 2 December with the Industrial Property Office and the Technology Incubation project.",
+    "de": "CzechInvest organises the 3rd National Spin-off Day at the University of Hradec Králové on 2 December with the Industrial Property Office and the Technology Incubation project."
+   },
+   "d": "2026-12-02",
+   "where": "",
+   "org": "CzechInvest – Business and Investment Development Agency",
+   "status": "Potvrzen",
+   "src": "https://www.linkedin.com/company/czechinvest/posts/",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "DynaNIC will exhibit at SEMICON Japan in Tokyo on 9–11 December.",
+    "en": "DynaNIC will exhibit at SEMICON Japan in Tokyo on 9–11 December.",
+    "de": "DynaNIC will exhibit at SEMICON Japan in Tokyo on 9–11 December."
+   },
+   "d": "2026-12-09",
+   "where": "",
+   "org": "DynaNIC Semiconductor s.r.o.",
+   "status": "Potvrzen",
+   "src": "https://www.linkedin.com/company/dynanic/posts/",
+   "own": true
+  },
+  {
+   "n": "Chips Think Tank #10 – China's Semiconductor Rise",
+   "d": "2026-12-17",
+   "when": "17. 12. 2026",
+   "where": "online",
+   "scope": "World",
+   "org": "Blumorpho",
+   "type": "webinar",
+   "topic": {
+    "cs": "Geopolitika, Čína",
+    "en": "Geopolitics, China"
+   },
+   "status": "Potvrzen",
+   "src": ""
+  },
+  {
+   "n": "Photonics West 2027",
+   "d": "2027-01-15",
+   "when": "leden 2027",
+   "where": "San Francisco, USA",
+   "scope": "World",
+   "org": "SPIE",
+   "type": "fair",
+   "topic": {
+    "cs": "Fotonika",
+    "en": "Photonics"
+   },
+   "status": "Typický termín – ověřit",
+   "src": ""
+  }
+ ],
+ "sources": {
+  "IT4Innovations National Supercomputing Center (VŠB-TUO)": "it4i.cz",
+  "MIRAI INTEX s.r.o.": "mirai-intex.com",
+  "Palacký University Olomouc (UP)": "upol.cz",
+  "onsemi Czech Republic, s.r.o. (Rožnov)": "onsemi.cz",
+  "VSB – Technical University of Ostrava (VŠB-TUO)": "vsb.cz",
+  "DynaNIC Semiconductor s.r.o.": "semicz.cz",
+  "Tropic Square s.r.o.": "tropicsquare.com",
+  "ASICentrum spol. s r.o. (EM Microelectronic)": "asicentrum.cz",
+  "Braiins Systems s.r.o.": "braiins.com",
+  "edhouse s.r.o.": "edhouse.cz",
+  "Smarter Instruments s.r.o.": "smarterinstruments.eu",
+  "Mycroft Mind, a.s.": "mycroftmind.com",
+  "TechSoft Engineering, spol. s r.o.": "techsoft-eng.cz",
+  "UNITES Systems a.s.": "unites.cz",
+  "NenoVision s.r.o.": "nenovision.com",
+  "DELONG INSTRUMENTS a.s.": "delong.cz",
+  "TESCAN GROUP, a.s.": "tescan.com",
+  "CRYTUR, spol. s r.o.": "crytur.com",
+  "Streicher, spol. s r.o. Plzeň": "streicher.cz",
+  "HiLASE Centre (Institute of Physics, Czech Academy of Sciences)": "hilase.cz",
+  "UJP PRAHA a.s.": "ujp.cz",
+  "Advacam s.r.o.": "advacam.com",
+  "H TEST a.s.": "htest.cz",
+  "ESC Aerospace s.r.o.": "esc-aerospace.com",
+  "Foxconn CZ s.r.o.": "foxconn.cz",
+  "Technical University of Liberec (TUL)": "tul.cz",
+  "Ministry of Industry and Trade of the Czech Republic (MPO)": "mpo.gov.cz",
+  "Institute of Physics of the Czech Academy of Sciences (FZU)": "fzu.cz",
+  "AMIRES s.r.o.": "amires.eu"
+ }
+}

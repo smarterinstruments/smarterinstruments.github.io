@@ -96,7 +96,7 @@ def main():
                 city = re.sub(r'\s*\(' + cc + r'\)$', '', o['city'])
                 k = CITY.get(city)
                 if not k: unknown[cc + ':' + city] += 1; continue
-                if k == kid: orgs.append({'id': o['id'], 'n': o['n'], 's': o['s'], 'code': o['code'], 'n31': o['n31'], 'last': o['last'], 'li': bool(o['li']), 'ipcei': o['ipcei']})
+                if k == kid: orgs.append({'id': o['id'], 'n': o['n'], 's': o['s'], 'code': o['code'], 'n31': o['n31'], 'last': o['last'], 'li': bool(o['li']), 'ipcei': o['ipcei'], **({'fte': o['fte'], **({'fteE': 1} if o.get('fteE') else {})} if o.get('fte') is not None else {})})
             lay = {k: [] for k in LAYERS}
             for q in pts:
                 if q.get('a2') == cc and q['l'] in lay and CITY.get(q.get('city') or '') == kid:
@@ -104,7 +104,7 @@ def main():
             seg = collections.Counter(o['s'] for o in orgs)
             orgs.sort(key=lambda o: (-o['n31'], '' if o['last'] else '~', (o['last'] and ''.join(chr(255 - ord(c)) for c in o['last'])) or '', o['n']))   # most items first, then latest activity, then name
             cards.append({'id': kid, 'name': {'cs': cs, 'en': en, 'de': de}, 'esra': kid in esra_ids, 'orgs': orgs, 'seg': dict(seg), 'active': sum(1 for o in orgs if o['n31'] > 0),
-                          'li': sum(1 for o in orgs if o['li']), 'ipcei': sum(1 for o in orgs if o['ipcei']), 'pts': {k: v for k, v in lay.items() if v}})
+                          'li': sum(1 for o in orgs if o['li']), 'ipcei': sum(1 for o in orgs if o['ipcei']), 'fte': sum(o['fte'] for o in orgs if o.get('fte') is not None), 'fteN': sum(1 for o in orgs if o.get('fte') is not None), 'pts': {k: v for k, v in lay.items() if v}})
         reg = ogi['regions'].get(rid, {})
         countries.append({'cc': cc, 'name': reg.get('name', {'cs': cc, 'en': cc, 'de': cc}), 'edition': reg.get('edition'), 'updated': reg.get('updated'), 'url': reg.get('url'), 'regions': cards})
     cz = countries[0]['regions']

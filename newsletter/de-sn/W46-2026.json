@@ -1,0 +1,1122 @@
+{
+ "radar": "de-sn",
+ "edition": "W46/2026",
+ "updated": "2026-11-16",
+ "period_days": 31,
+ "radar_url": "https://smarterinstruments.github.io/Saxony-Radar/",
+ "top": [
+  {
+   "id": "de-sn-W46-2026-002",
+   "radar": "de-sn",
+   "date": "2026-11-14",
+   "block": "invest",
+   "org": "Silicon Saxony e.V.",
+   "orgs": [
+    "Silicon Saxony e.V."
+   ],
+   "country": "DE",
+   "seg": "ecosystem",
+   "url": "https://www.linkedin.com/company/silicon-saxony/posts/",
+   "source_kind": "linkedin",
+   "source_name": "",
+   "score": 12,
+   "top": true,
+   "lang": {
+    "cs": "Silicon Saxony shrnul mnichovský veletržní týden (SEMICON Europa a electronica): celkové financování 90 mil. USD pro drážďanský AI-chip startup Sparxity a první 300mm SiC wafer od Infineonu; z regionu vystavovalo více než 60 firem.",
+    "en": "Silicon Saxony summed up the Munich trade-fair week (SEMICON Europa and electronica): USD 90 million total funding for the Dresden AI-chip start-up Sparxity and Infineon's first 300 mm SiC wafer; more than 60 exhibitors came from the region.",
+    "de": "Silicon Saxony zog Bilanz der Münchner Messewoche (SEMICON Europa und electronica): 90 Mio. USD Gesamtfinanzierung für das Dresdner KI-Chip-Start-up Sparxity und der erste 300-mm-SiC-Wafer von Infineon; mehr als 60 Aussteller kamen aus der Region."
+   }
+  },
+  {
+   "id": "de-sn-W46-2026-025",
+   "radar": "de-sn",
+   "date": "2026-11-10",
+   "block": "launch",
+   "org": "Infineon Technologies Dresden AG & Co. KG",
+   "orgs": [
+    "Infineon Technologies Dresden AG & Co. KG"
+   ],
+   "country": "DE",
+   "seg": "fab",
+   "url": "https://www.linkedin.com/company/infineon-technologies/posts/",
+   "source_kind": "linkedin",
+   "source_name": "",
+   "score": 8,
+   "top": true,
+   "lang": {
+    "cs": "Infineon zpracoval 300mm SiC wafery do funkčních výkonových součástek, podle firmy poprvé v plnohodnotné továrně (skupinová zpráva, výroba ve Villachu; Drážďany jsou největší výrobní lokalita Infineonu).",
+    "en": "Infineon processed 300 mm SiC wafers into functional power devices, an industry first in a full-scale fab according to the company (group news, Villach site; Dresden is Infineon's largest manufacturing site).",
+    "de": "Infineon hat 300-mm-SiC-Wafer zu funktionsfähigen Leistungshalbleitern verarbeitet, laut Unternehmen eine Branchenpremiere in einer Serienfab (Konzernmeldung, Standort Villach; Dresden ist Infineons größter Fertigungsstandort)."
+   }
+  },
+  {
+   "id": "de-sn-W46-2026-006",
+   "radar": "de-sn",
+   "date": "2026-11-13",
+   "block": "launch",
+   "org": "Fraunhofer-Institut für Photonische Mikrosysteme IPMS",
+   "orgs": [
+    "Fraunhofer-Institut für Photonische Mikrosysteme IPMS"
+   ],
+   "country": "DE",
+   "seg": "ecosystem",
+   "url": "https://www.linkedin.com/company/fraunhofer-ipms/posts/",
+   "source_kind": "linkedin",
+   "source_name": "",
+   "score": 8,
+   "top": true,
+   "lang": {
+    "cs": "Fraunhofer IPMS představil na SEMICON Europa kompaktní 2K OLED mikrodisplej a koncept kvazimonolitické integrace (QMI) pro heterogenní systémy.",
+    "en": "Fraunhofer IPMS presented a compact 2K OLED microdisplay and its Quasi-Monolithic Integration (QMI) concept for heterogeneous systems at SEMICON Europa.",
+    "de": "Das Fraunhofer IPMS präsentierte auf der SEMICON Europa ein kompaktes 2K-OLED-Mikrodisplay und sein Konzept der quasi-monolithischen Integration (QMI) für heterogene Systeme."
+   }
+  },
+  {
+   "id": "de-sn-W46-2026-023",
+   "radar": "de-sn",
+   "date": "2026-11-11",
+   "block": "project",
+   "org": "Fraunhofer-Institut für Elektronische Nanosysteme ENAS",
+   "orgs": [
+    "Fraunhofer-Institut für Elektronische Nanosysteme ENAS"
+   ],
+   "country": "DE",
+   "seg": "ecosystem",
+   "url": "https://www.linkedin.com/company/fraunhofer-enas/posts/",
+   "source_kind": "linkedin",
+   "source_name": "",
+   "score": 12,
+   "top": false,
+   "lang": {
+    "cs": "Fraunhofer ENAS představil na tiskovém briefingu Silicon Saxony v Mnichově cestu svého European Test and Reliability Centre; po SEMICON Europa míří na COMPAMED v Düsseldorfu (16.–19. 11.).",
+    "en": "Fraunhofer ENAS presented the journey of its European Test and Reliability Centre at Silicon Saxony's press briefing in Munich; after SEMICON Europa it heads to COMPAMED in Düsseldorf (16–19 Nov).",
+    "de": "Das Fraunhofer ENAS stellte beim Pressebriefing von Silicon Saxony in München den Weg seines European Test and Reliability Centre vor; nach der SEMICON Europa geht es zur COMPAMED nach Düsseldorf (16.–19. 11.)."
+   }
+  },
+  {
+   "id": "de-sn-W46-2026-015",
+   "radar": "de-sn",
+   "date": "2026-11-12",
+   "block": "project",
+   "org": "GlobalFoundries Dresden",
+   "orgs": [
+    "GlobalFoundries Dresden"
+   ],
+   "country": "DE",
+   "seg": "fab",
+   "url": "https://www.youtube.com/watch?v=_eoUefHChGs",
+   "source_kind": "youtube",
+   "source_name": "",
+   "score": 12,
+   "top": false,
+   "lang": {
+    "cs": "GlobalFoundries Dresden ukazuje přestavbu stávajících výrobních ploch v rámci projektu SPRINT: modernizace běžících výrobních oblastí při zachování provozu.",
+    "en": "GlobalFoundries Dresden shows the conversion of existing production areas under the SPRINT project: existing manufacturing areas are modernised while the fab keeps running.",
+    "de": "GlobalFoundries Dresden zeigt den Umbau vorhandener Produktionsflächen im Rahmen von SPRINT: bestehende Fertigungsbereiche werden bei laufendem Betrieb modernisiert."
+   }
+  }
+ ],
+ "segments": {
+  "design": [
+   {
+    "id": "de-sn-W46-2026-029",
+    "radar": "de-sn",
+    "date": "2026-11-10",
+    "block": "award",
+    "org": "Last Mile Semiconductor GmbH",
+    "orgs": [
+     "Last Mile Semiconductor GmbH"
+    ],
+    "country": "DE",
+    "seg": "design",
+    "url": "https://www.linkedin.com/company/lm-semi/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Last Mile Semiconductor byl vybrán do finále Chips Venture Forum 2026 v Mnichově (11. 11.) s řešením pro propojenou fyzickou AI.",
+     "en": "Last Mile Semiconductor was selected for the Chips Venture Forum 2026 final in Munich (11 Nov) with its connectivity solutions for Physical AI.",
+     "de": "Last Mile Semiconductor wurde mit seinen Konnektivitätslösungen für Physical AI ins Finale des Chips Venture Forum 2026 in München (11. 11.) ausgewählt."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-013",
+    "radar": "de-sn",
+    "date": "2026-11-12",
+    "block": "launch",
+    "org": "FaradaIC Sensors GmbH",
+    "orgs": [
+     "FaradaIC Sensors GmbH"
+    ],
+    "country": "DE",
+    "seg": "design",
+    "url": "https://www.linkedin.com/company/faradaic-sensors-gmbh/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "FaradaIC předvedl Faraday-Ox NFC Logger, který měří kyslík, vlhkost a teplotu uvnitř uzavřených kontejnerů na wafery při skladování a přepravě; prezentace na SEMICON Europa.",
+     "en": "FaradaIC demonstrated the Faraday-Ox NFC Logger, which records oxygen, humidity and temperature inside sealed wafer containers during storage and transport; presented at SEMICON Europa.",
+     "de": "FaradaIC demonstrierte den Faraday-Ox NFC Logger, der Sauerstoff, Feuchte und Temperatur in verschlossenen Waferbehältern bei Lagerung und Transport aufzeichnet; vorgestellt auf der SEMICON Europa."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-054",
+    "radar": "de-sn",
+    "date": "2026-10-25",
+    "block": "project",
+    "org": "Last Mile Semiconductor GmbH",
+    "orgs": [
+     "Last Mile Semiconductor GmbH"
+    ],
+    "country": "DE",
+    "seg": "design",
+    "url": "https://www.linkedin.com/company/lm-semi/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 6,
+    "top": false,
+    "lang": {
+     "cs": "Indie přijala DECT-2020 NR (NR+) jako standard TSDSI; podle Last Mile Semiconductor jej už používá více než 12 milionů chytrých elektroměrů.",
+     "en": "India adopted DECT-2020 NR (NR+) as a TSDSI standard; according to Last Mile Semiconductor more than 12 million smart meters already use it.",
+     "de": "Indien hat DECT-2020 NR (NR+) als TSDSI-Standard übernommen; laut Last Mile Semiconductor nutzen es bereits mehr als 12 Millionen Smart Meter."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-053",
+    "radar": "de-sn",
+    "date": "2026-10-25",
+    "block": "partner",
+    "org": "Ferroelectric Memory GmbH",
+    "orgs": [
+     "Ferroelectric Memory GmbH"
+    ],
+    "country": "DE",
+    "seg": "design",
+    "url": "https://www.linkedin.com/company/ferroelectric-memory-company/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Ferroelectric Memory Company (FMC) uzavřela strategické partnerství s Great Lakes Semiconductors (GLS) propojující technologie a komercializaci v Německu a Severní Americe.",
+     "en": "Ferroelectric Memory Company (FMC) entered a strategic partnership with Great Lakes Semiconductors (GLS), combining technologies and commercialisation across Germany and North America.",
+     "de": "Die Ferroelectric Memory Company (FMC) ging eine strategische Partnerschaft mit Great Lakes Semiconductors (GLS) ein, die Technologien und Kommerzialisierung in Deutschland und Nordamerika verbindet."
+    }
+   }
+  ],
+  "software": [
+   {
+    "id": "de-sn-W46-2026-046",
+    "radar": "de-sn",
+    "date": "2026-11-01",
+    "block": "launch",
+    "org": "Kontron AIS GmbH",
+    "orgs": [
+     "Kontron AIS GmbH"
+    ],
+    "country": "DE",
+    "seg": "software",
+    "url": "https://www.linkedin.com/company/kontronaisgmbh/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Kontron AIS vydal middleware FabEagle Connect 5.0 s modernizovaným základem pro integraci strojů; 26. 11. pořádá v Drážďanech školení SEMI „Einstieg in die Halbleiterindustrie“ pro OEM.",
+     "en": "Kontron AIS released the FabEagle Connect 5.0 middleware with a modernised base for machine integration; on 26 Nov it runs the SEMI training “Einstieg in die Halbleiterindustrie” for OEMs in Dresden.",
+     "de": "Kontron AIS hat die Middleware FabEagle Connect 5.0 mit modernisierter Basis für die Maschinenintegration veröffentlicht; am 26. 11. findet in Dresden die SEMI-Schulung „Einstieg in die Halbleiterindustrie“ für OEMs statt."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-037",
+    "radar": "de-sn",
+    "date": "2026-11-08",
+    "block": "partner",
+    "org": "Kontron AIS GmbH",
+    "orgs": [
+     "Kontron AIS GmbH"
+    ],
+    "country": "DE",
+    "seg": "software",
+    "url": "https://www.linkedin.com/company/kontronaisgmbh/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Kontron AIS zahájil strategickou spolupráci s Ecoprogetti: sladění linek na výrobu solárních modulů a MES od začátku projektu.",
+     "en": "Kontron AIS started a strategic collaboration with Ecoprogetti, aligning solar-module production lines and MES from the outset.",
+     "de": "Kontron AIS startete eine strategische Zusammenarbeit mit Ecoprogetti: Solarmodul-Produktionslinien und MES werden von Anfang an aufeinander abgestimmt."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-021",
+    "radar": "de-sn",
+    "date": "2026-11-11",
+    "block": "event",
+    "org": "Kontron AIS GmbH",
+    "orgs": [
+     "Kontron AIS GmbH"
+    ],
+    "country": "DE",
+    "seg": "software",
+    "url": "https://www.linkedin.com/company/kontronaisgmbh/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Kontron AIS vystavoval na SEMICON Europa (hala C1, stánek 607).",
+     "en": "Kontron AIS exhibited at SEMICON Europa (hall C1, booth 607).",
+     "de": "Kontron AIS stellte auf der SEMICON Europa aus (Halle C1, Stand 607)."
+    }
+   }
+  ],
+  "equipment": [
+   {
+    "id": "de-sn-W46-2026-027",
+    "radar": "de-sn",
+    "date": "2026-11-10",
+    "block": "launch",
+    "org": "VON ARDENNE GmbH",
+    "orgs": [
+     "VON ARDENNE GmbH"
+    ],
+    "country": "DE",
+    "seg": "equipment",
+    "url": "https://www.linkedin.com/company/von-ardenne/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "VON ARDENNE na SEMICON Europa prezentoval depozici HiPIMS pro panel-level packaging a představil GIGANOVA, horizontální povlakovací systém pro solární články s kapacitou až 2 GW ročně.",
+     "en": "VON ARDENNE presented HiPIMS deposition for panel-level packaging at SEMICON Europa and introduced GIGANOVA, a horizontal wafer coating system for solar cells with up to 2 GW annual capacity.",
+     "de": "VON ARDENNE präsentierte auf der SEMICON Europa HiPIMS-Beschichtung für Panel-Level-Packaging und stellte GIGANOVA vor, eine horizontale Wafer-Beschichtungsanlage für Solarzellen mit bis zu 2 GW Jahreskapazität."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-052",
+    "radar": "de-sn",
+    "date": "2026-10-25",
+    "block": "launch",
+    "org": "3D-Micromac AG",
+    "orgs": [
+     "3D-Micromac AG"
+    ],
+    "country": "DE",
+    "seg": "equipment",
+    "url": "https://www.linkedin.com/company/3d-micromac-ag/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "3D-Micromac uvedl platformu microPREP L pro rychlou, nedestruktivní laserovou přípravu vzorků pro analýzu poruch a vývoj procesů v polovodičích.",
+     "en": "3D-Micromac launched the microPREP L platform for fast, non-destructive laser-based sample preparation in semiconductor failure analysis and process development.",
+     "de": "3D-Micromac hat die Plattform microPREP L für schnelle, zerstörungsfreie laserbasierte Probenpräparation in Fehleranalyse und Prozessentwicklung der Halbleiterfertigung vorgestellt."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-036",
+    "radar": "de-sn",
+    "date": "2026-11-08",
+    "block": "launch",
+    "org": "VON ARDENNE GmbH",
+    "orgs": [
+     "VON ARDENNE GmbH"
+    ],
+    "country": "DE",
+    "seg": "equipment",
+    "url": "https://www.linkedin.com/company/von-ardenne/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "VON ARDENNE uvedl AVIA, PVD povlakovací systém pro velké zakřivené 3D díly pro letecký průmysl.",
+     "en": "VON ARDENNE introduced AVIA, a PVD coating system for large, curved 3D parts for aerospace applications.",
+     "de": "VON ARDENNE stellte AVIA vor, eine PVD-Beschichtungsanlage für große, gekrümmte 3D-Bauteile der Luft- und Raumfahrt."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-035",
+    "radar": "de-sn",
+    "date": "2026-11-08",
+    "block": "event",
+    "org": "3D-Micromac AG",
+    "orgs": [
+     "3D-Micromac AG"
+    ],
+    "country": "DE",
+    "seg": "equipment",
+    "url": "https://www.linkedin.com/company/3d-micromac-ag/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 2,
+    "top": false,
+    "lang": {
+     "cs": "3D-Micromac se účastnil PIC Summitu (fotonické integrované obvody) a předvedl microPREP L na Chalmers Microscopy School.",
+     "en": "3D-Micromac took part in the PIC Summit (photonic integrated circuits) and demonstrated microPREP L at the Chalmers Microscopy School.",
+     "de": "3D-Micromac nahm am PIC Summit (photonische integrierte Schaltungen) teil und demonstrierte microPREP L an der Chalmers Microscopy School."
+    }
+   }
+  ],
+  "metrology": [
+   {
+    "id": "de-sn-W46-2026-012",
+    "radar": "de-sn",
+    "date": "2026-11-12",
+    "block": "award",
+    "org": "Freiberg Instruments GmbH",
+    "orgs": [
+     "Freiberg Instruments GmbH"
+    ],
+    "country": "DE",
+    "seg": "metrology",
+    "url": "https://www.linkedin.com/company/freiberg-instruments-gmbh/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Freiberg Instruments získal cenu Battery Manufacturing Technology Award 2026 na The Battery Show v Detroitu za technologii Syntropic Cell Technology v systémech FormationIQ.",
+     "en": "Freiberg Instruments won the 2026 Battery Manufacturing Technology Award at The Battery Show in Detroit for its Syntropic Cell Technology in FormationIQ systems.",
+     "de": "Freiberg Instruments gewann den Battery Manufacturing Technology Award 2026 auf der Battery Show in Detroit für die Syntropic Cell Technology in den FormationIQ-Systemen."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-044",
+    "radar": "de-sn",
+    "date": "2026-11-01",
+    "block": "event",
+    "org": "Freiberg Instruments GmbH",
+    "orgs": [
+     "Freiberg Instruments GmbH"
+    ],
+    "country": "DE",
+    "seg": "metrology",
+    "url": "https://www.linkedin.com/company/freiberg-instruments-gmbh/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 2,
+    "top": false,
+    "lang": {
+     "cs": "Freiberg Instruments na ICSCRM 2026 v Jokohamě: s pokrokem SiC technologií roste význam přesné kontroly procesu v celém výrobním řetězci.",
+     "en": "Freiberg Instruments at ICSCRM 2026 in Yokohama: as SiC technologies advance, precise process control matters more along the whole manufacturing chain.",
+     "de": "Freiberg Instruments auf der ICSCRM 2026 in Yokohama: Mit dem Fortschritt der SiC-Technologien gewinnt präzise Prozesskontrolle entlang der gesamten Fertigungskette an Bedeutung."
+    }
+   }
+  ],
+  "subsystems": [
+   {
+    "id": "de-sn-W46-2026-045",
+    "radar": "de-sn",
+    "date": "2026-11-01",
+    "block": "project",
+    "org": "DAS Environmental Expert GmbH",
+    "orgs": [
+     "DAS Environmental Expert GmbH",
+     "Advanced Mask Technology Center GmbH & Co.KG"
+    ],
+    "country": "DE",
+    "seg": "subsystems",
+    "url": "https://www.linkedin.com/company/das-environmental-experts/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 6,
+    "top": true,
+    "lang": {
+     "cs": "DAS Environmental Experts a AMTC dokončili instalaci a uvedení do provozu všech systémů STYRAX Plasma-Wet pro čištění odpadních plynů; cílem je dekarbonizace výroby fotomasek od subfabu.",
+     "en": "DAS Environmental Experts and AMTC completed installation and commissioning of all STYRAX Plasma-Wet waste-gas treatment systems, aiming to decarbonise photomask manufacturing from the subfab.",
+     "de": "DAS Environmental Experts und AMTC haben Installation und Inbetriebnahme aller STYRAX-Plasma-Wet-Abgasreinigungsanlagen abgeschlossen; Ziel ist die Dekarbonisierung der Photomaskenfertigung vom Subfab aus."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-020",
+    "radar": "de-sn",
+    "date": "2026-11-11",
+    "block": "launch",
+    "org": "DAS Environmental Expert GmbH",
+    "orgs": [
+     "DAS Environmental Expert GmbH"
+    ],
+    "country": "DE",
+    "seg": "subsystems",
+    "url": "https://www.linkedin.com/company/das-environmental-experts/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "DAS Environmental Experts na SEMICON Europa představil SALIX pro čištění velkých objemů odpadních plynů z mokrých čisticích procesů (IPA a další).",
+     "en": "DAS Environmental Experts presented SALIX at SEMICON Europa for treating large waste-gas flows from wet-clean processes (IPA and others).",
+     "de": "DAS Environmental Experts präsentierte auf der SEMICON Europa SALIX zur Behandlung großer Abgasströme aus Nassreinigungsprozessen (IPA und andere)."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-031",
+    "radar": "de-sn",
+    "date": "2026-11-09",
+    "block": "people",
+    "org": "DAS Environmental Expert GmbH",
+    "orgs": [
+     "DAS Environmental Expert GmbH"
+    ],
+    "country": "DE",
+    "seg": "subsystems",
+    "url": "https://www.youtube.com/watch?v=t_vEsOBA0KU",
+    "source_kind": "youtube",
+    "source_name": "",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "DAS Environmental Experts ve filmovém portrétu sítě „Erfolgsfaktor Familie“: vedoucí pozice na částečný úvazek a slaďování práce a rodiny.",
+     "en": "DAS Environmental Experts in a film portrait by the “Erfolgsfaktor Familie” network: part-time leadership roles and work–family balance.",
+     "de": "DAS Environmental Experts im Filmporträt des Netzwerks „Erfolgsfaktor Familie“: Führung in Teilzeit und Vereinbarkeit von Beruf und Familie."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-028",
+    "radar": "de-sn",
+    "date": "2026-11-10",
+    "block": "event",
+    "org": "SEMPA SYSTEMS GmbH",
+    "orgs": [
+     "SEMPA SYSTEMS GmbH"
+    ],
+    "country": "DE",
+    "seg": "subsystems",
+    "url": "https://www.linkedin.com/company/sempa-systems/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "SEMPA Systems vystavoval na SEMICON Europa a jeho generální ředitel míří na ESGS 2026 do Phoenixu (vysoce čisté rozvody plynů).",
+     "en": "SEMPA Systems exhibited at SEMICON Europa and its general manager headed to ESGS 2026 in Phoenix (high-purity gas delivery).",
+     "de": "SEMPA Systems stellte auf der SEMICON Europa aus; der Geschäftsführer reiste zur ESGS 2026 nach Phoenix (Reinstgas-Versorgung)."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-019",
+    "radar": "de-sn",
+    "date": "2026-11-11",
+    "block": "event",
+    "org": "Fabmatics GmbH",
+    "orgs": [
+     "Fabmatics GmbH"
+    ],
+    "country": "DE",
+    "seg": "subsystems",
+    "url": "https://www.linkedin.com/company/fabmatics-gmbh/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Fabmatics vystavoval na SEMICON Europa 2026 v Mnichově (automatizace materiálového toku ve fabu).",
+     "en": "Fabmatics exhibited at SEMICON Europa 2026 in Munich (fab material-flow automation).",
+     "de": "Fabmatics stellte auf der SEMICON Europa 2026 in München aus (Materialfluss-Automatisierung in der Fab)."
+    }
+   }
+  ],
+  "materials": [
+   {
+    "id": "de-sn-W46-2026-034",
+    "radar": "de-sn",
+    "date": "2026-11-08",
+    "block": "invest",
+    "org": "Siltronic AG",
+    "orgs": [
+     "Siltronic AG"
+    ],
+    "country": "DE",
+    "seg": "materials",
+    "url": "https://www.linkedin.com/company/siltronic-ag/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 6,
+    "top": true,
+    "lang": {
+     "cs": "Siltronic: tržby ve 3. čtvrtletí vzrostly o 11 % na 355 mil. EUR, EBITDA 81 mil. EUR; poptávka po waferech roste.",
+     "en": "Siltronic: Q3 sales rose 11% quarter on quarter to EUR 355 million, EBITDA EUR 81 million; wafer demand is growing.",
+     "de": "Siltronic: Der Umsatz stieg im 3. Quartal um 11 % gegenüber dem Vorquartal auf 355 Mio. EUR, EBITDA 81 Mio. EUR; die Wafernachfrage wächst."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-011",
+    "radar": "de-sn",
+    "date": "2026-11-12",
+    "block": "award",
+    "org": "Novaled GmbH",
+    "orgs": [
+     "Novaled GmbH"
+    ],
+    "country": "DE",
+    "seg": "materials",
+    "url": "https://www.linkedin.com/company/novaled/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Novaled získal pečeť kununu Top Company 2027 podle hodnocení zaměstnanců.",
+     "en": "Novaled received the kununu Top Company 2027 seal based on employee reviews.",
+     "de": "Novaled erhielt das Siegel kununu Top Company 2027 auf Basis von Mitarbeiterbewertungen."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-051",
+    "radar": "de-sn",
+    "date": "2026-10-25",
+    "block": "award",
+    "org": "Siltronic AG",
+    "orgs": [
+     "Siltronic AG"
+    ],
+    "country": "DE",
+    "seg": "materials",
+    "url": "https://www.linkedin.com/company/siltronic-ag/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Siltronic získal počtvrté cenu Micron Outstanding Supplier Performance Award (materiály front-end) a cenu Infineon Outstanding Quality Performance Award na Global Supplier Day 2026.",
+     "en": "Siltronic received the Micron Outstanding Supplier Performance Award (front-end materials) for the fourth time and the Infineon Outstanding Quality Performance Award at Global Supplier Day 2026.",
+     "de": "Siltronic erhielt zum vierten Mal den Micron Outstanding Supplier Performance Award (Front-End-Materialien) sowie den Infineon Outstanding Quality Performance Award beim Global Supplier Day 2026."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-018",
+    "radar": "de-sn",
+    "date": "2026-11-11",
+    "block": "event",
+    "org": "Siltronic AG",
+    "orgs": [
+     "Siltronic AG"
+    ],
+    "country": "DE",
+    "seg": "materials",
+    "url": "https://www.linkedin.com/company/siltronic-ag/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 4,
+    "top": false,
+    "lang": {
+     "cs": "Siltronic přijal v Mnichově europoslance Olivera Schenka k debatě o posílení pozice Evropy v polovodičovém průmyslu.",
+     "en": "Siltronic hosted MEP Oliver Schenk in Munich for a discussion on strengthening Europe's position in the semiconductor industry.",
+     "de": "Siltronic empfing in München den Europaabgeordneten Oliver Schenk zum Austausch über die Stärkung der europäischen Position in der Halbleiterindustrie."
+    }
+   }
+  ],
+  "fab": [
+   {
+    "id": "de-sn-W46-2026-003",
+    "radar": "de-sn",
+    "date": "2026-11-14",
+    "block": "invest",
+    "org": "GlobalFoundries Dresden",
+    "orgs": [
+     "GlobalFoundries Dresden"
+    ],
+    "country": "DE",
+    "seg": "fab",
+    "url": "https://www.linkedin.com/company/globalfoundries/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 12,
+    "top": false,
+    "lang": {
+     "cs": "GlobalFoundries zahájil stavbu první ze dvou nových továren v kampusu Malta (New York); skupinová zpráva, mimo Sasko.",
+     "en": "GlobalFoundries broke ground on the first of two new fabs at its Malta, New York campus; group news, outside Saxony.",
+     "de": "GlobalFoundries hat den Spatenstich für die erste von zwei neuen Fabs am Campus Malta (New York) gesetzt; Konzernmeldung, außerhalb Sachsens."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-059",
+    "radar": "de-sn",
+    "date": "2026-10-21",
+    "block": "invest",
+    "org": "GlobalFoundries Dresden",
+    "orgs": [
+     "GlobalFoundries Dresden"
+    ],
+    "country": "DE",
+    "seg": "fab",
+    "url": "https://www.youtube.com/watch?v=P-g3ce-xEns",
+    "source_kind": "youtube",
+    "source_name": "",
+    "score": 6,
+    "top": true,
+    "lang": {
+     "cs": "GlobalFoundries Dresden oslavil Richtfest rozšíření SPRINT a oznámil FDX Fusion; projekt zahrnuje 7 200 m³ betonu a 150 nových či modernizovaných výrobních zařízení (videa GF Dresden 21.–27. 10.).",
+     "en": "GlobalFoundries Dresden celebrated the topping-out of its SPRINT expansion and announced FDX Fusion; the project involves 7,200 m³ of concrete and 150 new or modernised manufacturing tools (GF Dresden videos, 21–27 Oct).",
+     "de": "GlobalFoundries Dresden feierte das Richtfest der SPRINT-Erweiterung und kündigte FDX Fusion an; das Projekt umfasst 7.200 m³ Beton und 150 neue oder modernisierte Fertigungsanlagen (GF-Dresden-Videos, 21.–27. 10.)."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-026",
+    "radar": "de-sn",
+    "date": "2026-11-10",
+    "block": "launch",
+    "org": "Robert Bosch Semiconductor Manufacturing Dresden GmbH",
+    "orgs": [
+     "Robert Bosch Semiconductor Manufacturing Dresden GmbH"
+    ],
+    "country": "DE",
+    "seg": "fab",
+    "url": "https://www.linkedin.com/company/bosch-semiconductors-and-sensors/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Bosch představil SD148, integrovaný 48V řadič BLDC motorů pro nativní 48V architektury vozidel, s integrovanými bezpečnostními funkcemi (skupinová stránka Bosch semiconductors).",
+     "en": "Bosch presented the SD148, an integrated 48V BLDC motor controller for native 48V vehicle architectures with built-in safety and security features (Bosch semiconductors group page).",
+     "de": "Bosch stellte den SD148 vor, einen integrierten 48-V-BLDC-Motorcontroller für native 48-V-Fahrzeugarchitekturen mit integrierten Safety- und Security-Funktionen (Konzernseite Bosch semiconductors)."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-010",
+    "radar": "de-sn",
+    "date": "2026-11-12",
+    "block": "partner",
+    "org": "Infineon Technologies Dresden AG & Co. KG",
+    "orgs": [
+     "Infineon Technologies Dresden AG & Co. KG"
+    ],
+    "country": "DE",
+    "seg": "fab",
+    "url": "https://www.linkedin.com/company/infineon-technologies/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Infineon spolu s Visteon a SHINRY nasazuje monolitické GaN obousměrné spínače do automobilové výkonové elektroniky (skupinová zpráva).",
+     "en": "Infineon, with Visteon and SHINRY, is applying its monolithic GaN bidirectional switches in automotive power electronics (group news).",
+     "de": "Infineon setzt gemeinsam mit Visteon und SHINRY seine monolithischen bidirektionalen GaN-Schalter in der Automobil-Leistungselektronik ein (Konzernmeldung)."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-004",
+    "radar": "de-sn",
+    "date": "2026-11-14",
+    "block": "launch",
+    "org": "HEIMANN Sensor GmbH",
+    "orgs": [
+     "HEIMANN Sensor GmbH"
+    ],
+    "country": "DE",
+    "seg": "fab",
+    "url": "https://www.linkedin.com/company/heimannsensor/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Heimann Sensor ukáže na veletrhu Formnext ve Frankfurtu živé termosnímky 3D tisku z termopilního pole HTPA160x120d, levný profiler laserového svazku a nový termovizní modul.",
+     "en": "Heimann Sensor will show live thermal images of 3D printing from its HTPA160x120d thermopile array, a low-cost laser beam profiler and a new thermal imaging module at Formnext in Frankfurt.",
+     "de": "Heimann Sensor zeigt auf der Formnext in Frankfurt Live-Wärmebilder des 3D-Drucks aus dem Thermopile-Array HTPA160x120d, einen kostengünstigen Laserstrahl-Profiler und ein neues Wärmebildmodul."
+    }
+   }
+  ],
+  "ecosystem": [
+   {
+    "id": "de-sn-W46-2026-007",
+    "radar": "de-sn",
+    "date": "2026-11-13",
+    "block": "project",
+    "org": "Fraunhofer-Institut für Keramische Technologien und Systeme IKTS",
+    "orgs": [
+     "Fraunhofer-Institut für Keramische Technologien und Systeme IKTS"
+    ],
+    "country": "DE",
+    "seg": "ecosystem",
+    "url": "https://www.linkedin.com/company/fraunhoferikts/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 12,
+    "top": false,
+    "lang": {
+     "cs": "Fraunhofer IKTS: projekty EU IMTEC a COMBINE našly společná témata a připravují spolupráci.",
+     "en": "Fraunhofer IKTS: the EU projects IMTEC and COMBINE found common ground and are preparing to cooperate.",
+     "de": "Fraunhofer IKTS: Die EU-Projekte IMTEC und COMBINE haben gemeinsame Themen gefunden und bereiten eine Zusammenarbeit vor."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-008",
+    "radar": "de-sn",
+    "date": "2026-11-13",
+    "block": "media",
+    "org": "Silicon Saxony e.V.",
+    "orgs": [
+     "Silicon Saxony e.V.",
+     "Sparxity GmbH",
+     "Infineon Technologies Dresden AG & Co. KG",
+     "Siemens EDA"
+    ],
+    "country": "DE",
+    "seg": "ecosystem",
+    "url": "https://www.youtube.com/watch?v=zt11Ad2bPOA",
+    "source_kind": "chippening",
+    "source_name": "",
+    "score": 4,
+    "top": true,
+    "lang": {
+     "cs": "What's Chippening #95 (Silicon Saxony, Frank Bösenberg): SEMICON Europa, série A 90 mil. USD pro drážďanskou Sparxity, 300mm SiC wafer Infineonu, miliardový polovodičový fond Ardian, diamantové wafery pro chlazení čipů a plánované převzetí Lauterbachu Siemensem.",
+     "en": "What's Chippening #95 (Silicon Saxony, Frank Bösenberg): SEMICON Europa, Dresden-based Sparxity's USD 90 million Series A, Infineon's 300 mm SiC wafer, Ardian's billion-euro semiconductor fund, diamond wafers for chip cooling and Siemens' planned takeover of Lauterbach.",
+     "de": "What's Chippening #95 (Silicon Saxony, Frank Bösenberg): SEMICON Europa, 90-Mio-USD-Series-A für das Dresdner Sparxity, Infineons 300-mm-SiC-Wafer, Ardians Milliarden-Halbleiterfonds, Diamantwafer für die Chipkühlung und Siemens' geplante Übernahme von Lauterbach."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-024",
+    "radar": "de-sn",
+    "date": "2026-11-10",
+    "block": "partner",
+    "org": "Silicon Saxony e.V.",
+    "orgs": [
+     "Silicon Saxony e.V."
+    ],
+    "country": "DE",
+    "seg": "ecosystem",
+    "url": "https://www.linkedin.com/company/silicon-saxony/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Silicon Saxony přijal pět nových členů, mimo jiné Agileo Automation (automatizační software), firmu z oboru vakuové techniky a dodavatele digitálního řízení staveb.",
+     "en": "Silicon Saxony welcomed five new members, among them Agileo Automation (automation software), a vacuum-technology company and a digital construction-management provider.",
+     "de": "Silicon Saxony begrüßte fünf neue Mitglieder, darunter Agileo Automation (Automatisierungssoftware), ein Vakuumtechnik-Unternehmen und einen Anbieter für digitales Baumanagement."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-014",
+    "radar": "de-sn",
+    "date": "2026-11-12",
+    "block": "award",
+    "org": "NaMLab gGmbH",
+    "orgs": [
+     "NaMLab gGmbH"
+    ],
+    "country": "DE",
+    "seg": "ecosystem",
+    "url": "https://www.linkedin.com/company/namlab-gmbh/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 8,
+    "top": false,
+    "lang": {
+     "cs": "Giulio Galderisi z NaMLab získal Barkhausen Prize 2026 za disertaci o hardwarové bezpečnosti s rekonfigurovatelnými nanoelektronickými součástkami.",
+     "en": "NaMLab's Giulio Galderisi won the Barkhausen Prize 2026 for his PhD thesis on hardware security with reconfigurable nanoelectronic devices.",
+     "de": "Giulio Galderisi vom NaMLab erhielt den Barkhausen-Preis 2026 für seine Dissertation zur Hardwaresicherheit mit rekonfigurierbaren nanoelektronischen Bauelementen."
+    }
+   },
+   {
+    "id": "de-sn-W46-2026-047",
+    "radar": "de-sn",
+    "date": "2026-11-01",
+    "block": "project",
+    "org": "NaMLab gGmbH",
+    "orgs": [
+     "NaMLab gGmbH"
+    ],
+    "country": "DE",
+    "seg": "ecosystem",
+    "url": "https://www.linkedin.com/company/namlab-gmbh/posts/",
+    "source_kind": "linkedin",
+    "source_name": "",
+    "score": 6,
+    "top": false,
+    "lang": {
+     "cs": "NaMLab zveřejnil nové práce o FeFET pamětech odolných proti postranním kanálům a o snížení koercitivního pole HZO feroelektrických vrstev pomocí nanolaminátů.",
+     "en": "NaMLab published new work on side-channel-aware FeFET memory and on reducing the coercive field of HZO ferroelectric films via nanolaminate stacks.",
+     "de": "NaMLab veröffentlichte neue Arbeiten zu seitenkanalresistenten FeFET-Speichern und zur Senkung des Koerzitivfelds ferroelektrischer HZO-Schichten mittels Nanolaminaten."
+    }
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "chipsju-ai1-sg-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-01",
+   "n": {
+    "cs": "Chips JU – AI chip demonstrators (DIGITAL-JU-CHIPS-2026-AI1-SG)",
+    "en": "Chips JU – AI chip demonstrators (DIGITAL-JU-CHIPS-2026-AI1-SG)"
+   },
+   "who": {
+    "cs": "konsorcia (Digital Europe, jednoduchý grant)",
+    "en": "consortia (Digital Europe, simple grant)"
+   },
+   "amount": {
+    "cs": "10 mil. EUR",
+    "en": "EUR 10 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "chipsju-ai-gfp-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-01",
+   "n": {
+    "cs": "Chips JU – AI compute evaluation & deployment platform (DIGITAL-JU-CHIPS-2026-AI-GfP)",
+    "en": "Chips JU – AI compute evaluation & deployment platform (DIGITAL-JU-CHIPS-2026-AI-GfP)"
+   },
+   "who": {
+    "cs": "konsorcia (grant na zadávání zakázek)",
+    "en": "consortia (grant for procurement)"
+   },
+   "amount": {
+    "cs": "70 mil. EUR",
+    "en": "EUR 70 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "chipsju-sg-japan-2026",
+   "prog": "chipsju",
+   "kind": "call",
+   "scope": "EU",
+   "d": "2026-12-08",
+   "n": {
+    "cs": "Chips JU – spolupráce EU–Japonsko (SG-JAPAN)",
+    "en": "Chips JU – EU–Japan cooperation (SG-JAPAN)"
+   },
+   "who": {
+    "cs": "konsorcia s japonskými partnery",
+    "en": "consortia with Japanese partners"
+   },
+   "amount": {
+    "cs": "5 mil. EUR",
+    "en": "EUR 5 m"
+   },
+   "help": {
+    "cs": "CSC – konzultace k výzvám Chips JU",
+    "en": "CSC – advice on Chips JU calls"
+   },
+   "status": "Potvrzen",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "eurocdp-grant-c1",
+   "prog": "eurocdp",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": "2027-01-12",
+   "time": "17:00 CET",
+   "open": "2026-11-04",
+   "n": {
+    "cs": "EuroCDP Grant (FSTP) – 1. uzávěrka",
+    "en": "EuroCDP Grant (FSTP) – 1st cut-off"
+   },
+   "who": {
+    "cs": "jeden fabless MSP z EU/zemí HE navrhující vlastní čip (bez konsorcií)",
+    "en": "a single EU/HE-associated fabless SME designing its own chip (no consortia)"
+   },
+   "amount": {
+    "cs": "50 mil. EUR v 1. uzávěrce · Level 1 do 100 tis. EUR (100 %) · Level 2 do 8 mil. EUR (35 %, veřejné zdroje max. 70 %)",
+    "en": "EUR 50 m in the 1st cut-off · Level 1 up to EUR 100 k (100 %) · Level 2 up to EUR 8 m (35 %, public funding max. 70 %)"
+   },
+   "help": {
+    "cs": "CSC/CNSC – kontrola způsobilosti, checklist dokladů, kontakt na DET; národní dofinancování Level 2 – CNSC jedná s MPO (NPS)",
+    "en": "CSC/CNSC – eligibility check, document checklist, DET contact; national top-up for Level 2 – CNSC in talks with MPO (NPS)"
+   },
+   "status": "Potvrzen",
+   "src": "https://eurocdp.eu/grant"
+  },
+  {
+   "id": "chipsju-2027-upcoming",
+   "prog": "chipsju",
+   "kind": "info",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "Chips JU – výzvy 2027 (pracovní program 2027)",
+    "en": "Chips JU – 2027 calls (work programme 2027)"
+   },
+   "who": {
+    "cs": "stav 1. 12. 2026: stránka Chips JU neuvádí žádné plánované výzvy",
+    "en": "as of 1 Dec 2026 the Chips JU page lists no planned calls"
+   },
+   "amount": {
+    "cs": "–",
+    "en": "–"
+   },
+   "help": {
+    "cs": "CSC – sledování pracovního programu",
+    "en": "CSC – work-programme watch"
+   },
+   "status": "Ověřit",
+   "src": "https://www.chips-ju.europa.eu/Open-and-Upcoming-Calls"
+  },
+  {
+   "id": "eurocdp-grant-next",
+   "prog": "eurocdp",
+   "kind": "cutoff",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "EuroCDP Grant – další uzávěrky 2027 (nejméně 4 ročně; data zveřejní EuroCDP)",
+    "en": "EuroCDP Grant – further 2027 cut-offs (at least 4 a year; dates to be published by EuroCDP)"
+   },
+   "who": {
+    "cs": "fabless MSP; projekty Level 2 s národním dofinancováním reálně od 2. pol. 2027",
+    "en": "fabless SMEs; Level 2 projects with a national top-up realistically from H2 2027"
+   },
+   "amount": {
+    "cs": "poslední hodnocení milníku 28. 2. 2029, konec akce 31. 8. 2029",
+    "en": "last milestone evaluation 28 Feb 2029, end of action 31 Aug 2029"
+   },
+   "help": {
+    "cs": "CSC/CNSC – „EuroCDP Grant readiness“ pro české MSP",
+    "en": "CSC/CNSC – “EuroCDP Grant readiness” for Czech SMEs"
+   },
+   "status": "Průběžně",
+   "src": "https://eurocdp.eu/grant"
+  },
+  {
+   "id": "ted-chipsju-tenders",
+   "prog": "ted",
+   "kind": "tender",
+   "scope": "EU",
+   "d": null,
+   "n": {
+    "cs": "TED – zakázky pilotních linek Chips JU (zařízení, metrologie, infrastruktura)",
+    "en": "TED – Chips JU pilot-line procurements (equipment, metrology, infrastructure)"
+   },
+   "who": {
+    "cs": "dodavatelé zařízení a služeb; 81 oznámení s textem „Chips JU“ (54 soutěží; SAL 40 aktivních) – stav 17. 11. 2026",
+    "en": "equipment and service suppliers; 81 notices mentioning “Chips JU” (54 competitions; SAL 40 active) – as of 17 Nov 2026"
+   },
+   "amount": {
+    "cs": "průběžně; aktivní oznámení viz TED (fulltext „Chips JU“)",
+    "en": "rolling; active notices on TED (full-text “Chips JU”)"
+   },
+   "help": {
+    "cs": "CNSC – tender radar pilotních linek a matice linka × dodavatel (týdenní přehled v přípravě)",
+    "en": "CNSC – pilot-line tender radar and line × supplier matrix (weekly digest in preparation)"
+   },
+   "status": "Průběžně",
+   "src": "https://ted.europa.eu/en/search/result?FT=%22Chips%20JU%22&search-scope=ACTIVE"
+  }
+ ],
+ "calendar": [
+  {
+   "n": {
+    "cs": "COMPAMED 2026, Düsseldorf: Fraunhofer ENAS vystavuje",
+    "en": "COMPAMED 2026, Düsseldorf: Fraunhofer ENAS exhibits",
+    "de": "COMPAMED 2026, Düsseldorf: Fraunhofer ENAS stellt aus"
+   },
+   "d": "2026-11-16",
+   "where": "",
+   "org": "Fraunhofer-Institut für Elektronische Nanosysteme ENAS",
+   "status": "Potvrzen",
+   "src": "",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Webinář Bosch „All about SiC“ – aplikační poruchové mechanismy",
+    "en": "Bosch webinar “All about SiC” – application-specific failure modes",
+    "de": "Bosch-Webinar „All about SiC“ – anwendungsspezifische Ausfallmechanismen"
+   },
+   "d": "2026-11-26",
+   "where": "",
+   "org": "Robert Bosch Semiconductor Manufacturing Dresden GmbH",
+   "status": "Potvrzen",
+   "src": "",
+   "own": true
+  },
+  {
+   "n": {
+    "cs": "Školení SEMI „Einstieg in die Halbleiterindustrie“, Drážďany (Kontron AIS)",
+    "en": "SEMI training “Einstieg in die Halbleiterindustrie”, Dresden (Kontron AIS)",
+    "de": "SEMI-Schulung „Einstieg in die Halbleiterindustrie“, Dresden (Kontron AIS)"
+   },
+   "d": "2026-11-26",
+   "where": "",
+   "org": "Kontron AIS GmbH",
+   "status": "Potvrzen",
+   "src": "",
+   "own": true
+  },
+  {
+   "n": "EFECS 2026",
+   "d": "2026-12-02",
+   "end": "2026-12-03",
+   "when": "2.–3. 12. 2026",
+   "where": "Helsinki, FI",
+   "scope": "EU",
+   "org": "Chips JU + AENEAS/EPoSS/INSIDE",
+   "type": "conference",
+   "topic": {
+    "cs": "ECS komunita, program Chips JU",
+    "en": "ECS community, Chips JU programme"
+   },
+   "status": "Potvrzen",
+   "src": "https://efecs.eu/"
+  },
+  {
+   "n": "Chips Think Tank #10 – China's Semiconductor Rise",
+   "d": "2026-12-17",
+   "when": "17. 12. 2026",
+   "where": "online",
+   "scope": "World",
+   "org": "Blumorpho",
+   "type": "webinar",
+   "topic": {
+    "cs": "Geopolitika, Čína",
+    "en": "Geopolitics, China"
+   },
+   "status": "Potvrzen",
+   "src": ""
+  }
+ ],
+ "sources": {
+  "Silicon Saxony e.V.": "silicon-saxony.de",
+  "Infineon Technologies Dresden AG & Co. KG": "infineon.com",
+  "Fraunhofer-Institut für Photonische Mikrosysteme IPMS": "ipms.fraunhofer.de",
+  "Fraunhofer-Institut für Elektronische Nanosysteme ENAS": "enas.fraunhofer.de",
+  "GlobalFoundries Dresden": "gf.com",
+  "Last Mile Semiconductor GmbH": "lm-semi.com",
+  "FaradaIC Sensors GmbH": "faradaic.io",
+  "Ferroelectric Memory GmbH": "ferroelectric-memory.com",
+  "Kontron AIS GmbH": "kontron-ais.com",
+  "VON ARDENNE GmbH": "vonardenne.com",
+  "3D-Micromac AG": "3d-micromac.com",
+  "Freiberg Instruments GmbH": "freiberginstruments.com",
+  "DAS Environmental Expert GmbH": "das-ee.com",
+  "Advanced Mask Technology Center GmbH & Co.KG": "amtc-dresden.com",
+  "SEMPA SYSTEMS GmbH": "sempa.de",
+  "Fabmatics GmbH": "fabmatics.com",
+  "Siltronic AG": "siltronic.com",
+  "Novaled GmbH": "novaled.com",
+  "Robert Bosch Semiconductor Manufacturing Dresden GmbH": "bosch-presse.de",
+  "HEIMANN Sensor GmbH": "heimannsensor.com",
+  "Fraunhofer-Institut für Keramische Technologien und Systeme IKTS": "ikts.fraunhofer.de",
+  "Sparxity GmbH": "sparxity.ai",
+  "Siemens EDA": "eda.sw.siemens.com",
+  "NaMLab gGmbH": "namlab.com"
+ }
+}
