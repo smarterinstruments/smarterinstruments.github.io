@@ -11,6 +11,14 @@ nav.gtabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;border-botto
 nav.gtabs::-webkit-scrollbar{display:none}
 nav.gtabs button{flex:0 0 auto;border:0;border-bottom:3px solid transparent;background:transparent;color:var(--muted);padding:9px 12px;font:inherit;font-size:14px;cursor:pointer;white-space:nowrap}
 nav.gtabs button.on{color:var(--blue);border-bottom-color:var(--blue);font-weight:600}
+nav.gtabs button.rec{color:var(--ink)}nav.gtabs button.rec::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--blue);margin-right:6px;vertical-align:1px}
+nav.gtabs .sep{flex:0 0 1px;align-self:stretch;background:var(--line);margin:9px 6px}
+.grole{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 8px;font-size:13px}.grole .l{color:var(--muted);margin-right:2px;white-space:nowrap}
+.grole button{flex:0 0 auto;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:4px 11px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
+.grole button:hover{border-color:var(--blue)}.grole button.on{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:600}.grole button.x{border-style:dashed;color:var(--muted)}
+.gstart{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:-6px 0 12px;font-size:13px}.gstart .l{color:var(--muted);white-space:nowrap}
+.gstart a{color:var(--blue);font-weight:600;text-decoration:none;white-space:nowrap;border:1px solid var(--line);border-radius:8px;padding:3px 9px;background:var(--panel)}.gstart a:hover{border-color:var(--blue)}
+@media(max-width:640px){.grole{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.grole::-webkit-scrollbar{display:none}.gstart{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.gstart::-webkit-scrollbar{display:none}}
 .gtab{display:none}.gtab.on{display:block}
 .gr-jump{margin:2px 0 12px}
 .gr-lede{color:var(--muted);margin:0 0 12px;font-size:14px}
@@ -43,7 +51,9 @@ ul.gpl{margin:6px 0 0;padding:0;list-style:none}ul.gpl li{display:flex;gap:6px;a
 <!--/GR_CSS-->
 
 <!--GR_NAV-->
+<div class="grole" id="grole" aria-label="GR role"></div>
 <nav class="gtabs" id="gtabs" aria-label="GR tabs"></nav>
+<div class="gstart" id="gstart" style="display:none"></div>
 <!--/GR_NAV-->
 
 <!--GR_SECTIONS-->
@@ -117,6 +127,29 @@ const GI = {
 GI.de = Object.assign({}, GI.en, { tabs:{map:"Karte",overview:"Investitionen",events:"Terminkalender",calls:"Ausschreibungen",orgs:"Organisationen",regions:"ESRA-Regionen",players:"Hauptakteure",startups:"SVC-Start-ups",movers:"Top-Mover",nodes:"Kritische Knoten",ipcei:"IPCEI",sources:"Quellen & Methode"} });
 const TABS = ['map','overview','events','calls','orgs','regions','players','startups','movers','nodes','ipcei','sources'];
 let gtab = (location.hash.match(/tab=([a-z]+)/)||[])[1]; if(!TABS.includes(gtab)) gtab='map';
+// ---- Role entry point ("Jsem…"): recommended tabs first, three "start here" actions with preset filters.
+// The choice stays in this browser (localStorage gr-role) and can be shared as ?for=<role>; no tracking beyond a local counter.
+const ROLES = ['policy','network','partner','company','investor','research'];
+const ROLE_CFG = {
+  policy:   { tabs:['overview','ipcei','regions','nodes','calls'],   start:[{t:'overview'},{t:'ipcei'},{t:'regions'}] },
+  network:  { tabs:['map','events','calls','regions','orgs'],        start:[{t:'map',esra:true},{t:'events'},{t:'calls',prog:'chipsju'}] },
+  partner:  { tabs:['orgs','regions','events','calls','sources'],    start:[{t:'orgs',val:true},{t:'regions'},{t:'calls'}] },
+  company:  { tabs:['orgs','calls','players','startups','movers'],   start:[{t:'orgs',focus:'#ogCode'},{t:'calls',kind:'tender'},{t:'players'}] },
+  investor: { tabs:['startups','movers','calls','orgs','overview'],  start:[{t:'startups'},{t:'movers'},{t:'orgs',active:true}] },
+  research: { tabs:['orgs','calls','nodes','sources','regions'],     start:[{t:'orgs',code:'7.*'},{t:'calls',prog:'fames'},{t:'nodes'}] },
+};
+const RT = {
+  cs:{ h:'Jsem…', clear:'bez role', start:'Začněte tady:',
+    r:{ policy:['veřejná správa / politika','MPO, agentury, DG CONNECT, Chips JU'], network:['síť Chips Act','kompetenční centrum, pilotní linka, DET, klastr'], partner:['partner radaru','CCC nebo klastr, který validuje data své země'], company:['firma v řetězci','dodavatel, MSP, člen klastru'], investor:['investor / startup','VC, rozvojová agentura, zakladatel'], research:['výzkum / univerzita','ústav, univerzita, média'] },
+    a:{ policy:['Investice a trh 2025','IPCEI – programy a účastníci','Stopa Chips Act v regionech ESRA'], network:['Mapa sítě Chips Act (vrstvy)','Kalendář akcí','Výzvy Chips JU'], partner:['Organizace – režim validace','Karty regionů ESRA','Výzvy a uzávěrky'], company:['Organizace podle kódu taxonomie','Tendry pilotních linek (TED)','Hlavní hráči a jejich pobočky'], investor:['Startupy SVC s podporou EIC','Top movers – kam tečou investice','Organizace aktivní za 31 dní'], research:['Výzkum a pilotní linky (kód 7.*)','Open access pilotních linek','Kritické uzly a scénáře'] } },
+  en:{ h:'I am…', clear:'no role', start:'Start here:',
+    r:{ policy:['public administration / policy','ministries, agencies, DG CONNECT, Chips JU'], network:['Chips Act network','competence centre, pilot line, DET, cluster'], partner:['radar partner','CCC or cluster validating its country data'], company:['company in the chain','supplier, SME, cluster member'], investor:['investor / start-up','VC, development agency, founder'], research:['research / university','institute, university, media'] },
+    a:{ policy:['Investment and the 2025 market','IPCEI – programmes and participants','Chips Act footprint in ESRA regions'], network:['Chips Act network map (layers)','Event calendar','Chips JU calls'], partner:['Organisations – validation mode','ESRA region cards','Calls and deadlines'], company:['Organisations by taxonomy code','Pilot-line tenders (TED)','Main players and their sites'], investor:['SVC start-ups with EIC support','Top movers – where investment flows','Organisations active in 31 days'], research:['Research and pilot lines (code 7.*)','Pilot-line open access','Critical nodes and scenarios'] } },
+  de:{ h:'Ich bin…', clear:'ohne Rolle', start:'Hier starten:',
+    r:{ policy:['Verwaltung / Politik','Ministerien, Agenturen, DG CONNECT, Chips JU'], network:['Chips-Act-Netzwerk','Kompetenzzentrum, Pilotlinie, DET, Cluster'], partner:['Radar-Partner','CCC oder Cluster, das die Daten seines Landes validiert'], company:['Unternehmen der Kette','Zulieferer, KMU, Clustermitglied'], investor:['Investor / Start-up','VC, Standortagentur, Gründer'], research:['Forschung / Hochschule','Institut, Hochschule, Medien'] },
+    a:{ policy:['Investitionen und Markt 2025','IPCEI – Programme und Teilnehmer','Chips-Act-Fußabdruck in ESRA-Regionen'], network:['Karte des Chips-Act-Netzwerks (Ebenen)','Terminkalender','Chips-JU-Ausschreibungen'], partner:['Organisationen – Validierungsmodus','Karten der ESRA-Regionen','Ausschreibungen und Fristen'], company:['Organisationen nach Taxonomie-Code','Pilotlinien-Tender (TED)','Hauptakteure und ihre Standorte'], investor:['SVC-Start-ups mit EIC-Förderung','Top-Mover – wohin Investitionen fließen','Organisationen mit Aktivität in 31 Tagen'], research:['Forschung und Pilotlinien (Code 7.*)','Open Access der Pilotlinien','Kritische Knoten und Szenarien'] } },
+};
+let grRole = ''; { const f = new URL(location.href).searchParams.get('for'); let s=''; try{ s=localStorage.getItem('gr-role')||''; }catch(e){} grRole = ROLES.includes(f) ? f : (ROLES.includes(s) ? s : '');  window.grRole = grRole; }
 const gl = () => (['cs','en','de'].includes(LANG) ? LANG : 'en');
 const gt = () => GI[gl()];
 const gL = o => (o && typeof o==='object') ? (o[gl()] || o.en || o.cs || '') : (o||'');
@@ -196,7 +229,8 @@ function rOrgs(){ const t=gt(), g=t.og; const el=document.getElementById('gt-org
   list.sort((a,b)=>ogSort==='act'?((b.last||'').localeCompare(a.last||'')||a.n.localeCompare(b.n)):ogSort==='code'?(a.code.localeCompare(b.code,undefined,{numeric:true})||a.n.localeCompare(b.n)):ogSort==='r'?(a.r.localeCompare(b.r)||a.n.localeCompare(b.n)):a.n.localeCompare(b.n));
   const regs=Object.keys(R).filter(k=>all.some(o=>o.r===k)).sort((a,b)=>gL(R[a].name).localeCompare(gL(R[b].name)));
   const codeOpts=[]; const groups=[...new Set(Object.keys(K).map(c=>c.split('.')[0]))];
-  Object.keys(K).sort((a,b)=>a.localeCompare(b,undefined,{numeric:true})).forEach(c=>{ const g0=c.split('.')[0]; if(c.startsWith('2.4.')&&!codeOpts.some(x=>x[0]==='2.4.*')) codeOpts.push(['2.4.*','2.4 – '+g.allSub]); codeOpts.push([c, c+' '+(K[c][L]||K[c].en)]); });
+  const gcount={}; Object.keys(K).forEach(c=>{ const g0=c.split('.')[0]; gcount[g0]=(gcount[g0]||0)+1; });
+  Object.keys(K).sort((a,b)=>a.localeCompare(b,undefined,{numeric:true})).forEach(c=>{ const g0=c.split('.')[0]; if(gcount[g0]>1&&!codeOpts.some(x=>x[0]===g0+'.*')) codeOpts.push([g0+'.*', g0+' – '+g.allSub]); if(c.startsWith('2.4.')&&!codeOpts.some(x=>x[0]==='2.4.*')) codeOpts.push(['2.4.*','2.4 – '+g.allSub]); codeOpts.push([c, c+' '+(K[c][L]||K[c].en)]); });
   const row=o=>{ const reg=R[o.r]||{}; const card=reg.url?`${reg.url}#member-${o.id}`:''; const q0=o.n.replace(/\s*\(.*?\)/g,'')+', '+o.city.replace(/\s*\(\w+\)$/,'');
     return `<tr><td data-l="${gesc(g.cols.org)}"><strong>${gesc(oname(o))}</strong> <span class="gchip type">${gesc(o.cc)}</span>${o.ver?` <span class="gchip ok" title="${gesc(g.verified)}">✓</span>`:''}<span class="sub">${gesc(o.city)}${o.otype?' · '+gesc(o.otype):''}</span></td>
     <td data-l="${gesc(g.cols.region)}">${gesc(gL(reg.name)||o.r)}<span class="sub">${gesc(reg.edition||'')}</span></td>
@@ -349,13 +383,28 @@ let qdeb=0; qin.addEventListener('input',()=>{ clearTimeout(qdeb); qdeb=setTimeo
 qclr.addEventListener('click',()=>{ qin.value=''; qRun(); qin.focus(); });
 const _renderPois = renderPois; renderPois = function(){ _renderPois.apply(this, arguments); if(qwords.length) qRun(); };
 try{ const q0=new URLSearchParams(location.search).get('q'); if(q0) qin.value=q0; }catch(e){}
-function renderNav(){ const t=gt(); const nav=document.getElementById('gtabs'); nav.innerHTML=''; TABS.forEach(k=>{ const b=document.createElement('button'); b.textContent=t.tabs[k]; b.dataset.tab=k; b.className=k===gtab?'on':''; b.onclick=()=>go(k); nav.appendChild(b); }); qin.placeholder=({cs:'Hledat v radaru…',en:'Search the radar…',de:'Radar durchsuchen…'})[gl()];
+function setRole(r, scroll){ grRole = ROLES.includes(r) ? r : ''; try{ if(grRole) localStorage.setItem('gr-role', grRole); else localStorage.removeItem('gr-role'); if(grRole){ const c=JSON.parse(localStorage.getItem('gr-role-count')||'{}')||{}; c[grRole]=(c[grRole]||0)+1; localStorage.setItem('gr-role-count', JSON.stringify(c)); } }catch(e){} const u=new URL(location.href); if(grRole) u.searchParams.set('for', grRole); else u.searchParams.delete('for'); history.replaceState(null,'',u); window.grRole = grRole; if(typeof renderTexts==='function') renderTexts(); renderNav(); if(gtab!=='map') grRender(); if(scroll){ const el=document.getElementById('grole'); if(el) requestAnimationFrame(()=>el.scrollIntoView({behavior:'smooth',block:'start'})); } }
+let gFocus=null;
+function applyPreset(p){ if(p.t==='orgs'){ ogCode='all'; ogActive=false; ogVal=false; } if(p.t==='calls'){ caProg='all'; caKind='all'; } if(p.val!==undefined) ogVal=p.val; if(p.active!==undefined) ogActive=p.active; if(p.code!==undefined) ogCode=p.code; if(p.kind!==undefined) caKind=p.kind; if(p.prog!==undefined) caProg=p.prog;
+  if(p.t==='map'){ gtab='map'; const u=new URL(location.href); u.hash=''; history.replaceState(null,'',u); if(p.esra){ ESRA_ON=true; const c=document.getElementById('esraChk'); if(c) c.checked=true; if(VIEW!=='europe') setView('europe'); else renderMap(); } grRender(); const sec=document.getElementById('mapbox'); if(sec) requestAnimationFrame(()=>sec.scrollIntoView({behavior:'smooth',block:'start'})); }
+  else { gFocus=p.focus||null; go(p.t); } }
+function renderRoles(){ const t=RT[gl()]||RT.en; const bar=document.getElementById('grole'); if(!bar) return;
+  bar.innerHTML=`<span class="l">${gesc(t.h)}</span>`+ROLES.map(r=>`<button type="button" data-role="${r}" class="${r===grRole?'on':''}" title="${gesc(t.r[r][1])}">${gesc(t.r[r][0])}</button>`).join('')+(grRole?`<button type="button" class="x" data-role="">${gesc(t.clear)}</button>`:'');
+  bar.querySelectorAll('button').forEach(b=>b.onclick=()=>setRole(b.dataset.role===grRole?'':b.dataset.role)); { const on=bar.querySelector('button.on'); if(on&&bar.scrollWidth>bar.clientWidth) bar.scrollLeft=Math.max(0,on.offsetLeft-70); }
+  const st=document.getElementById('gstart'); if(!st) return; if(!grRole){ st.innerHTML=''; st.style.display='none'; return; }
+  const cfg=ROLE_CFG[grRole]; st.style.display=''; st.innerHTML=`<span class="l">${gesc(t.start)}</span>`+cfg.start.map((p,i)=>`<a href="#tab=${p.t}" data-start="${i}">${gesc(t.a[grRole][i])} →</a>`).join('');
+  st.querySelectorAll('a[data-start]').forEach(a=>a.onclick=e=>{ e.preventDefault(); applyPreset(cfg.start[+a.dataset.start]); }); }
+window.grSetRole = setRole;
+function renderNav(){ const t=gt(); const nav=document.getElementById('gtabs'); nav.innerHTML=''; const rec=grRole?ROLE_CFG[grRole].tabs:[]; const recT=rec.filter(k=>k!=='map'); const order=grRole?['map',...recT,...TABS.filter(k=>k!=='map'&&!rec.includes(k))]:TABS;
+  order.forEach((k,i)=>{ if(grRole&&i===1+recT.length){ const s=document.createElement('span'); s.className='sep'; nav.appendChild(s); } const b=document.createElement('button'); b.textContent=t.tabs[k]; b.dataset.tab=k; b.className=(k===gtab?'on':'')+(rec.includes(k)?' rec':''); b.onclick=()=>go(k); nav.appendChild(b); }); renderRoles(); qin.placeholder=({cs:'Hledat v radaru…',en:'Search the radar…',de:'Radar durchsuchen…'})[gl()];
   document.getElementById('gt-map').classList.toggle('on', gtab==='map'); TABS.filter(k=>k!=='map').forEach(k=>document.getElementById('gt-'+k).classList.toggle('on', gtab===k)); }
-window.grRender = function(){ renderNav(); if(gtab!=='map'){ const el=document.getElementById('gt-'+gtab); RENDER[gtab](); el.insertAdjacentHTML('afterbegin', jumpNav()); el.querySelectorAll('.gr-jump [data-sec]').forEach(a=>a.onclick=e=>{ e.preventDefault(); goSec(a.dataset.sec); }); el.dataset.q=''; wireView(el); } if(qin.value.trim()) qRun(); };
+window.grRender = function(){ renderNav(); if(gtab!=='map'){ const el=document.getElementById('gt-'+gtab); RENDER[gtab](); el.insertAdjacentHTML('afterbegin', jumpNav()); el.querySelectorAll('.gr-jump [data-sec]').forEach(a=>a.onclick=e=>{ e.preventDefault(); goSec(a.dataset.sec); }); el.dataset.q=''; wireView(el); if(gFocus){ const f=el.querySelector(gFocus); if(f){ try{ f.focus({preventScroll:true}); }catch(e){} gFocus=null; } } } if(qin.value.trim()) qRun(); };
 // hooks into the hub: view (world/europe) and language changes re-render the active GR tab
 const _setView = setView; setView = function(v){ _setView(v); if(gtab!=='map') grRender(); };
 document.getElementById('lang').addEventListener('click', () => { renderNav(); if(gtab!=='map') grRender(); });
+{ const aud=document.getElementById('aud'); if(aud) aud.addEventListener('click', e => { const b=e.target.closest('button[data-role]'); if(!b) return; e.preventDefault(); setRole(b.dataset.role, true); }); }
 window.addEventListener('hashchange', () => { const m=location.hash.match(/tab=([a-z]+)/); const k=m?m[1]:'map'; if(TABS.includes(k)&&k!==gtab){ gtab=k; grRender(); } });
+if(grRole && typeof renderTexts==='function') renderTexts();
 grRender();
 })();
 </script>
