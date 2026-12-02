@@ -12,6 +12,8 @@ Public data only: organisation names, cities, websites, LinkedIn company pages, 
 public lists, last public activity date, headcount (fte = in the radar's region, fteG = global; from the radar's economics block, estimates flagged) – no personal data.
 """
 import json, re, sys, datetime, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from otype_derive import derive_otype
 
 HUB = pathlib.Path(__file__).resolve().parents[1]
 DATA = HUB / 'tools' / 'data'
@@ -75,6 +77,7 @@ def main():
     idx = json.loads((HUB / 'global_index.json').read_text(encoding='utf-8'))
     prev = json.loads(OUT.read_text(encoding='utf-8')) if OUT.exists() else {'regions': {}, 'orgs': [], 'codes': {}}
     regions, orgs, missing = {}, [], []
+    derived = {rid: [] for rid in SIBLINGS}
     for r in idx['regions']:
         if not r.get('public'): continue
         rid = r['id']
@@ -102,10 +105,15 @@ def main():
             if li and not li.startswith('http'): li = 'https://www.linkedin.com/' + li.strip('/') + '/'
             nn = m.get('nn') if isinstance(m.get('nn'), dict) else {}
             nn = {k: v for k, v in nn.items() if k in ('en', 'de') and v and v != m['n']}
+            ff = fte_fields(m)
+            otype, oflag = m.get('otype') or '', {}
+            if not otype and rid in SIBLINGS:   # Saxony / Bavaria W46 carry no organisation type – derive it from public profile, legal form and code
+                otype, rule = derive_otype(m, rid[:2], fte=ff.get('fte'))
+                if otype: oflag = {'otypeD': 1}; derived[rid].append({'id': m['id'], 'n': m['n'], 'otype': otype, 'rule': rule})
             orgs.append({'r': rid, 'cc': m.get('cc') or rid[:2], 'id': m['id'], 'n': m['n'], **({'nn': nn} if nn else {}), 'short': m.get('short') or m['n'], 'city': m.get('city') or '',
                          'code': m.get('code') or '', 'codes2': m.get('codes2') or '', 's': m.get('s') or '', 'url': m.get('url') or '',
-                         'li': li, 'yt': yt, 'ipcei': ' · '.join(dict.fromkeys(ip)), 'otype': m.get('otype') or '',
-                         'ver': bool(m.get('verified')), 'last': last.get(m['id'], ''), 'n31': n31.get(m['id'], 0), **fte_fields(m)})
+                         'li': li, 'yt': yt, 'ipcei': ' · '.join(dict.fromkeys(ip)), 'otype': otype, **oflag,
+                         'ver': bool(m.get('verified')), 'last': last.get(m['id'], ''), 'n31': n31.get(m['id'], 0), **ff})
     if CODE:
         codes = {k: {'cs': v[0], 'en': v[1], 'de': DE_CODE.get(k, v[1]), 'seg': v[2]} for k, v in CODE.items()}
     else:
@@ -116,8 +124,9 @@ def main():
         reg['fte'] = sum(o['fte'] for o in with_fte); reg['fteN'] = len(with_fte); reg['fteE'] = sum(1 for o in with_fte if o.get('fteE'))
     orgs.sort(key=lambda o: (o['r'], o['n'].lower()))
     out = {'read': datetime.date.today().isoformat(), 'regions': regions, 'codes': codes, 'orgs': orgs}
+    (DATA / 'otype_derived.json').write_text(json.dumps({'note': 'Organisation types derived for radars without a stated type (rule per record, for partner validation); the public index carries otype + otypeD=1 only', 'read': datetime.date.today().isoformat(), 'regions': derived}, ensure_ascii=False, indent=0), encoding='utf-8')
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    print(f'orgs_index.json: {len(orgs)} organisations in {len(regions)} regions, {OUT.stat().st_size // 1024} KB' + (f'; kept previous rows for {missing}' if missing else ''))
+    print(f'orgs_index.json: {len(orgs)} organisations in {len(regions)} regions, {OUT.stat().st_size // 1024} KB; derived types ' + ', '.join(f'{k} {len(v)}' for k, v in derived.items()) + (f'; kept previous rows for {missing}' if missing else ''))
 
 if __name__ == '__main__':
     main()

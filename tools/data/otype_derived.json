@@ -1,0 +1,4216 @@
+{
+"note": "Organisation types derived for radars without a stated type (rule per record, for partner validation); the public index carries otype + otypeD=1 only",
+"read": "2026-12-02",
+"regions": {
+"DE-SN": [
+{
+"id": "3-5-power-electronics-gmbh",
+"n": "3-5 Power Electronics GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "3d-micromac-ag",
+"n": "3D-Micromac AG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "4source-electronics-ag",
+"n": "4Source electronics AG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "aaf-lufttechnik-gmbh",
+"n": "AAF-Lufttechnik GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "accretech-europe-gmbh",
+"n": "ACCRETECH (Europe) GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "actemium-controlmatic-mitte-gmbh",
+"n": "Actemium Controlmatic Mitte GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "adelhelm-kunststoffbeschichtung-gmbh",
+"n": "Adelhelm Kunststoffbeschichtung GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "adenso-gmbh",
+"n": "Adenso GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "adt-international-advanced-dicing-techno",
+"n": "ADT International – Advanced Dicing Technologies",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "advanced-data-processing-gmbh",
+"n": "advanced data processing GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "advanced-mask-technology-center-gmbh-co-",
+"n": "Advanced Mask Technology Center GmbH & Co.KG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "advanced-thermal-sciences-corp",
+"n": "Advanced Thermal Sciences Corp",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "advantest-europe-gmbh",
+"n": "Advantest Europe GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "advantiv-technologies-europe-gmbh",
+"n": "Advantiv Technologies Europe GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "adz-nagano-gmbh",
+"n": "ADZ NAGANO GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "afpro-filters-gmbh",
+"n": "AFPRO Filters GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "agc-electronics-america-german-office",
+"n": "AGC Electronics America – German Office",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "agileo-automation-sa",
+"n": "Agileo Automation SA",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "aicello-harke-gmbh",
+"n": "AICELLO-HARKE GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "air-liquide-electronics-gmbh",
+"n": "AIR LIQUIDE Electronics GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "algorismic-gmbh",
+"n": "algorismic gmbh",
+"otype": "start-up",
+"rule": "text:start-up"
+},
+{
+"id": "alixlabs-ab",
+"n": "AlixLabs AB",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "allos-semiconductors-gmbh",
+"n": "ALLOS Semiconductors GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "allresist-gmbh",
+"n": "ALLRESIST GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "alsco-berufskleidungs-service-gmbh",
+"n": "Alsco Berufskleidungs-Service GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "amac-asic-und-mikrosensoranwendung-chemn",
+"n": "AMAC ASIC- und Mikrosensoranwendung Chemnitz GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "amcoss-gmbh",
+"n": "amcoss GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "ametek-germany-gmbh",
+"n": "AMETEK Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "amo-gmbh",
+"n": "AMO GmbH",
+"otype": "research institute",
+"rule": "code 7.1"
+},
+{
+"id": "ams-sensors-germany-gmbh",
+"n": "ams Sensors Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "anlagenbau-austria-gmbh",
+"n": "Anlagenbau Austria GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "ap-s-international-gmbh",
+"n": "AP&S International GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "applied-materials-gmbh",
+"n": "Applied Materials GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "arcadis",
+"n": "Arcadis",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "arias-gmbh",
+"n": "arias GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "asahi-diamond-industrial-germany-gmbh",
+"n": "Asahi Diamond Industrial Germany GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "asets-pte-ltd",
+"n": "ASETS Pte. Ltd",
+"otype": "start-up",
+"rule": "founded 2024"
+},
+{
+"id": "asm-germany-sales-b-v",
+"n": "ASM Germany Sales B.V.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "asml-germany-gmbh",
+"n": "ASML Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "aspect-systems-gmbh",
+"n": "aSpect Systems GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "asys-automatic-systems-gmbh-co-kg",
+"n": "ASYS Automatic Systems GmbH & Co. KG",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "ath-barth-gmbh",
+"n": "ATH Barth GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "atp-planungs-gmbh",
+"n": "ATP Planungs GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "att-systems-gmbh",
+"n": "ATT-Systems GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "atv-systems-gmbh",
+"n": "ATV Systems GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "axcelis-technologies-gmbh",
+"n": "Axcelis Technologies GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "azbil-europe-nv",
+"n": "Azbil Europe NV",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "banner-industries-germany-gmbh",
+"n": "Banner Industries Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "barkhausen-institut-ggmbh",
+"n": "Barkhausen Institut gGmbH",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "baumann-gmbh",
+"n": "Baumann GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "baumer-optronic-gmbh",
+"n": "Baumer Optronic GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "bbtech-burkert-burkert-technologie-gmbh",
+"n": "bbTech burkert & burkert technologie GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "beneq-oy",
+"n": "Beneq Oy",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "bibus-gmbh",
+"n": "BIBUS GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "bilfinger-life-science-gmbh",
+"n": "Bilfinger Life Science GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "blueline-ag",
+"n": "BlueLine AG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "bluetest-testservice-gmbh",
+"n": "Bluetest Testservice GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "bmbg-consult-dr-jan-hendrik-peters",
+"n": "bmbg consult Dr. Jan Hendrik Peters",
+"otype": "company",
+"rule": "code 7.3:consultancy/market"
+},
+{
+"id": "boltzplatz-numerical-plasma-dynamics-gmb",
+"n": "boltzplatz – numerical plasma dynamics GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "bosch-rexroth-ag",
+"n": "Bosch Rexroth AG",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "bosch-sensortec-gmbh",
+"n": "Bosch Sensortec GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "brandenburg-university-of-technology-cot",
+"n": "Brandenburg University of Technology Cottbus – Senftenberg (BTU C-S)",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "brooks-automation-germany-gmbh",
+"n": "Brooks Automation (Germany) GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "brooks-instrument-gmbh",
+"n": "Brooks Instrument GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "bruco-integrated-circuits",
+"n": "Bruco Integrated Circuits",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "busch-microsystems-gmbh",
+"n": "BUSCH Microsystems GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "bw-water-gmbh",
+"n": "BW Water GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "buhler-alzenau-gmbh",
+"n": "Bühler Alzenau GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "c-s-chlorgas-gmbh",
+"n": "C+S Chlorgas GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "c-c-p-kontakt-gmbh",
+"n": "C.C.P. Kontakt GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "caliber-interconnect-solutions-pvt-ltd",
+"n": "Caliber Interconnect Solutions Pvt Ltd",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "camfil-gmbh",
+"n": "Camfil GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "camline-gmbh",
+"n": "camLine GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "carten-controls-ltd",
+"n": "Carten Controls Ltd.",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "ce-mat-gmbh",
+"n": "CE-MAT GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "chem-reclaim",
+"n": "Chem Reclaim",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "chip-design-dresden",
+"n": "chip design dresden",
+"otype": "company",
+"rule": "consultancy"
+},
+{
+"id": "chipmetrics-gmbh",
+"n": "Chipmetrics GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "cicor-microsystems-gmbh",
+"n": "Cicor Microsystems GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "ckd-europe-b-v-germany-office",
+"n": "CKD Europe B.V. Germany Office",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "cognex-germany-inc",
+"n": "Cognex Germany, Inc.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "colltech-europe-gmbh",
+"n": "CollTech Europe GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "comet-yxlon-gmbh",
+"n": "Comet Yxlon GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "compugraphics-jena-gmbh",
+"n": "Compugraphics Jena GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "confovis-gmbh",
+"n": "confovis GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "coseda-technologies-gmbh",
+"n": "COSEDA Technologies GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "cosmic-services-germany-gmbh",
+"n": "Cosmic Services Germany GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "crc-clean-room-consulting-gmbh-gesellsch",
+"n": "CRC Clean Room Consulting GmbH – Gesellschaft für Reinraumtechnik",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "crest-technology",
+"n": "Crest Technology",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "critical-manufacturing-deutschland-gmbh",
+"n": "Critical Manufacturing Deutschland GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "crystalsub-group-gmbh",
+"n": "CrystalSub Group GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "cs-clean-solutions-gmbh",
+"n": "CS Clean Solutions GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "cts-gmbh",
+"n": "cts GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "cws-cleanrooms-deutschland-gmbh-co-kg",
+"n": "CWS Cleanrooms Deutschland GmbH & Co. KG",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "d-i-s-germany-gmbh",
+"n": "D.I.S Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "daikin-chemical-europe-gmbh",
+"n": "Daikin Chemical Europe GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "danco-technik-anlagen-und-komponententec",
+"n": "Danco-Technik, Anlagen und Komponententechnik GmbH Dresden",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "das-environmental-expert-gmbh",
+"n": "DAS Environmental Expert GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "deaxo-gmbh",
+"n": "DEAXO GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "demcon-germany-gmbh",
+"n": "Demcon Germany GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "derivados-del-fluor-s-a-u",
+"n": "Derivados Del Fluor S.A.U.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "deru-planungsgesellschaft-fur-energie-re",
+"n": "DERU Planungsgesellschaft für Energie-, Reinraum- und Umwelttechnik mbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "deutsche-gesellschaft-fur-materialkunde-",
+"n": "Deutsche Gesellschaft für Materialkunde e. V.",
+"otype": "cluster/association",
+"rule": "name/legal:cluster"
+},
+{
+"id": "dgi-automation-and-robotic-solutions-gmb",
+"n": "DGI – Automation and Robotic Solutions GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "dks-gmbh",
+"n": "DKS GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "dmos-gmbh",
+"n": "DMOS GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "docemos-gmbh",
+"n": "docemos GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "dockweiler-ag",
+"n": "Dockweiler AG",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "dr-ing-k-busch-gmbh",
+"n": "Dr.-Ing. K. Busch GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "dream-chip-technologies-gmbh",
+"n": "Dream Chip Technologies GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "dreebit-gmbh",
+"n": "DREEBIT GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "drees-sommer-se",
+"n": "Drees & Sommer SE",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "dresden-chip-academy-sbh-nordost-gmbh",
+"n": "dresden chip academy, SBH Nordost GmbH",
+"otype": "company",
+"rule": "code 7.2:commercial legal form"
+},
+{
+"id": "dresden-international-university-diu",
+"n": "Dresden International University (DIU)",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "duale-hochschule-sachsen-staatliche-stud",
+"n": "Duale Hochschule Sachsen: Staatliche Studienakademie Dresden",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "dualis-gmbh-it-solution",
+"n": "DUALIS GmbH IT Solution",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "e-paper-innovation-ltd",
+"n": "e-Paper Innovation Ltd.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "ebara-precision-machinery-europe-gmbh",
+"n": "EBARA Precision Machinery Europe GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "edacentrum-e-v",
+"n": "edacentrum e.V.",
+"otype": "cluster/association",
+"rule": "name/legal:cluster"
+},
+{
+"id": "edag-production-solutions-gmbh-co-kg",
+"n": "EDAG Production Solutions GmbH & Co. KG",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "edc-electronic-design-chemnitz-gmbh",
+"n": "EDC Electronic Design Chemnitz GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "edwards-gmbh",
+"n": "Edwards GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "electron-mec-srl",
+"n": "Electron Mec srl",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "embedded-ai",
+"n": "Embedded AI",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "ensinger-gmbh",
+"n": "Ensinger GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "entegris-gmbh",
+"n": "Entegris GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "ep-roznov-a-s",
+"n": "EP Rožnov a.s.",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "erzm-technologies-ug",
+"n": "ErzM-Technologies UG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "espat-consulting",
+"n": "ESPAT-Consulting",
+"otype": "company",
+"rule": "consultancy"
+},
+{
+"id": "etna-valley-semi-s-r-l",
+"n": "Etna Valley Semi S.r.l",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "eumetrys-gmbh",
+"n": "EUMETRYS GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "eurofins-maser-b-v",
+"n": "Eurofins MASER B.V.",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "european-semiconductor-manufacturing-com",
+"n": "European Semiconductor Manufacturing Company (ESMC) GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "europaische-forschungsgesellschaft-dunne",
+"n": "Europäische Forschungsgesellschaft Dünne Schichten e.V.",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "evatec-europe-gmbh",
+"n": "Evatec Europe GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "evico-gmbh",
+"n": "evico GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "exateq-gmbh",
+"n": "exateq GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "exyte-germany-gmbh",
+"n": "Exyte Germany GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "fab-owners-association",
+"n": "Fab Owners Association",
+"otype": "cluster/association",
+"rule": "name:cluster"
+},
+{
+"id": "fabmatics-gmbh",
+"n": "Fabmatics GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "fachhochschule-dresden-fhd-private-fachh",
+"n": "Fachhochschule Dresden (FHD) – private Fachhochschule GmbH",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "fap-gmbh-dresden",
+"n": "FAP GmbH Dresden",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "faradaic-sensors-gmbh",
+"n": "FaradaIC Sensors GmbH",
+"otype": "start-up",
+"rule": "text:start-up"
+},
+{
+"id": "fei-germany-gmbh",
+"n": "FEI Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "ferroelectric-memory-gmbh",
+"n": "Ferroelectric Memory GmbH",
+"otype": "start-up",
+"rule": "spin-off/VC, small"
+},
+{
+"id": "ferrotec-europe-gmbh",
+"n": "Ferrotec Europe GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "festo-vertrieb-gmbh-co-kg",
+"n": "Festo Vertrieb GmbH & Co. KG",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "fhr-anlagenbau-gmbh",
+"n": "FHR Anlagenbau GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "first-sensor-mobility-gmbh",
+"n": "First Sensor Mobility GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "flexora-gmbh",
+"n": "Flexora GmbH",
+"otype": "start-up",
+"rule": "spin-off/VC, founded 2022"
+},
+{
+"id": "flowlogix-gmbh",
+"n": "FlowLogiX GmbH",
+"otype": "start-up",
+"rule": "spin-off/VC, founded 2019"
+},
+{
+"id": "fmt-flexible-montagetechnik-gmbh",
+"n": "FMT Flexible Montagetechnik GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "formfactor-gmbh",
+"n": "FormFactor GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "fraunhofer-institut-fur-integrierte-syst",
+"n": "Fraunhofer Institut für Integrierte Systeme und Bauelementetechnologie (IISB) / Fraunhofer Technologiezentrum Hochleistungsmaterialien (THM)",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "fraunhofer-institut-fur-elektronenstrahl",
+"n": "Fraunhofer-Institut für Elektronenstrahl- und Plasmatechnik FEP",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "fraunhofer-institut-fur-elektronische-na",
+"n": "Fraunhofer-Institut für Elektronische Nanosysteme ENAS",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "fraunhofer-institut-fur-integrierte-scha",
+"n": "Fraunhofer-Institut für Integrierte Schaltungen IIS, Institutsteil Entwicklung Adaptiver Systeme EAS",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "fraunhofer-institut-fur-intelligente-ana",
+"n": "Fraunhofer-Institut für Intelligente Analyse- und Informationssysteme IAIS",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "fraunhofer-institut-fur-keramische-techn",
+"n": "Fraunhofer-Institut für Keramische Technologien und Systeme IKTS",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "fraunhofer-institut-fur-photonische-mikr",
+"n": "Fraunhofer-Institut für Photonische Mikrosysteme IPMS",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "fraunhofer-institut-fur-produktionstechn",
+"n": "Fraunhofer-Institut für Produktionstechnik und Automatisierung IPA",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "fraunhofer-institut-fur-verfahrenstechni",
+"n": "Fraunhofer-Institut für Verfahrenstechnik und Verpackung IVV",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "fraunhofer-institut-fur-werkstoff-und-st",
+"n": "Fraunhofer-Institut für Werkstoff und Strahltechnik (IWS)",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "fraunhofer-institut-fur-werkzeugmaschine",
+"n": "Fraunhofer-Institut für Werkzeugmaschinen und Umformtechnik IWU",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "fraunhofer-institut-fur-zuverlassigkeit-",
+"n": "Fraunhofer-Institut für Zuverlässigkeit und Mikrointegration – IZM ASSID",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "freiberg-instruments-gmbh",
+"n": "Freiberg Instruments GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "freiberger-compound-materials-gmbh",
+"n": "Freiberger Compound Materials GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "freyler-industriebau-gmbh",
+"n": "FREYLER Industriebau GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "fujifilm-electronic-materials-europe-gmb",
+"n": "FUJIFILM Electronic Materials (Europe) GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "fujikin-deutschland-gmbh",
+"n": "Fujikin (Deutschland) GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "fusion-bionic-gmbh",
+"n": "Fusion Bionic GmbH",
+"otype": "start-up",
+"rule": "text:start-up"
+},
+{
+"id": "fath-gmbh",
+"n": "Fäth GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "gesellschaft-zur-forderung-von-wissensch",
+"n": "Gesellschaft zur Förderung von Wissenschaft und Wirtschaft – GFWW – e.V.",
+"otype": "cluster/association",
+"rule": "name/legal:cluster"
+},
+{
+"id": "gfpd-gmbh",
+"n": "GFPD GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "gigahertz-ventures-gmbh",
+"n": "Gigahertz Ventures GmbH",
+"otype": "company",
+"rule": "code 7.3:consultancy/market"
+},
+{
+"id": "global-technologies",
+"n": "Global Technologies",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "globalfoundries-dresden",
+"n": "GlobalFoundries Dresden",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "gmvt-systems-gmbh",
+"n": "GMVT Systems GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "gwt-tud-gmbh",
+"n": "GWT-TUD GmbH",
+"otype": "company",
+"rule": "code 7.1:commercial legal form"
+},
+{
+"id": "h-e-gmbh",
+"n": "H+E GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "heimann-sensor-gmbh",
+"n": "HEIMANN Sensor GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "helmholtz-zentrum-dresden-rossendorf-e-v",
+"n": "Helmholtz-Zentrum Dresden-Rossendorf e. V.",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "hexagon-manufacturing-intelligence-germa",
+"n": "Hexagon Manufacturing Intelligence Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "hf-gaswarntechnologie",
+"n": "HF – Gaswarntechnologie",
+"otype": "company",
+"rule": "consultancy"
+},
+{
+"id": "hightech-startbahn-gmbh",
+"n": "HighTech Startbahn GmbH",
+"otype": "company",
+"rule": "code 7.3:commercial legal form"
+},
+{
+"id": "hochschule-fur-technik-und-wirtschaft-dr",
+"n": "Hochschule für Technik und Wirtschaft Dresden",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "hochschule-mittweida",
+"n": "Hochschule Mittweida",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "hochschule-zittau-gorlitz",
+"n": "Hochschule Zittau/Görlitz",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "hoenle-uv-disinfection-gmbh",
+"n": "Hoenle UV Disinfection GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "horiba-europe-gmbh",
+"n": "Horiba Europe GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "hq-dielectrics-gmbh",
+"n": "HQ-Dielectrics GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "htt-high-tech-trade-gmbh",
+"n": "htt high tech trade GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "htv-alter-technology-gmbh",
+"n": "HTV ALTER TECHNOLOGY GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "huawei-technologies-duesseldorf-gmbh",
+"n": "Huawei Technologies Duesseldorf GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "hxql-solutions-gmbh",
+"n": "hxql solutions GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "ibh-hammer-gmbh",
+"n": "IBH Hammer GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "ibt-gmbh",
+"n": "IBT GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "icada-gmbh",
+"n": "iCADA GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "ifm-efector-gmbh",
+"n": "ifm efector gmbh",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "ift-gmbh",
+"n": "IFT GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "imec",
+"n": "imec",
+"otype": "research institute",
+"rule": "code 7.1"
+},
+{
+"id": "imms-institut-fur-mikroelektronik-und-me",
+"n": "IMMS Institut für Mikroelektronik- und Mechatronik-Systeme gemeinnützige GmbH (IMMS GmbH)",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "indie-semiconductor-germany-gmbh",
+"n": "indie semiconductor Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "indigo-optical-systems-gmbh",
+"n": "Indigo Optical Systems GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "industriepark-lausitz-basf-infraservice-",
+"n": "Industriepark Lausitz | BASF InfraService & Solutions Lausitz GmbH",
+"otype": "campus/infrastructure",
+"rule": "name:campus"
+},
+{
+"id": "industry-consulting-strobl-gbr",
+"n": "Industry Consulting Strobl GbR",
+"otype": "company",
+"rule": "consultancy"
+},
+{
+"id": "inficon",
+"n": "INFICON",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "infineon-technologies-dresden-ag-co-kg",
+"n": "Infineon Technologies Dresden AG & Co. KG",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "infraserv-vakuumservice-gmbh",
+"n": "Infraserv Vakuumservice GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "ingenieurburo-andre-lerch",
+"n": "Ingenieurbüro Andre Lerch",
+"otype": "company",
+"rule": "consultancy"
+},
+{
+"id": "innocise-gmbh",
+"n": "INNOCISE GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "innolas-semiconductor-gmbh",
+"n": "InnoLas Semiconductor GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "inova-semiconductors-gmbh",
+"n": "Inova Semiconductors GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "insecotec-gmbh",
+"n": "InSeCoTec GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "intega-gmbh",
+"n": "INTEGA GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "integrated-dynamics-engineering-gmbh",
+"n": "Integrated Dynamics Engineering GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "intelligente-sensorsysteme-dresden-gmbh",
+"n": "Intelligente Sensorsysteme Dresden GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "international-green-technology",
+"n": "International Green Technology",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "internationale-hochschule",
+"n": "Internationale Hochschule",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "inventec-performance-chemicals-dkf-gmbh",
+"n": "INVENTEC Performance Chemicals – DKF GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "isax-gmbh-co-kg",
+"n": "iSAX GmbH & Co. KG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "isel-germany-gmbh",
+"n": "isel Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "item-industrietechnik-gmbh",
+"n": "item Industrietechnik GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "izmo-technologies-gmbh",
+"n": "izmo Technologies GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "jat-jenaer-antriebstechnik-gmbh",
+"n": "JAT – Jenaer Antriebstechnik GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "jenoptik-optical-systems-gmbh",
+"n": "JENOPTIK Optical Systems GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "kelington-engineering-germany-gmbh",
+"n": "Kelington Engineering (Germany) GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "keyence-deutschland-gmbh",
+"n": "KEYENCE DEUTSCHLAND GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "kinetics-germany-gmbh",
+"n": "Kinetics Germany GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "kisco-deutschland-gmbh",
+"n": "KISCO (Deutschland) GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "kivicore-gmbh",
+"n": "KiviCore GmbH",
+"otype": "start-up",
+"rule": "text:start-up"
+},
+{
+"id": "kla-tencor-gmbh",
+"n": "KLA-Tencor GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "kmlt-gmbh",
+"n": "KMLT GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "koh-young-europe-gmbh",
+"n": "Koh Young Europe GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "kokusai-semiconductor-europe-gmbh",
+"n": "Kokusai Semiconductor Europe GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "kontron-ais-gmbh",
+"n": "Kontron AIS GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "kraftanlagen-energies-services-se",
+"n": "Kraftanlagen Energies & Services SE",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "kretz-wahl-gebaudetechnik-gmbh-co-kg",
+"n": "Kretz + Wahl Gebäudetechnik GmbH & Co. KG",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "kuka-deutschland-gmbh",
+"n": "KUKA Deutschland GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "kurita-industrial-solutions-gmbh",
+"n": "Kurita Industrial Solutions GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "kurt-j-lesker-company-gmbh",
+"n": "Kurt J. Lesker Company GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "kurt-schwabe-institute-fur-mess-und-sens",
+"n": "Kurt-Schwabe-Institute für Mess- und Sensortechnik Meinsberg e.V.",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "labor-und-reinraumtechnik-arnsdorf-gmbh",
+"n": "Labor- und Reinraumtechnik Arnsdorf GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "lagerwerk-gmbh",
+"n": "Lagerwerk GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "lam-research-gmbh",
+"n": "Lam Research GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "lam-research-salzburg-gmbh",
+"n": "Lam Research Salzburg GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "lasertec-u-s-a-inc",
+"n": "Lasertec U.S.A., Inc.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "last-mile-semiconductor-gmbh",
+"n": "Last Mile Semiconductor GmbH",
+"otype": "start-up",
+"rule": "text:start-up"
+},
+{
+"id": "lauda-dr-r-wobser-gmbh-co-kg",
+"n": "LAUDA DR. R. WOBSER GMBH & CO. KG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "leadec",
+"n": "Leadec",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "leibniz-institut-fur-festkorper-und-werk",
+"n": "Leibniz-Institut für Festkörper und Werkstoffforschung Dresden e.V.",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "lexas-technologies-gmbh",
+"n": "Lexas Technologies GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "leybold-dresden-gmbh-part-of-the-atlas-c",
+"n": "Leybold Dresden GmbH – Part of the Atlas Copco Group",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "life-safety-germany-gmbh",
+"n": "Life Safety Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "linde-electronics-gmbh-co-kg",
+"n": "Linde Electronics GmbH & Co. KG",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "linesight",
+"n": "Linesight",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "linxens-germany-gmbh",
+"n": "Linxens Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "logicbc-sp-z-o-o",
+"n": "logicBC sp. z o.o.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "logitex-reinstmedientechnik-gmbh",
+"n": "LOGITEX Reinstmedientechnik GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "lr-pure-systems-gmbh",
+"n": "LR Pure Systems GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "lsa-automation",
+"n": "LSA | Automation",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "m-o-t-mikro-und-oberflachentechnik-gmbh",
+"n": "M-O-T Mikro und Oberflächentechnik GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "mafu-robotics-gmbh",
+"n": "MAFU Robotics GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "maintech-service-gmbh",
+"n": "maintech service GmbH",
+"otype": "start-up",
+"rule": "founded 2018"
+},
+{
+"id": "mann-hummel-molecular-gmbh",
+"n": "Mann+Hummel Molecular GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "marubeni-international-europe-gmbh",
+"n": "Marubeni International (Europe) GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "mattson-international-gmbh",
+"n": "Mattson International GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "mcrt-gmbh",
+"n": "MCRT GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "mea-metall-und-elektroausbildung-ggmbh",
+"n": "MEA Metall- und Elektroausbildung gGmbH",
+"otype": "cluster/association",
+"rule": "code 7.2:non-profit"
+},
+{
+"id": "mechatronic-systemtechnik-gmbh",
+"n": "mechatronic systemtechnik GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "medium-control-systeme-franke-hagenest-g",
+"n": "MEDIUM-CONTROL-SYSTEME Franke & Hagenest GmbH (MCS)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "megatech-gmbh",
+"n": "Megatech GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "melexis-dresden-gmbh",
+"n": "Melexis Dresden GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "meliori-polymer-engineering-d-o-o",
+"n": "Meliori Polymer Engineering d.o.o.",
+"otype": "start-up",
+"rule": "text:start-up"
+},
+{
+"id": "memsfab-gmbh",
+"n": "memsfab GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "memsstar-gmbh",
+"n": "memsstar GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "mercia-semiconductor",
+"n": "Mercia Semiconductor",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "merck-unity-semiconductor-gmbh",
+"n": "Merck – Unity Semiconductor GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "mercury-engineering",
+"n": "Mercury Engineering",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "messer-industriegase-gmbh",
+"n": "Messer Industriegase GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "meta-messtechnische-systeme-gmbh",
+"n": "meta Messtechnische Systeme GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "mi2-factory-gmbh",
+"n": "mi2-factory GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "microtech-ventures-inc",
+"n": "Microtech Ventures, Inc.",
+"otype": "company",
+"rule": "code 7.3:consultancy/market"
+},
+{
+"id": "microtronic-inc",
+"n": "Microtronic Inc.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "milara-gmbh",
+"n": "Milara GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "mitsubishi-chemical-europe-gmbh",
+"n": "Mitsubishi Chemical Europe GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "mitutoyo-deutschland-gmbh",
+"n": "Mitutoyo Deutschland GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "mk-versuchsanlagen-gmbh-co-kg",
+"n": "MK Versuchsanlagen GmbH & Co. KG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "mks-instruments-deutschland-gmbh",
+"n": "MKS Instruments Deutschland GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "mt-messtechnik-gmbh",
+"n": "MT-Messtechnik GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "mtfs-modular-thin-film-systems-gmbh",
+"n": "MTFS Modular Thin Film Systems GmbH",
+"otype": "start-up",
+"rule": "text:start-up"
+},
+{
+"id": "murata-machinery-europe-gmbh",
+"n": "Murata Machinery Europe GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "mobelmanufaktur-rettinghaus-gmbh",
+"n": "Möbelmanufaktur Rettinghaus GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "n-p-informationssysteme-gmbh",
+"n": "N+P Informationssysteme GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "nagano-keiki-co-ltd",
+"n": "NAGANO KEIKI Co., LTD.",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "namlab-ggmbh",
+"n": "NaMLab gGmbH",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "nanoelektronikzentrumdresden-gmbh",
+"n": "NanoelektronikZentrumDresden GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "nanofocus-gmbh",
+"n": "NanoFocus GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "nash-technologies-germany-gmbh",
+"n": "Nash Technologies Germany GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "national-instruments-dresden-gmbh",
+"n": "National Instruments Dresden GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "naya-ls",
+"n": "NAYA-LS",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "nexgen-wafer-systems-gmbh",
+"n": "NexGen Wafer Systems GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "nexony-gmbh",
+"n": "Nexony GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "nippon-sanso-deutschland-gmbh",
+"n": "Nippon Sanso Deutschland GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "novaled-gmbh",
+"n": "Novaled GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "nxp-semiconductors-germany-gmbh",
+"n": "NXP Semiconductors Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "notzold-maschinenbau-gmbh-und-co-kg",
+"n": "Nötzold Maschinenbau GmbH und Co. KG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "okmetic-oy",
+"n": "Okmetic Oy",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "on-nano-international-gmbh",
+"n": "On Nano International GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "onto-innovation-germany-gmbh",
+"n": "Onto Innovation Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "optomech-gmbh",
+"n": "Optomech GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "optonet-e-v-photoniknetzwerk-thuringen",
+"n": "OptoNet e.V. Photoniknetzwerk Thüringen",
+"otype": "cluster/association",
+"rule": "name/legal:cluster"
+},
+{
+"id": "oqema-gmbh",
+"n": "OQEMA GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "orbitalum-tools-gmbh",
+"n": "Orbitalum Tools GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "oulong-consulting-gmbh",
+"n": "Oulong Consulting GmbH",
+"otype": "company",
+"rule": "code 7.3:consultancy/market"
+},
+{
+"id": "ovivo-deutschland-gmbh",
+"n": "Ovivo Deutschland GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "pace-tec-gmbh",
+"n": "PACE-Tec GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "pall-gmbh",
+"n": "PALL GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "particle-measuring-systems-germany-gmbh",
+"n": "Particle Measuring Systems Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "peer-group-gmbh",
+"n": "PEER Group GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "pentamaster-automation-germany-gmbh",
+"n": "Pentamaster Automation (Germany) GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "pfeiffer-fab-solutions-gmbh",
+"n": "Pfeiffer Fab Solutions GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "pfeiffer-vacuum-gmbh",
+"n": "Pfeiffer Vacuum GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "phoenix-contact-electronics-gmbh",
+"n": "Phoenix Contact Electronics GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "photics-nova-technics-inc",
+"n": "Photics Nova Technics Inc.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "photonics-precision-engineering-gmbh",
+"n": "Photonics Precision Engineering GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "photronics-mzd-gmbh",
+"n": "Photronics MZD GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "pi-micos-gmbh",
+"n": "PI miCos GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "pillar-europe-gmbh",
+"n": "PILLAR Europe GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "plasmetrex-gmbh",
+"n": "Plasmetrex GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "plasta-kunststofftechnik-oederan-gmbh",
+"n": "Plasta Kunststofftechnik Oederan GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "plasway-technologies-gmbh",
+"n": "plasway-Technologies GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "pmmr-projektmanagement-dr-michael-rommel",
+"n": "PMMR – Projektmanagement Dr. Michael Rommel",
+"otype": "company",
+"rule": "consultancy"
+},
+{
+"id": "polytec-gmbh",
+"n": "Polytec GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "polyteknik-as",
+"n": "Polyteknik AS",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "posas-gmbh",
+"n": "POSAS GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "prengemann-software-engineers-gmbh",
+"n": "Prengemann Software Engineers GmbH",
+"otype": "start-up",
+"rule": "spin-off/VC, founded 2023"
+},
+{
+"id": "process-insights-tiger-optics",
+"n": "Process Insights – Tiger Optics",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "productivity-engineering-gmbh",
+"n": "Productivity Engineering GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "protec-carrier-systems-gmbh",
+"n": "ProTec Carrier Systems GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "psg-germany-gmbh",
+"n": "PSG Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "ptw-europa-gmbh",
+"n": "PTW Europa GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "purequartzinnovation-gmbh",
+"n": "PureQuartzInnovation GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "pva-vision-gmbh",
+"n": "PVA Vision GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "qfmd-gmbh",
+"n": "qfmd GmbH",
+"otype": "company",
+"rule": "code 7.2:commercial legal form"
+},
+{
+"id": "quantumdiamonds-gmbh",
+"n": "QuantumDiamonds GmbH",
+"otype": "start-up",
+"rule": "text:start-up"
+},
+{
+"id": "racyics-gmbh",
+"n": "Racyics GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "rapidon-gmbh",
+"n": "Rapidon GmbH",
+"otype": "start-up",
+"rule": "spin-off/VC, founded 2023"
+},
+{
+"id": "recom-recycling-gmbh",
+"n": "RECOM Recycling GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "rena-technologies-gmbh",
+"n": "RENA Technologies GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "renesas-design-bingen-gmbh",
+"n": "Renesas Design Bingen GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "renesas-electronics-germany-gmbh",
+"n": "Renesas Electronics Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "riebesam-gmbh-co-kg",
+"n": "Riebesam GmbH & Co. KG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "rigaku-europe-se",
+"n": "Rigaku Europe SE",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "riken-keiki-gmbh",
+"n": "RIKEN KEIKI GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "rikutec-germany-gmbh-co-kg",
+"n": "RIKUTEC Germany GmbH & Co. KG",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "robert-bosch-semiconductor-manufacturing",
+"n": "Robert Bosch Semiconductor Manufacturing Dresden GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "rohde-schwarz-gmbh-co-kg",
+"n": "Rohde & Schwarz GmbH & Co. KG",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "rorze-engineering-gmbh",
+"n": "RORZE ENGINEERING GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "rotarex-ceodeux-s-a",
+"n": "Rotarex Ceodeux S.A.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "rudolf-gutbrod-gmbh",
+"n": "Rudolf Gutbrod GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "rochling-industrial-lahnstein-se-co-kg",
+"n": "Röchling Industrial Lahnstein SE & Co. KG",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "s-a-t-srl",
+"n": "S.A.T. srl",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "sachsen-kalte-gmbh",
+"n": "Sachsen-Kälte GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "saw-components-dresden-gmbh",
+"n": "SAW COMPONENTS Dresden GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "saxony-thermal-llc",
+"n": "Saxony Thermal LLC.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "screen-spe-germany-gmbh",
+"n": "SCREEN SPE Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "semi",
+"n": "SEMI",
+"otype": "cluster/association",
+"rule": "name/legal:cluster"
+},
+{
+"id": "semiai-co-ltd",
+"n": "SemiAI Co. Ltd.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "semics-europe-opus-semiconductor-equipme",
+"n": "Semics Europe – OPUS Semiconductor Equipment Deutschland GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "semimat-gmbh",
+"n": "SemiMat GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "semisol-analytik-gmbh",
+"n": "Semisol Analytik GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "sempa-systems-gmbh",
+"n": "SEMPA SYSTEMS GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "sensry-gmbh",
+"n": "Sensry GmbH",
+"otype": "start-up",
+"rule": "spin-off/VC, founded 2018"
+},
+{
+"id": "senswork-gmbh",
+"n": "senswork GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "sentech-instruments-gmbh",
+"n": "SENTECH Instruments GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "servomex-gmbh",
+"n": "Servomex GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "seteco-hartmut-seeger",
+"n": "Seteco Hartmut Seeger",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "sfi-solutions-for-instruments-gmbh",
+"n": "SFI Solutions For Instruments GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "sgs-institut-fresenius-gmbh",
+"n": "SGS INSTITUT FRESENIUS GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "shin-etsu-microsi-inc",
+"n": "Shin-Etsu MicroSi Inc.",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "sico-technology-gmbh",
+"n": "Sico Technology GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "siconnex",
+"n": "Siconnex",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "siemens-ag",
+"n": "Siemens AG",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "siemens-eda",
+"n": "Siemens EDA",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "sigma-process-automation-gmbh",
+"n": "SIGMA Process & Automation GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "silcotek-gmbh",
+"n": "SilcoTek GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "siltest-semiconductors-gmbh",
+"n": "SilTest Semiconductors GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "siltronic-ag",
+"n": "Siltronic AG",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "simona-ag",
+"n": "SIMONA AG",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "simple-technical-solutions-gmbh",
+"n": "Simple Technical Solutions GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "singapore-semiconductor-industry-associa",
+"n": "Singapore Semiconductor Industry Association (SSIA)",
+"otype": "cluster/association",
+"rule": "name:cluster"
+},
+{
+"id": "singulus-technologies-ag",
+"n": "Singulus Technologies AG",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "smart-systems-hub-gmbh",
+"n": "Smart Systems Hub GmbH",
+"otype": "cluster/association",
+"rule": "name:hub operator"
+},
+{
+"id": "smb-industries-gmbh",
+"n": "SMB Industries GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "smc-deutschland-gmbh",
+"n": "SMC Deutschland GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "sojus-software-gmbh-co-kg",
+"n": "SOJUS Software GmbH & Co. KG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "sonosys-ultraschallsysteme-gmbh",
+"n": "SONOSYS Ultraschallsysteme GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "sonotec-gmbh",
+"n": "SONOTEC GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "spacetek-technology-ag",
+"n": "Spacetek Technology AG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "sparxity-gmbh",
+"n": "Sparxity GmbH",
+"otype": "start-up",
+"rule": "text:start-up"
+},
+{
+"id": "spea-gmbh",
+"n": "SPEA GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "spektra-schwingungstechnik-und-akustik-g",
+"n": "SPEKTRA Schwingungstechnik und Akustik GmbH Dresden",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "spie-efficient-facilities-gmbh",
+"n": "SPIE Efficient Facilities GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "sps-group-bv",
+"n": "SPS Group BV",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "srh-university-campus-dresden",
+"n": "SRH University Campus Dresden",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "steinbeis-forschungszentrum-systementwur",
+"n": "Steinbeis-Forschungszentrum Systementwurf und Test",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "steinmeyer-mechatronik-gmbh",
+"n": "Steinmeyer Mechatronik GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "stepnine-engineering",
+"n": "StepNine-Engineering",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "streicher-advanced-vacuum",
+"n": "STREICHER Advanced Vacuum",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "staubli-tec-systems-gmbh",
+"n": "Stäubli Tec-Systems GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "suc-sachsische-umweltschutz-consulting-g",
+"n": "SUC Sächsische Umweltschutz-Consulting GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "sumitomo-shi-cryogenics-of-europe-gmbh",
+"n": "Sumitomo (SHI) Cryogenics of Europe GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "swagelok-leipzig-berlin-b-e-s-t-fluidsys",
+"n": "Swagelok Leipzig|Berlin – B.E.S.T. Fluidsysteme GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "sweepme-gmbh",
+"n": "SweepMe! GmbH",
+"otype": "start-up",
+"rule": "spin-off/VC, founded 2021"
+},
+{
+"id": "synergie-cad-psc",
+"n": "Synergie CAD PSC",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "takenaka-europe-gmbh",
+"n": "Takenaka Europe GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "te-connectivity-first-sensor-ag",
+"n": "TE Connectivity – First Sensor AG",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "technische-universitat-dresden-lehrstuhl",
+"n": "Technische Universität Dresden – Lehrstuhl Softwaretechnologie",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "techno-horizon-co-ltd",
+"n": "TECHNO HORIZON CO. LTD.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "technologiezentrumdresden-gmbh",
+"n": "TechnologieZentrumDresden GmbH",
+"otype": "company",
+"rule": "code 7.3:commercial legal form"
+},
+{
+"id": "tegraic-b-v",
+"n": "TegraIC B.V.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "tekscend-photomask-germany-gmbh",
+"n": "Tekscend Photomask Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "teltec-semiconductor-technic-gmbh",
+"n": "TELTEC Semiconductor Technic GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "thk-gmbh",
+"n": "THK GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "tofwerk-ag",
+"n": "TOFWERK AG",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "tokyo-electron-europe-limited-german-bra",
+"n": "Tokyo Electron Europe Limited – German Branch",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "topas-gmbh",
+"n": "Topas GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "toyo-tanso-germany-gmbh-ttg",
+"n": "Toyo Tanso Germany GmbH (TTG)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "trelleborg-sealing-solutions-germany-gmb",
+"n": "Trelleborg Sealing Solutions Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "trimos-gmbh",
+"n": "Trimos GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "trumpf-huttinger-gmbh-co-kg",
+"n": "TRUMPF Hüttinger GmbH + Co. KG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "trymax-semiconductor-equipment-bv",
+"n": "Trymax Semiconductor Equipment BV",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "tu-bergakademie-freiberg",
+"n": "TU Bergakademie Freiberg",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "tu-dresden-ivt",
+"n": "TU Dresden – IVT",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "tu-dresden-dresden-integrated-center-for",
+"n": "TU Dresden, Dresden Integrated Center for Applied Physics and Photonic Materials (IAPP)",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "tu-dresden-iavt",
+"n": "TU Dresden, IAVT",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "tu-dresden-institut-fur-halbleiter-und-m",
+"n": "TU Dresden, Institut für Halbleiter- und Mikrosystemtechnik (IHM)",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "ulvac-gmbh",
+"n": "ULVAC GMBH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "umicore-thin-film-products-ag",
+"n": "Umicore Thin Film Products AG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "upm-umwelt-pollution-metechnik-gmbh",
+"n": "UPM | Umwelt Pollution-Meßtechnik GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "vacom-vakuum-komponenten-messtechnik-gmb",
+"n": "Vacom Vakuum Komponenten & Messtechnik GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "vacuum-world",
+"n": "Vacuum World",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "vat-deutschland-gmbh",
+"n": "VAT Deutschland GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "veolia-water-technologies-deutschland-gm",
+"n": "Veolia Water Technologies Deutschland GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "veonis-technologies-gmbh",
+"n": "veonis Technologies GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "verax-limited",
+"n": "Verax Limited",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "verification-technology-germany-gmbh",
+"n": "Verification Technology Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "vialux-messtechnik-bildverarbeitung-gmbh",
+"n": "ViALUX Messtechnik + Bildverarbeitung GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "viconnis-test-technologie-gmbh",
+"n": "Viconnis Test Technologie GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "victrex-europa-gmbh",
+"n": "Victrex Europa GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "viro-berlin-gmbh-niederlassung-dresden",
+"n": "VIRO Berlin GmbH – Niederlassung Dresden",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "viscom-se",
+"n": "Viscom SE",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "vision-in-automation-gmbh",
+"n": "Vision in Automation GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "vistec-electron-beam-gmbh",
+"n": "Vistec Electron Beam GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "vitec-viessmann-technologies-gmbh-reinra",
+"n": "vitec – Viessmann Technologies GmbH (Reinraumtechnik)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "vogelsberger-quarzglastechnik-klaus-diet",
+"n": "Vogelsberger Quarzglastechnik Klaus-Dieter Kindl GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "vollack-gruppe-gmbh-co-kg",
+"n": "Vollack Gruppe GmbH & Co. KG",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "von-ardenne-gmbh",
+"n": "VON ARDENNE GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "voss-electronic-gmbh",
+"n": "Voss electronic GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "voxclean-gmbh",
+"n": "VOXCLEAN GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "vtu-engineering-deutschland-gmbh",
+"n": "VTU Engineering Deutschland GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "vx-instruments-gmbh",
+"n": "VX Instruments GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "watlow",
+"n": "WATLOW",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "weiss-klimatechnik-gmbh",
+"n": "Weiss Klimatechnik GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "werner-electronic",
+"n": "WERNER ELECTRONIC",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "westsachsische-hochschule-zwickau",
+"n": "Westsächsische Hochschule Zwickau",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "winkler-ag",
+"n": "Winkler AG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "won-ik-quartz-europe-gmbh",
+"n": "Won Ik Quartz Europe GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "walzlagertechnik-gmbh",
+"n": "Wälzlagertechnik GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "x-fab-semiconductor-foundries-gmbh",
+"n": "X-FAB Semiconductor Foundries GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "xceat-solutions-gmbh",
+"n": "XCEAT Solutions GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "xenon-automatisierungstechnik-gmbh",
+"n": "XENON Automatisierungstechnik GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "yes-yield-engineering-systems-lnc",
+"n": "YES-Yield Engineering Systems, lnc.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "yieldwerx-inc",
+"n": "yieldWerx Inc.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "yole-group",
+"n": "YOLE GROUP",
+"otype": "company",
+"rule": "code 7.3:commercial legal form"
+},
+{
+"id": "zauner-anlagentechnik-gmbh",
+"n": "Zauner Anlagentechnik GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "zeiss",
+"n": "ZEISS",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "zentrum-fur-mikrotechnologien",
+"n": "Zentrum für Mikrotechnologien",
+"otype": "university",
+"rule": "legal:university unit"
+},
+{
+"id": "znt-zentren-fur-neue-technologien-gmbh",
+"n": "znt Zentren für Neue Technologien GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "silicon-saxony-e-v",
+"n": "Silicon Saxony e.V.",
+"otype": "cluster/association",
+"rule": "name:cluster"
+},
+{
+"id": "konig-meyer-gmbh-co-kg",
+"n": "König & Meyer GmbH & Co. KG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "manz-ag",
+"n": "Manz AG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "meyer-burger-germany-gmbh",
+"n": "Meyer Burger (Germany) GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "muegge-gmbh",
+"n": "MUEGGE GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "muko-maschinenbau-gmbh",
+"n": "Müko Maschinenbau GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "nichia-chemical-europe-gmbh",
+"n": "Nichia Chemical Europe GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "nihon-parkerizing-co-ltd",
+"n": "Nihon Parkerizing Co., Ltd.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "nikon-precision-europe-gmbh",
+"n": "Nikon Precision Europe GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "nordson-deutschland-gmbh",
+"n": "Nordson Deutschland GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "canon-europa-n-v",
+"n": "Canon Europa N.V.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "creaphys-gmbh",
+"n": "Creaphys GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "ekspla",
+"n": "EKSPLA",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "ev-group-evg",
+"n": "EV Group (EVG)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "happich-gmbh",
+"n": "Happich GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "norgren-gmbh",
+"n": "Norgren GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "bruker-nano-gmbh",
+"n": "Bruker Nano GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "kyocera-fineceramics-europe-gmbh",
+"n": "Kyocera Fineceramics Europe GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "colandis-gmbh",
+"n": "COLANDIS GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "julabo-gmbh",
+"n": "Julabo GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "advics-co-ltd",
+"n": "ADVICS Co., Ltd.",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "ase-group",
+"n": "ASE Group",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "accuride-international-gmbh",
+"n": "Accuride International GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "burklin-gmbh-co-kg",
+"n": "Bürklin GmbH & Co. KG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "digikey-germany-gmbh",
+"n": "DigiKey Germany GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "farnell-gmbh",
+"n": "Farnell GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "dornier-hinneburg-gmbh",
+"n": "Dornier Hinneburg GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "lindner-clean-rooms-gmbh",
+"n": "Lindner Clean Rooms GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "cohu-gmbh",
+"n": "Cohu GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "hesse-gmbh",
+"n": "Hesse GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "kulicke-soffa-europe",
+"n": "Kulicke & Soffa Europe",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "kashiyama-europe-gmbh",
+"n": "Kashiyama Europe GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "ihk-dresden",
+"n": "IHK Dresden",
+"otype": "cluster/association",
+"rule": "name:cluster"
+},
+{
+"id": "vde",
+"n": "VDE",
+"otype": "cluster/association",
+"rule": "name/legal:cluster"
+},
+{
+"id": "zvei-e-v",
+"n": "ZVEI e.V.",
+"otype": "cluster/association",
+"rule": "name/legal:cluster"
+},
+{
+"id": "fraunhofer-imws",
+"n": "Fraunhofer IMWS",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "fraunhofer-csp",
+"n": "Fraunhofer CSP",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "amd-advanced-micro-devices-gmbh",
+"n": "AMD (Advanced Micro Devices GmbH – Dresden)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "apple-inc-dresden-r-d",
+"n": "Apple Inc. (Dresden R&D)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "broadcom-inc-dresden",
+"n": "Broadcom Inc. (Dresden)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "pro-micron-gmbh",
+"n": "Pro-Micron GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "solvay-gmbh",
+"n": "Solvay GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "3m-deutschland-gmbh",
+"n": "3M Deutschland GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "donau-carbon-gmbh",
+"n": "Donau Carbon GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "heraeus-deutschland-gmbh-co-kg",
+"n": "Heraeus Deutschland GmbH & Co. KG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "henkel-ag-co-kgaa",
+"n": "Henkel AG & Co. KGaA",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "wacker-chemie-ag",
+"n": "Wacker Chemie AG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "alpha-ring-international-ltd",
+"n": "Alpha Ring International Ltd.",
+"otype": "company",
+"rule": "code 7.1:commercial legal form"
+},
+{
+"id": "i3-membrane-gmbh",
+"n": "i3 Membrane GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "kroesus-gmbh",
+"n": "Kroesus GmbH",
+"otype": "start-up",
+"rule": "text:start-up"
+},
+{
+"id": "microdul-ag",
+"n": "Microdul AG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "semron-gmbh",
+"n": "SEMRON GmbH",
+"otype": "start-up",
+"rule": "text:start-up"
+},
+{
+"id": "fmd-forschungsfabrik-mikroelektronik-deu",
+"n": "FMD – Forschungsfabrik Mikroelektronik Deutschland",
+"otype": "research institute",
+"rule": "name:research body"
+},
+{
+"id": "altatech-semiconductor-s-a-soitec",
+"n": "Altatech Semiconductor S.A. (SOITEC)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "tu-dresden",
+"n": "TU Dresden",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "althen-gmbh-mess-und-sensortechnik",
+"n": "Althen GmbH Mess- und Sensortechnik",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "avnet-emg-gmbh",
+"n": "Avnet EMG GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "conrad-electronic-se",
+"n": "Conrad Electronic SE",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "ebv-elektronik-gmbh-co-kg",
+"n": "EBV Elektronik GmbH & Co. KG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "future-electronics-deutschland-gmbh",
+"n": "Future Electronics Deutschland GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "hy-line-computer-components-vertriebs-gm",
+"n": "Hy-Line Computer Components Vertriebs GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "msc-technologies-gmbh",
+"n": "MSC Technologies GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "mouser-electronics",
+"n": "Mouser Electronics",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "rs-components-gmbh",
+"n": "RS Components GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "rutronik-elektronische-bauelemente-gmbh",
+"n": "Rutronik Elektronische Bauelemente GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "se-spezial-electronic-gmbh",
+"n": "SE Spezial-Electronic GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "air-liquide-electronics-systems-gmbh",
+"n": "Air Liquide Electronics Systems GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "exyte-central-europe-gmbh",
+"n": "Exyte Central Europe GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "infratec-gmbh-infrarotsensorik-und-messt",
+"n": "InfraTec GmbH Infrarotsensorik und Messtechnik",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "keller-lufttechnik-gmbh-co-kg",
+"n": "Keller Lufttechnik GmbH + Co. KG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "kopf-reinraumtechnik-gmbh",
+"n": "KOPF Reinraumtechnik GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "m-w-products-gmbh",
+"n": "M+W Products GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "max-streicher-gmbh-co-kg-aa",
+"n": "MAX STREICHER GmbH & Co. KG aA",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "ortner-reinraumtechnik-gmbh",
+"n": "Ortner Reinraumtechnik GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "roth-rau-ortner-gmbh",
+"n": "ROTH & RAU – ORTNER GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "schafer-reinraumtechnik-gmbh",
+"n": "SCHÄFER Reinraumtechnik GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "strabag-ag",
+"n": "Strabag AG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "spiketronix-gmbh",
+"n": "Spiketronix GmbH",
+"otype": "start-up",
+"rule": "text:start-up"
+},
+{
+"id": "element-3-5-gmbh",
+"n": "ELEMENT 3-5 GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+}
+],
+"DE-BY": [
+{
+"id": "altair-engineering-gmbh-siemens",
+"n": "Altair Engineering GmbH (Siemens)",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "cadence-design-systems-gmbh",
+"n": "Cadence Design Systems GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "keysight-technologies-deutschland-gmbh-m",
+"n": "Keysight Technologies Deutschland GmbH (Munich)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "nextnano-gmbh",
+"n": "nextnano GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "siemens-eda-gmbh",
+"n": "Siemens EDA GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "synopsys-gmbh-munich",
+"n": "Synopsys GmbH (Munich)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "arm-germany-gmbh",
+"n": "Arm Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "codasip-gmbh",
+"n": "Codasip GmbH",
+"otype": "start-up",
+"rule": "bca:startup"
+},
+{
+"id": "quintauris-gmbh",
+"n": "Quintauris GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "rambus-gmbh-munich",
+"n": "Rambus GmbH (Munich)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "amd-xilinx-design-center-munich",
+"n": "AMD / Xilinx Design Center Munich",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "apple-european-silicon-design-center",
+"n": "Apple European Silicon Design Center",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "asic-gmbh-lineare-systeme",
+"n": "ASIC GmbH Lineare Systeme",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "bayerisches-chip-design-center-bcdc",
+"n": "Bayerisches Chip-Design-Center (BCDC)",
+"otype": "research institute",
+"rule": "bca:forschung"
+},
+{
+"id": "bosch-semiconductor-design-center-munich",
+"n": "Bosch Semiconductor Design Center Munich",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "broadcom-germany-gmbh",
+"n": "Broadcom Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "chipglobe-gmbh",
+"n": "Chipglobe GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "everprox-technologies-munich-gmbh-silico",
+"n": "EverProX Technologies Munich GmbH (Silicon Line)",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "ic-design-noris-gmbh",
+"n": "IC-Design Noris GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "micron-semiconductor-deutschland-gmbh",
+"n": "Micron Semiconductor (Deutschland) GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "nvidia-gmbh-munich-design-ai-hub",
+"n": "NVIDIA GmbH (Munich Design & AI Hub)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "qualcomm-cdma-technologies-gmbh-munich",
+"n": "Qualcomm CDMA Technologies GmbH (Munich)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "semiconductor-ideas-to-the-market-ittm-i",
+"n": "Semiconductor Ideas to the Market (ITTM) / Imec IC-link",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "sinelec-technologies-deutschland-gmbh",
+"n": "Sinelec Technologies Deutschland GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "tsmc-european-design-center-eudc",
+"n": "TSMC European Design Center (EUDC)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "wolfspeed-germany-gmbh-r-d-design",
+"n": "Wolfspeed Germany GmbH (R&D / Design)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "camline-gmbh",
+"n": "camLine GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "genisys-gmbh",
+"n": "GenISys GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "kla-tencor-gmbh-software-metrology-hub",
+"n": "KLA-Tencor GmbH (Software & Metrology Hub)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "lauterbach-gmbh",
+"n": "Lauterbach GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "pdf-solutions-gmbh-dach-office",
+"n": "PDF Solutions GmbH (DACH Office)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "tasking-germany-gmbh",
+"n": "TASKING Germany GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "vector-informatik-gmbh-munchen-regensbur",
+"n": "Vector Informatik GmbH (München / Regensburg)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "applied-materials-gmbh",
+"n": "Applied Materials GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "innolas-semiconductor-gmbh",
+"n": "InnoLas Semiconductor GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "lam-research-gmbh",
+"n": "Lam Research GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "oxford-instruments-gmbh-plasma-technolog",
+"n": "Oxford Instruments GmbH (Plasma Technology)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "pva-tepla-ag-pva-metrology-plasma-soluti",
+"n": "PVA TePla AG / PVA Metrology & Plasma Solutions",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "screen-spe-germany-gmbh",
+"n": "SCREEN SPE Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "suss-microtec-se",
+"n": "SUSS MicroTec SE",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "tokyo-electron-europe-limited-german-bra",
+"n": "Tokyo Electron Europe Limited (German Branch)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "attocube-systems-ag",
+"n": "Attocube Systems AG",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "bruker-nano-gmbh-bruker-daltonics",
+"n": "Bruker Nano GmbH / Bruker Daltonics",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "confovis-gmbh",
+"n": "confovis GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "micro-epsilon-optronic-gmbh-micro-epsilo",
+"n": "Micro-Epsilon Optronic GmbH / Micro-Epsilon Messtechnik",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "park-systems-europe-gmbh",
+"n": "Park Systems Europe GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "senswork-gmbh",
+"n": "senswork GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "advantest-europe-gmbh",
+"n": "Advantest Europe GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "asmpt-gmbh-co-kg-semiconductor-solutions",
+"n": "ASMPT GmbH & Co. KG (Semiconductor Solutions)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "ers-electronic-gmbh",
+"n": "ERS electronic GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "finetech-gmbh-co-kg-southern-office",
+"n": "finetech GmbH & Co. KG (Southern Office)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "formfactor-gmbh",
+"n": "FormFactor GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "muhlbauer-group-muhlbauer-gmbh-co-kg",
+"n": "Mühlbauer Group (Mühlbauer GmbH & Co. KG)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "rohde-schwarz-gmbh-co-kg",
+"n": "Rohde & Schwarz GmbH & Co. KG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "teradyne-gmbh",
+"n": "Teradyne GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "vx-instruments-gmbh",
+"n": "VX Instruments GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "leybold-gmbh-munich-service-sales",
+"n": "Leybold GmbH (Munich Service & Sales)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "pfeiffer-vacuum-gmbh-bavaria-office",
+"n": "Pfeiffer Vacuum GmbH (Bavaria Office)",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "piller-blowers-compressors-busch-vacuum",
+"n": "Piller Blowers & Compressors / Busch Vacuum Solutions",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "vat-deutschland-gmbh",
+"n": "VAT Deutschland GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "burkert-fluid-control-systems",
+"n": "Bürkert Fluid Control Systems",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "gemu-gebr-muller-apparatebau-bavaria",
+"n": "GEMÜ Gebr. Müller Apparatebau (Bavaria)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "ham-let-germany-gmbh-uct-fluid-solutions",
+"n": "HAM-LET Germany GmbH (UCT Fluid Solutions)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "pillar-nippon-pillar-packing-europe",
+"n": "PILLAR (Nippon Pillar Packing Europe)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "g-b-photonik-gmbh",
+"n": "G+B Photonik GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "jenoptik-optical-systems-gmbh-bavaria",
+"n": "JENOPTIK Optical Systems GmbH (Bavaria)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "toptica-photonics-ag",
+"n": "TOPTICA Photonics AG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "faulhaber-drive-systems-pobocka",
+"n": "Faulhaber Drive Systems (pobočka)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "kuka-deutschland-gmbh",
+"n": "KUKA Deutschland GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "maxon-motor-gmbh",
+"n": "MAXON MOTOR GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "schunk-se-co-kg-bavorska-pobocka",
+"n": "Schunk SE & Co. KG (bavorská pobočka)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "wittenstein-se-attocube-munich",
+"n": "WITTENSTEIN SE (attocube / Munich)",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "esk-ceramics-3m-technical-ceramics",
+"n": "ESK Ceramics / 3M Technical Ceramics",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "lapp-insulators-gmbh",
+"n": "LAPP Insulators GmbH",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "rauschert-heinersdorf-pressig-gmbh",
+"n": "Rauschert Heinersdorf-Pressig GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "schott-ag-bavorske-zavody-landshut-mitte",
+"n": "Schott AG (bavorské závody Landshut / Mitterteich)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "sgl-carbon-se",
+"n": "SGL Carbon SE",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "ebara-precision-machinery-europe-pobocka",
+"n": "Ebara Precision Machinery Europe (pobočka)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "ceramtec-gmbh-divize-elektronika",
+"n": "CeramTec GmbH (Divize Elektronika)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "rogers-germany-gmbh-curamik",
+"n": "Rogers Germany GmbH (curamik®)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "sic-processing-gmbh-vazano-na-region-hir",
+"n": "SiC Processing GmbH (vázáno na region Hirschau/Bavorsko)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "siltronic-ag",
+"n": "Siltronic AG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "wacker-chemie-ag",
+"n": "Wacker Chemie AG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "h-c-carbon-gmbh",
+"n": "H.C. Carbon GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "kunze-folien-gmbh",
+"n": "Kunze Folien GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "linde-gmbh-linde-engineering-gases",
+"n": "Linde GmbH (Linde Engineering / Gases)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "merck-electronics-pobocka-aktivity-v-bav",
+"n": "Merck Electronics (pobočka / aktivity v Bavorsku)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "wollner-gmbh-bavorske-zastoupeni-chemie",
+"n": "Wöllner GmbH (Bavorské zastoupení / chemie)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "analog-devices-gmbh-nemecka-centrala",
+"n": "Analog Devices GmbH (Německá centrála)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "diotec-semiconductor-ag-pobocka-pusobnos",
+"n": "Diotec Semiconductor AG (pobočka / působnost v Bavorsku)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "elmos-semiconductor-se-munchen",
+"n": "Elmos Semiconductor SE (München)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "ic-haus-gmbh-bavaria",
+"n": "iC-Haus GmbH (Bavaria)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "infineon-technologies-ag",
+"n": "Infineon Technologies AG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "microchip-technology-germany-gmbh",
+"n": "Microchip Technology Germany GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "nexperia-germany-gmbh-r-d-a-pobocka-v-ba",
+"n": "Nexperia Germany GmbH (R&D a pobočka v Bavorsku)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "nxp-semiconductors-germany-gmbh-pobocka",
+"n": "NXP Semiconductors Germany GmbH (pobočka Mnichov)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "onsemi-semiconductor-components-industri",
+"n": "onsemi (Semiconductor Components Industries Germany)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "renesas-electronics-europe-gmbh-pobocka",
+"n": "Renesas Electronics Europe GmbH (pobočka Mnichov)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "rohm-semiconductor-gmbh-pobocka-mnichov",
+"n": "ROHM Semiconductor GmbH (pobočka Mnichov)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "semikron-vincotech-gmbh-mitsubishi-elect",
+"n": "SEMIKRON / Vincotech GmbH (Mitsubishi Electric)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "semikron-danfoss-elektronik-gmbh-co-kg",
+"n": "Semikron Danfoss Elektronik GmbH & Co. KG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "stmicroelectronics-gmbh-nemecka-centrala",
+"n": "STMicroelectronics GmbH (Německá centrála)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "texas-instruments-deutschland-gmbh-ffab",
+"n": "Texas Instruments Deutschland GmbH (FFAB)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "vishay-electronic-gmbh-vishay-intertechn",
+"n": "Vishay Electronic GmbH / Vishay Intertechnology",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "ams-osram-ag-osram-opto-semiconductors",
+"n": "ams-OSRAM AG (OSRAM Opto Semiconductors)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "balluff-gmbh-bavorske-pobocky-neuhausen",
+"n": "Balluff GmbH (Bavorské pobočky / Neuhausen)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "bosch-sensortec-gmbh-munchen",
+"n": "Bosch Sensortec GmbH (München)",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "excelitas-technologies-gmbh-co-kg",
+"n": "Excelitas Technologies GmbH & Co. KG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "first-sensor-ag-te-connectivity-munchen",
+"n": "First Sensor AG / TE Connectivity (München)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "hamamatsu-photonics-deutschland-gmbh",
+"n": "Hamamatsu Photonics Deutschland GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "infratec-gmbh-bavorska-obchodni-aplikacn",
+"n": "InfraTec GmbH (Bavorská obchodní/aplikační pobočka)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "melexis-gmbh-munchen",
+"n": "Melexis GmbH (München)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "micro-epsilon-messtechnik-gmbh-co-kg",
+"n": "Micro-Epsilon Messtechnik GmbH & Co. KG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "sensirion-ag-munchen",
+"n": "Sensirion AG (München)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "sick-ag-pobocky-r-d-v-bavorsku-napr-wald",
+"n": "Sick AG (pobočky / R&D v Bavorsku – např. Waldkirch/München)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "sitime-corporation-munchen",
+"n": "SiTime Corporation (München)",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "tdk-micronas-gmbh-vyvojove-centrum-mnich",
+"n": "TDK-Micronas GmbH (vývojové centrum Mnichov)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "trumpf-photonic-components-gmbh-bavaria",
+"n": "TRUMPF Photonic Components GmbH (Bavaria)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "tq-systems-gmbh",
+"n": "TQ-Systems GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "zollner-elektronik-ag",
+"n": "Zollner Elektronik AG",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "kontron-europe-gmbh",
+"n": "Kontron Europe GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "fraunhofer-aisec-angewandte-und-integrie",
+"n": "Fraunhofer AISEC (Angewandte und Integrierte Sicherheit)",
+"otype": "research institute",
+"rule": "name/code:research"
+},
+{
+"id": "fraunhofer-emft-einrichtung-fur-mikrosys",
+"n": "Fraunhofer EMFT (Einrichtung für Mikrosysteme und Festkörper-Technologien)",
+"otype": "research institute",
+"rule": "bca:forschung"
+},
+{
+"id": "fraunhofer-iis-institut-fur-integrierte",
+"n": "Fraunhofer IIS (Institut für Integrierte Schaltungen)",
+"otype": "research institute",
+"rule": "bca:forschung"
+},
+{
+"id": "fraunhofer-iisb-integrierte-systeme-und",
+"n": "Fraunhofer IISB (Integrierte Systeme und Bauelementetechnologie)",
+"otype": "research institute",
+"rule": "bca:forschung"
+},
+{
+"id": "friedrich-alexander-universitat-erlangen",
+"n": "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)",
+"otype": "university",
+"rule": "bca:uni"
+},
+{
+"id": "ludwig-maximilians-universitat-munchen-l",
+"n": "Ludwig-Maximilians-Universität München (LMU)",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "technische-universitat-munchen-tum-mikro",
+"n": "Technische Universität München (TUM) – Mikroelektronik & Walter Schottky Institut",
+"otype": "university",
+"rule": "name:university"
+},
+{
+"id": "ostbayerische-technische-hochschule-rege",
+"n": "Ostbayerische Technische Hochschule Regensburg (OTH Regensburg)",
+"otype": "university",
+"rule": "bca:uni"
+},
+{
+"id": "bavarian-chips-alliance-bayern-innovativ",
+"n": "Bavarian Chips Alliance / Bayern Innovativ GmbH",
+"otype": "cluster/association",
+"rule": "name/legal:cluster"
+},
+{
+"id": "bayerisches-staatsministerium-fur-wirtsc",
+"n": "Bayerisches Staatsministerium für Wirtschaft, Landesentwicklung und Energie (StMWi)",
+"otype": "public agency",
+"rule": "name:public"
+},
+{
+"id": "cluster-mechatronik-automation-e-v",
+"n": "Cluster Mechatronik & Automation e.V.",
+"otype": "cluster/association",
+"rule": "name:cluster"
+},
+{
+"id": "munich-quantum-valley-e-v-mqv",
+"n": "Munich Quantum Valley e.V. (MQV)",
+"otype": "public agency",
+"rule": "legal:public"
+},
+{
+"id": "sensorik-bayern-gmbh-strategische-partne",
+"n": "Sensorik-Bayern GmbH (Strategische Partnerschaft Sensorik)",
+"otype": "cluster/association",
+"rule": "bca:netzwerk"
+},
+{
+"id": "arrow-central-europe-gmbh",
+"n": "Arrow Central Europe GmbH",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "avnet-silica-ebv-elektronik",
+"n": "Avnet Silica / EBV Elektronik",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "burklin-elektronik-burklin-gmbh-co-kg",
+"n": "Bürklin Elektronik (Bürklin GmbH & Co. KG)",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "mouser-electronics-germany",
+"n": "Mouser Electronics Germany",
+"otype": "branch of foreign group",
+"rule": "legal:foreign group"
+},
+{
+"id": "spezial-electronic-gmbh",
+"n": "Spezial-Electronic GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "exyte-central-europe-gmbh-pobocky-bavors",
+"n": "Exyte Central Europe GmbH (pobočky Bavorsko)",
+"otype": "company",
+"rule": "legal:group (home country)"
+},
+{
+"id": "s-b-reinraumtechnik-gmbh",
+"n": "S+B Reinraumtechnik GmbH",
+"otype": "company",
+"rule": "legal form/profile"
+},
+{
+"id": "zublin-strabag-high-tech-bau-bayern",
+"n": "Züblin / Strabag High-Tech Bau Bayern",
+"otype": "company",
+"rule": "legal:group (home country)"
+}
+]
+}
+}
