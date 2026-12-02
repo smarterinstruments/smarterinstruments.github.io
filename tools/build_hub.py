@@ -57,8 +57,42 @@ gr = json.loads((DATA / 'gr_data.json').read_text(encoding='utf-8'))
 gr['atlas'] = json.loads((DATA / 'atlas.json').read_text(encoding='utf-8'))   # Silicon Atlas critical nodes, routes, scenarios (tools/make_atlas.py)
 gr['ipcei'] = json.loads((DATA / 'ipcei.json').read_text(encoding='utf-8'))   # IPCEI participants from public lists (tools/make_ipcei.py)
 gr['calls'] = json.loads((DATA / 'calls.json').read_text(encoding='utf-8'))
-import shutil; shutil.copyfile(DATA / 'orgs_index.json', HUB / 'orgs_index.json')   # cross-radar organisation index, fetched by the Organisations tab on first use (tools/make_orgs_index.py)
-ogi = json.loads((DATA / 'orgs_index.json').read_text(encoding='utf-8'))
+ogi = json.loads((DATA / 'orgs_index.json').read_text(encoding='utf-8'))   # cross-radar organisation index (tools/make_orgs_index.py)
+# ---- partner search (2 Dec 2026): ESRA member region per organisation where the seat is known – CZ/NL from the NUTS mapping of
+# make_regions.py, Saxony / Bavaria radars by seat city (lists below); everything else stays empty ("–") until the country radars map
+# cities to NUTS. The served copy <hub>/orgs_index.json carries the field; tools/data/orgs_index.json stays as make_orgs_index.py wrote it.
+_regs = json.loads((DATA / 'regions.json').read_text(encoding='utf-8'))
+_ESRA = {e['id'] for e in _regs['esra']}
+_org_reg = {}
+for _c in _regs.get('countries', []):
+    for _g in _c['regions']:
+        if _g['id'] in _ESRA:
+            for _o in _g['orgs']: _org_reg[(_c['cc'], _o['id'])] = _g['id']
+SAXON_CITIES = {'Dresden', 'Chemnitz', 'Leipzig', 'Freiberg', 'Radebeul', 'Görlitz', 'Zwickau', 'Plauen', 'Bautzen', 'Meißen', 'Meissen', 'Pirna', 'Riesa', 'Coswig', 'Freital', 'Moritzburg',
+    'Ottendorf-Okrilla', 'Radeberg', 'Großröhrsdorf', 'Kamenz', 'Hoyerswerda', 'Zittau', 'Löbau', 'Mittweida', 'Limbach-Oberfrohna', 'Hartha', 'Dippoldiswalde', 'Glashütte', 'Rabenau', 'Wilsdruff',
+    'Kesselsdorf', 'Kreischa', 'Malschwitz', 'Oederan', 'Rossau', 'Annaberg-Buchholz', 'Aue', 'Schwarzenberg', 'Markkleeberg', 'Taucha', 'Torgau', 'Wurzen', 'Grimma', 'Delitzsch', 'Eilenburg',
+    'Weinböhla', 'Niederau', 'Klipphausen', 'Nossen', 'Döbeln', 'Roßwein', 'Lichtenstein', 'Stollberg', 'Oelsnitz', 'Reichenbach', 'Auerbach', 'Treuen', 'Falkenstein', 'Thalheim', 'Penig',
+    'Burgstädt', 'Frankenberg', 'Flöha', 'Olbernhau', 'Marienberg', 'Sebnitz', 'Bischofswerda', 'Radeburg', 'Ebersbach', 'Heidenau', 'Dohna', 'Königsbrück', 'Großenhain', 'Arnsdorf',
+    'Bannewitz', 'Hohenstein-Ernstthal', 'Markranstädt', 'Waldheim', 'Boxdorf', 'Ottendorf', 'Wildenfels', 'Crimmitschau', 'Werdau', 'Glauchau', 'Meerane', 'Oschatz', 'Borna', 'Schkeuditz'}
+BAVARIAN_CITIES = {'München', 'Munich', 'Regensburg', 'Nürnberg', 'Nuremberg', 'Erlangen', 'Augsburg', 'Ingolstadt', 'Würzburg', 'Fürth', 'Landshut', 'Freising', 'Garching', 'Unterhaching',
+    'Oberhaching', 'Neubiberg', 'Ottobrunn', 'Taufkirchen', 'Hallbergmoos', 'Ismaning', 'Aschheim', 'Kirchheim', 'Puchheim', 'Germering', 'Gilching', 'Starnberg', 'Martinsried', 'Planegg',
+    'Gräfelfing', 'Grünwald', 'Unterföhring', 'Dachau', 'Olching', 'Fürstenfeldbruck', 'Wasserburg', 'Rosenheim', 'Traunstein', 'Burghausen', 'Deggendorf', 'Passau', 'Straubing', 'Kempten',
+    'Memmingen', 'Lindau', 'Neu-Ulm', 'Bamberg', 'Bayreuth', 'Coburg', 'Hof', 'Schweinfurt', 'Aschaffenburg', 'Kahl am Main', 'Erding', 'Ebersberg', 'Poing', 'Vaterstetten', 'Haar', 'Weßling',
+    'Wessling', 'Oberpfaffenhofen', 'Gauting', 'Penzberg', 'Weilheim', 'Landsberg', 'Kaufbeuren', 'Günzburg', 'Donauwörth', 'Neuburg', 'Pfaffenhofen', 'Kelheim', 'Amberg', 'Weiden', 'Schwandorf',
+    'Cham', 'Wackersdorf', 'Regenstauf', 'Neumarkt', 'Ansbach', 'Schwabach', 'Roth', 'Herzogenaurach', 'Forchheim', 'Lauf', 'Hersbruck', 'Feucht', 'Zirndorf', 'Pullach', 'Sauerlach',
+    'Holzkirchen', 'Miesbach', 'Geretsried', 'Wolfratshausen', 'Oberschleißheim', 'Unterschleißheim', 'Eching', 'Neufahrn', 'Moosburg', 'Dingolfing', 'Altötting', 'Mühldorf', 'Waldkraiburg',
+    'Burgkirchen', 'Trostberg', 'Vilshofen', 'Plattling', 'Regen', 'Zwiesel', 'Eggenfelden', 'Pfarrkirchen', 'Landau an der Isar', 'Kaufering', 'Feldkirchen', 'Kolbermoor', 'Prien',
+    'Traunreut', 'Bad Reichenhall', 'Berchtesgaden', 'Schongau', 'Peißenberg', 'Murnau', 'Garmisch-Partenkirchen', 'Oberammergau', 'Füssen', 'Marktoberdorf', 'Immenstadt', 'Sonthofen',
+    'Oberstdorf', 'Nördlingen', 'Dillingen', 'Lauingen', 'Friedberg', 'Königsbrunn', 'Bobingen', 'Schwabmünchen', 'Gersthofen', 'Neusäß', 'Stadtbergen', 'Meitingen', 'Wertingen', 'Diedorf'}
+def _city(o):
+    return re.sub(r'\s*\(\w+\)$', '', o.get('city') or '').strip()
+for _o in ogi['orgs']:
+    e = _org_reg.get((_o['r'], _o['id'])) or _org_reg.get((_o['cc'], _o['id']))
+    if not e and _o['r'] == 'DE-SN' and _city(_o) in SAXON_CITIES: e = 'DED'
+    if not e and _o['r'] == 'DE-BY' and _city(_o) in BAVARIAN_CITIES: e = 'DE2'
+    if e: _o['esra'] = e
+print('ESRA region set for', sum(1 for o in ogi['orgs'] if o.get('esra')), 'organisations')
+(HUB / 'orgs_index.json').write_text(json.dumps(ogi, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 FTE_N = sum(1 for o in ogi['orgs'] if o.get('fte') is not None)
 gr['regions'] = json.loads((DATA / 'regions.json').read_text(encoding='utf-8'))   # ESRA regional footprint (tools/make_regions.py)
 gr['regions']['countries'] = []   # country region cards (CZ, NL) withdrawn 2 Dec 2026 – not shown and not embedded
@@ -77,6 +111,54 @@ for _j in sorted((HUB / 'newsletter').glob('*/*.json')):
 _ORDER = {'world': 0, 'europe': 1, 'americas': 2, 'asia': 3}
 gr['newsletters'] = sorted(_nls, key=lambda n: (0 if n['scope'] else 1, _ORDER.get(n['scope'], 9), n['updated'] and -int(n['updated'].replace('-', ''))))
 gr['subscribeUrl'] = gr['meta'].get('subscribeUrl', '')
+
+# ---- bottlenecks, phase 1 (2 Dec 2026): indication per taxonomy code from the Silicon Atlas critical nodes (global share in the node's
+# own category, lead time, utilisation, chokepoint text) joined with the EU27 supplier presence of the organisation index. Transparent rule,
+# no scoring model: red = dominant non-EU node >= 60 % and (fewer than 20 EU27 organisations in the index, or >= 50 % of them branches of
+# foreign groups, or no EU node in the Atlas) and no EU node >= 50 % in the same code; amber = dominant non-EU node 30-59 % or >= 60 % with EU alternatives; low = below 30 %; eu = European chokepoint (EU27 node
+# >= 50 %, no non-EU node >= 30 %). Shares are per node category, not per code (two EU nodes of 2.1 add up above 100 %). Nothing is estimated.
+EU27 = {'AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE'}
+_eu_orgs = [o for o in ogi['orgs'] if o['cc'] in EU27]
+_ix = {}
+for _o in _eu_orgs:
+    _c = _o.get('code') or ''
+    if not _c: continue
+    _b = _ix.setdefault(_c, {'n': 0, 'cc': set(), 'foreign': 0, 'typed': 0, 'fte': 0})
+    _b['n'] += 1; _b['cc'].add(_o['cc'])
+    if _o.get('otype'): _b['typed'] += 1
+    if _o.get('otype') == 'branch of foreign group': _b['foreign'] += 1
+    _b['fte'] += _o.get('fte') or 0
+def _nd(n):
+    return {'id': n['id'], 'n': n['n'], 'a2': n['a2'], 'eu': n['a2'] in EU27, 'share': n.get('share'), 'lead': n.get('lead'), 'util': n.get('util'), 'choke': n.get('choke'), 'cat': n.get('cat'), 'city': n.get('city'), 'cityEn': n.get('cityEn')}
+_bt = []
+for _code in sorted({n['seg'] for n in gr['atlas']['nodes']}, key=lambda c: [int(x) if x.isdigit() else 99 for x in c.split('.')]):
+    _ns = [n for n in gr['atlas']['nodes'] if n['seg'] == _code]
+    _non = sorted([n for n in _ns if n['a2'] not in EU27], key=lambda n: -(n.get('share') or 0))
+    _eu = sorted([n for n in _ns if n['a2'] in EU27], key=lambda n: -(n.get('share') or 0))
+    _dom = _non[0] if _non else None
+    _i = _ix.get(_code, {'n': 0, 'cc': set(), 'foreign': 0, 'typed': 0, 'fte': 0})
+    _fp = round(_i['foreign'] / _i['typed'] * 100) if _i['typed'] else None   # share of foreign-group branches among organisations with a stated type
+    _ds = (_dom or {}).get('share') or 0
+    _euStrong = bool(_eu) and (_eu[0].get('share') or 0) >= 50   # the EU holds a chokepoint of its own in the same code (another product of the category)
+    if _dom and _ds >= 60 and (_i['n'] < 20 or (_fp or 0) >= 50 or not _eu) and not _euStrong: _flag = 'red'
+    elif _dom and _ds >= 30: _flag = 'amber'
+    elif _dom: _flag = 'low'
+    elif _eu and (_eu[0].get('share') or 0) >= 50: _flag = 'eu'
+    else: _flag = 'none'
+    _bt.append({'code': _code, 'flag': _flag, 'dom': _nd(_dom) if _dom else None, 'nonEU': [_nd(n) for n in _non[1:]], 'euNodes': [_nd(n) for n in _eu],
+                'ix': {'n': _i['n'], 'countries': len(_i['cc']), 'foreign': _i['foreign'], 'typed': _i['typed'], 'foreignPct': _fp, 'fte': _i['fte']}})
+_ORDER_F = {'red': 0, 'amber': 1, 'low': 2, 'none': 3, 'eu': 4}
+_bt.sort(key=lambda r: (_ORDER_F[r['flag']], -((r['dom'] or {}).get('share') or 0), r['code']))
+_thin = []
+for _code, _i in sorted(_ix.items(), key=lambda kv: kv[1]['n']):
+    _fp = round(_i['foreign'] / _i['typed'] * 100) if _i['typed'] else None
+    if _i['n'] < 20 or (_fp or 0) >= 50:
+        _thin.append({'code': _code, 'n': _i['n'], 'countries': len(_i['cc']), 'foreign': _i['foreign'], 'typed': _i['typed'], 'foreignPct': _fp, 'fte': _i['fte']})
+_euChoke = sorted([_nd(n) for n in gr['atlas']['nodes'] if (n.get('share') or 0) >= 30 and (n['a2'] in EU27 or n['a2'] in ('GB', 'CH', 'NO'))], key=lambda n: -(n['share'] or 0))
+gr['bottle'] = {'codes': ogi.get('codes', {}), 'rows': _bt, 'thin': _thin, 'euChoke': _euChoke, 'euOrgs': len(_eu_orgs), 'euCountries': len({o['cc'] for o in _eu_orgs}),
+                'untyped': sum(1 for o in _eu_orgs if not o.get('otype')), 'collecting': sum(1 for r in idx['regions'] if r.get('status') == 'collecting'),
+                'atlasRead': gr['atlas'].get('read'), 'atlasUrl': gr['atlas'].get('url'), 'indexRead': ogi.get('read')}
+print('bottlenecks:', {f: sum(1 for r in _bt if r['flag'] == f) for f in _ORDER_F}, 'thin', len(_thin), 'EU chokepoints', len(_euChoke))
 js = seg('GR_JS'); assert js.count('/*__GR__*/') == 1; js = js.replace('/*__GR__*/', J(gr))
 
 # "How to read" – newest data per layer (period / source / date read), generated from the data files so the table cannot drift from the page
