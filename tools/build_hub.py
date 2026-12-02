@@ -155,6 +155,20 @@ for _code, _i in sorted(_ix.items(), key=lambda kv: kv[1]['n']):
     if _i['n'] < 20 or (_fp or 0) >= 50:
         _thin.append({'code': _code, 'n': _i['n'], 'countries': len(_i['cc']), 'foreign': _i['foreign'], 'typed': _i['typed'], 'foreignPct': _fp, 'fte': _i['fte']})
 _euChoke = sorted([_nd(n) for n in gr['atlas']['nodes'] if (n.get('share') or 0) >= 30 and (n['a2'] in EU27 or n['a2'] in ('GB', 'CH', 'NO'))], key=lambda n: -(n['share'] or 0))
+_sria = json.loads((DATA / 'sria_coverage.json').read_text(encoding='utf-8'))
+_flag_of = {r['code']: r['flag'] for r in _bt}
+_thin_codes = {t['code'] for t in _thin}
+_ORDER_W = {'red': 0, 'amber': 1, 'eu': 2, 'low': 3, 'none': 4}
+for _ch in _sria['chapters']:
+    _ch['flags'] = {c: _flag_of.get(c, '') for c in _ch['codes']}
+    _ch['thin'] = [c for c in _ch['codes'] if c in _thin_codes]
+    _fl = [f for f in _ch['flags'].values() if f]
+    _ch['worst'] = min(_fl, key=lambda f: _ORDER_W.get(f, 9)) if _fl else ''
+    _ch['ix'] = sum(_ix.get(c, {'n': 0})['n'] for c in _ch['codes'])
+gr['sria'] = _sria
+_feed = json.loads((DATA / 'invest_feed.json').read_text(encoding='utf-8'))   # follow-on investment feed (tools/make_invest_feed.py) – served as <hub>/invest_feed.json, loaded on demand
+(HUB / 'invest_feed.json').write_text(json.dumps(_feed, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+gr['investFeedMeta'] = {'read': _feed.get('read'), 'n': len(_feed.get('items', [])), 'linked': _feed.get('stats', {}).get('linked', 0)}
 gr['bottle'] = {'codes': ogi.get('codes', {}), 'rows': _bt, 'thin': _thin, 'euChoke': _euChoke, 'euOrgs': len(_eu_orgs), 'euCountries': len({o['cc'] for o in _eu_orgs}),
                 'untyped': sum(1 for o in _eu_orgs if not o.get('otype')), 'collecting': sum(1 for r in idx['regions'] if r.get('status') == 'collecting'),
                 'atlasRead': gr['atlas'].get('read'), 'atlasUrl': gr['atlas'].get('url'), 'indexRead': ogi.get('read')}

@@ -1,0 +1,210 @@
+{
+ "src": "Chips JU – presentation at EFECS 2026, Helsinki, 2 Dec 2026 (slides “ECS SRIA Coverage” shown publicly; amounts in M€ as shown; URL to be added once the deck is published on chips-ju.europa.eu)",
+ "year": 2026,
+ "shares": {
+  "foundational": 35,
+  "cross": 31,
+  "applications": 34
+ },
+ "crosswalk": "CNSC crosswalk v0 (2 Dec 2026) of ECS SRIA 2026 chapters to the CNSC value-chain taxonomy v1.2 – to be validated",
+ "chapters": [
+  {
+   "id": "1.1",
+   "layer": 1,
+   "n": {
+    "cs": "Procesní technologie, zařízení, materiály a výroba",
+    "en": "Process Technology, Equipment, Materials and Manufacturing"
+   },
+   "meur": 251,
+   "codes": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4.1",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5",
+    "2.4.6",
+    "2.5",
+    "3.1",
+    "3.2",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "F"
+   ]
+  },
+  {
+   "id": "1.2",
+   "layer": 1,
+   "n": {
+    "cs": "Komponenty, moduly a integrace systémů",
+    "en": "Components, Modules and Systems Integration"
+   },
+   "meur": 145,
+   "codes": [
+    "5.1",
+    "5.2",
+    "5.3",
+    "4.5",
+    "4.6"
+   ]
+  },
+  {
+   "id": "1.3",
+   "layer": 1,
+   "n": {
+    "cs": "Embedded software a dál",
+    "en": "Embedded Software and Beyond"
+   },
+   "meur": 83,
+   "codes": [
+    "1.4"
+   ]
+  },
+  {
+   "id": "1.4",
+   "layer": 1,
+   "n": {
+    "cs": "Systémy systémů",
+    "en": "System of Systems"
+   },
+   "meur": 42,
+   "codes": [
+    "1.4",
+    "6.2",
+    "6.4"
+   ]
+  },
+  {
+   "id": "2.1",
+   "layer": 2,
+   "n": {
+    "cs": "Edge computing a vestavěná AI",
+    "en": "Edge Computing and Embedded AI"
+   },
+   "meur": 127,
+   "codes": [
+    "1.3",
+    "6.6"
+   ]
+  },
+  {
+   "id": "2.2",
+   "layer": 2,
+   "n": {
+    "cs": "Konektivita",
+    "en": "Connectivity"
+   },
+   "meur": 75,
+   "codes": [
+    "1.3",
+    "6.4"
+   ]
+  },
+  {
+   "id": "2.3",
+   "layer": 2,
+   "n": {
+    "cs": "Architektura a návrh: metody a nástroje",
+    "en": "Architecture and Design: Methods and Tools"
+   },
+   "meur": 163,
+   "codes": [
+    "1.1",
+    "1.2",
+    "1.3"
+   ]
+  },
+  {
+   "id": "2.4",
+   "layer": 2,
+   "n": {
+    "cs": "Kvalita, spolehlivost, bezpečnost a kyberbezpečnost",
+    "en": "Quality, Reliability, Safety and Cybersecurity"
+   },
+   "meur": 98,
+   "codes": [
+    "5.3",
+    "1.2",
+    "2.2"
+   ]
+  },
+  {
+   "id": "3.1",
+   "layer": 3,
+   "n": {
+    "cs": "Mobilita",
+    "en": "Mobility"
+   },
+   "meur": 197,
+   "codes": [
+    "6.1"
+   ]
+  },
+  {
+   "id": "3.2",
+   "layer": 3,
+   "n": {
+    "cs": "Energie",
+    "en": "Energy"
+   },
+   "meur": 79,
+   "codes": [
+    "6.3",
+    "4.4"
+   ]
+  },
+  {
+   "id": "3.3",
+   "layer": 3,
+   "n": {
+    "cs": "Digitální průmysl",
+    "en": "Digital Industry"
+   },
+   "meur": 122,
+   "codes": [
+    "6.2"
+   ]
+  },
+  {
+   "id": "3.4",
+   "layer": 3,
+   "n": {
+    "cs": "Zdraví a wellbeing",
+    "en": "Health and Wellbeing"
+   },
+   "meur": 46,
+   "codes": [
+    "6.5"
+   ]
+  },
+  {
+   "id": "3.5",
+   "layer": 3,
+   "n": {
+    "cs": "Agropotravinářství a přírodní zdroje",
+    "en": "Agrifood and Natural Resources"
+   },
+   "meur": 16,
+   "codes": [
+    "6.2"
+   ]
+  },
+  {
+   "id": "3.6",
+   "layer": 3,
+   "n": {
+    "cs": "Digitální společnost",
+    "en": "Digital Society"
+   },
+   "meur": null,
+   "codes": [
+    "6.4",
+    "6.6"
+   ]
+  }
+ ]
+}

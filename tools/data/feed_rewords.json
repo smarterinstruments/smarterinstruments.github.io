@@ -1,0 +1,47 @@
+{
+  "_note": "Hub feed never names persons. Substring replacements applied to cs/en/de texts of feed items (the regional radar editions carry the originals until their next edition is reworded). Each entry: [old, new]. The 'names' list is asserted absent after the pass.",
+  "subs": [
+    [
+      "for an honorary doctorate for Martin van den Brink (ASML) on 27 Nov",
+      "for the honorary doctorate of an ASML technology leader on 27 Nov"
+    ],
+    [
+      "udělení čestného doktorátu Martinu van den Brinkovi (ASML) 27. 11.",
+      "udělení čestného doktorátu technologickému lídrovi ASML 27. 11."
+    ],
+    [
+      "interim CEO Stefan Tilger spoke at electronica 2026",
+      "the interim CEO spoke at electronica 2026"
+    ],
+    [
+      "vystoupení prozatímního CEO Stefana Tilgera na electronica 2026",
+      "vystoupení prozatímního CEO na electronica 2026"
+    ],
+    [
+      "Under CEO Lip-Bu Tan the Intel 18A process yield",
+      "The Intel 18A process yield"
+    ],
+    [
+      "Pod vedením CEO Lip-Bu Tana vzrostla výtěžnost procesu Intel 18A",
+      "Výtěžnost procesu Intel 18A vzrostla"
+    ],
+    [
+      "appointment of Remi El-Ouazzane as the group's new CTO",
+      "appointment of a new group CTO"
+    ],
+    [
+      "jmenování Remiho El-Ouazzaneho novým CTO skupiny",
+      "jmenování nového CTO skupiny"
+    ],
+    [
+      "jmenování Remiho El-Ouazzaneho novým CTO a představení",
+      "jmenování nového CTO a představení"
+    ]
+  ],
+  "names": [
+    "van den Brink",
+    "Tilger",
+    "Lip-Bu",
+    "El-Ouazzane"
+  ]
+}
