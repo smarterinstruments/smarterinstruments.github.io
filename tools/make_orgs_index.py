@@ -5,6 +5,8 @@ Reads the data embedded in the published radar pages (<script id="radar-data">),
   - country radars inside the hub: <hub>/<cc>/index.html (records with public: true in global_index.json)
   - Saxony and Bavaria: sibling clones ../saxony-radar/index.html and ../bavaria-radar/index.html (skipped with a warning if absent;
     the committed data/orgs_index.json then keeps their last rows)
+  A size class instead of a figure ("<50 or <10 million EUR", Silicon Saxony profile bands) gives no headcount; a band with a lower
+  bound ("10–19", "200–500") gives the lower bound.
 Writes tools/data/orgs_index.json: {read, regions: {id: {name, edition, updated, url}}, codes: {code: {cs,en,de,seg}}, orgs: [...]}.
 Public data only: organisation names, cities, websites, LinkedIn company pages, YouTube channels, taxonomy codes, IPCEI programmes from
 public lists, last public activity date, headcount (fte = in the radar's region, fteG = global; from the radar's economics block, estimates flagged) – no personal data.
@@ -31,6 +33,9 @@ def fte_of(v):
     if isinstance(v, dict): v = v.get('en') or v.get('cs') or v.get('de') or ''
     if not v: return None
     v = v.split('/')[0]
+    if re.match(r'\s*<', v): return None                                   # "<50" – an upper bound only
+    if re.match(r'\s*>', v) and re.search(r'size class|Größenklasse|pásmo', v, re.I): return None   # ">250 or >50 million EUR" – a size class, not a headcount
+    if re.search(r'planned|geplant|plánován|not published|nicht veröffentlicht|nezveřejněn', re.sub(r'\([^)]*\)', ' ', v), re.I): return None   # planned jobs / no figure
     v = re.sub(r'\([^)]*\)', ' ', v)
     for m in FTE_NUM.finditer(v):
         raw, unit = m.group(1), (m.group(2) or '').lower()

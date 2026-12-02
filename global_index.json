@@ -214,7 +214,10 @@
     "ipcei_ast_entities": 8,
     "ipcei_ast_sites_only": 3,
     "ipcei_ast_source": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html"
-   }
+   },
+   "fte": 32776,
+   "fteN": 75,
+   "fteE": 52
   },
   {
    "id": "DE-BY",
