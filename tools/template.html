@@ -684,14 +684,14 @@ function tipHtml(t) {
       <div class="nums"><span>${esc(tr.orgs)}</span><b>${fmt(r.orgs)}</b>${r.news ? `<span>${esc(tr.news)}</span><b>${fmt(r.news)}</b>` : ''}</div>
       <div class="seglist">${esc(tr.collectLine(fmt(r.orgs), r.batches))} · ${fd(r.updated)}</div>
       ${esraLine(r, tr)}${esraHovLine(tr)}${cccLine(r.a2, tr)}
-      <div class="seglist" style="margin-top:4px">${r.url ? esc(tr.previewLine) : esc(tr.noAction)}</div>${ESRA_HOV ? `<div class="act">${esc(tr.esraClick)}</div>` : (r.card || r.url) ? `<div class="act">${esc(pinned && pinned.touch ? tr.tapAgain : (r.card ? tr.clickCard : tr.clickOpen))} ↗</div>` : ''}`;
+      <div class="seglist" style="margin-top:4px">${r.url ? esc(tr.previewLine) : esc(tr.noAction)}</div>${(r.card || r.url) ? `<div class="act">${esc(pinned && pinned.touch ? tr.tapAgain : (r.card ? tr.clickCard : tr.clickOpen))} ↗</div>` : ''}`;
     return `<h4><span>${esc(r.name[LANG])}</span><span class="code">${r.id}</span></h4>
       <span class="st ${r.status}">${esc(IDX.statuses[r.status][LANG])}</span>
       <div class="nums"><span>${esc(tr.orgs)}</span><b>${fmt(r.orgs)}</b><span>${esc(tr.active31)}</span><b>${fmt(r.active31)}</b><span>${esc(tr.news)}</span><b>${fmt(r.news)}</b><span>${esc(tr.events)}</span><b>${fmt(r.events)}</b>${r.ipcei ? `<span>${esc(tr.ipcei)}</span><b>${fmt(r.ipcei)}</b>` : ''}</div>
       ${fteLine(r, tr)}${segBar(r, true)}
       <div class="seglist" style="margin-top:4px">${esc(tr.edition)} ${esc(r.edition)} · ${esc(tr.updated)} ${fd(r.updated)}</div>
       ${astLine(r, tr)}${esraLine(r, tr)}${esraHovLine(tr)}${cccLine(r.a2, tr)}
-      ${ESRA_HOV ? `<div class="act">${esc(tr.esraClick)}</div>` : (r.card || r.url) ? `<div class="act">${esc(pinned && pinned.touch ? tr.tapAgain : (r.card ? tr.clickCard : tr.clickOpen))} ↗</div>` : `<div class="seglist">${esc(tr.internal)}</div>`}`;
+      ${(r.card || r.url) ? `<div class="act">${esc(pinned && pinned.touch ? tr.tapAgain : (r.card ? tr.clickCard : tr.clickOpen))} ↗</div>` : `<div class="seglist">${esc(tr.internal)}</div>`}`;
   }
   const rs = byA2[t.a2];
   const nm = countryName(t.a2);
@@ -712,7 +712,7 @@ function tipHtml(t) {
     ${sum(rs,'fteN') ? `<div class="seglist" title="${esc(tr.fteNote)}">${esc(tr.fteShort)} ≈ <b>${fmt(sum(rs,'fte'))}</b> · ${esc(tr.fteOf(fmt(sum(rs,'fteN')), fmt(sum(rs,'orgs'))))}</div>` : ''}
     <div class="sub">${rs.map(r => `<div><span>${esc(r.name[LANG])} <span class="code">${r.id}</span>${r.status === 'collecting' ? ` <span class="st collecting" style="margin:0">${esc(IDX.statuses.collecting[LANG])}</span>` : ''}</span><b>${fmt(r.status === 'collecting' ? r.orgs : r[METRIC])}</b></div>`).join('')}</div>
     ${esraCountry(t.a2, tr)}${esraHovLine(tr)}
-    <div class="act">${ESRA_HOV ? esc(tr.esraClick) : esc(VIEW === 'world' ? tr.clickZoom : tr.clickOpen) + ' ↗'}</div>`;
+    <div class="act">${esc(VIEW === 'world' ? tr.clickZoom : tr.clickOpen) + ' ↗'}</div>`;
 }
 function showTip(t, x, y) {
   tip.innerHTML = tipHtml(t); tip.classList.add('on'); tip.classList.toggle('pin', !!pinned);
@@ -756,8 +756,7 @@ svg.addEventListener('pointermove', e => {
 });
 svg.addEventListener('pointerleave', () => { if (hov) { hov.classList.remove('hov'); hov = null; } ESRA_HOV = null; if (!pinned) hideTip(); });
 function activate(t, ev) {
-  const eh = (ev && ev.clientX != null && (t.kind === 'region' || t.kind === 'country' || t.kind === 'group')) ? esraAt(ev.clientX, ev.clientY) : ESRA_HOV;
-  if (eh && (t.kind === 'region' || t.kind === 'country' || t.kind === 'group') && !(ev && (ev.ctrlKey || ev.metaKey))) { const id = eh.id; hideTip(); pinned = null; if (window.grOpenEsraRegion) window.grOpenEsraRegion(id); return; }
+  // a click on a country or region always opens its live radar; the ESRA region under the pointer is information in the hover card only (decision 3 Dec 2026)
   if (t.kind === 'poi') { const p = POINTS.points.find(x => x.id === t.id); if (p && p.l === 'cn') { if (CN_OPEN[p.nid]) delete CN_OPEN[p.nid]; else CN_OPEN[p.nid] = true; renderPois(); hideTip(); pinned = null; return; } if (p && p.l === 'ipcei') { hideTip(); pinned = null; if (window.grOpenIpcei) window.grOpenIpcei(p.a2, p.members[0] && p.members[0].oid); return; } if (p && p.sites) { togglePl(p.id); hideTip(); pinned = null; return; } if (p && p.u) window.open(p.u, '_blank', 'noopener'); return; }
   if (t.kind === 'site') return;
   if (t.kind === 'region') { const r = regById[t.id]; const u = r.card || r.url; if (u) window.open(u, '_blank', 'noopener'); return; }
