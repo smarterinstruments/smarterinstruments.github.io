@@ -89,6 +89,8 @@ h1{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;font-size:clamp(
 .tip .seglist{color:var(--muted);font-size:12px}
 .tip .seglist i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px;vertical-align:-1px}
 .tip .act{margin-top:6px;font-size:12px;color:var(--blue);font-weight:500}
+.hitg path.hit{fill:none;stroke:rgba(0,0,0,0);pointer-events:stroke}.hitg circle.hit{fill:rgba(0,0,0,0);stroke:none;pointer-events:fill}
+.tip a.act.open{display:inline-block;margin-top:8px;padding:8px 12px;border-radius:9px;background:var(--blue);color:#fff;text-decoration:none;font-size:13px;font-weight:600}
 .tip.pin{pointer-events:auto}.tip .links{margin-top:7px;display:flex;gap:4px 10px;flex-wrap:wrap;font-size:12px;border-top:1px solid var(--line2);padding-top:6px}.tip .links a{color:var(--blue);font-weight:600;text-decoration:none;white-space:nowrap}.tip .links a:hover{text-decoration:underline}.tip .links .mem{color:var(--muted);font-weight:500}.tip .links .memrow{display:flex;gap:8px;align-items:baseline;flex-basis:100%;min-width:0}.tip .links .memrow .mem{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tip .links .memrow a{font-weight:500;flex:0 0 auto}
 .tip .sub{border-top:1px solid var(--line2);margin-top:6px;padding-top:6px}
 .tip .sub div{display:flex;justify-content:space-between;gap:10px}
@@ -211,12 +213,12 @@ const T = {
   cs: {
     title: 'Global and EU Semiconductor Value Chain Radar',
     lede: 'Které země a regiony už mají týdenní radar veřejné aktivity firem a institucí v polovodičovém hodnotovém řetězci – ve stejné taxonomii, se stejnou metrikou. Najetím na zemi nebo region se zobrazí čísla; klik otevře jeho živý radar.',
-    world: 'Svět', europe: 'Evropa', atlas: 'Co kdyby? Krizový scénář (Silicon Atlas)', lk: { web: 'Web', maps: 'Google Maps', earth: 'Google Earth', pin: 'Kliknutím připnete odkazy (web · Google Maps · Google Earth)', unpin: 'Klik mimo bod zavře' }, ip: { me: 'IPCEI ME 2018', mect: 'IPCEI ME/CT 2023', ast: 'IPCEI AST (v přípravě)', role: { direct: 'přímý účastník', assoc: 'přidružený účastník', planned: 'navržen k podpoře (BMWE 30. 6. 2026)' }, sites: 'pracoviště', orgs: 'org.', approxMark: '≈', approxNote: '≈ = zdroj pracoviště neuvádí, zobrazeno hlavní sídlo v zemi', tab: 'Kliknutím otevřete záložku IPCEI (země)' }, cn: { share: 'globální podíl', routes: 'trasy', lead: 'dodací lhůta', wk: 'týd.', util: 'vytížení', show: 'Klik → zobrazit trasy', hide: 'Klik → skrýt trasy', tab: 'detail v záložce Kritické uzly' },
+    world: 'Svět', europe: 'Evropa', atlas: 'Co kdyby? Krizový scénář (Silicon Atlas)', lk: { web: 'Web', maps: 'Google Maps', earth: 'Google Earth', pin: 'Kliknutím připnete odkazy (web · Google Maps · Google Earth)', unpin: 'Klik mimo bod zavře', radar: 'radar země' }, ip: { me: 'IPCEI ME 2018', mect: 'IPCEI ME/CT 2023', ast: 'IPCEI AST (v přípravě)', role: { direct: 'přímý účastník', assoc: 'přidružený účastník', planned: 'navržen k podpoře (BMWE 30. 6. 2026)' }, sites: 'pracoviště', orgs: 'org.', approxMark: '≈', approxNote: '≈ = zdroj pracoviště neuvádí, zobrazeno hlavní sídlo v zemi', tab: 'Kliknutím otevřete záložku IPCEI (země)' }, cn: { share: 'globální podíl', routes: 'trasy', lead: 'dodací lhůta', wk: 'týd.', util: 'vytížení', show: 'Klik → zobrazit trasy', hide: 'Klik → skrýt trasy', tab: 'detail v záložce Kritické uzly' },
     orgs: 'Organizace', active31: 'Aktivní za 31 dní', active31s: 'Aktivní 31 d', news: 'Zprávy', events: 'Termíny', ipcei: 'IPCEI', fte: 'FTE (součet známých)', fteShort: 'FTE', fteOf: (a, b) => `${a} z ${b} org. s údajem`, fteNote: 'FTE = zaměstnanci organizací v zemi radaru podle jeho ekonomického bloku (výroční zprávy, rejstříky, firemní stránky; ≈ odhady ze zdrojů, u skupin celkové počty). Nic se neodhaduje – organizace bez údaje se nepočítají.',
     regions: 'Sledované regiony', clickSite: 'Klik → web', plParts: n => `${n} účastníků (CORDIS)`, plOpen: 'Klik → zobrazit všechny lokality účastníků', plHide: 'Klik → skrýt lokality účastníků', plOff: n => `${n} mimo mapu`, plNote: 'Účastníci a sídla podle CORDIS; HQ = centrála organizace (pracoviště mohou být jinde). Web a CORDIS v panelu.', plWeb: 'Web', plClear: 'Skrýt vše', roleC: 'koordinátor', roleP: 'účastník', roleT: 'třetí strana', legendSite: 'partneři pilotní linky – klik na značku linky = zobrazit / skrýt', legendZoom: 'zoom: kolečko, pinch nebo + / − · posun mapy: táhněte se stisknutým levým tlačítkem myši (prstem, je‑li mapa zvětšená) · ⟲ = původní výřez', legendEsra: 'členský region ESRA (44 regionů, esra-org.eu)', esraToggle: 'ESRA regiony', esraMember: 'členský region ESRA', esraInit: 'iniciátor aliance', esraRegion: 'region', esraRegions: 'regiony', esraNone: 'ESRA: žádný členský region', ipceiAst: 'IPCEI AST', ipceiAstNote: 'vyhlédnuto k podpoře (BMWE, 30. 6. 2026), schválení Komise probíhá', updated: 'Aktualizace', edition: 'Edice', open: 'Živý radar', openCard: 'Karta regionu', clickCard: 'Klik → karta regionu a živý radar', repo: 'Data (GitHub)',
     notCovered: 'Zatím bez radaru', join: 'Zájem o zapojení země? info@semicz.cz',
     esraHov: 'Region ESRA', esraClick: 'Klik → region v záložce Regiony ESRA · Ctrl+klik → živý radar', esraClickPoi: 'Otevřít region v záložce Regiony ESRA',
-    hint: 'Najeďte na zemi · klik otevře živý radar · zoom kolečkem nebo + / −, posun tažením se stisknutým levým tlačítkem', clickOpen: 'Klik → plný radar', clickZoom: 'Klik → regionální radary', tapAgain: 'Klepněte znovu → otevřít',
+    hint: 'Najeďte na zemi · klik otevře živý radar · zoom kolečkem nebo + / −, posun tažením se stisknutým levým tlačítkem', clickOpen: 'Klik → plný radar', clickZoom: 'Klik → regionální radary', tapAgain: 'Otevřít živý radar',
     parentLine: n => `${n} regionální radary`, topSeg: 'Největší segmenty', verified: 'ověřeno', internal: 'interní náhled – zatím bez veřejné stránky',
     legendTracked: 'radar v provozu / náhled', legendPilot: 'interní pilot', legendParent: 'země s regionálními radary', legendNone: 'zatím bez radaru', legendCcc: 'členský stát s kompetenčním centrem (bez radaru)', cccLine: 'Kompetenční centrum Chips Act', legendCollect: 'sběr dat – dávky přijaty', h2collect: 'Ve sběru dat', collectLine: (n,b) => `${n} organizací ve ${b} dávkách`, collectNote: 'Dávky zpracovány do čistého sešitu; radar vznikne po doplnění zdrojů a validaci partnerem.', noAction: 'Radar zatím není otevřený', previewLine: 'Interní náhled radaru sestaven (rozcestník 32 zemí)', inCollect: 've sběru dat',
     secTop: 'Nahoru', secIn: 'Sekce:', jumpH: 'Na stránce:', jump: [['#mapbox','Mapa'],['#h2cards','Sledované regiony'],['#aud','Komu je radar určen'],['#howto','Jak číst'],['#about','Jak radar vzniká']],
@@ -247,12 +249,12 @@ const T = {
   en: {
     title: 'Global and EU Semiconductor Value Chain Radar',
     lede: 'Which countries and regions already have a weekly radar of public activity across the semiconductor value chain – same taxonomy, same metric. Hover a country or region for its figures; click opens its live radar.',
-    world: 'World', europe: 'Europe', atlas: 'What if? Crisis scenario (Silicon Atlas)', lk: { web: 'Web', maps: 'Google Maps', earth: 'Google Earth', pin: 'Click to pin the links (web · Google Maps · Google Earth)', unpin: 'Click elsewhere to close' }, ip: { me: 'IPCEI ME 2018', mect: 'IPCEI ME/CT 2023', ast: 'IPCEI AST (in preparation)', role: { direct: 'direct participant', assoc: 'associated participant', planned: 'planned for funding (BMWE 30 Jun 2026)' }, sites: 'sites', orgs: 'org.', approxMark: '≈', approxNote: '≈ = source names no site, main site in the country shown', tab: 'Click to open the IPCEI tab (country)' }, cn: { share: 'global share', routes: 'routes', lead: 'lead time', wk: 'wk', util: 'utilisation', show: 'Click → show routes', hide: 'Click → hide routes', tab: 'details in the Critical nodes tab' },
+    world: 'World', europe: 'Europe', atlas: 'What if? Crisis scenario (Silicon Atlas)', lk: { web: 'Web', maps: 'Google Maps', earth: 'Google Earth', pin: 'Click to pin the links (web · Google Maps · Google Earth)', unpin: 'Click elsewhere to close', radar: 'country radar' }, ip: { me: 'IPCEI ME 2018', mect: 'IPCEI ME/CT 2023', ast: 'IPCEI AST (in preparation)', role: { direct: 'direct participant', assoc: 'associated participant', planned: 'planned for funding (BMWE 30 Jun 2026)' }, sites: 'sites', orgs: 'org.', approxMark: '≈', approxNote: '≈ = source names no site, main site in the country shown', tab: 'Click to open the IPCEI tab (country)' }, cn: { share: 'global share', routes: 'routes', lead: 'lead time', wk: 'wk', util: 'utilisation', show: 'Click → show routes', hide: 'Click → hide routes', tab: 'details in the Critical nodes tab' },
     orgs: 'Organisations', active31: 'Active in 31 days', active31s: 'Active 31 d', news: 'News items', events: 'Dates', ipcei: 'IPCEI', fte: 'FTE (sum of known)', fteShort: 'FTE', fteOf: (a, b) => `${a} of ${b} orgs with a figure`, fteNote: 'FTE = headcount of the organisations in the radar\'s country per its economics block (annual reports, registers, company pages; ≈ estimates from the sources, group totals for groups). Nothing is estimated – organisations without a figure are not counted.',
     regions: 'Tracked regions', clickSite: 'Click → website', plParts: n => `${n} participants (CORDIS)`, plOpen: 'Click → show all participant sites', plHide: 'Click → hide participant sites', plOff: n => `${n} off map`, plNote: 'Participants and legal seats per CORDIS; HQ = organisation headquarters (operating institutes may be elsewhere). Website and CORDIS links in the panel.', plWeb: 'Website', plClear: 'Hide all', roleC: 'coordinator', roleP: 'participant', roleT: 'third party', legendSite: 'pilot-line partners – click a pilot-line marker to show / hide', legendZoom: 'zoom: wheel, pinch or + / − · pan: drag with the left mouse button held (one finger when zoomed) · ⟲ = reset', legendEsra: 'ESRA member region (44 regions, esra-org.eu)', esraToggle: 'ESRA regions', esraMember: 'ESRA member region', esraInit: 'initiator of the alliance', esraRegion: 'region', esraRegions: 'regions', esraNone: 'ESRA: no member region', ipceiAst: 'IPCEI AST', ipceiAstNote: 'earmarked for funding (BMWE, 30 Jun 2026), Commission approval pending', updated: 'Updated', edition: 'Edition', open: 'Live radar', openCard: 'Country card', clickCard: 'Click → country card & live radar', repo: 'Data (GitHub)',
     notCovered: 'No radar yet', join: 'Want your country in? info@semicz.cz',
     esraHov: 'ESRA region', esraClick: 'Click → the region in the ESRA regions tab · Ctrl+click → live radar', esraClickPoi: 'Open the region in the ESRA regions tab',
-    hint: 'Hover a country · click opens the live radar · zoom with the wheel or + / −, drag with the left button to pan', clickOpen: 'Click → full radar', clickZoom: 'Click → regional radars', tapAgain: 'Tap again → open',
+    hint: 'Hover a country · click opens the live radar · zoom with the wheel or + / −, drag with the left button to pan', clickOpen: 'Click → full radar', clickZoom: 'Click → regional radars', tapAgain: 'Open the live radar',
     parentLine: n => `${n} regional radars`, topSeg: 'Largest segments', verified: 'verified', internal: 'internal preview – no public page yet',
     legendTracked: 'radar live / preview', legendPilot: 'internal pilot', legendParent: 'country with regional radars', legendNone: 'no radar yet', legendCcc: 'member state with a competence centre (no radar)', cccLine: 'Chips Act competence centre', legendCollect: 'data collection – batches received', h2collect: 'In data collection', collectLine: (n,b) => `${n} organisations in ${b} batches`, collectNote: 'Batches processed into a clean workbook; the radar follows once sources are added and a partner has validated.', noAction: 'Radar not open yet', previewLine: 'Internal radar preview built (hub of 32 countries)', inCollect: 'in data collection',
     secTop: 'Top', secIn: 'Section:', jumpH: 'On this page:', jump: [['#mapbox','Map'],['#h2cards','Tracked regions'],['#aud','Who the Radar is for'],['#howto','How to read'],['#about','How it is made']],
@@ -283,12 +285,12 @@ const T = {
   de: {
     title: 'Global and EU Semiconductor Value Chain Radar',
     lede: 'Welche Länder und Regionen bereits einen wöchentlichen Radar der öffentlichen Aktivität entlang der Halbleiter-Wertschöpfungskette haben – gleiche Taxonomie, gleiche Metrik. Mit dem Mauszeiger erscheinen die Zahlen; Klick öffnet den Live-Radar.',
-    world: 'Welt', europe: 'Europa', atlas: 'Was wäre wenn? Krisenszenario (Silicon Atlas)', lk: { web: 'Web', maps: 'Google Maps', earth: 'Google Earth', pin: 'Klick heftet die Links an (Web · Google Maps · Google Earth)', unpin: 'Klick daneben schließt' }, ip: { me: 'IPCEI ME 2018', mect: 'IPCEI ME/KT 2023', ast: 'IPCEI AST (in Vorbereitung)', role: { direct: 'direkter Teilnehmer', assoc: 'assoziierter Teilnehmer', planned: 'zur Förderung vorgesehen (BMWE 30.06.2026)' }, sites: 'Standorte', orgs: 'Org.', approxMark: '≈', approxNote: '≈ = Quelle nennt keinen Standort, Hauptstandort im Land gezeigt', tab: 'Klick öffnet den IPCEI-Tab (Land)' }, cn: { share: 'Weltanteil', routes: 'Routen', lead: 'Lieferzeit', wk: 'Wo.', util: 'Auslastung', show: 'Klick → Routen zeigen', hide: 'Klick → Routen ausblenden', tab: 'Details im Tab Kritische Knoten' },
+    world: 'Welt', europe: 'Europa', atlas: 'Was wäre wenn? Krisenszenario (Silicon Atlas)', lk: { web: 'Web', maps: 'Google Maps', earth: 'Google Earth', pin: 'Klick heftet die Links an (Web · Google Maps · Google Earth)', unpin: 'Klick daneben schließt', radar: 'Länder-Radar' }, ip: { me: 'IPCEI ME 2018', mect: 'IPCEI ME/KT 2023', ast: 'IPCEI AST (in Vorbereitung)', role: { direct: 'direkter Teilnehmer', assoc: 'assoziierter Teilnehmer', planned: 'zur Förderung vorgesehen (BMWE 30.06.2026)' }, sites: 'Standorte', orgs: 'Org.', approxMark: '≈', approxNote: '≈ = Quelle nennt keinen Standort, Hauptstandort im Land gezeigt', tab: 'Klick öffnet den IPCEI-Tab (Land)' }, cn: { share: 'Weltanteil', routes: 'Routen', lead: 'Lieferzeit', wk: 'Wo.', util: 'Auslastung', show: 'Klick → Routen zeigen', hide: 'Klick → Routen ausblenden', tab: 'Details im Tab Kritische Knoten' },
     orgs: 'Organisationen', active31: 'Aktiv in 31 Tagen', active31s: 'Aktiv 31 T.', news: 'Meldungen', events: 'Termine', ipcei: 'IPCEI', fte: 'FTE (Summe bekannt)', fteShort: 'FTE', fteOf: (a, b) => `${a} von ${b} Org. mit Angabe`, fteNote: 'FTE = Beschäftigte der Organisationen im Land des Radars laut dessen Wirtschaftsblock (Geschäftsberichte, Register, Unternehmensseiten; ≈ Schätzungen aus den Quellen, bei Konzernen Gesamtzahlen). Nichts wird geschätzt – Organisationen ohne Angabe zählen nicht.',
     regions: 'Erfasste Regionen', clickSite: 'Klick → Website', plParts: n => `${n} Teilnehmer (CORDIS)`, plOpen: 'Klick → alle Teilnehmerstandorte zeigen', plHide: 'Klick → Teilnehmerstandorte ausblenden', plOff: n => `${n} außerhalb der Karte`, plNote: 'Teilnehmer und Rechtssitze laut CORDIS; HQ = Zentrale der Organisation (Institute können andernorts sitzen). Website und CORDIS im Panel.', plWeb: 'Website', plClear: 'Alle ausblenden', roleC: 'Koordinator', roleP: 'Teilnehmer', roleT: 'Dritte Partei', legendSite: 'Pilotlinien-Partner – Klick auf die Linienmarke = ein- / ausblenden', legendZoom: 'Zoom: Mausrad, Pinch oder + / − · Verschieben: mit gedrückter linker Maustaste ziehen (ein Finger, wenn vergrößert) · ⟲ = Ausgangsansicht', legendEsra: 'ESRA-Mitgliedsregion (44 Regionen, esra-org.eu)', esraToggle: 'ESRA-Regionen', esraMember: 'ESRA-Mitgliedsregion', esraInit: 'Initiator der Allianz', esraRegion: 'Region', esraRegions: 'Regionen', esraNone: 'ESRA: keine Mitgliedsregion', ipceiAst: 'IPCEI AST', ipceiAstNote: 'zur Förderung vorgesehen (BMWE, 30.06.2026), Genehmigung der Kommission läuft', updated: 'Aktualisiert', edition: 'Ausgabe', open: 'Live-Radar', openCard: 'Regionskarte', clickCard: 'Klick → Regionskarte & Live-Radar', repo: 'Daten (GitHub)',
     notCovered: 'Noch kein Radar', join: 'Interesse am eigenen Land? info@semicz.cz',
     esraHov: 'ESRA-Region', esraClick: 'Klick → die Region im Tab ESRA-Regionen · Strg+Klick → Live-Radar', esraClickPoi: 'Region im Tab ESRA-Regionen öffnen',
-    hint: 'Land überfahren · Klick öffnet den Live-Radar · Zoom mit Mausrad oder + / −, Ziehen mit gedrückter linker Taste verschiebt', clickOpen: 'Klick → vollständiger Radar', clickZoom: 'Klick → regionale Radare', tapAgain: 'Erneut tippen → öffnen',
+    hint: 'Land überfahren · Klick öffnet den Live-Radar · Zoom mit Mausrad oder + / −, Ziehen mit gedrückter linker Taste verschiebt', clickOpen: 'Klick → vollständiger Radar', clickZoom: 'Klick → regionale Radare', tapAgain: 'Live-Radar öffnen',
     parentLine: n => `${n} regionale Radare`, topSeg: 'Größte Segmente', verified: 'verifiziert', internal: 'interne Vorschau – noch keine öffentliche Seite',
     legendTracked: 'Radar live / Vorschau', legendPilot: 'interner Pilot', legendParent: 'Land mit regionalen Radaren', legendNone: 'noch kein Radar', legendCcc: 'Mitgliedstaat mit Kompetenzzentrum (ohne Radar)', cccLine: 'Chips-Act-Kompetenzzentrum', legendCollect: 'Datenerhebung – Lieferungen eingegangen', h2collect: 'In Datenerhebung', collectLine: (n,b) => `${n} Organisationen in ${b} Lieferungen`, collectNote: 'Lieferungen in eine bereinigte Arbeitsmappe überführt; der Radar folgt nach Ergänzung der Quellen und Partnervalidierung.', noAction: 'Radar noch nicht geöffnet', previewLine: 'Interne Radar-Vorschau erstellt (Übersicht 32 Länder)', inCollect: 'in Datenerhebung',
     secTop: 'Nach oben', secIn: 'Abschnitt:', jumpH: 'Auf dieser Seite:', jump: [['#mapbox','Karte'],['#h2cards','Erfasste Regionen'],['#aud','Für wen'],['#howto','Wie man liest'],['#about','Wie er entsteht']],
@@ -510,6 +512,7 @@ function renderPlPanel() {
 }
 $('plpanel').addEventListener('click', e => { const b = e.target.closest('button[data-pl]'); if (b) { togglePl(b.dataset.pl); return; }
   const c = e.target.closest('a[data-clear]'); if (c) { e.preventDefault(); Object.keys(PL_OPEN).forEach(k => delete PL_OPEN[k]); renderPois(); } });
+const COARSE = !!(window.matchMedia && matchMedia('(pointer: coarse)').matches);
 function renderMap() {
   const G = VIEW === 'world' ? WORLD : EUROPE;
   $('layers').style.display = ''; $('esraToggle').style.display = VIEW === 'europe' ? '' : 'none';
@@ -529,6 +532,15 @@ function renderMap() {
     const p = el('path', { d: s.d, class: 'state ' + r.status + ((r.card || r.url) ? ' pointer' : ''), 'data-id': s.id }, states);
     p.__t = { kind: 'region', id: s.id };
   });
+  // touch devices: invisible halo around every country/region with a radar so that a finger can hit small countries (Malaysia, Taiwan, Israel …);
+  // smallest shapes last = on top, so a small neighbour wins over a large one
+  if (COARSE) {
+    const hit = el('g', { class: 'hitg' }, svg); const w = G.W * (VIEW === 'world' ? 0.022 : 0.007); const items = [];
+    land.querySelectorAll('path.land').forEach(q => { const a2 = q.dataset.a2; const rs = byA2[a2]; if (!rs || !rs.some(r => r.url || r.card)) return; let bb; try { bb = q.getBBox(); } catch (e) { return; } items.push({ d: q.getAttribute('d'), t: q.__t, area: bb.width * bb.height }); });
+    states.querySelectorAll('path.state').forEach(q => { const r = regById[q.dataset.id]; if (!(r && (r.url || r.card))) return; let bb; try { bb = q.getBBox(); } catch (e) { return; } items.push({ d: q.getAttribute('d'), t: q.__t, area: bb.width * bb.height }); });
+    items.sort((a, b) => b.area - a.area).forEach(it => { const h = el('path', { d: it.d, class: 'hit', 'stroke-width': w }, hit); h.__t = it.t; });
+    land.querySelectorAll('circle.land').forEach(q => { const h = el('circle', { cx: q.getAttribute('cx'), cy: q.getAttribute('cy'), r: +q.getAttribute('r') + w / 2, class: 'hit' }, hit); h.__t = q.__t; });
+  }
   // ESRA member regions (hatched overlay, Europe view)
   if (VIEW === 'europe' && ESRA_ON) {
     let defs = svg.querySelector('defs'); if (!defs) defs = el('defs', {}, svg);
@@ -640,6 +652,9 @@ function linkRow(p, primary) {   // primary = {href} | {act:true, label} ; Googl
   if (p.l === 'ipcei' && p.members) { const ms = p.members.slice(0, 6); L.push(...ms.map(m => `<span class="memrow"><span class="mem">${esc(m.n.length > 28 ? m.n.slice(0, 26) + '…' : m.n)}</span> <a href="${gmaps(m.n + ', ' + p.city)}" target="_blank" rel="noopener" title="Google Maps">Maps ↗</a> <a href="${gearthS(m.n + ', ' + p.city)}" target="_blank" rel="noopener" title="Google Earth">Earth ↗</a></span>`)); }
   else if (p.lat != null) L.push(`<a href="${p.l === 'cn' ? gmaps(p.lat + ',' + p.lon) : gmaps(p.n + ', ' + p.city)}" target="_blank" rel="noopener">${esc(tr.lk.maps)} ↗</a>`);
   if (p.lat != null && p.l !== 'ipcei') L.push(`<a href="${gearth(p.lat, p.lon, p.approx || p.l === 'cn' ? 4000 : 1200, p.l === 'cn' ? p.city : p.n + ', ' + p.city)}" target="_blank" rel="noopener">${esc(tr.lk.earth)} ↗</a>`);   // IPCEI clusters: Earth per member (search form) above, no city-centre fly-to
+  // the country's own radar (the point sits inside a tracked country): one tap on a phone is enough to get there
+  const cr = p.a2 && byA2[p.a2] && byA2[p.a2].length === 1 && byA2[p.a2][0].level === 'country' && byA2[p.a2][0].url ? byA2[p.a2][0] : null;
+  if (cr) L.push(`<a href="${esc(cr.card || cr.url)}" target="_blank" rel="noopener"><b>${esc(cr.name[LANG] || cr.name.en)}</b> – ${esc(tr.lk.radar)} ↗</a>`);
   const hint = pinned ? (pinned.touch ? '' : `<div class="act">${esc(tr.lk.unpin)}</div>`) : `<div class="act">${esc(tr.lk.pin)}</div>`;
   return `<div class="links">${L.join('')}</div>${hint}`;
 }
@@ -684,14 +699,14 @@ function tipHtml(t) {
       <div class="nums"><span>${esc(tr.orgs)}</span><b>${fmt(r.orgs)}</b>${r.news ? `<span>${esc(tr.news)}</span><b>${fmt(r.news)}</b>` : ''}</div>
       <div class="seglist">${esc(tr.collectLine(fmt(r.orgs), r.batches))} · ${fd(r.updated)}</div>
       ${esraLine(r, tr)}${esraHovLine(tr)}${cccLine(r.a2, tr)}
-      <div class="seglist" style="margin-top:4px">${r.url ? esc(tr.previewLine) : esc(tr.noAction)}</div>${(r.card || r.url) ? `<div class="act">${esc(pinned && pinned.touch ? tr.tapAgain : (r.card ? tr.clickCard : tr.clickOpen))} ↗</div>` : ''}`;
+      <div class="seglist" style="margin-top:4px">${r.url ? esc(tr.previewLine) : esc(tr.noAction)}</div>${(r.card || r.url) ? actLine(r.card || r.url, pinned && pinned.touch ? tr.tapAgain : (r.card ? tr.clickCard : tr.clickOpen)) : ''}`;
     return `<h4><span>${esc(r.name[LANG])}</span><span class="code">${r.id}</span></h4>
       <span class="st ${r.status}">${esc(IDX.statuses[r.status][LANG])}</span>
       <div class="nums"><span>${esc(tr.orgs)}</span><b>${fmt(r.orgs)}</b><span>${esc(tr.active31)}</span><b>${fmt(r.active31)}</b><span>${esc(tr.news)}</span><b>${fmt(r.news)}</b><span>${esc(tr.events)}</span><b>${fmt(r.events)}</b>${r.ipcei ? `<span>${esc(tr.ipcei)}</span><b>${fmt(r.ipcei)}</b>` : ''}</div>
       ${fteLine(r, tr)}${segBar(r, true)}
       <div class="seglist" style="margin-top:4px">${esc(tr.edition)} ${esc(r.edition)} · ${esc(tr.updated)} ${fd(r.updated)}</div>
       ${astLine(r, tr)}${esraLine(r, tr)}${esraHovLine(tr)}${cccLine(r.a2, tr)}
-      ${(r.card || r.url) ? `<div class="act">${esc(pinned && pinned.touch ? tr.tapAgain : (r.card ? tr.clickCard : tr.clickOpen))} ↗</div>` : `<div class="seglist">${esc(tr.internal)}</div>`}`;
+      ${(r.card || r.url) ? actLine(r.card || r.url, pinned && pinned.touch ? tr.tapAgain : (r.card ? tr.clickCard : tr.clickOpen)) : `<div class="seglist">${esc(tr.internal)}</div>`}`;
   }
   const rs = byA2[t.a2];
   const nm = countryName(t.a2);
@@ -702,7 +717,7 @@ function tipHtml(t) {
       <span class="st collecting">${esc(IDX.statuses.collecting[LANG])}</span>
       <div class="nums"><span>${esc(tr.orgs)}</span><b>${fmt(sum(gs,'orgs'))}</b></div>
       <div class="sub">${gs.map(r => `<div><span>${esc(r.name[LANG])} <span class="code">${r.a2}</span></span><b>${fmt(r.orgs)}</b></div>`).join('')}</div>
-      <div class="seglist" style="margin-top:4px">${gs[0].url ? esc(tr.previewLine) : esc(tr.noAction)}</div>${gs[0].url ? `<div class="act">${esc(tr.clickOpen)} ↗</div>` : ''}`;
+      <div class="seglist" style="margin-top:4px">${gs[0].url ? esc(tr.previewLine) : esc(tr.noAction)}</div>${gs[0].url ? actLine((ALL.find(r => r.group === t.group && (r.card || r.url)) || {}).url, pinned && pinned.touch ? tr.tapAgain : tr.clickOpen) : ''}`;
   }
   if (!rs) return `<h4><span>${esc(nm)}</span><span class="code">${t.a2}</span></h4><span class="st none">${esc(tr.notCovered)}</span>${cccLine(t.a2, tr)}${esraCountry(t.a2, tr)}<div class="seglist">${esc(tr.join)}</div>`;
   // parent country with regional radars
@@ -714,6 +729,8 @@ function tipHtml(t) {
     ${esraCountry(t.a2, tr)}${esraHovLine(tr)}
     <div class="act">${esc(VIEW === 'world' ? tr.clickZoom : tr.clickOpen) + ' ↗'}</div>`;
 }
+function actLine(u, label) { return (pinned && pinned.touch && u) ? `<a class="act open" href="${esc(u)}" target="_blank" rel="noopener">${esc(label)} ↗</a>` : `<div class="act">${esc(label)} ↗</div>`; }
+function openRadar(u, touch) { if (!u) return; if (touch) { location.href = u; return; } window.open(u, '_blank', 'noopener'); }   // touch: same tab (window.open from pointerup is unreliable on iOS)
 function showTip(t, x, y) {
   tip.innerHTML = tipHtml(t); tip.classList.add('on'); tip.classList.toggle('pin', !!pinned);
   const bw = box.clientWidth, bh = box.clientHeight, tw = tip.offsetWidth, th = tip.offsetHeight;
@@ -755,15 +772,15 @@ svg.addEventListener('pointermove', e => {
   pinned = null; showTip(n.__t, e.clientX - r.left, e.clientY - r.top);
 });
 svg.addEventListener('pointerleave', () => { if (hov) { hov.classList.remove('hov'); hov = null; } ESRA_HOV = null; if (!pinned) hideTip(); });
-function activate(t, ev) {
+function activate(t, ev, touch) {
   // a click on a country or region always opens its live radar; the ESRA region under the pointer is information in the hover card only (decision 3 Dec 2026)
   if (t.kind === 'poi') { const p = POINTS.points.find(x => x.id === t.id); if (p && p.l === 'cn') { if (CN_OPEN[p.nid]) delete CN_OPEN[p.nid]; else CN_OPEN[p.nid] = true; renderPois(); hideTip(); pinned = null; return; } if (p && p.l === 'ipcei') { hideTip(); pinned = null; if (window.grOpenIpcei) window.grOpenIpcei(p.a2, p.members[0] && p.members[0].oid); return; } if (p && p.sites) { togglePl(p.id); hideTip(); pinned = null; return; } if (p && p.u) window.open(p.u, '_blank', 'noopener'); return; }
   if (t.kind === 'site') return;
-  if (t.kind === 'region') { const r = regById[t.id]; const u = r.card || r.url; if (u) window.open(u, '_blank', 'noopener'); return; }
-  if (t.kind === 'group') { const g = ALL.find(r => r.group === t.group && (r.card || r.url)); if (g) window.open(g.card || g.url, '_blank', 'noopener'); return; }
+  if (t.kind === 'region') { const r = regById[t.id]; const u = r.card || r.url; openRadar(u, touch); return; }
+  if (t.kind === 'group') { const g = ALL.find(r => r.group === t.group && (r.card || r.url)); if (g) openRadar(g.card || g.url, touch); return; }
   if (t.kind === 'country' && byA2[t.a2] && byA2[t.a2].every(r => !r.url)) return;
   const rs = byA2[t.a2]; if (!rs) return;
-  if (rs.length === 1 && rs[0].level === 'country') { const u = rs[0].card || rs[0].url; if (u) window.open(u, '_blank', 'noopener'); return; }
+  if (rs.length === 1 && rs[0].level === 'country') { const u = rs[0].card || rs[0].url; openRadar(u, touch); return; }
   if (VIEW === 'world') { setView('europe'); }
 }
 let lastTouch = 0;
@@ -780,7 +797,7 @@ svg.addEventListener('pointerup', e => {
   lastTouch = Date.now();
   const n = targetOf(e); if (!n) { pinned = null; hideTip(); return; }
   const key = JSON.stringify(n.__t); const r = box.getBoundingClientRect();
-  if (pinned && pinned.key === key) { pinned = null; hideTip(); activate(n.__t); }
+  if (pinned && pinned.key === key) { pinned = null; hideTip(); activate(n.__t, e, true); }
   else { pinned = { key, touch: true }; showTip(n.__t, e.clientX - r.left, e.clientY - r.top); }
 });
 
