@@ -181,6 +181,7 @@ def _rd(f, k='read'):
 pts = json.loads((DATA / 'points.json').read_text(encoding='utf-8'))
 nP = {}
 for q in pts['points']: nP[q['l']] = nP.get(q['l'], 0) + 1
+capS = pts['layers'].get('cap', {}).get('stats', {}); capN = sum(capS.get('status', {}).get(k, 0) for k in ('announced', 'construction', 'ramp'))
 regs = [r for r in idx['regions'] if r.get('status') in ('live', 'preview', 'pilot')]
 eds = sorted({r.get('edition') for r in regs if r.get('edition')}); latest_reg = max(r.get('updated', '') for r in regs)
 coll = [r for r in idx['regions'] if r.get('status') == 'collecting']
@@ -213,6 +214,10 @@ HOWTO = [
   'period': L3('stav 2026', 'status 2026', 'Stand 2026'),
   'src': L3('Stránky firem (lokality), tiskové zprávy o investicích a kolech financování', 'Company location pages, investment and funding-round press releases', 'Standortseiten der Unternehmen, Pressemitteilungen zu Investitionen und Finanzierungsrunden'),
   'read': pts.get('read')},
+ {'layer': L3(f"Kapacity z radarů ({nP.get('cap',0)} provozů: faby, OSAT, test, wafery, výzkum) – volitelná vrstva", f"Capacities from the radars ({nP.get('cap',0)} facilities: fabs, OSAT, test, wafers, research) – optional layer", f"Kapazitäten aus den Radaren ({nP.get('cap',0)} Standorte: Fabs, OSAT, Test, Wafer, Forschung) – optionale Ebene"),
+  'period': L3(f"{capS.get('kinds',{}).get('fab',0)} fab · {capS.get('kinds',{}).get('osat',0)} OSAT · {capS.get('kinds',{}).get('wafer',0)} wafery · {capS.get('kinds',{}).get('research',0)} výzkum; stav z datovaných zpráv: {capN} nových (oznámeno · stavba · náběh)", f"{capS.get('kinds',{}).get('fab',0)} fab · {capS.get('kinds',{}).get('osat',0)} OSAT · {capS.get('kinds',{}).get('wafer',0)} wafers · {capS.get('kinds',{}).get('research',0)} research; status from dated news: {capN} new (announced · construction · ramp)", f"{capS.get('kinds',{}).get('fab',0)} Fab · {capS.get('kinds',{}).get('osat',0)} OSAT · {capS.get('kinds',{}).get('wafer',0)} Wafer · {capS.get('kinds',{}).get('research',0)} Forschung; Status aus datierten Meldungen: {capN} neue (angekündigt · Bau · Hochlauf)"),
+  'src': L3('Datasety veřejných radarů (profily organizací, datované veřejné zprávy); poloha = areál podle veřejné adresy, jinak střed města (GeoNames); nic se neodhaduje', 'Datasets of the public radars (organisation profiles, dated public news); position = site from the public address, otherwise the city centre (GeoNames); nothing is estimated', 'Datensätze der öffentlichen Radare (Organisationsprofile, datierte öffentliche Meldungen); Position = Areal laut öffentlicher Adresse, sonst Stadtmitte (GeoNames); nichts wird geschätzt'),
+  'read': pts['layers'].get('cap', {}).get('read')},
  {'layer': L3(f"Kritické uzly globálního řetězce ({nP.get('cn',0)}) a scénáře „Co kdyby?“", f"Critical nodes of the global chain ({nP.get('cn',0)}) and what-if scenarios", f"Kritische Knoten der globalen Kette ({nP.get('cn',0)}) und Was-wäre-wenn-Szenarien"),
   'period': L3('model 2026', 'model 2026', 'Modell 2026'),
   'src': L3('Silicon Atlas (CNSC) – sešit kritických uzlů a tras', 'Silicon Atlas (CNSC) – critical nodes & routes workbook', 'Silicon Atlas (CNSC) – Arbeitsmappe kritische Knoten und Routen'),

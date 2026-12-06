@@ -45,6 +45,14 @@ ipcei.participants.forEach(p => {
 });
 cities.forEach(c => { c.count = c.members.length; c.n = c.city; c.host = [...new Set(c.members.flatMap(m => m.tags))].join(' · '); out.push(c); });
 src.layers.ipcei = { en: 'IPCEI participants (ME 2018 · ME/CT 2023 · AST planned) – public lists (optional)', cs: 'Účastníci IPCEI (ME 2018 · ME/CT 2023 · AST v přípravě) – veřejné seznamy (volitelné)', de: 'IPCEI-Teilnehmer (ME 2018 · ME/KT 2023 · AST geplant) – öffentliche Listen (optional)', src: ipcei.src[1][1], world: false, optional: true };
+// Capacities of the public radars (data/capacities_src.json from make_capacities.py): layer 'cap', optional, both views;
+// one record per facility – the map merges them per zoom into one diamond per place (template.html, capGroups)
+const caps = JSON.parse(fs.readFileSync('data/capacities_src.json'));
+caps.items.forEach(c => {
+  const [x, y] = proj([c.lon, c.lat]); const [wx, wy] = wproj([c.lon, c.lat]);
+  out.push(Object.assign({ l: 'cap' }, c, { x: +x.toFixed(1), y: +y.toFixed(1), wx: +wx.toFixed(1), wy: +wy.toFixed(1), off: x < 0 || x > W || y < 0 || y > H }));
+});
+src.layers.cap = Object.assign({}, caps.layer, { src: caps.src, world: true, optional: true, read: caps.read, stats: caps.stats });
 fs.writeFileSync('data/points.json', JSON.stringify({ read: src.read, layers: src.layers, sitesSrc: sites.src, sitesNote: sites.note, sitesRead: sites.read, points: out }));
 console.log('sites', out.filter(p => p.sites).map(p => p.id + ':' + p.sites.length + (p.sites.some(s => s.off) ? '(' + p.sites.filter(s => s.off).length + ' off)' : '')).join(' '));
 const c = {}; out.forEach(p => c[p.l] = (c[p.l] || 0) + 1);
