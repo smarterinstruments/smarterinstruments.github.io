@@ -90,6 +90,10 @@ h1{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;font-size:clamp(
 .tip .seglist i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px;vertical-align:-1px}
 .tip .act{margin-top:6px;font-size:12px;color:var(--blue);font-weight:500}
 .hitg path.hit{fill:none;stroke:rgba(0,0,0,0);pointer-events:stroke}.hitg circle.hit{fill:rgba(0,0,0,0);stroke:none;pointer-events:fill}
+.tip.sheet{position:fixed;left:10px;right:10px;bottom:10px;top:auto!important;width:auto;max-width:none;max-height:min(62vh,520px);overflow:auto;z-index:60;padding:12px 44px 12px 14px;font-size:14px;transform:none;-webkit-overflow-scrolling:touch}
+.tip.sheet h4{font-size:17px}.tip.sheet a.act.open{display:block;text-align:center;margin:8px 0 10px;padding:11px 12px;font-size:15px}
+.tip.sheet .close{position:absolute;right:8px;top:8px;width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:var(--panel2,var(--panel));color:var(--ink);font-size:15px;cursor:pointer}
+.tip.sheet .links a{display:inline-block;padding:6px 8px;border:1px solid var(--line);border-radius:8px;margin:2px 0}
 .tip a.act.open{display:inline-block;margin-top:8px;padding:8px 12px;border-radius:9px;background:var(--blue);color:#fff;text-decoration:none;font-size:13px;font-weight:600}
 .tip.pin{pointer-events:auto}.tip .links{margin-top:7px;display:flex;gap:4px 10px;flex-wrap:wrap;font-size:12px;border-top:1px solid var(--line2);padding-top:6px}.tip .links a{color:var(--blue);font-weight:600;text-decoration:none;white-space:nowrap}.tip .links a:hover{text-decoration:underline}.tip .links .mem{color:var(--muted);font-weight:500}.tip .links .memrow{display:flex;gap:8px;align-items:baseline;flex-basis:100%;min-width:0}.tip .links .memrow .mem{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tip .links .memrow a{font-weight:500;flex:0 0 auto}
 .tip .sub{border-top:1px solid var(--line2);margin-top:6px;padding-top:6px}
@@ -738,9 +742,15 @@ function showTip(t, x, y) {
   if (lx + tw > bw - 6) lx = x - tw - 14; if (lx < 6) lx = 6;
   if (ly + th > bh - 6) ly = y - th - 14; if (ly < 6) ly = 6;
   tip.style.left = lx + 'px'; tip.style.top = ly + 'px';
+  // touch: the pinned card is a bottom sheet (the hover card would be clipped by the map box on a phone); the radar button goes first, a ✕ closes it
+  if (pinned && pinned.touch && COARSE) {
+    tip.classList.add('sheet'); tip.style.left = ''; tip.style.top = '';
+    const a = tip.querySelector('a.act.open'), h = tip.querySelector('h4'); if (a && h) h.insertAdjacentElement('afterend', a);
+    tip.insertAdjacentHTML('afterbegin', '<button type="button" class="close" data-close="1" aria-label="close">✕</button>');
+  } else tip.classList.remove('sheet');
 }
-function hideTip() { tip.classList.remove('on'); tip.classList.remove('pin'); }
-tip.addEventListener('click', e => { const ea = e.target.closest('a[data-esra]'); if (ea) { e.preventDefault(); pinned = null; hideTip(); if (window.grOpenEsraRegion) window.grOpenEsraRegion(ea.dataset.esra); return; } const a = e.target.closest('a[data-act]'); if (!a) return; e.preventDefault(); const t0 = JSON.parse(a.dataset.t); pinned = null; hideTip(); activate(t0); });
+function hideTip() { tip.classList.remove('on'); tip.classList.remove('pin'); tip.classList.remove('sheet'); }
+tip.addEventListener('click', e => { if (e.target.closest('[data-close]')) { pinned = null; hideTip(); return; } const ea = e.target.closest('a[data-esra]'); if (ea) { e.preventDefault(); pinned = null; hideTip(); if (window.grOpenEsraRegion) window.grOpenEsraRegion(ea.dataset.esra); return; } const a = e.target.closest('a[data-act]'); if (!a) return; e.preventDefault(); const t0 = JSON.parse(a.dataset.t); pinned = null; hideTip(); activate(t0); });
 function targetOf(e) { let n = e.target; while (n && n !== svg) { if (n.__t) return n; n = n.parentNode; } return null; }
 // ESRA region under the pointer (hatched layer on, Europe view): hit test on the region paths, shown in the hover card and used by click
 let ESRA_HOV = null;
