@@ -1,0 +1,119 @@
+Oberkochen	Veldhoven	Zeiss EUV mirrors & TRUMPF CO₂ lasers	equipment	2	critical
+Veldhoven	Hsinchu	ASML EUV lithography scanners	equipment	21	critical
+Veldhoven	Seoul	High-NA EUV modules & hybrid bonding	equipment	22	critical
+Veldhoven	Phoenix	EUV scanners for Fab 21 & Intel Ocotillo	equipment	18	high
+Veldhoven	Leixlip	EUV scanners for Intel Fab 34 Ireland	equipment	4	high
+Veldhoven	Leuven	High-NA EUV (0.55 NA) for NanoIC Pilot Line	equipment	1	critical
+Vienna	Hsinchu	Multi-beam EUV photomask writers	equipment	12	critical
+Vienna	Leixlip	Mask writers & AT&S IC substrates	equipment	4	high
+Fremont	Hsinchu	Lam etch, Applied deposition & KLA metrology	equipment	14	critical
+Fremont	Dresden	Etch & inspection cluster tools for ESMC	equipment	12	high
+Tokyo	Hsinchu	300mm silicon wafers & EUV photoresists	materials	3	critical
+Tokyo	Seoul	Ultra-pure chemicals & silicon wafers	materials	2	critical
+Tokyo	Phoenix	300mm monocrystalline wafers for Fab 21	materials	10	high
+Darmstadt	Dresden	Merck precursors, CMP slurries & Air Liquide gases	materials	1	critical
+Darmstadt	Crolles	Specialty process gases & electronic chemicals	materials	2	high
+Bernin	Crolles	Soitec FD-SOI substrates (local corridor)	materials	1	critical
+Bernin	Catania	SmartSiC substrates for power electronics	materials	3	high
+Rožnov p. R.	Villach	SiC crystals, wafers & power semis from Czechia	materials	2	high
+Villach	Dresden	Virtual Fab power wafer synchronization	foundry	2	high
+Santa Clara	Hsinchu	AI chip GDSII layouts & mask data	design	1	critical
+Santa Clara	Phoenix	Domestic US chip designs for Fab 21	design	1	high
+Leuven	Dresden	NanoIC process technology transfer -> ESMC	design	2	medium
+Hsinchu	Penang	Processed wafers for OSAT assembly & test	osat	4	high
+Dresden	Novara	European dies for Silicon Box panel packaging	osat	3	high
+Crolles	Novara	FD-SOI chiplets for automotive modules	osat	2	medium
+Seoul	Santa Clara	HBM3E memory stacks for AI accelerators	foundry	5	critical
+Hamburg	Dongguan	Unpackaged 200mm Nexperia wafers (diodes, ESD, MOSFETs)	osat	14	critical
+Manchester	Dongguan	Power MOSFET wafers for OSAT assembly	osat	15	high
+Hamburg	Penang	Backup non-China OSAT corridor (Nexperia EU rerouting)	osat	12	high
+Dongguan	Dresden	Packaged automotive discretes & logic for EU OEMs	osat	14	critical
+Cambridge	Santa Clara	ARM CPU/NPU IP cores & architectures (CNSC 1.2)	design	1	critical
+Santa Clara	Austin	NVIDIA CUDA software, AI designs & validation (1.4 → 6.6)	design	1	critical
+Hsinchu	Austin	CoWoS AI GPU modules (Blackwell / H200) for data centers	osat	6	critical
+Brno	Dresden	TEM/SEM inspection microscopes & metrology (CNSC 2.2)	equipment	1	high
+Brno	Leixlip	Electron microscopy for Intel 4/3 EUV process control	equipment	3	high
+Dresden	Munich	Automotive chips & power modules to EU distribution (D)	osat	1	critical
+Hamburg	Munich	Discrete protection & power diodes for Tier-1 OEMs	foundry	1	high
+Prague	Dresden	ASIC/RISC-V designs & competence cooperation CNSC ↔ Silicon Saxony	design	1	high
+Prague	Brno	Czech CNSC axis: chip design, skills & metrology (1.2/7.3 ↔ 2.2)	design	1	high
+Nijmegen	Hamburg	200mm wafer production & AEC-Q100 qualification governance	foundry	1	critical
+Nijmegen	Dongguan	OSAT packaging orders & chip allocations from Nexperia EU HQ	osat	14	critical
+Kumamoto	Tokyo	Automotive 12–28nm logic & CMOS image sensors for Japanese OEMs	foundry	2	high
+Kyoto	Hsinchu	Actinic EUV mask inspection (Lasertec) & SCREEN wafer cleaners	equipment	3	critical
+Kyoto	Veldhoven	Mask inspection metrology for High-NA EUV qualification	equipment	10	high
+Boise	Santa Clara	US-made HBM3E & DRAM memory stacks for AI accelerators	foundry	2	critical
+Espoo	Leuven	Quantum QPUs, silicon photonics & 200mm SOI wafers (EU Chips Act)	materials	3	high
+Santa Clara	Ashburn	NVIDIA CUDA, Blackwell AI architecture & NVLink GPU allocations	design	1	critical
+Hsinchu	Ashburn	CoWoS AI GPU server modules (Blackwell / H200)	osat	6	critical
+Hsinchu	Stockholm	AI GPU accelerators & Quantum/Spectrum-X fabric switches	osat	7	critical
+Seattle	Santa Clara	48V→0.8V VRM/DrMOS power stages (MPS) & 1.6T optical DSPs	design	1	critical
+Seattle	Ashburn	800G/1.6T optical transceivers, retimers & cloud enablement	design	2	critical
+Columbus	Ashburn	800V HVDC power shelves, SiC UPS & Direct-to-Chip liquid cooling CDUs	equipment	2	critical
+Columbus	Austin	Direct-to-Chip cooling loops (CDU) & HV data center transformers	equipment	3	high
+Villach	Stockholm	SiC/GaN data center PSU power chips & HVDC grid converters	foundry	2	critical
+Dongguan	Munich	Packaged Nexperia MOSFETs, ESD diodes & logic for EU distribution (CNSC D)	osat	14	critical
+Dongguan	Paris	Automotive ESD arrays & transistors for Tier-1 Valeo / Forvia	osat	15	critical
+Dongguan	Detroit	AEC-Q101 discretes & TVS diodes for US Tier-1s (Aptiv, BorgWarner)	osat	16	critical
+Munich	Wolfsburg	JIT discrete chip & MOSFET allocations for Tier-1 Continental & VW OEM	osat	1	critical
+Munich	Budapest	Tape-and-reel SMD diodes, MOSFETs & ESD for Bosch Hatvan Tier-1 ECU	osat	1	critical
+Penang	Wolfsburg	Backup air-freight OSAT deliveries from Malaysia to EU Auto Tier-1/OEM	osat	11	high
+Villach	Paris	Dual-sourced Infineon power MOSFET & SiC dies for Tier-1 EV inverters	foundry	2	high
+Dresden	Budapest	Automotive MCUs & smart power ICs for Central EU Tier-1 & OEM plants	foundry	1	high
+Villach	Kulim	200mm SiC/GaN process & Virtual Fab transfer for Infineon Kulim 3	foundry	4	critical
+Vienna	Kulim	AT&S high-end ABF IC substrate technology for AI processors & servers	materials	6	critical
+Kulim	Penang	AT&S ABF IC substrates & 200mm wafers for advanced OSAT packaging	materials	1	critical
+Kulim	Melaka	Infineon 200mm SiC & power wafers from Kulim to Melaka back-end OSAT	foundry	2	critical
+Dresden	Melaka	Infineon 300mm Smart Power & automotive MCU wafers for assembly & test	foundry	5	critical
+Rožnov p. R.	Seremban	Czech onsemi SiC & power wafers to Seremban automotive OSAT	materials	6	critical
+Manchester	Seremban	Nexperia automotive MOSFET wafers to non-China Seremban OSAT	foundry	6	critical
+Seremban	Munich	AEC-Q101 tested discrete MOSFETs & SiC modules (Nexperia, onsemi) for EU Tier-1s	osat	8	critical
+Melaka	Wolfsburg	Packaged automotive SiC inverters & MCUs (Infineon, STMicro) for EU OEMs	osat	9	critical
+Kuala Lumpur	Munich	Tested automotive radar/MCU (NXP) & analog ICs (TI) for EU distribution	osat	7	high
+Haag / Zurich	Veldhoven	VAT Group UHV vacuum valves (~75% world share) for ASML EUV scanners	equipment	2	critical
+Haag / Zurich	Fremont	Swiss VAT UHV valves, Comet RF matchboxes & sensors for Applied/Lam tools	equipment	4	critical
+San Diego	Veldhoven	100% of global 13.5nm Cymer EUV plasma light sources for ASML scanners	equipment	4	critical
+San Diego	Tainan / Kaohsiung	Qualcomm 3nm/4nm Snapdragon SoC & 5G modem tape-outs to TSMC Fab 18	design	1	critical
+Spruce Pine	Tokyo	Ultra-high-purity HPQ quartz (85% world share) for Shin-Etsu & SUMCO 300mm crucibles	materials	18	critical
+Spruce Pine	Dresden	HPQ quartz sand for European 300mm monocrystalline silicon ingot pulling	materials	14	critical
+Kristiansand	Tokyo	Norwegian low-carbon Elkem pure silicon & quartz for electronic polysilicon	materials	22	high
+Kristiansand	Darmstadt	Nordic pure silicon feedstock for European chemical and wafer chains	materials	5	high
+Nanning / Kunming	Rožnov p. R.	Refined Gallium, Germanium & specialty precursors for WBG and RF wafers	materials	19	critical
+Nanning / Kunming	Tokyo	Refined Ga/Ge and rare earths for Japanese GaN/GaAs wafers & lasers	materials	10	critical
+Perth	Tokyo	Non-China rare earth oxides (cerium for CMP slurries, NdPr magnets) from WA	materials	14	high
+Perth	Kulim	Australian rare-earth & high-purity silica feedstock into Malaysia chain	materials	11	high
+Nagoya / Gifu	Hsinchu	Large-body ABF IC substrates (Ibiden, Shinko, Ajinomoto) for TSMC CoWoS AI GPUs	materials	3	critical
+Nagoya / Gifu	Tainan / Kaohsiung	Multi-layer ABF substrates for ASE Kaohsiung & 3nm AI/HPC packages	materials	3	critical
+Veldhoven	Tainan / Kaohsiung	ASML EUV scanners for TSMC Fab 18 (3nm) & Fab 22 (2nm) GigaFabs	equipment	5	critical
+Veldhoven	Hillsboro / Portland	First commercial High-NA 0.55 NA EUV scanners for Intel D1X (18A / 14A)	equipment	5	critical
+Veldhoven	Albany / Malta	Research High-NA EUV scanner for US NY CREATES / NSTC center	equipment	5	high
+Veldhoven	Hiroshima / Yokkaichi	ASML EUV scanners for Micron Fab 15 Hiroshima (1-gamma DRAM & HBM4)	equipment	5	critical
+Hiroshima / Yokkaichi	Tainan / Kaohsiung	Japanese Micron EUV DRAM/HBM3E dies & Kioxia NAND for AI/mobile integration	foundry	4	critical
+Hillsboro / Portland	Phoenix	Intel 18A (RibbonFET/PowerVia) process recipe transfer to Arizona volume fabs	foundry	2	critical
+Albany / Malta	Detroit	GlobalFoundries Fab 8 12nm automotive ICs & Wolfspeed 200mm SiC for US OEMs	foundry	2	critical
+Albany / Malta	Bromont / Ottawa	North American 300mm wafers for flip-chip packaging & test at IBM Bromont	foundry	1	high
+Bromont / Ottawa	Ashburn	North American packaged server modules & optical transceivers for AI clouds	osat	2	high
+Tainan / Kaohsiung	Guadalajara	3nm AI GPUs & ASE modules for Foxconn Guadalajara GB200 rack assembly	osat	6	critical
+Guadalajara	Ashburn	Turnkey liquid-cooled NVIDIA GB200 NVL72 AI racks to US-East data centers	osat	3	critical
+Phoenix	San José	Intel server CPU wafers from Arizona to Costa Rica Western-hemisphere OSAT	foundry	4	high
+San José	Austin	Tested Intel Xeon server processors for US clouds and enterprise OEMs	osat	3	high
+Haifa / Tel Aviv	Santa Clara	NVIDIA Mellanox InfiniBand / NVLink architectures & Mobileye ADAS IP	design	2	critical
+Haifa / Tel Aviv	Ashburn	Quantum InfiniBand & Spectrum-X high-speed switch ASICs for AI superclusters	design	3	critical
+Bengaluru	Santa Clara	Global RTL design, physical verification & AI SoC engineering (~20% world share)	design	1	critical
+Bengaluru	Dholera / Sanand	Indian VLSI design & test engineering feeding Gujarat fab and ATMP ramp	design	2	high
+Boise	Dholera / Sanand	Micron DRAM/NAND wafers & tech transfer to Sanand Gujarat ATMP site	foundry	6	high
+Hsinchu	Ho Chi Minh City / Hanoi	Wafers & chiplets to Intel Products Vietnam and Amkor Bac Ninh megasites	foundry	4	critical
+Ho Chi Minh City / Hanoi	Austin	Tested Intel client CPUs & advanced SiP modules from Vietnam mega-OSATs	osat	7	critical
+Dresden	Manila / Cebu	European automotive & analog wafers to high-volume Philippine OSAT sites	foundry	6	critical
+Manila / Cebu	Detroit	Packaged analog, power & AEC-Q101 chips (ADI, TI, ST, Nexperia) for US Tier-1s	osat	9	critical
+Villach	Ayutthaya / Bangkok	Infineon power MOSFET/IGBT dies to Thailand power-module back-end plant	foundry	6	high
+Ayutthaya / Bangkok	Munich	Packaged EV/industrial power modules & analog ICs for European distribution	osat	10	high
+Shanghai	Chengdu / Chongqing	Wafer flows & Sichuan polysilicon into Western China OSAT corridor	foundry	3	high
+Chengdu / Chongqing	Dongguan	Packaged client CPUs, analog ICs & NAND into Southern China assembly hub	osat	3	high
+Crolles	Kirkop	STMicroelectronics FD-SOI automotive MCU & MEMS wafers to Malta EU OSAT	foundry	2	critical
+Kirkop	Paris	EU-packaged automotive MCUs & MEMS sensors for Valeo and Stellantis	osat	3	critical
+Dresden	Porto	300mm automotive radar & RF wafers for EU FOWLP packaging at Amkor Portugal	foundry	3	critical
+Porto	Wolfsburg	EU-packaged FOWLP 77 GHz radar & ADAS ICs for German automotive OEMs	osat	3	critical
+Barcelona / Valencia	Leuven	European RISC-V HPC designs & PIXEurope silicon photonics PICs for EU pilot lines	design	2	high
+Singapore	Penang	Siltronic 300mm wafers & GlobalFoundries/UMC Singapore wafers to Malaysia OSATs	foundry	2	critical
+Singapore	Munich	Automotive & RF wafers/ICs from Singapore APAC hub to European Tier-1 distribution	foundry	8	high

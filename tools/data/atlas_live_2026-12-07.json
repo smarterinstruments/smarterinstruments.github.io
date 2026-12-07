@@ -1,0 +1,3041 @@
+{
+"read": "2026-12-07",
+"src": "Silicon Atlas (CNSC) – live application, 7 Dec 2026: 71 nodes · 33 countries · 119 routes · 12 scenarios",
+"url": "https://silicon-atlas.ai.studio/",
+"note": "Nodes added since the workbook export of 29 Nov 2026 (28 new + Penang updated), the 57 new routes and the Malaysia scenario, read from the live node cards and the Complete Dataset table; Czech texts by CNSC. The 43 workbook nodes and 62 routes are unchanged in the live Atlas.",
+"n": {
+"nodes": 29,
+"arcs": 57,
+"scenarios": 1
+},
+"nodes": [
+{
+"id": "haag-zurich",
+"n": {
+"cs": "Haag / Curych · UHV vakuové ventily & RF subsystémy (VAT, Comet)",
+"en": "Haag / Zurich · UHV Vacuum Valves & RF Subsystems (VAT, Comet)"
+},
+"city": "Haag / Curych",
+"cityEn": "Haag / Zurich",
+"country": "Švýcarsko",
+"a2": "CH",
+"region": {
+"cs": "Evropa",
+"en": "Europe"
+},
+"eu": true,
+"cat": {
+"cs": "Kritický evropský monopol subsystémů pro výrobní zařízení",
+"en": "Critical European WFE Subsystem Monopoly"
+},
+"chipsact": {
+"cs": "Globální monopol vakuových ventilů (~75 % trhu UHV ventilů pro EUV, leptání a depozici)",
+"en": "Global Vacuum Valve Monopoly (~75% market share in UHV valves for EUV, etch & dep)"
+},
+"invest": {
+"cs": "VAT Group (Haag) + Comet RF + Inficon – nepostradatelné řízení vakua v každém fabu",
+"en": "VAT Group (Haag) + Comet RF + Inficon — indispensable vacuum control in every fab"
+},
+"phase": "UHV vakuové ventily, RF generátory & procesní senzory (2.4.1)",
+"phaseEn": "UHV Vacuum Valves, RF Generators & Process Sensors (2.4.1)",
+"seg": "2.4.1",
+"sector": {
+"cs": "05 Subsystémy a služby",
+"en": "05 Subsystems & services"
+},
+"seg2": "2.4.2, 2.1, 2.2",
+"share": 75,
+"choke": {
+"cs": "~75 % světových UHV ventilů pro zařízení na výrobu čipů (VAT)",
+"en": "~75 % of the world's UHV valves for chipmaking equipment (VAT)"
+},
+"actors": "VAT Group (Haag) · Comet Holding (Flamatt) · Inficon (Bad Ragaz) · u-blox / ETH Zurich",
+"actorsEn": "VAT Group (Haag) · Comet Holding (Flamatt) · Inficon (Bad Ragaz) · u-blox / ETH Zurich",
+"inputs": {
+"cs": [
+"Speciální nerezové slitiny & ultračisté perfluoroelastomerové vakuové těsnění",
+"Submikronově CNC obráběné vakuové vlnovce a mechanika aktuátorů",
+"Vysokofrekvenční RF výkonová elektronika pro komory plazmového leptání/depozice"
+],
+"en": [
+"Specialty stainless alloys & ultra-clean perfluoroelastomer vacuum seals",
+"Sub-micron CNC machined vacuum bellows and actuator mechanics",
+"High-frequency RF power electronics for plasma etch/deposition chambers"
+]
+},
+"outputs": {
+"cs": [
+"Ultravysokovakuové (UHV) ventily pro ASML EUV, Applied Materials a Lam Research",
+"RF přizpůsobovací členy a generátory pro komory plazmového leptání a ALD/CVD",
+"Analyzátory zbytkových plynů a in-situ senzory vakuových netěsností"
+],
+"en": [
+"Ultra-high-vacuum (UHV) valves for ASML EUV, Applied Materials, and Lam Research",
+"RF matchboxes and generators powering plasma etch and ALD/CVD chambers",
+"Residual gas analyzers and in-situ vacuum leak sensors"
+]
+},
+"lead": 26,
+"util": 92,
+"lat": 47.21,
+"lon": 9.48,
+"equip": {
+"cs": "Čisté prostory pro montáž UHV ventilů s kontrolou subnanometrových částic",
+"en": "Cleanroom UHV valve assembly bays certified for sub-nanometer particle control"
+},
+"desc": {
+"cs": "Švýcarské údolí Rýna (Haag) je jedním z nejskrytějších, a přitom nepostradatelných monopolů polovodičů: VAT Group dodává zhruba 75 % všech vysokovakuových ventilů v zařízeních pro výrobu čipů. Bez švýcarských UHV ventilů a RF modulů Comet nelze expedovat EUV skenery ani leptací stroje.",
+"en": "Switzerland’s Rhine Valley (Haag) is one of the most hidden yet indispensable monopolies in semiconductors: VAT Group supplies roughly 75% of all high-vacuum valves inside global chipmaking equipment. Without Swiss UHV valves and Comet RF modules, neither EUV scanners nor etch tools can ship."
+}
+},
+{
+"id": "porto",
+"n": {
+"cs": "Porto / Vila do Conde · Evropské FOWLP & automobilové OSAT (Amkor Portugalsko)",
+"en": "Porto / Vila do Conde · European FOWLP & Auto OSAT (Amkor Portugal)"
+},
+"city": "Porto",
+"cityEn": "Porto",
+"country": "Portugalsko",
+"a2": "PT",
+"region": {
+"cs": "Evropa",
+"en": "Europe"
+},
+"eu": true,
+"cat": {
+"cs": "Evropské centrum pokročilého OSAT",
+"en": "European Advanced OSAT Hub"
+},
+"chipsact": {
+"cs": "Jediná evropská velkoobjemová linka Fan-Out Wafer-Level Packaging (FOWLP)",
+"en": "Europe’s sole high-volume Fan-Out Wafer-Level Packaging (FOWLP) facility"
+},
+"invest": {
+"cs": "Amkor Technology Portugal (ex-NANIUM) – 300mm WLP & pouzdření automobilových radarů",
+"en": "Amkor Technology Portugal (ex-NANIUM) — 300mm WLP & automotive radar packaging"
+},
+"phase": "Evropské pokročilé pouzdření WLCSP / FOWLP & test (5.2)",
+"phaseEn": "European Advanced WLCSP / FOWLP Packaging & Test (5.2)",
+"seg": "5.2",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "5.1, 5.3, 6.1, 6.4",
+"share": 8,
+"choke": {
+"cs": "Jediná velkoobjemová linka fan-out wafer-level pouzdření v Evropě",
+"en": "Europe's only high-volume fan-out wafer-level packaging line"
+},
+"actors": "Amkor Technology Portugal (ex-NANIUM) · Synopsys Portugal (Porto) · INESC TEC",
+"actorsEn": "Amkor Technology Portugal (ex-NANIUM) · Synopsys Portugal (Porto) · INESC TEC",
+"inputs": {
+"cs": [
+"300mm wafery automobilových 77GHz radarů a RF z Drážďan a Crolles",
+"Epoxidové zalévací hmoty (EMC) a redistribuční vrstvy (RDL) s jemnou roztečí",
+"Mikrokuličky pro bumping waferů a automatizované sondové karty pro finální test"
+],
+"en": [
+"300mm automotive 77 GHz radar and RF wafers from Dresden and Crolles",
+"Epoxy molding compounds (EMC) and fine-pitch redistribution (RDL) layers",
+"Wafer bumping micro-balls and automated final-test probe cards"
+]
+},
+"outputs": {
+"cs": [
+"Fan-out (eWLB / FOWLP) pouzdra pro automobilové ADAS radary a RF front-endy",
+"Automobilově kvalifikované (AEC-Q100) pouzdření Wafer-Level Chip Scale (WLCSP)",
+"Suverénní evropská back-end smyčka bez logistické okliky přes Asii"
+],
+"en": [
+"Fan-Out (eWLB / FOWLP) packages for automotive ADAS radar and RF front-ends",
+"AEC-Q100 automotive-qualified Wafer-Level Chip Scale Packaging (WLCSP)",
+"Sovereign European back-end loop avoiding Asian round-trip logistics"
+]
+},
+"lead": 14,
+"util": 89,
+"lat": 41.35,
+"lon": -8.74,
+"equip": {
+"cs": "Čisté prostory 300mm eWLB / fan-out pouzdření pro automobilové radary",
+"en": "300mm eWLB / Fan-Out Wafer-Level Packaging cleanroom for automotive radar"
+},
+"desc": {
+"cs": "Závod Amkoru v Portu (dříve NANIUM) je největší a nejpokročilejší komerční fab pro pouzdření na úrovni waferu (FOWLP/WLCSP) v Evropské unii a zajišťuje domácí back-end montáž evropských 77GHz automobilových radarů a RF křemíku.",
+"en": "Amkor’s Porto plant (formerly NANIUM) is the largest and most advanced commercial wafer-level packaging (FOWLP/WLCSP) fab in the European Union, providing domestic back-end assembly for European-made 77 GHz automotive radar and RF silicon."
+}
+},
+{
+"id": "kirkop",
+"n": {
+"cs": "Kirkop · Největší automobilové & MEMS OSAT v EU (STMicroelectronics)",
+"en": "Kirkop · Largest EU Automotive & MEMS OSAT (STMicroelectronics)"
+},
+"city": "Kirkop",
+"cityEn": "Kirkop",
+"country": "Malta",
+"a2": "MT",
+"region": {
+"cs": "Evropa",
+"en": "Europe"
+},
+"eu": true,
+"cat": {
+"cs": "Evropské velkoobjemové automobilové OSAT",
+"en": "European High-Volume Auto OSAT"
+},
+"chipsact": {
+"cs": "Vlajkový velkoobjemový back-end závod Evropy pro automobilové MCU, výkonové čipy & MEMS",
+"en": "Europe’s flagship high-volume back-end plant for automotive MCUs, power & MEMS"
+},
+"invest": {
+"cs": "STMicroelectronics Malta – 40+ let nepřetržitého pouzdření v EU (miliardy kusů ročně)",
+"en": "STMicroelectronics Malta — 40+ years of continuous EU packaging (billions of units/yr)"
+},
+"phase": "Evropské pouzdření a test automobilových IC & MEMS (5.1)",
+"phaseEn": "European Automotive IC & MEMS Packaging and Test (5.1)",
+"seg": "5.1",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "5.3, 4.5, 6.1",
+"share": 9,
+"choke": {
+"cs": "Největší automobilový & MEMS back-end závod uvnitř EU",
+"en": "Largest automotive & MEMS back-end plant inside the EU"
+},
+"actors": "STMicroelectronics Malta (Kirkop)",
+"actorsEn": "STMicroelectronics Malta (Kirkop)",
+"inputs": {
+"cs": [
+"Wafery automobilových MCU, BCD a MEMS z Crolles (FR) a Agrate/Katánie (IT)",
+"Měděné leadframy, BGA substráty a vysoce spolehlivé automobilové zalévací hmoty",
+"Vysokorychlostní automatizované drátové kontaktování a linky burn-in testu"
+],
+"en": [
+"Automotive MCU, BCD, and MEMS wafers from Crolles (FR) and Agrate/Catania (IT)",
+"Copper leadframes, BGA substrates, and high-reliability automotive molding compounds",
+"High-speed automated wire-bonding and burn-in test lines"
+]
+},
+"outputs": {
+"cs": [
+"Zapouzdřené automobilové mikrokontroléry a IC pro ADAS / airbagy / pohon",
+"MEMS akcelerometry, gyroskopy a průmyslové/spotřební senzory",
+"Přímé dodávky uvnitř EU evropským Tier-1 (Bosch, Valeo, Continental)"
+],
+"en": [
+"Packaged automotive microcontrollers and ADAS / airbag / powertrain ICs",
+"MEMS accelerometers, gyroscopes, and industrial/consumer sensors",
+"Direct intra-EU shipments to European Tier-1s (Bosch, Valeo, Continental)"
+]
+},
+"lead": 12,
+"util": 91,
+"lat": 35.84,
+"lon": 14.48,
+"equip": {
+"cs": "Automatizované velkoobjemové OSAT s 60+ automobilovými pouzdřicími linkami v EU",
+"en": "Automated high-volume OSAT with 60+ automotive packaging lines inside the EU"
+},
+"desc": {
+"cs": "Závod STMicroelectronics v Kirkopu na Maltě je pilířem evropské back-end suverenity: každý rok mění francouzské a italské wafery na miliardy otestovaných automobilových a MEMS čipů, aniž by opustily území EU.",
+"en": "STMicroelectronics’ Kirkop site in Malta is a cornerstone of European back-end sovereignty, transforming French and Italian wafers into billions of tested automotive and MEMS chips every year without leaving EU territory."
+}
+},
+{
+"id": "kristiansand",
+"n": {
+"cs": "Kristiansand / Glomfjord · Ultračistý křemík & křemen (Elkem)",
+"en": "Kristiansand / Glomfjord · Ultra-Pure Silicon & Quartz (Elkem)"
+},
+"city": "Kristiansand",
+"cityEn": "Kristiansand",
+"country": "Norsko",
+"a2": "NO",
+"region": {
+"cs": "Evropa",
+"en": "Europe"
+},
+"eu": true,
+"cat": {
+"cs": "Západní surovinový uzel čistého křemíku",
+"en": "Western Pure Silicon Raw-Material Hub"
+},
+"chipsact": {
+"cs": "Nízkouhlíkový vysoce čistý křemíkový kov & křemen z vodní energie mimo Čínu",
+"en": "Hydro-powered low-carbon high-purity silicon metal & quartz outside China"
+},
+"invest": {
+"cs": "Elkem (Norsko) – strategická západní surovina pro polykřemík elektronické kvality",
+"en": "Elkem (Norway) — strategic Western feedstock for electronic-grade polysilicon"
+},
+"phase": "Vysoce čistý křemíkový kov & křemenná surovina (3.1)",
+"phaseEn": "High-Purity Silicon Metal & Quartz Feedstock (3.1)",
+"seg": "3.1",
+"sector": {
+"cs": "06 Materiály",
+"en": "06 Materials"
+},
+"seg2": "3.2, 4.4",
+"share": 24,
+"choke": {
+"cs": "Západní zdroj čistého křemíkového kovu & křemene mimo Čínu",
+"en": "Western non-China source of pure silicon metal & quartz"
+},
+"actors": "Elkem Silicon Products · The Quartz Corp (Drag — Norway) · REC Silicon (ecosystem)",
+"actorsEn": "Elkem Silicon Products · The Quartz Corp (Drag — Norway) · REC Silicon (ecosystem)",
+"inputs": {
+"cs": [
+"Vysoce čistá norská ložiska křemene a dostatek bezemisní vodní elektřiny",
+"Nízkopříměsová uhlíková redukční činidla a speciální grafitové elektrody",
+"Rafinační pece minimalizující stopové kovové nečistoty (Fe, Al, B, P)"
+],
+"en": [
+"High-purity Norwegian quartz deposits and abundant zero-carbon hydroelectricity",
+"Low-impurity carbon reductants and specialty graphite electrodes",
+"Refining furnaces minimizing trace metallic impurities (Fe, Al, B, P)"
+]
+},
+"outputs": {
+"cs": [
+"Vysoce čistý metalurgický křemík (Silgrain) pro závody na 11N elektronický polykřemík",
+"Ultračisté křemenné koncentráty (Drag) pro kelímky k tažení křemíkových ingotů",
+"Evropské a japonské zajištění proti ~75% podílu Číny na primárním křemíkovém kovu"
+],
+"en": [
+"High-purity metallurgical silicon (Silgrain) feeding 11N electronic polysilicon plants",
+"Ultra-high-purity quartz concentrates (Drag) for silicon ingot pulling crucibles",
+"European and Japanese hedge against China’s ~75% share in primary silicon metal"
+]
+},
+"lead": 16,
+"util": 86,
+"lat": 58.15,
+"lon": 8.0,
+"equip": {
+"cs": "Elektrické obloukové tavení z vodní energie a chemická rafinace čistého křemíku & křemene",
+"en": "Hydro-powered electric arc smelting and chemical refining of pure silicon & quartz"
+},
+"desc": {
+"cs": "Norsko spojuje levnou vodní energii s mimořádně čistými zásobami křemene. Elkem a The Quartz Corp dodávají kritický křemíkový kov a křemenné prekurzory mimo Čínu, na nichž stojí evropská a japonská výroba polykřemíku a waferů.",
+"en": "Norway pairs low-cost hydro power with exceptionally pure quartz reserves. Elkem and The Quartz Corp supply critical non-Chinese silicon metal and quartz precursors that underpin European and Japanese polysilicon and wafer production."
+}
+},
+{
+"id": "barcelona-valencia",
+"n": {
+"cs": "Barcelona & Valencie · RISC-V HPC & fotonická pilotní linka EU (BSC, PIXEurope)",
+"en": "Barcelona & Valencia · EU RISC-V HPC & Photonics Pilot (BSC, PIXEurope)"
+},
+"city": "Barcelona / Valencie",
+"cityEn": "Barcelona / Valencia",
+"country": "Španělsko",
+"a2": "ES",
+"region": {
+"cs": "Evropa",
+"en": "Europe"
+},
+"eu": true,
+"cat": {
+"cs": "Uzel fotoniky & RISC-V EU Chips Act",
+"en": "EU Chips Act Photonics & RISC-V Hub"
+},
+"chipsact": {
+"cs": "EU Chips Act pilotní linka PIXEurope (fotonické IC) & RISC-V HPC akcelerátor BSC",
+"en": "EU Chips Act PIXEurope Pilot Line (Photonic ICs) & BSC RISC-V HPC Accelerator"
+},
+"invest": {
+"cs": "380+ mil. € fotonická pilotní linka PIXEurope + MareNostrum 5 EU AI Factory",
+"en": "€380M+ PIXEurope photonic pilot line + MareNostrum 5 EU AI Factory"
+},
+"phase": "Evropské RISC-V akcelerátory & integrované fotonické PIC (4.6 / 7.1)",
+"phaseEn": "European RISC-V Accelerators & Integrated Photonics PICs (4.6 / 7.1)",
+"seg": "4.6",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "1.2, 7.1, 6.6, 7.3",
+"share": 14,
+"choke": {
+"cs": "Fotonická pilotní linka EU & suverénní RISC-V HPC křemík",
+"en": "EU photonics pilot line & sovereign RISC-V HPC silicon"
+},
+"actors": "Barcelona Supercomputing Center (BSC) · iPronics / VLC Photonics (Valencia) · ICFO / PIXEurope",
+"actorsEn": "Barcelona Supercomputing Center (BSC) · iPronics / VLC Photonics (Valencia) · ICFO / PIXEurope",
+"inputs": {
+"cs": [
+"Křemíkové fotonické (SiPh / SiN) a InP wafery s fotonickými PDK",
+"Otevřené toolchainy RISC-V ISA a evropská infrastruktura AI/HPC kompilátorů",
+"Superpočítač MareNostrum 5 pro simulaci chipletů a úlohy AI Factory"
+],
+"en": [
+"Silicon photonics (SiPh / SiN) and InP wafers with photonic PDK design kits",
+"Open RISC-V ISA toolchains and European AI/HPC compiler infrastructure",
+"MareNostrum 5 supercomputing cluster for chiplet simulation and AI Factory workloads"
+]
+},
+"outputs": {
+"cs": [
+"Programovatelné fotonické integrované obvody (PIC) pro nízkoenergetické optické AI spoje",
+"Evropské otevřené RISC-V vektorové a HPC akcelerátory (European Processor Initiative)",
+"Pilotní výroba EU Chips Act a optické pouzdření fotonických chipletů"
+],
+"en": [
+"Programmable Photonic Integrated Circuits (PICs) for ultra-low-power AI optical links",
+"European open RISC-V vector and HPC accelerators (European Processor Initiative)",
+"EU Chips Act pilot manufacturing and optical packaging of photonic chiplets"
+]
+},
+"lead": 18,
+"util": 84,
+"lat": 41.38,
+"lon": 2.17,
+"equip": {
+"cs": "Pilotní linka integrované fotoniky PIXEurope a AI Factory MareNostrum 5",
+"en": "PIXEurope integrated photonics pilot line and MareNostrum 5 AI Factory"
+},
+"desc": {
+"cs": "Španělský koridor Barcelona–Valencie kotví suverénní evropský RISC-V superpočítačový křemík (BSC) a vede fotonickou pilotní linku EU Chips Act PIXEurope, která řeší úzké hrdlo optického propojení AI datacenter příští generace.",
+"en": "Spain’s Barcelona–Valencia corridor anchors Europe’s sovereign RISC-V supercomputing silicon (BSC) and leads the EU Chips Act PIXEurope photonics pilot line, tackling the optical interconnect bottleneck of next-generation AI data centers."
+}
+},
+{
+"id": "haifa-tel-aviv",
+"n": {
+"cs": "Haifa / Jokneam & Kirjat Gat · AI sítě (Mellanox), ADAS (Mobileye) & Fab 28",
+"en": "Haifa / Yokneam & Kiryat Gat · AI Fabrics (Mellanox), ADAS (Mobileye) & Fab 28"
+},
+"city": "Haifa / Tel Aviv",
+"cityEn": "Haifa / Tel Aviv",
+"country": "Izrael",
+"a2": "IL",
+"region": {
+"cs": "Blízký východ",
+"en": "Middle East"
+},
+"eu": false,
+"cat": {
+"cs": "Globální uzel AI sítí & ADAS",
+"en": "Global AI Networking & ADAS Hub"
+},
+"chipsact": {
+"cs": "NVIDIA Mellanox (InfiniBand / NVLink) + Mobileye + Intel Haifa / Fab 28 + Tower",
+"en": "NVIDIA Mellanox (InfiniBand / NVLink) + Mobileye + Intel Haifa / Fab 28 + Tower"
+},
+"invest": {
+"cs": "100 % switchů NVIDIA InfiniBand pro AI clustery & vlajkový vývoj CPU/ADAS",
+"en": "100% of NVIDIA InfiniBand AI cluster switches & flagship CPU/ADAS R&D"
+},
+"phase": "ASIC pro AI sítě (InfiniBand/NVLink), ADAS EyeQ & RF foundry (1.4)",
+"phaseEn": "AI Networking ASICs (InfiniBand/NVLink), ADAS EyeQ & RF Foundry (1.4)",
+"seg": "1.4",
+"sector": {
+"cs": "02 Software pro čipy",
+"en": "02 Chip software"
+},
+"seg2": "1.3, 6.6, 6.1, 4.2",
+"share": 78,
+"choke": {
+"cs": "Prakticky všechny ASIC switche InfiniBand / NVLink pro AI clustery",
+"en": "Virtually all InfiniBand / NVLink switch ASICs for AI clusters"
+},
+"actors": "NVIDIA Israel (ex-Mellanox) · Mobileye (ADAS EyeQ) · Intel Haifa & Fab 28 Kiryat Gat · Tower Semiconductor",
+"actorsEn": "NVIDIA Israel (ex-Mellanox) · Mobileye (ADAS EyeQ) · Intel Haifa & Fab 28 Kiryat Gat · Tower Semiconductor",
+"inputs": {
+"cs": [
+"Špičková globální koncentrace inženýrů vysokorychlostních síťových ASIC, CPU a počítačového vidění",
+"Alokace TSMC 3nm/4nm/5nm pro switche Quantum InfiniBand & Spectrum-X",
+"EUV/DUV zařízení v Intel Fab 28 a speciální RF/SiGe linky Tower Semiconductor"
+],
+"en": [
+"Elite global engineering density in high-speed networking ASICs, CPUs, and computer vision",
+"TSMC 3nm/4nm/5nm foundry allocations for Quantum InfiniBand & Spectrum-X switches",
+"EUV/DUV equipment at Intel Fab 28 and specialty RF/SiGe lines at Tower Semiconductor"
+]
+},
+"outputs": {
+"cs": [
+"Křemík switchů InfiniBand Quantum, Spectrum-X Ethernet a NVLink propojujících globální AI clustery",
+"Vizuální procesory Mobileye EyeQ pro ADAS u světových automobilek",
+"Mikroarchitektury klientských/serverových CPU Intel a SiGe RF foundry wafery Tower"
+],
+"en": [
+"InfiniBand Quantum, Spectrum-X Ethernet, and NVLink switch silicon linking global AI clusters",
+"Mobileye EyeQ ADAS vision processors deployed across global automotive OEMs",
+"Core Intel client/server CPU microarchitectures and Tower SiGe RF foundry wafers"
+]
+},
+"lead": 20,
+"util": 95,
+"lat": 32.79,
+"lon": 34.99,
+"equip": {
+"cs": "Vývojové laboratoře NVIDIA Quantum InfiniBand, centrála Mobileye EyeQ a Intel Fab 28",
+"en": "NVIDIA Quantum InfiniBand R&D labs, Mobileye EyeQ HQ, and Intel Fab 28"
+},
+"desc": {
+"cs": "Izraelský koridor Haifa–Jokneam–Tel Aviv–Kirjat Gat je síťový mozek globálních AI superpočítačů a automobilového vidění. NVIDIA Israel (ex-Mellanox) navrhuje prakticky 100 % ASIC switchů InfiniBand a NVLink potřebných k propojení velkých GPU clusterů.",
+"en": "Israel’s Haifa–Yokneam–Tel Aviv–Kiryat Gat corridor is the networking brain of global AI supercomputing and automotive vision. NVIDIA Israel (ex-Mellanox) designs virtually 100% of the InfiniBand and NVLink switch ASICs required to interconnect large GPU clusters."
+}
+},
+{
+"id": "spruce-pine",
+"n": {
+"cs": "Spruce Pine (NC) · Ultračistý křemen pro 300mm kelímky (Sibelco, TQC)",
+"en": "Spruce Pine (NC) · Ultra-Pure Quartz for 300mm Crucibles (Sibelco, TQC)"
+},
+"city": "Spruce Pine",
+"cityEn": "Spruce Pine",
+"country": "USA",
+"a2": "US",
+"region": {
+"cs": "Severní Amerika",
+"en": "North America"
+},
+"eu": false,
+"cat": {
+"cs": "Globální surovinový monopol s jediným bodem selhání",
+"en": "Single-Point Global Raw-Material Monopoly"
+},
+"chipsact": {
+"cs": "80–90 % světového ultračistého křemene (HPQ) pro kelímky Czochralského tažení Si ingotů",
+"en": "80–90% of global Ultra-High-Purity Quartz (HPQ) for Czochralski Si ingot crucibles"
+},
+"invest": {
+"cs": "Jediné přírodní pegmatitové ložisko na světě dost čisté pro kelímky 300mm waferů",
+"en": "World’s sole natural pegmatite deposit pure enough for 300mm wafer crucibles"
+},
+"phase": "Ultračistý křemen (HPQ) pro 300mm křemíkové kelímky (3.1)",
+"phaseEn": "Ultra-High-Purity Quartz (HPQ) for 300mm Silicon Crucibles (3.1)",
+"seg": "3.1",
+"sector": {
+"cs": "06 Materiály",
+"en": "06 Materials"
+},
+"seg2": "3.2, 2.4.6",
+"share": 85,
+"choke": {
+"cs": "80–90 % světového vysoce čistého křemene pro křemíkové kelímky",
+"en": "80–90 % of the world's high-purity quartz for silicon crucibles"
+},
+"actors": "Sibelco North America · The Quartz Corp (TQC)",
+"actorsEn": "Sibelco North America · The Quartz Corp (TQC)",
+"inputs": {
+"cs": [
+"Unikátní appalačská pegmatitová geologie v západní Severní Karolíně",
+"Vícestupňová kyselá flotace a tepelná chlorace dosahující čistoty 99,999 % SiO₂",
+"Horská železniční a silniční logistika zranitelná extrémními bouřemi (hurikán Helene 2024)"
+],
+"en": [
+"Unique Appalachian pegmatite geology in western North Carolina",
+"Multi-stage acid flotation and thermal chlorination reaching 99.999% SiO₂ purity",
+"Mountain rail and road logistics vulnerable to extreme storms (Hurricane Helene 2024)"
+]
+},
+"outputs": {
+"cs": [
+"Ultračistý křemenný písek (HPQ) tvarovaný do jednorázových kelímků pro 300mm Si monokrystaly",
+"Vysoce čisté křemenné trubice a lodičky pro difuzní pece po celém světě",
+"Nezbytný vstupní materiál pro Shin-Etsu, SUMCO, Siltronic a GlobalWafers"
+],
+"en": [
+"Ultra-high-purity quartz sand (HPQ) molded into single-use crucibles for 300mm Si boules",
+"High-purity quartz tubes and wafer boats used in diffusion furnaces worldwide",
+"Essential upstream material for Shin-Etsu, SUMCO, Siltronic, and GlobalWafers"
+]
+},
+"lead": 14,
+"util": 93,
+"lat": 35.91,
+"lon": -82.06,
+"equip": {
+"cs": "Pegmatitové doly a chemické rafinerie 5N ultračistého křemene",
+"en": "Pegmatite mines and 5N ultra-high-purity quartz chemical refining plants"
+},
+"desc": {
+"cs": "Malé appalačské městečko Spruce Pine v Severní Karolíně je patrně nejostřejším geologickým bodem selhání v polovodičích: produkuje 80–90 % ultračistého křemene na kelímky pro tavení 300mm monokrystalického křemíku. Hurikán Helene v roce 2024 ukázal, jak lokální výpadek ohrožuje každý fab na světě.",
+"en": "The small Appalachian town of Spruce Pine, North Carolina is arguably the sharpest single-point geological chokepoint in semiconductors: it produces 80–90% of the ultra-pure quartz needed to make crucibles for melting 300mm monocrystalline silicon. Hurricane Helene in 2024 exposed how a localized disruption threatens every wafer fab globally."
+}
+},
+{
+"id": "san-diego",
+"n": {
+"cs": "San Diego · EUV světelné zdroje (Cymer/ASML) & mobilní/automobilové SoC (Qualcomm)",
+"en": "San Diego · EUV Light Sources (Cymer/ASML) & Mobile/Auto SoC (Qualcomm)"
+},
+"city": "San Diego",
+"cityEn": "San Diego",
+"country": "USA",
+"a2": "US",
+"region": {
+"cs": "Severní Amerika",
+"en": "North America"
+},
+"eu": false,
+"cat": {
+"cs": "Kritický EUV světelný zdroj & centrála fabless",
+"en": "Critical EUV Light Source & Fabless HQ"
+},
+"chipsact": {
+"cs": "Cymer (ASML San Diego) – 100 % světových 13,5nm EUV světelných zdrojů s cínovými kapkami",
+"en": "Cymer (ASML San Diego) — 100% of global 13.5nm EUV tin-droplet laser light sources"
+},
+"invest": {
+"cs": "Jediný světový dodavatel EUV plazmových zdrojů + centrála Qualcomm Snapdragon",
+"en": "Sole worldwide supplier of EUV plasma sources + Qualcomm Snapdragon HQ"
+},
+"phase": "13,5nm EUV světelné zdroje (Cymer) & návrh 5G/automobilových SoC (2.4.3)",
+"phaseEn": "13.5nm EUV Light Sources (Cymer) & 5G/Auto SoC Design (2.4.3)",
+"seg": "2.4.3",
+"sector": {
+"cs": "05 Subsystémy a služby",
+"en": "05 Subsystems & services"
+},
+"seg2": "2.1, 1.4, 6.4, 6.1",
+"share": 98,
+"choke": {
+"cs": "Jediný dodavatel 13,5nm EUV světelných zdrojů pro skenery ASML",
+"en": "Sole supplier of 13.5 nm EUV light sources for ASML scanners"
+},
+"actors": "ASML San Diego (ex-Cymer) · Qualcomm HQ (Snapdragon) · Broadcom RF / Wireless",
+"actorsEn": "ASML San Diego (ex-Cymer) · Qualcomm HQ (Snapdragon) · Broadcom RF / Wireless",
+"inputs": {
+"cs": [
+"Vysokovýkonné CO₂ budicí lasery TRUMPF (Německo) a vícevrstvá kolektorová optika",
+"Přesné generátory roztavených cínových kapek (50 000 kapek/s) ve vakuových nádobách",
+"Návrh špičkových 5G RF modemů a automobilových SoC Snapdragon Digital Chassis"
+],
+"en": [
+"High-power TRUMPF CO₂ drive lasers (Germany) and multilayer collector optics",
+"Precision molten tin-droplet generators firing 50,000 droplets/sec inside vacuum vessels",
+"Leading-edge 5G RF modem and Snapdragon Digital Chassis automotive SoC design"
+]
+},
+"outputs": {
+"cs": [
+"100 % světových 13,5nm LPP EUV světelných zdrojů integrovaných do skenerů ASML",
+"ArF/KrF excimerové DUV laserové zdroje pro faby po celém světě",
+"Architektury mobilních, XR a automobilových SoC Qualcomm vyráběné u TSMC/Samsung"
+],
+"en": [
+"100% of global 13.5nm LPP EUV light sources integrated into ASML scanners",
+"ArF/KrF excimer DUV laser sources powering fabs worldwide",
+"Qualcomm mobile, XR, and automotive SoC architectures fabricated at TSMC/Samsung"
+]
+},
+"lead": 32,
+"util": 95,
+"lat": 32.72,
+"lon": -117.16,
+"equip": {
+"cs": "Testovací haly 13,5nm EUV plazmových zdrojů a centrála Qualcomm Snapdragon",
+"en": "13.5nm EUV plasma light-source test bays and Qualcomm Snapdragon HQ"
+},
+"desc": {
+"cs": "San Diego je nenahraditelné dvojité úzké hrdlo: ASML San Diego (dříve Cymer) vyrábí 100 % světových 13,5nm EUV světelných zdrojů, bez nichž Veldhoven neexpeduje jediný EUV skener. Město je zároveň centrálou globálního mobilního a automobilového ekosystému Qualcomm Snapdragon.",
+"en": "San Diego is an irreplaceable dual chokepoint: ASML San Diego (formerly Cymer) manufactures 100% of the world’s 13.5nm EUV light sources, without which Veldhoven cannot ship a single EUV scanner. The city is also headquarters to Qualcomm’s global Snapdragon mobile and automotive ecosystem."
+}
+},
+{
+"id": "hillsboro-portland",
+"n": {
+"cs": "Hillsboro (Silicon Forest) · Vlajkový vývoj High-NA EUV & 18A (Intel D1X)",
+"en": "Hillsboro (Silicon Forest) · High-NA EUV & 18A R&D Flagship (Intel D1X)"
+},
+"city": "Hillsboro / Portland",
+"cityEn": "Hillsboro / Portland",
+"country": "USA",
+"a2": "US",
+"region": {
+"cs": "Severní Amerika",
+"en": "North America"
+},
+"eu": false,
+"cat": {
+"cs": "Vlajkový americký vývojový fab špičkové logiky",
+"en": "US Leading-Edge R&D Foundry Flagship"
+},
+"chipsact": {
+"cs": "První nasazení High-NA EUV (0,55 NA) na světě & vývoj 18A / 14A (Intel D1X)",
+"en": "World’s first High-NA EUV (0.55 NA) deployment & 18A / 14A development (Intel D1X)"
+},
+"invest": {
+"cs": "36+ mld. USD modernizace Ronler Acres v Oregonu v rámci US CHIPS Act",
+"en": "$36B+ Oregon Ronler Acres modernization under the US CHIPS Act"
+},
+"phase": "Špičkový 300mm High-NA EUV & GAA (RibbonFET) vývojový fab (4.2)",
+"phaseEn": "Leading-Edge 300mm High-NA EUV & GAA (RibbonFET) R&D Fab (4.2)",
+"seg": "4.2",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "7.1, 2.1, 6.6",
+"share": 18,
+"choke": {
+"cs": "První High-NA EUV fab na světě; vývojový mozek procesů Intelu",
+"en": "World's first High-NA EUV fab; Intel's process-development brain"
+},
+"actors": "Intel Ronler Acres (D1X / D1D) · Lam Research (Tualatin) · Analog Devices (Beaverton) · Qorvo",
+"actorsEn": "Intel Ronler Acres (D1X / D1D) · Lam Research (Tualatin) · Analog Devices (Beaverton) · Qorvo",
+"inputs": {
+"cs": [
+"První komerční High-NA EUV skenery ASML TWINSCAN EXE:5000/5200 z Veldhovenu",
+"Špičkové fotomasky, EUV rezisty a leptací stroje ze sousedního Tualatinu",
+"Hluboký ekosystém materiálové fyziky a společné optimalizace návrhu a technologie (DTCO)"
+],
+"en": [
+"First commercial ASML TWINSCAN EXE:5000/5200 High-NA EUV scanners from Veldhoven",
+"Leading-edge photomasks, EUV resists, and etch tools from adjacent Tualatin",
+"Deep materials-physics and Design-Technology Co-Optimization (DTCO) ecosystem"
+]
+},
+"outputs": {
+"cs": [
+"Recepty Intel 18A (RibbonFET + zadní napájení PowerVia) a 14A přenášené do Arizony & Irska",
+"Vlajkové Xeon, Core Ultra a externí foundry křemík (AWS, US DoD)",
+"BAW/SAW RF filtry (Qorvo) a přesné analogové IC (Analog Devices)"
+],
+"en": [
+"Intel 18A (RibbonFET + backside PowerVia) and 14A recipes transferred to Arizona & Ireland",
+"Flagship Xeon, Core Ultra, and external foundry silicon (AWS, US DoD)",
+"BAW/SAW RF filters (Qorvo) and precision analog ICs (Analog Devices)"
+]
+},
+"lead": 24,
+"util": 89,
+"lat": 45.52,
+"lon": -122.99,
+"equip": {
+"cs": "Čisté prostory Intel D1X s prvními High-NA 0,55 NA EUV skenery na světě",
+"en": "Intel D1X cleanroom housing the world’s first High-NA 0.55 NA EUV scanners"
+},
+"desc": {
+"cs": "Oregonský „Silicon Forest“ v Hillsboro je globální mozek vývoje procesů Intelu: hostí první instalované High-NA EUV skenery na světě a vyvíjí uzly 18A a 14A před jejich velkoobjemovým „copy-exact“ náběhem v Arizoně a Leixlipu.",
+"en": "Oregon’s \"Silicon Forest\" in Hillsboro is Intel’s global process-development brain, hosting the world’s first installed High-NA EUV scanners and developing the 18A and 14A nodes before high-volume copy-exact ramp in Arizona and Leixlip."
+}
+},
+{
+"id": "albany-malta",
+"n": {
+"cs": "Albany / Malta (NY) · US NSTC High-NA EUV, GF Fab 8 & 200mm SiC (Wolfspeed)",
+"en": "Albany / Malta (NY) · US NSTC High-NA EUV, GF Fab 8 & 200mm SiC (Wolfspeed)"
+},
+"city": "Albany / Malta (NY)",
+"cityEn": "Albany / Malta",
+"country": "USA",
+"a2": "US",
+"region": {
+"cs": "Severní Amerika",
+"en": "North America"
+},
+"eu": false,
+"cat": {
+"cs": "Výzkumný, automobilový foundry & SiC uzel východního pobřeží USA",
+"en": "US East Coast R&D, Auto Foundry & SiC Hub"
+},
+"chipsact": {
+"cs": "NY CREATES Albany NanoTech (US NSTC EUV), GlobalFoundries Fab 8 & Wolfspeed",
+"en": "NY CREATES Albany NanoTech (US NSTC EUV), GlobalFoundries Fab 8 & Wolfspeed"
+},
+"invest": {
+"cs": "10+ mld. USD High-NA centrum NY CREATES + 1,5 mld. USD CHIPS Act pro GF Fab 8",
+"en": "$10B+ NY CREATES High-NA hub + $1.5B CHIPS Act award for GF Fab 8"
+},
+"phase": "US NSTC EUV výzkum, 12nm automobilová/obranná foundry & 200mm SiC (4.2 / 7.1)",
+"phaseEn": "US NSTC EUV R&D, 12nm Auto/Defense Foundry & 200mm SiC (4.2 / 7.1)",
+"seg": "4.2",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "7.1, 4.4, 6.1, 6.5",
+"share": 14,
+"choke": {
+"cs": "Národní High-NA EUV výzkumné centrum USA plus důvěryhodná automobilová foundry",
+"en": "US national High-NA EUV R&D centre plus trusted automotive foundry"
+},
+"actors": "NY CREATES / IBM Research Albany · GlobalFoundries Fab 8 (Malta) · Wolfspeed Mohawk Valley (SiC) · Micron Clay (planned)",
+"actorsEn": "NY CREATES / IBM Research Albany · GlobalFoundries Fab 8 (Malta) · Wolfspeed Mohawk Valley (SiC) · Micron Clay (planned)",
+"inputs": {
+"cs": [
+"Výzkumný High-NA EUV skener ASML kotvící americké National Semiconductor Technology Center",
+"200mm SiC krystaly ze Severní Karolíny (Siler City) a ultračisté chemikálie",
+"Automobilově kvalifikované 300mm SOI a prime křemíkové wafery"
+],
+"en": [
+"ASML High-NA EUV research scanner anchoring the US National Semiconductor Tech Center",
+"200mm SiC crystal boules from North Carolina (Siler City) and ultra-pure chemicals",
+"Automotive-qualified 300mm SOI and prime silicon wafers"
+]
+},
+"outputs": {
+"cs": [
+"Výzkum 2nm/1nm GAA nanosheet a křemíkové fotoniky (IBM, Rapidus, Applied Materials)",
+"12nm FinFET automobilové, 5G a obranné důvěryhodné foundry wafery (GF Fab 8)",
+"200mm SiC výkonové MOSFETy pro severoamerické EV a síťové měniče"
+],
+"en": [
+"2nm/1nm GAA nanosheet and silicon-photonics research (IBM, Rapidus, Applied Materials)",
+"12nm FinFET automotive, 5G, and US defense-trusted foundry wafers (GF Fab 8)",
+"200mm SiC power MOSFETs for North American EVs and grid inverters"
+]
+},
+"lead": 20,
+"util": 87,
+"lat": 42.97,
+"lon": -73.79,
+"equip": {
+"cs": "Komplex Albany NanoTech (US NSTC High-NA EUV) a 200mm SiC fab Mohawk Valley",
+"en": "Albany NanoTech Complex (US NSTC High-NA EUV) and Mohawk Valley 200mm SiC Fab"
+},
+"desc": {
+"cs": "Severní část státu New York (Albany–Malta–Utica–Syracuse) je kotevní polovodičový koridor východního pobřeží USA: spojuje národní High-NA EUV výzkumný komplex NY CREATES/IBM s GlobalFoundries Fab 8 a 200mm SiC fabem Wolfspeed.",
+"en": "Upstate New York (Albany–Malta–Utica–Syracuse) is the anchor semiconductor corridor of the US East Coast, combining the national High-NA EUV R&D complex at NY CREATES/IBM with GlobalFoundries Fab 8 and Wolfspeed’s 200mm SiC fab."
+}
+},
+{
+"id": "bromont-ottawa",
+"n": {
+"cs": "Bromont & Ottawa · Největší severoamerické OSAT (IBM) & optická propojení",
+"en": "Bromont & Ottawa · Largest North American OSAT (IBM) & Optical Interconnects"
+},
+"city": "Bromont / Ottawa",
+"cityEn": "Bromont / Ottawa",
+"country": "Kanada",
+"a2": "CA",
+"region": {
+"cs": "Severní Amerika",
+"en": "North America"
+},
+"eu": false,
+"cat": {
+"cs": "Severoamerické pokročilé OSAT & fotonika",
+"en": "North American Advanced OSAT & Photonics"
+},
+"chipsact": {
+"cs": "Největší velkoobjemový závod flip-chip montáže & testu v Severní Americe (IBM Bromont)",
+"en": "North America’s largest high-volume flip-chip assembly & test plant (IBM Bromont)"
+},
+"invest": {
+"cs": "Přeshraniční koridor Québec–New York pro suverénní severoamerický back-end",
+"en": "Cross-border Quebec–New York corridor for sovereign North American back-end"
+},
+"phase": "Severoamerické flip-chip pouzdření, optická propojení & test (5.2)",
+"phaseEn": "North American Flip-Chip Packaging, Optical Interconnects & Test (5.2)",
+"seg": "5.2",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "5.1, 5.3, 4.6, 6.6",
+"share": 7,
+"choke": {
+"cs": "Vzácná severoamerická kapacita pokročilého pouzdření vedle fabů v NY",
+"en": "Rare North American advanced-packaging capacity next to the NY fabs"
+},
+"actors": "IBM Canada (Bromont OSAT) · Teledyne DALSA / MiQro Innovation · Ciena / Ranovus (Ottawa) · BlackBerry QNX",
+"actorsEn": "IBM Canada (Bromont OSAT) · Teledyne DALSA / MiQro Innovation · Ciena / Ranovus (Ottawa) · BlackBerry QNX",
+"inputs": {
+"cs": [
+"300mm logické a RF wafery ze sousedních fabů ve státě New York (GlobalFoundries / IBM)",
+"Vícevrstvé organické substráty a spolupouzdřené chiplety křemíkové fotoniky",
+"Čistá vodní energie Québecu pro automatizované testovací haly"
+],
+"en": [
+"300mm logic and RF wafers from neighboring New York fabs (GlobalFoundries / IBM)",
+"Multi-layer organic substrates and co-packaged silicon photonics chiplets",
+"Clean Quebec hydroelectric power supporting automated test floors"
+]
+},
+"outputs": {
+"cs": [
+"Pokročilé flip-chip a vícečipové serverové moduly (IBM Power/Telum, obrana, AI)",
+"Spolupouzdřená optika (CPO) a vysokorychlostní optické síťové transceivery (Ottawa)",
+"Bezpečnostně certifikovaný automobilový OS QNX ve 235+ mil. vozidel"
+],
+"en": [
+"Advanced flip-chip and multi-chip server modules (IBM Power/Telum, defense, AI)",
+"Co-Packaged Optics (CPO) and high-speed optical networking transceivers (Ottawa)",
+"Safety-certified QNX automotive operating system in 235M+ vehicles worldwide"
+]
+},
+"lead": 14,
+"util": 86,
+"lat": 45.31,
+"lon": -72.65,
+"equip": {
+"cs": "Velkokapacitní komplex flip-chip pouzdření a testu v Bromontu napojený na faby v NY",
+"en": "Large-scale flip-chip packaging and test complex in Bromont linked to NY fabs"
+},
+"desc": {
+"cs": "Kanadský koridor Bromont–Ottawa poskytuje vzácnou severoamerickou kapacitu pokročilého pouzdření. IBM Bromont je přímo napojen na wafery z fabů ve státě New York, Ottawa je světovým lídrem optických datacentrových sítí a automobilového softwaru QNX.",
+"en": "Canada’s Bromont–Ottawa corridor provides rare North American advanced packaging capacity. IBM Bromont pairs directly with Upstate New York wafer fabs, while Ottawa is a global leader in optical data-center networking and QNX automotive software."
+}
+},
+{
+"id": "guadalajara",
+"n": {
+"cs": "Guadalajara & Tijuana · AI serverové racky (Foxconn GB200) & USMCA automotive",
+"en": "Guadalajara & Tijuana · AI Server Racks (Foxconn GB200) & USMCA Auto"
+},
+"city": "Guadalajara",
+"cityEn": "Guadalajara",
+"country": "Mexiko",
+"a2": "MX",
+"region": {
+"cs": "Severní Amerika",
+"en": "North America"
+},
+"eu": false,
+"cat": {
+"cs": "Uzel AI serverů & nearshoringového OSAT (USMCA)",
+"en": "USMCA AI Server & Nearshoring OSAT Hub"
+},
+"chipsact": {
+"cs": "Největší neasijský závod montáže AI superpočítačů NVIDIA GB200 na světě (Foxconn)",
+"en": "World’s largest non-Asian NVIDIA GB200 AI supercomputer assembly mega-site (Foxconn)"
+},
+"invest": {
+"cs": "Rychlý nearshoring AI serverů (Foxconn/Wistron) + RF OSAT (Skyworks/Infineon)",
+"en": "Rapid AI server nearshoring (Foxconn/Wistron) + RF OSAT (Skyworks/Infineon)"
+},
+"phase": "Montáž AI serverových racků, RF OSAT & automobilové ECU pro USMCA (6.6 / 5.1)",
+"phaseEn": "AI Server Rack Assembly, RF OSAT & USMCA Automotive ECUs (6.6 / 5.1)",
+"seg": "6.6",
+"sector": {
+"cs": "09 Aplikace a systémy",
+"en": "09 Applications & systems"
+},
+"seg2": "5.1, 6.1, D",
+"share": 19,
+"choke": {
+"cs": "Hlavní severoamerická brána montáže AI racků a automobilových ECU",
+"en": "North America's main AI-rack and automotive ECU assembly gateway"
+},
+"actors": "Foxconn Guadalajara (AI GB200 Mega-Site) · Intel Guadalajara Design Center · Skyworks Mexicali / Infineon Tijuana · Continental / Bosch Mexico",
+"actorsEn": "Foxconn Guadalajara (AI GB200 Mega-Site) · Intel Guadalajara Design Center · Skyworks Mexicali / Infineon Tijuana · Continental / Bosch Mexico",
+"inputs": {
+"cs": [
+"Zapouzdřené AI GPU moduly a serverové základní desky z Tchaj-wanu (TSMC/ASE/Wistron)",
+"Rozvody kapalinového chlazení direct-to-chip, 800V napájecí police a vysokorychlostní kabeláž",
+"Automobilové polovodiče pro severoamerické SMT linky ECU"
+],
+"en": [
+"Packaged AI GPU modules and server motherboards from Taiwan (TSMC/ASE/Wistron)",
+"Direct-to-chip liquid cooling manifolds, 800V power shelves, and high-speed cabling",
+"Automotive semiconductors feeding North American ECU SMT lines"
+]
+},
+"outputs": {
+"cs": [
+"Kapalinou chlazené AI serverové racky NVIDIA GB200 NVL72 / HGX na klíč pro americké hyperscalery",
+"Zapouzdřené RF moduly a výkonové diskrétní součástky pro Severní Ameriku (Mexicali/Tijuana)",
+"Automobilové ECU a kabelové svazky pro závody GM, Ford, Stellantis a Tesla"
+],
+"en": [
+"Turnkey liquid-cooled NVIDIA GB200 NVL72 / HGX AI server racks for US hyperscalers",
+"Packaged RF modules and power discretes for North America (Mexicali/Tijuana)",
+"Automotive ECUs and harnesses supplying GM, Ford, Stellantis, and Tesla plants"
+]
+},
+"lead": 10,
+"util": 92,
+"lat": 20.66,
+"lon": -103.35,
+"equip": {
+"cs": "Velkoobjemová integrace kapalinou chlazených AI racků NVIDIA GB200 & automobilová SMT",
+"en": "High-volume liquid-cooled NVIDIA GB200 AI rack integration & automotive SMT"
+},
+"desc": {
+"cs": "Guadalajara („mexické Silicon Valley“) a pohraniční zóna Tijuana/Mexicali tvoří hlavní severoamerickou bránu systémové montáže. Megazávod Foxconnu integruje kapalinou chlazené AI racky NVIDIA Blackwell pro americká datacentra vedle velkých linek RF OSAT a automobilových ECU.",
+"en": "Guadalajara (\"Mexico’s Silicon Valley\") and the Tijuana/Mexicali border zone form North America’s primary system-assembly gateway. Foxconn’s mega-site integrates liquid-cooled NVIDIA Blackwell AI racks for US data centers alongside large RF OSAT and automotive ECU lines."
+}
+},
+{
+"id": "san-jose-cr",
+"n": {
+"cs": "San José (Belén) · OSAT & test serverových CPU pro západní polokouli (Intel Costa Rica)",
+"en": "San José (Belén) · Western-Hemisphere Server CPU OSAT & Test (Intel Costa Rica)"
+},
+"city": "San José (Kostarika)",
+"cityEn": "San José",
+"country": "Kostarika",
+"a2": "CR",
+"region": {
+"cs": "Střední Amerika",
+"en": "Central America"
+},
+"eu": false,
+"cat": {
+"cs": "Západní uzel OSAT & testu serverových CPU",
+"en": "Western Server OSAT & Test Hub"
+},
+"chipsact": {
+"cs": "Klíčový uzel montáže, testu & validace serverových CPU na západní polokouli mimo Asii",
+"en": "Key Western-hemisphere server CPU assembly, test & validation hub outside Asia"
+},
+"invest": {
+"cs": "1,2+ mld. USD rozšíření OSAT a pre-silicon inženýrství Intelu v Kostarice",
+"en": "$1.2B+ Intel expansion of OSAT and pre-silicon engineering in Costa Rica"
+},
+"phase": "Montáž, finální test & inženýrská validace serverových CPU (5.1 / 5.3)",
+"phaseEn": "Server CPU Assembly, Final Test & Engineering Validation (5.1 / 5.3)",
+"seg": "5.1",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "5.3, 6.6",
+"share": 6,
+"choke": {
+"cs": "Montáž & test serverových CPU Xeon na západní polokouli",
+"en": "Western-hemisphere assembly & test of Xeon server CPUs"
+},
+"actors": "Intel Costa Rica (Belén ATMP & R&D) · Teradyne Costa Rica · Zollner / Samtec",
+"actorsEn": "Intel Costa Rica (Belén ATMP & R&D) · Teradyne Costa Rica · Zollner / Samtec",
+"inputs": {
+"cs": [
+"Wafery serverových a klientských CPU z amerických fabů (Arizona, Oregon) a Irska",
+"Vysokorychlostní ATE testovací patice a automatizované testovací handlery (Teradyne)",
+"Elektrická síť z 99 % obnovitelných zdrojů a rychlé letecké spojení do amerických datacenter"
+],
+"en": [
+"Server and client CPU wafers from US fabs (Arizona, Oregon) and Ireland",
+"High-speed ATE test sockets and automated test handlers (Teradyne)",
+"99% renewable electricity grid and rapid air-freight links to US data centers"
+]
+},
+"outputs": {
+"cs": [
+"Zapouzdřené a otestované serverové CPU Intel Xeon dodávané přímo americkým hyperscalerům",
+"Pre-silicon validace, návrh testovacích desek a globální inženýrská podpora OSAT",
+"Geopolitické zajištění západní polokoule proti transpacifickým logistickým šokům"
+],
+"en": [
+"Packaged and tested Intel Xeon server CPUs shipping directly to US hyperscalers",
+"Pre-silicon validation, test-board design, and global OSAT engineering support",
+"Western-hemisphere geopolitical hedge against trans-Pacific logistics shocks"
+]
+},
+"lead": 11,
+"util": 88,
+"lat": 9.93,
+"lon": -84.09,
+"equip": {
+"cs": "Čisté prostory montáže, burn-in a finálního testu serverových CPU Xeon v Belénu",
+"en": "Xeon server CPU assembly, burn-in, and final test cleanrooms in Belén"
+},
+"desc": {
+"cs": "Kostarika je přední polovodičový exportér Střední Ameriky. Rozšířený komplex Intelu v Belénu u San José zajišťuje montáž, finální test a validaci serverových procesorů Xeon na západní polokouli.",
+"en": "Costa Rica is Central America’s premier semiconductor exporter. Intel’s expanded Belén complex near San José performs assembly, final test, and validation for Xeon server processors within the Western Hemisphere."
+}
+},
+{
+"id": "tainan-kaohsiung",
+"n": {
+"cs": "Tainan & Kao-siung · 3nm/2nm GigaFaby (TSMC Fab 18/22) & centrála ASE",
+"en": "Tainan & Kaohsiung · 3nm/2nm GigaFabs (TSMC Fab 18/22) & ASE HQ"
+},
+"city": "Tainan / Kao-siung",
+"cityEn": "Tainan / Kaohsiung",
+"country": "Tchaj-wan",
+"a2": "TW",
+"region": {
+"cs": "Východní Asie",
+"en": "East Asia"
+},
+"eu": false,
+"cat": {
+"cs": "Globální epicentrum 3nm/2nm & OSAT č. 1",
+"en": "Global 3nm/2nm & #1 OSAT Epicenter"
+},
+"chipsact": {
+"cs": "TSMC Fab 18 (hlavní 3nm/5nm GigaFab světa) + Fab 22 (2nm) + centrála ASE",
+"en": "TSMC Fab 18 (world’s primary 3nm/5nm GigaFab) + Fab 22 (2nm) + ASE HQ"
+},
+"invest": {
+"cs": "60+ mld. USD jihotchajwanský koridor pro 3nm/2nm logiku & OSAT č. 1 na světě",
+"en": "$60B+ Southern Taiwan corridor for 3nm/2nm logic & world #1 OSAT"
+},
+"phase": "Velkoobjemový 3nm/5nm/2nm EUV GigaFab & největší OSAT světa (4.2 / 5.2)",
+"phaseEn": "High-Volume 3nm/5nm/2nm EUV GigaFab & #1 Global OSAT (4.2 / 5.2)",
+"seg": "4.2",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "5.2, 5.1, 6.6, 6.4",
+"share": 72,
+"choke": {
+"cs": "Většina světových 3nm & 5nm waferů a největší OSAT světa",
+"en": "Majority of the world's 3 nm & 5 nm wafers and the largest OSAT"
+},
+"actors": "TSMC Fab 18 (Tainan — 3nm/5nm) · TSMC Fab 22 (Kaohsiung — 2nm) · ASE Technology Holding HQ (Kaohsiung) · Winbond",
+"actorsEn": "TSMC Fab 18 (Tainan — 3nm/5nm) · TSMC Fab 22 (Kaohsiung — 2nm) · ASE Technology Holding HQ (Kaohsiung) · Winbond",
+"inputs": {
+"cs": [
+"Největší koncentrace EUV skenerů ASML v jednom parku na světě (60+ systémů)",
+"Japonské ABF substráty (Nagoja/Gifu), korejské/japonské HBM3E a EUV fotorezisty",
+"Vlastní recyklace vody a VN energetická infrastruktura jižního Tchaj-wanu"
+],
+"en": [
+"Largest single-park concentration of ASML EUV scanners on Earth (60+ systems)",
+"Japanese ABF substrates (Nagoya/Gifu), Korean/Japanese HBM3E, and EUV photoresists",
+"Dedicated water reclamation plants and Southern Taiwan HV power grid infrastructure"
+]
+},
+"outputs": {
+"cs": [
+"Většina světových 3nm & 5nm waferů (Apple A/M, NVIDIA Blackwell/Rubin, AMD, Qualcomm)",
+"Pokročilé chipletové a flip-chip pouzdření ASE Group (~28 % globálního OSAT)",
+"Velkoobjemový náběh 2nm GAA nanosheet v Kao-siungu"
+],
+"en": [
+"Majority of the world’s 3nm & 5nm wafers (Apple A/M, NVIDIA Blackwell/Rubin, AMD, Qualcomm)",
+"Advanced chiplet and flip-chip packaging by ASE Group (~28% global OSAT share)",
+"High-volume 2nm GAA nanosheet ramp in Kaohsiung"
+]
+},
+"lead": 26,
+"util": 97,
+"lat": 22.99,
+"lon": 120.21,
+"equip": {
+"cs": "TSMC Fab 18 (největší 3nm EUV GigaFab světa) a globální centrála ASE",
+"en": "TSMC Fab 18 (world’s largest 3nm EUV GigaFab) and ASE global headquarters"
+},
+"desc": {
+"cs": "Zatímco Hsinchu hostí výzkumnou centrálu TSMC, skutečné těžiště globální 3nm a 5nm objemové výroby je v Southern Taiwan Science Park v Tainanu (Fab 18) a v nastupujícím 2nm uzlu v Kao-siungu (Fab 22), kde sídlí i největší OSAT světa ASE Technology Holding.",
+"en": "While Hsinchu hosts TSMC’s R&D headquarters, the actual center of gravity for global 3nm and 5nm volume production is Southern Taiwan Science Park in Tainan (Fab 18) and the emerging 2nm hub in Kaohsiung (Fab 22), also home to the world’s largest OSAT, ASE Technology Holding."
+}
+},
+{
+"id": "nagoya-gifu",
+"n": {
+"cs": "Nagoja / Gifu & Nagano · Globální ABF IC substráty (Ibiden, Shinko, Ajinomoto)",
+"en": "Nagoya / Gifu & Nagano · Global ABF IC Substrates (Ibiden, Shinko, Ajinomoto)"
+},
+"city": "Nagoja / Gifu",
+"cityEn": "Nagoya / Gifu",
+"country": "Japonsko",
+"a2": "JP",
+"region": {
+"cs": "Východní Asie",
+"en": "East Asia"
+},
+"eu": false,
+"cat": {
+"cs": "Globální monopol ABF substrátů pro AI",
+"en": "Global AI ABF Substrate Monopoly"
+},
+"chipsact": {
+"cs": "Ibiden (Gifu), Shinko Electric (Nagano) & Ajinomoto – ~70 % špičkových AI ABF substrátů",
+"en": "Ibiden (Gifu), Shinko Electric (Nagano) & Ajinomoto — ~70% of high-end AI ABF substrates"
+},
+"invest": {
+"cs": "~95 % světové ABF build-up pryskyřice (Ajinomoto) & ~70 % substrátů vlajkových AI GPU",
+"en": "~95% of global ABF build-up resin (Ajinomoto) & ~70% of flagship AI GPU substrates"
+},
+"phase": "Velkoformátové ABF IC substráty & build-up pryskyřice pro AI GPU (3.1)",
+"phaseEn": "Large-Body ABF IC Substrates & Build-Up Resin for AI GPUs (3.1)",
+"seg": "3.1",
+"sector": {
+"cs": "06 Materiály",
+"en": "06 Materials"
+},
+"seg2": "5.2, 3.2, 6.6",
+"share": 70,
+"choke": {
+"cs": "~95 % ABF build-up fólie a ~70 % substrátů vlajkových AI čipů",
+"en": "~95 % of ABF build-up film and ~70 % of flagship AI substrates"
+},
+"actors": "Ibiden (Ogaki/Gifu) · Shinko Electric Industries (Nagano) · Ajinomoto Fine-Techno (ABF resin) · NGK / Kyocera",
+"actorsEn": "Ibiden (Ogaki/Gifu) · Shinko Electric Industries (Nagano) · Ajinomoto Fine-Techno (ABF resin) · NGK / Kyocera",
+"inputs": {
+"cs": [
+"Proprietární Ajinomoto Build-up Film (ABF – téměř úplný japonský monopol pryskyřice)",
+"Skleněná/organická jádra, měděné fólie pro mikrovia a přesné laserové vrtání",
+"Ultračisté bezproudé pokovování pro 16–24vrstvé velkoformátové substráty (>100×100 mm)"
+],
+"en": [
+"Proprietary Ajinomoto Build-up Film (ABF — near-total Japanese resin monopoly)",
+"Glass/organic cores, fine copper micro-via foils, and precision laser drilling",
+"Ultra-clean electroless plating for 16–24 layer large-body substrates (>100×100 mm)"
+]
+},
+"outputs": {
+"cs": [
+"Vlajkové velkoformátové ABF IC substráty pro NVIDIA Blackwell/Hopper, AMD Instinct a Intel Xeon",
+"ABF izolační fólie vyvážená výrobcům substrátů po celém světě (AT&S, Unimicron, Semco)",
+"Vysoce spolehlivá keramická pouzdra pro RF a výkonovou elektroniku"
+],
+"en": [
+"Flagship large-body ABF IC substrates for NVIDIA Blackwell/Hopper, AMD Instinct, and Intel Xeon",
+"ABF insulating film exported to substrate makers worldwide (AT&S, Unimicron, Semco)",
+"High-reliability ceramic packages for RF and power electronics"
+]
+},
+"lead": 28,
+"util": 96,
+"lat": 35.18,
+"lon": 136.91,
+"equip": {
+"cs": "Čisté prostory 20vrstvých AI ABF substrátů v Ogaki (Ibiden) a Naganu (Shinko)",
+"en": "20-layer AI ABF substrate cleanrooms in Ogaki (Ibiden) and Nagano (Shinko)"
+},
+"desc": {
+"cs": "Střední Japonsko (Gifu–Nagoja–Nagano) drží jedno z nejtěsnějších hrdel éry AI. Bez ABF pryskyřičné fólie Ajinomoto a velkoformátových vícevrstvých substrátů Ibiden a Shinko Electric nelze prakticky žádné vlajkové AI GPU ani serverové CPU osadit na systémovou desku.",
+"en": "Central Japan (Gifu–Nagoya–Nagano) controls one of the tightest bottlenecks of the AI era. Without Ajinomoto’s ABF resin film and large-body multi-layer substrates from Ibiden and Shinko Electric, virtually no flagship AI GPU or server CPU can be mounted onto a system board."
+}
+},
+{
+"id": "hiroshima-yokkaichi",
+"n": {
+"cs": "Hirošima & Jokkaiči · Japonský paměťový uzel EUV DRAM/HBM & NAND (Micron, Kioxia)",
+"en": "Hiroshima & Yokkaichi · Japan Memory Hub EUV DRAM/HBM & NAND (Micron, Kioxia)"
+},
+"city": "Hirošima / Jokkaiči",
+"cityEn": "Hiroshima / Yokkaichi",
+"country": "Japonsko",
+"a2": "JP",
+"region": {
+"cs": "Východní Asie",
+"en": "East Asia"
+},
+"eu": false,
+"cat": {
+"cs": "Strategický paměťový uzel mimo Koreu",
+"en": "Strategic Non-Korean Memory Hub"
+},
+"chipsact": {
+"cs": "Micron Fab 15 (EUV 1-gamma DRAM & HBM3E/HBM4) + megafaby 3D NAND Kioxia/WD",
+"en": "Micron Fab 15 (EUV 1-gamma DRAM & HBM3E/HBM4) + Kioxia/WD 3D NAND Mega-Fabs"
+},
+"invest": {
+"cs": "5+ mld. USD expanze EUV DRAM v Hirošimě s podporou METI & 2. největší NAND klastr světa",
+"en": "$5B+ METI-backed EUV DRAM expansion in Hiroshima & world #2 NAND cluster"
+},
+"phase": "Megafaby EUV DRAM / HBM3E & 3D NAND flash (4.3)",
+"phaseEn": "EUV DRAM / HBM3E & 3D NAND Flash Memory Mega-Fabs (4.3)",
+"seg": "4.3",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "6.6, 6.4, 6.1",
+"share": 28,
+"choke": {
+"cs": "Druhá paměťová pevnost světa: EUV DRAM pro HBM a ~30 % 3D NAND",
+"en": "World's second memory stronghold: EUV DRAM for HBM and ~30 % of 3D NAND"
+},
+"actors": "Micron Memory Japan (Fab 15 Hiroshima) · Kioxia / SanDisk (Yokkaichi & Kitakami)",
+"actorsEn": "Micron Memory Japan (Fab 15 Hiroshima) · Kioxia / SanDisk (Yokkaichi & Kitakami)",
+"inputs": {
+"cs": [
+"EUV skenery ASML (první japonská výroba EUV DRAM) a domácí 300mm wafery",
+"Japonské leptačky/coatery TEL, čističky SCREEN a EUV fotorezisty JSR/TOK",
+"Vysoce čisté prekurzory pro 200+vrstvé 3D NAND a kondenzátory DRAM vysoké hustoty"
+],
+"en": [
+"ASML EUV scanners (Japan’s first EUV DRAM production) and domestic 300mm wafers",
+"Japanese TEL etch/coaters, SCREEN cleaners, and JSR/TOK EUV photoresists",
+"High-purity precursors for 200+ layer 3D NAND and high-density DRAM capacitors"
+]
+},
+"outputs": {
+"cs": [
+"1-beta & 1-gamma EUV DRAM wafery pro HBM3E/HBM4 AI stacky a LPDDR5X",
+"Podnikové & datacentrové 3D NAND flash čipy (Kioxia/WD – ~30 % světové produkce)",
+"Klíčová geografická diverzifikace pamětí mimo Korejský poloostrov"
+],
+"en": [
+"1-beta & 1-gamma EUV DRAM wafers powering HBM3E/HBM4 AI stacks and LPDDR5X",
+"Enterprise & data-center 3D NAND flash chips (Kioxia/WD — ~30% of world output)",
+"Crucial geographic memory diversification outside the Korean Peninsula"
+]
+},
+"lead": 22,
+"util": 93,
+"lat": 34.39,
+"lon": 132.46,
+"equip": {
+"cs": "První japonská EUV DRAM linka v Micron Fab 15 a megafaby 3D NAND Kioxia",
+"en": "Japan’s first EUV DRAM line at Micron Fab 15 and Kioxia 3D NAND mega-fabs"
+},
+"desc": {
+"cs": "Hirošima (Micron Fab 15) spolu s megafaby Kioxia v Jokkaiči/Kitakami tvoří po Jižní Koreji druhou největší paměťovou pevnost světa: nabíhá první japonská 1-gamma EUV DRAM pro HBM4 vedle téměř třetiny světové 3D NAND.",
+"en": "Hiroshima (Micron Fab 15) together with Kioxia’s Yokkaichi/Kitakami mega-fabs forms the world’s second-largest memory stronghold after South Korea, ramping Japan’s first 1-gamma EUV DRAM for HBM4 alongside nearly a third of global 3D NAND."
+}
+},
+{
+"id": "nanning-kunming",
+"n": {
+"cs": "Guangxi & Yunnan · Globální monopol gallia, germania & těžkých vzácných zemin",
+"en": "Guangxi & Yunnan · Global Gallium, Germanium & Heavy Rare Earth Monopoly"
+},
+"city": "Nanning / Kunming",
+"cityEn": "Nanning / Kunming",
+"country": "Čína",
+"a2": "CN",
+"region": {
+"cs": "Východní Asie",
+"en": "East Asia"
+},
+"eu": false,
+"cat": {
+"cs": "Kritický geopolitický surovinový monopol",
+"en": "Critical Geopolitical Raw-Material Monopoly"
+},
+"chipsact": {
+"cs": "94–98 % světového rafinovaného gallia (Ga) a 60–80 % germania (Ge) – exportní kontroly",
+"en": "94–98% of global refined Gallium (Ga) and 60–80% of Germanium (Ge) — export controls"
+},
+"invest": {
+"cs": "Hlavní vstupní páka nad GaN výkonovými/RF čipy, GaAs optikou, InP lasery & přesnými magnety",
+"en": "Primary upstream lever over GaN power/RF, GaAs optics, InP lasers & precision magnets"
+},
+"phase": "6N–7N rafinované gallium, germanium, indium & vzácné zeminy (3.1 / 3.2)",
+"phaseEn": "6N–7N Refined Gallium, Germanium, Indium & Rare Earths (3.1 / 3.2)",
+"seg": "3.1",
+"sector": {
+"cs": "06 Materiály",
+"en": "06 Materials"
+},
+"seg2": "3.2, 4.4, 4.6",
+"share": 94,
+"choke": {
+"cs": "94–98 % rafinovaného gallia a většina germania pod exportním licencováním",
+"en": "94–98 % of refined gallium and most germanium under export licensing"
+},
+"actors": "Chinalco (Aluminum Corp. of China) · Yunnan Germanium · Vital Materials · China Rare Earth Group",
+"actorsEn": "Chinalco (Aluminum Corp. of China) · Yunnan Germanium · Vital Materials · China Rare Earth Group",
+"inputs": {
+"cs": [
+"Velkokapacitní rafinace oxidu hlinitého (gallium jako vedlejší produkt Bayerova procesu)",
+"Zbytky z tavení zinku a koncentráty uhelného popílku (hlavní surovina germania)",
+"Zonální rafinace na polovodičovou čistotu 6N–7N (99,99999 %)"
+],
+"en": [
+"Large-scale alumina refining (gallium recovered as a byproduct of the Bayer process)",
+"Zinc smelting residues and coal-ash concentrates (primary germanium feedstock)",
+"Zone refining to 6N–7N semiconductor purity (99.99999%)"
+]
+},
+"outputs": {
+"cs": [
+"Gallium polovodičové kvality pro GaN výkonové/5G čipy, GaAs RF zesilovače a VCSEL lasery",
+"Germanium pro SiGe automobilové radary, optická vlákna a kosmickou fotovoltaiku",
+"Těžké vzácné zeminy (Dy, Tb, Nd) pro vysoce přesné lineární motory litografických stolů"
+],
+"en": [
+"Semiconductor-grade Gallium for GaN power/5G chips, GaAs RF amps, and VCSEL lasers",
+"Germanium for SiGe automotive radar, fiber optics, and space-grade photovoltaics",
+"Heavy rare earths (Dy, Tb, Nd) for high-precision lithography stage linear motors"
+]
+},
+"lead": 18,
+"util": 88,
+"lat": 23.82,
+"lon": 108.37,
+"equip": {
+"cs": "Hydrometalurgická extrakce a 7N zonální rafinace gallia a germania",
+"en": "Hydrometallurgical extraction and 7N zone refining of gallium and germanium"
+},
+"desc": {
+"cs": "Jihozápadní Čína (Guangxi, Yunnan a navazující rafinerie) kontroluje 94–98 % světového rafinovaného gallia a většinu germania a těžkých vzácných zemin. Exportní licenční omezení dělají z tohoto koridoru jednu z nejostřejších geopolitických surovinových pák nad globálním GaN, RF a fotonikou.",
+"en": "Southwestern China (Guangxi, Yunnan, and connected refineries) controls 94–98% of global refined gallium and the majority of germanium and heavy rare earths. Export licensing restrictions make this corridor one of the sharpest geopolitical raw-material levers over global GaN, RF, and photonics."
+}
+},
+{
+"id": "chengdu-chongqing",
+"n": {
+"cs": "Čcheng-tu & Čchung-čching · OSAT západní Číny (Intel, TI, SK Hynix) & polykřemík",
+"en": "Chengdu & Chongqing · Western China OSAT (Intel, TI, SK Hynix) & Polysilicon"
+},
+"city": "Čcheng-tu / Čchung-čching",
+"cityEn": "Chengdu / Chongqing",
+"country": "Čína",
+"a2": "CN",
+"region": {
+"cs": "Východní Asie",
+"en": "East Asia"
+},
+"eu": false,
+"cat": {
+"cs": "Vnitrozemský čínský uzel OSAT & polykřemíku",
+"en": "Inland China OSAT & Polysilicon Hub"
+},
+"chipsact": {
+"cs": "Intel Chengdu (velké klientské/serverové OSAT), TI Chengdu fab+ATMP, SK Hynix Chongqing",
+"en": "Intel Chengdu (major client/server OSAT), TI Chengdu Fab+ATMP, SK Hynix Chongqing"
+},
+"invest": {
+"cs": "Velký vnitrozemský OSAT klastr CPU/analog/NAND + ~45 % globálního řetězce polykřemíku",
+"en": "Major inland CPU/analog/NAND OSAT cluster + ~45% of global polysilicon chain"
+},
+"phase": "Velkoobjemové OSAT CPU/NAND/analog & výroba polykřemíku (5.1 / 3.1)",
+"phaseEn": "High-Volume CPU/NAND/Analog OSAT & Polysilicon Production (5.1 / 3.1)",
+"seg": "5.1",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "5.3, 3.1, 4.3",
+"share": 22,
+"choke": {
+"cs": "Velký podíl zapouzdřených notebookových CPU plus sečuánský polykřemík",
+"en": "Large share of packaged laptop CPUs plus Sichuan polysilicon"
+},
+"actors": "Intel Chengdu (ATMP) · Texas Instruments Chengdu · SK Hynix Chongqing (NAND OSAT) · Tongwei / GCL Sichuan",
+"actorsEn": "Intel Chengdu (ATMP) · Texas Instruments Chengdu · SK Hynix Chongqing (NAND OSAT) · Tongwei / GCL Sichuan",
+"inputs": {
+"cs": [
+"Wafery z USA, Irska, Koreje a Šanghaje pro velkoobjemovou montáž & test",
+"Sečuánská vodní energie (vystavená letnímu přídělovému omezení při suchu)",
+"Pouzdřicí substráty a leadframy z východní Číny a Tchaj-wanu"
+],
+"en": [
+"Wafers shipped from the US, Ireland, Korea, and Shanghai for high-volume assembly & test",
+"Sichuan hydroelectric power (exposed to summer drought rationing events)",
+"Packaging substrates and leadframes from Eastern China and Taiwan"
+]
+},
+"outputs": {
+"cs": [
+"Velký podíl světově zapouzdřených notebookových a klientských CPU Intel",
+"Analogové IC Texas Instruments a zapouzdřené paměťové moduly NAND SK Hynix",
+"Masivní sečuánská produkce polykřemíku pro globální ingotové a solární řetězce"
+],
+"en": [
+"Large share of globally packaged Intel laptop and client CPUs",
+"Texas Instruments analog ICs and SK Hynix packaged NAND memory modules",
+"Massive Sichuan polysilicon output feeding global ingot and solar supply chains"
+]
+},
+"lead": 14,
+"util": 90,
+"lat": 30.57,
+"lon": 104.07,
+"equip": {
+"cs": "Velkoobjemové závody ATMP Intel Chengdu, TI Chengdu a SK Hynix Chongqing",
+"en": "High-volume ATMP plants of Intel Chengdu, TI Chengdu, and SK Hynix Chongqing"
+},
+"desc": {
+"cs": "Sečuánská pánev (Čcheng-tu–Čchung-čching) je důležitý vnitrozemský výrobní koridor: Intel Chengdu pouzdří velkou část světových notebookových procesorů, TI provozuje integrovaný komplex fab + ATMP a SK Hynix testuje NAND flash v Čchung-čchingu.",
+"en": "The Sichuan Basin (Chengdu–Chongqing) is a vital inland manufacturing corridor: Intel Chengdu packages a large fraction of the world’s laptop processors, TI runs an integrated fab + ATMP complex, and SK Hynix tests NAND flash in Chongqing."
+}
+},
+{
+"id": "bengaluru",
+"n": {
+"cs": "Bengalúru & Hajdarábád · Globální velmoc návrhu a verifikace čipů (~20 % světa)",
+"en": "Bengaluru & Hyderabad · Global Chip Design & Verification Powerhouse (~20% World)"
+},
+"city": "Bengalúru",
+"cityEn": "Bengaluru",
+"country": "Indie",
+"a2": "IN",
+"region": {
+"cs": "Jižní Asie",
+"en": "South Asia"
+},
+"eu": false,
+"cat": {
+"cs": "Globální uzel návrhu a verifikace křemíku",
+"en": "Global Silicon Design & Verification Hub"
+},
+"chipsact": {
+"cs": "~20 % světových inženýrů RTL návrhu, verifikace a fyzické implementace",
+"en": "~20% of the world’s RTL design, verification, and physical implementation engineers"
+},
+"invest": {
+"cs": "Největší offshore vývojová centra Qualcomm, AMD, Intel, NVIDIA, TI a ARM",
+"en": "Largest offshore R&D campuses for Qualcomm, AMD, Intel, NVIDIA, TI, and ARM"
+},
+"phase": "Globální RTL návrh, verifikace SoC & EDA inženýrství (1.3 / 1.4)",
+"phaseEn": "Global RTL Design, SoC Verification & EDA Engineering (1.3 / 1.4)",
+"seg": "1.3",
+"sector": {
+"cs": "01 Návrh čipů a IP",
+"en": "01 Chip design & IP"
+},
+"seg2": "1.1, 1.2, 1.4, 7.2",
+"share": 20,
+"choke": {
+"cs": "~20 % světových kapacit návrhu a verifikace čipů",
+"en": "~20 % of the world's chip design and verification talent"
+},
+"actors": "Qualcomm India · AMD Bengaluru (AMD’s largest R&D center) · Intel / NVIDIA / TI India · Synopsys / Cadence / ARM India",
+"actorsEn": "Qualcomm India · AMD Bengaluru (AMD’s largest R&D center) · Intel / NVIDIA / TI India · Synopsys / Cadence / ARM India",
+"inputs": {
+"cs": [
+"120 000+ specializovaných inženýrů VLSI, RTL, verifikace návrhu a analog/mixed-signal",
+"Cloudové EDA sady Synopsys/Cadence propojené živě se Silicon Valley a Evropou",
+"Inženýrský přísun z IIT / IISc a indický program Design Linked Incentive (DLI)"
+],
+"en": [
+"120,000+ specialized VLSI, RTL, design-verification, and analog/mixed-signal engineers",
+"Cloud EDA suites from Synopsys/Cadence linked live with Silicon Valley and Europe",
+"IIT / IISc engineering pipeline and India’s Design Linked Incentive (DLI) scheme"
+]
+},
+"outputs": {
+"cs": [
+"RTL návrh a pre-silicon verifikace 3nm/2nm AI GPU, CPU a automobilových SoC",
+"Firmware, AI kompilátory a knihovny standardních buněk pro téměř všechny světové fabless lídry",
+"Domácí inženýrská páteř pro nový indický výrobní uzel v Gudžarátu"
+],
+"en": [
+"RTL design and pre-silicon verification for 3nm/2nm AI GPUs, CPUs, and automotive SoCs",
+"Firmware, AI compilers, and standard-cell libraries for nearly every global fabless leader",
+"Domestic engineering backbone supporting India’s new Gujarat manufacturing hub"
+]
+},
+"lead": 16,
+"util": 94,
+"lat": 12.97,
+"lon": 77.59,
+"equip": {
+"cs": "Největší nezápadní koncentrace kampusů VLSI návrhu a vývoje AI SoC na světě",
+"en": "World’s largest non-Western concentration of VLSI design and AI SoC R&D campuses"
+},
+"desc": {
+"cs": "Bengalúru (spolu s Hajdarábádem a Noidou) hostí zhruba 20 % světových talentů v návrhu a verifikaci polovodičů. Prakticky každé špičkové GPU, CPU a mobilní/automobilové SoC od NVIDIA, AMD, Qualcomm, Intel a TI závisí přímo na indických VLSI týmech.",
+"en": "Bengaluru (alongside Hyderabad and Noida) houses roughly 20% of the entire world’s semiconductor design and verification talent. Virtually every leading-edge GPU, CPU, and mobile/automotive SoC from NVIDIA, AMD, Qualcomm, Intel, and TI depends directly on Indian VLSI teams."
+}
+},
+{
+"id": "dholera-sanand",
+"n": {
+"cs": "Gudžarát (Dholera & Sanand) · OSAT & fab Semicon India (Micron, Tata-PSMC)",
+"en": "Gujarat (Dholera & Sanand) · Semicon India OSAT & Fab (Micron, Tata-PSMC)"
+},
+"city": "Dholera / Sanand",
+"cityEn": "Dholera / Sanand",
+"country": "Indie",
+"a2": "IN",
+"region": {
+"cs": "Jižní Asie",
+"en": "South Asia"
+},
+"eu": false,
+"cat": {
+"cs": "Strategický růstový uzel „Čína+1“",
+"en": "Strategic \"China+1\" Growth Hub"
+},
+"chipsact": {
+"cs": "India Semiconductor Mission (10 mld. USD): Micron Sanand ATMP + Tata-PSMC Dholera fab",
+"en": "India Semiconductor Mission ($10B): Micron Sanand ATMP + Tata-PSMC Dholera Fab"
+},
+"invest": {
+"cs": "15+ mld. USD schválených projektů (Micron 2,75 mld. USD ATMP + Tata/PSMC 11 mld. USD 300mm fab)",
+"en": "$15B+ approved projects (Micron $2.75B ATMP + Tata/PSMC $11B 300mm fab)"
+},
+"phase": "Nastupující OSAT DRAM/NAND & 28–110nm foundry uzel (5.1 / 4.2)",
+"phaseEn": "Emerging DRAM/NAND OSAT & 28–110nm Foundry Hub (5.1 / 4.2)",
+"seg": "5.1",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "4.2, 4.3, 5.3",
+"share": 4,
+"choke": {
+"cs": "Vlajkový indický fab a ATMP – diverzifikační pilíř do roku 2030",
+"en": "India's flagship fab and ATMP anchor – diversification pillar to 2030"
+},
+"actors": "Micron India (Sanand ATMP) · Tata Electronics + PSMC (Dholera Fab) · CG Power + Renesas + Stars Micro (Sanand OSAT)",
+"actorsEn": "Micron India (Sanand ATMP) · Tata Electronics + PSMC (Dholera Fab) · CG Power + Renesas + Stars Micro (Sanand OSAT)",
+"inputs": {
+"cs": [
+"Wafery DRAM/NAND Micron (USA/Japonsko/Tchaj-wan) a 28–110nm technologický transfer z tchajwanské PSMC",
+"Až 70 % kombinovaných federálních/státních CAPEX pobídek v rámci India Semiconductor Mission",
+"Nová infrastruktura čisté vody, VN energie a logistiky v Dholera SIR"
+],
+"en": [
+"Micron DRAM/NAND wafers (US/Japan/Taiwan) and 28–110nm tech transfer from Taiwan’s PSMC",
+"Up to 70% combined federal/state CAPEX incentives under India Semiconductor Mission",
+"Greenfield clean-water, HV power, and logistics infrastructure in Dholera SIR"
+]
+},
+"outputs": {
+"cs": [
+"Zapouzdřené a otestované paměťové moduly DRAM & NAND Micron s náběhem 2025–2028",
+"První indický komerční 300mm fab (50 000 WSPM) pro automobilové, PMIC a displejové IC",
+"Diverzifikovaná OSAT kapacita Renesas/CG Power pro globální průmyslové zákazníky"
+],
+"en": [
+"Assembled and tested Micron DRAM & NAND memory modules ramping 2025–2028",
+"India’s first commercial 300mm wafer fab (50,000 WSPM) for automotive, PMIC, and display ICs",
+"Diversified Renesas/CG Power OSAT capacity for global industrial customers"
+]
+},
+"lead": 18,
+"util": 76,
+"lat": 22.25,
+"lon": 72.19,
+"equip": {
+"cs": "Nový paměťový ATMP závod Micron Sanand a 300mm fab Tata–PSMC Dholera",
+"en": "Greenfield Micron Sanand memory ATMP plant and Tata–PSMC Dholera 300mm fab"
+},
+"desc": {
+"cs": "Gudžarát (Sanand a Dholera) je vlajková výrobní kotva India Semiconductor Mission. S paměťovým ATMP závodem Micron za 2,75 mld. USD a 300mm fabem Tata–PSMC za 11 mld. USD se rychle stává klíčovým pilířem globální diverzifikace do roku 2030.",
+"en": "Gujarat (Sanand and Dholera) is the flagship manufacturing anchor of the India Semiconductor Mission. Anchored by Micron’s $2.75B memory ATMP plant and the $11B Tata–PSMC 300mm fab, it is rapidly emerging as a key global diversification pillar toward 2030."
+}
+},
+{
+"id": "hcmc-hanoi",
+"n": {
+"cs": "Ho Či Minovo Město & Hanoj (Bac Ninh) · Mega-OSAT (Intel Vietnam, Amkor)",
+"en": "Ho Chi Minh City & Hanoi (Bac Ninh) · Mega-OSAT (Intel Vietnam, Amkor)"
+},
+"city": "Ho Či Minovo Město / Hanoj",
+"cityEn": "Ho Chi Minh City / Hanoi",
+"country": "Vietnam",
+"a2": "VN",
+"region": {
+"cs": "Jihovýchodní Asie",
+"en": "South-East Asia"
+},
+"eu": false,
+"cat": {
+"cs": "Rychle rostoucí mega-OSAT uzel ASEAN",
+"en": "Fast-Scaling ASEAN Mega-OSAT Hub"
+},
+"chipsact": {
+"cs": "Intel Products Vietnam (největší OSAT Intelu na světě) + Amkor Bac Ninh (1,6 mld. USD)",
+"en": "Intel Products Vietnam (Intel’s largest global OSAT) + Amkor Bac Ninh ($1.6B)"
+},
+"invest": {
+"cs": "4+ mld. USD v OSAT & FC-BGA substrátech (Intel, Amkor, Hana Micron, Samsung)",
+"en": "$4B+ in OSAT & FC-BGA substrates (Intel, Amkor, Hana Micron, Samsung)"
+},
+"phase": "Velkoobjemové pouzdření CPU/SiP, paměťové OSAT & FC-BGA substráty (5.1 / 5.2)",
+"phaseEn": "High-Volume CPU/SiP Packaging, Memory OSAT & FC-BGA Substrates (5.1 / 5.2)",
+"seg": "5.1",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "5.2, 5.3, 3.1",
+"share": 11,
+"choke": {
+"cs": "Přes polovinu montáže a testu klientských CPU Intel",
+"en": "Over half of Intel's client CPU assembly and test"
+},
+"actors": "Intel Products Vietnam (HCMC) · Amkor Technology Vietnam (Bac Ninh) · Samsung Electro-Mechanics (Thai Nguyen FC-BGA) · Hana Micron",
+"actorsEn": "Intel Products Vietnam (HCMC) · Amkor Technology Vietnam (Bac Ninh) · Samsung Electro-Mechanics (Thai Nguyen FC-BGA) · Hana Micron",
+"inputs": {
+"cs": [
+"300mm wafery procesorů, pamětí a RF z USA, Koreje, Irska a Tchaj-wanu",
+"FC-BGA substráty ze severního Vietnamu (Samsung) a Japonska",
+"Přímá blízkost obrovské vietnamské montáže smartphonů, serverů a spotřební elektroniky"
+],
+"en": [
+"300mm processor, memory, and RF wafers from the US, Korea, Ireland, and Taiwan",
+"FC-BGA substrates from Northern Vietnam (Samsung) and Japan",
+"Direct proximity to Vietnam’s massive smartphone, server, and consumer electronics assembly"
+]
+},
+"outputs": {
+"cs": [
+"Přes 50 % globální montáže a finálního testu klientských procesorů Intel",
+"Pokročilé System-in-Package (SiP) a paměťové OSAT výstupy Amkor Bac Ninh",
+"Velkoobjemové FC-BGA substráty Samsung pro AI a podnikové servery"
+],
+"en": [
+"Over 50% of Intel’s global client processor assembly and final test volume",
+"Advanced System-in-Package (SiP) and memory OSAT output from Amkor Bac Ninh",
+"High-volume Samsung FC-BGA substrates for AI and enterprise servers"
+]
+},
+"lead": 12,
+"util": 91,
+"lat": 10.82,
+"lon": 106.63,
+"equip": {
+"cs": "Intel Products Vietnam (největší OSAT Intelu) a megazávod Amkor Bac Ninh",
+"en": "Intel Products Vietnam (largest Intel OSAT globally) and Amkor Bac Ninh megasite"
+},
+"desc": {
+"cs": "Vietnam se stal přední back-end velmocí „Čína+1“: Intel provozuje v Ho Či Minově Městě svůj největší montážní a testovací závod na světě a severní Vietnam (Bac Ninh / Thai Nguyen) rozšiřuje megazávod Amkoru za 1,6 mld. USD a závody Samsungu na FC-BGA substráty.",
+"en": "Vietnam has emerged as a premier \"China+1\" back-end powerhouse: Intel operates its largest single global assembly and test plant in Ho Chi Minh City, while Northern Vietnam (Bac Ninh / Thai Nguyen) is scaling Amkor’s $1.6B megasite and Samsung’s FC-BGA substrate plants."
+}
+},
+{
+"id": "manila-cebu",
+"n": {
+"cs": "Manila (Cavite/Laguna) & Cebu · Analogové & diskrétní automobilové OSAT (~11 % světa)",
+"en": "Manila (Cavite/Laguna) & Cebu · Analog & Discrete Auto OSAT (~11% World)"
+},
+"city": "Manila / Cebu",
+"cityEn": "Manila / Cebu",
+"country": "Filipíny",
+"a2": "PH",
+"region": {
+"cs": "Jihovýchodní Asie",
+"en": "South-East Asia"
+},
+"eu": false,
+"cat": {
+"cs": "Klíčový globální uzel analogového/automobilového OSAT",
+"en": "Core Global Analog/Auto OSAT Hub"
+},
+"chipsact": {
+"cs": "~10–12 % globální back-end montáže & testu analogových, RF a automobilových diskrétních součástek",
+"en": "~10–12% of global back-end assembly & test for analog, RF, and automotive discretes"
+},
+"invest": {
+"cs": "Analog Devices, TI Clark/Baguio, Amkor, ST Calamba, Nexperia Cabuyao & onsemi Cebu",
+"en": "Analog Devices, TI Clark/Baguio, Amkor, ST Calamba, Nexperia Cabuyao & onsemi Cebu"
+},
+"phase": "Velkoobjemové OSAT analogových, výkonových & AEC-Q101 diskrétních součástek (5.1 / 5.3)",
+"phaseEn": "High-Volume Analog, Power & AEC-Q101 Discrete OSAT (5.1 / 5.3)",
+"seg": "5.1",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "5.3, 4.4, 6.1, 6.2",
+"share": 11,
+"choke": {
+"cs": "~10–12 % světové montáže & testu analogových a automobilových diskrétních součástek",
+"en": "~10–12 % of the world's analog and automotive discrete assembly & test"
+},
+"actors": "Analog Devices (Cavite) · Texas Instruments (Clark & Baguio) · Amkor Philippines · STMicro Calamba / Nexperia Cabuyao / onsemi Cebu",
+"actorsEn": "Analog Devices (Cavite) · Texas Instruments (Clark & Baguio) · Amkor Philippines · STMicro Calamba / Nexperia Cabuyao / onsemi Cebu",
+"inputs": {
+"cs": [
+"Analogové, výkonové a MOSFET wafery z USA, Evropy (Drážďany, Hamburk, Rožnov) a Japonska",
+"Měděné leadframy, zlatý/měděný kontaktovací drát a vysokokapacitní testovací handlery",
+"Letecké/námořní exportní trasy vystavené tajfunovým koridorům západního Pacifiku"
+],
+"en": [
+"Analog, power, and MOSFET wafers from the US, Europe (Dresden, Hamburg, Rožnov), and Japan",
+"Copper leadframes, gold/copper bonding wire, and high-throughput test handlers",
+"Air/sea export lanes exposed to Western Pacific typhoon corridors"
+]
+},
+"outputs": {
+"cs": [
+"Miliardy zapouzdřených analogových zesilovačů, převodníků, PMIC a automobilových diskrétních součástek",
+"Přímá záložní kapacita mimo Čínu (Nexperia Cabuyao, onsemi Cebu) pro automotive EU/USA",
+"Elektronika & polovodiče tvoří >50 % celkového filipínského zbožového exportu"
+],
+"en": [
+"Billions of packaged analog amplifiers, converters, PMICs, and automotive discretes",
+"Direct non-China backup capacity (Nexperia Cabuyao, onsemi Cebu) for EU/US automotive",
+"Electronics & semiconductors represent >50% of total Philippine merchandise exports"
+]
+},
+"lead": 13,
+"util": 92,
+"lat": 14.59,
+"lon": 120.98,
+"equip": {
+"cs": "Průmyslové parky Calamba/Cavite a Cebu expedující miliardy automobilových/analogových IC ročně",
+"en": "Calamba/Cavite and Cebu industrial parks shipping billions of auto/analog ICs annually"
+},
+"desc": {
+"cs": "Filipíny (Laguna/Cavite/Clark u Manily plus Cebu) jsou často přehlíženým, a přitom nepostradatelným pilířem s ~10–12 % globální montáže a testu polovodičů, zakotveným v Analog Devices, Texas Instruments, STMicroelectronics, Nexperia a onsemi.",
+"en": "The Philippines (Laguna/Cavite/Clark near Manila plus Cebu) is an often-overlooked yet indispensable pillar handling ~10–12% of global semiconductor assembly and test, anchored by Analog Devices, Texas Instruments, STMicroelectronics, Nexperia, and onsemi."
+}
+},
+{
+"id": "ayutthaya-bangkok",
+"n": {
+"cs": "Ayutthaya & Bangkok · OSAT výkonových modulů & podniková úložiště (Infineon, UTAC, Hana)",
+"en": "Ayutthaya & Bangkok · Power Module OSAT & Enterprise Storage (Infineon, UTAC, Hana)"
+},
+"city": "Ayutthaya / Bangkok",
+"cityEn": "Ayutthaya / Bangkok",
+"country": "Thajsko",
+"a2": "TH",
+"region": {
+"cs": "Jihovýchodní Asie",
+"en": "South-East Asia"
+},
+"eu": false,
+"cat": {
+"cs": "ASEAN uzel OSAT výkonových modulů & úložišť",
+"en": "ASEAN Power Module OSAT & Storage Hub"
+},
+"chipsact": {
+"cs": "Infineon Nonthaburi (nové výkonové moduly), UTAC, Hana Micro, Rohm & WD/Seagate",
+"en": "Infineon Nonthaburi (new power modules), UTAC, Hana Micro, Rohm & WD/Seagate"
+},
+"invest": {
+"cs": "Strategický ASEAN uzel pro EV/průmyslové výkonové moduly a hyperscale nearline HDD",
+"en": "Strategic ASEAN hub for EV/industrial power modules and hyperscale nearline HDDs"
+},
+"phase": "Pouzdření výkonových modulů, optoelektronika & hlavy datových úložišť (5.1)",
+"phaseEn": "Power Module Packaging, Optoelectronics & Storage Heads (5.1)",
+"seg": "5.1",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "4.4, 6.1, 6.2, 6.6",
+"share": 8,
+"choke": {
+"cs": "ASEAN back-end výkonových modulů a většina montáže podnikových nearline HDD",
+"en": "ASEAN power-module back-end and most enterprise nearline HDD assembly"
+},
+"actors": "Infineon Nonthaburi (new BE site) · UTAC Thai · Hana Microelectronics / Rohm Integrated · Western Digital / Seagate Thailand",
+"actorsEn": "Infineon Nonthaburi (new BE site) · UTAC Thai · Hana Microelectronics / Rohm Integrated · Western Digital / Seagate Thailand",
+"inputs": {
+"cs": [
+"IGBT, SiC a výkonové MOSFET čipy z Villachu, Drážďan a Kulimu",
+"DBC keramické výkonové substráty a wafery magnetorezistivních hlav pro datová úložiště",
+"Průmyslové zóny v povodí Chao Phraya (historicky zasažené povodňovým šokem 2011)"
+],
+"en": [
+"IGBT, SiC, and power MOSFET dies from Villach, Dresden, and Kulim",
+"DBC ceramic power substrates and magnetoresistive head wafers for data storage",
+"Chao Phraya basin industrial estates (historically exposed to the 2011 flood shock)"
+]
+},
+"outputs": {
+"cs": [
+"Zapouzdřené výkonové moduly pro EV pohony, solární měniče a průmysl",
+"Analogové IC, optočleny a senzory pro japonské, evropské a americké OEM",
+"Většina světové kapacity podnikových nearline HDD pro cloudová datacentra"
+],
+"en": [
+"Packaged EV traction, solar inverter, and industrial power modules",
+"Analog ICs, optocouplers, and sensors for Japanese, European, and US OEMs",
+"Majority of global enterprise nearline HDD capacity supporting cloud data centers"
+]
+},
+"lead": 12,
+"util": 89,
+"lat": 14.35,
+"lon": 100.57,
+"equip": {
+"cs": "OSAT výkonových modulů Infineon Nonthaburi a elektronické parky v Ayutthayi",
+"en": "Infineon Nonthaburi power-module OSAT and Ayutthaya electronics parks"
+},
+"desc": {
+"cs": "Koridor Bangkok–Ayutthaya spojuje zavedenou kapacitu analogového/výkonového OSAT (Rohm, UTAC, Hana a nový závod Infineonu na výkonové moduly v Nonthaburi) s globální dominancí v montáži disků pro podniková cloudová úložiště.",
+"en": "The Bangkok–Ayutthaya corridor combines established analog/power OSAT capacity (Rohm, UTAC, Hana, and Infineon’s new Nonthaburi power-module plant) with global dominance in enterprise cloud storage drive assembly."
+}
+},
+{
+"id": "perth",
+"n": {
+"cs": "Perth (Západní Austrálie) · Vzácné zeminy & HPQ křemen mimo Čínu (Lynas)",
+"en": "Perth (Western Australia) · Non-China Rare Earths & HPQ Silica (Lynas)"
+},
+"city": "Perth",
+"cityEn": "Perth",
+"country": "Austrálie",
+"a2": "AU",
+"region": {
+"cs": "Austrálie a Oceánie",
+"en": "Australia & Oceania"
+},
+"eu": false,
+"cat": {
+"cs": "Západní surovinová protiváha Číny",
+"en": "Western Raw-Material Counterweight to China"
+},
+"chipsact": {
+"cs": "Lynas Rare Earths (Mt Weld / Kalgoorlie) – největší zdroj vzácných zemin mimo Čínu",
+"en": "Lynas Rare Earths (Mt Weld / Kalgoorlie) — world’s #1 non-Chinese rare earth source"
+},
+"invest": {
+"cs": "Kotva diverzifikace kritických minerálů USA/JP/EU pro CMP cer & přesné magnety",
+"en": "Anchor of US/JP/EU critical-minerals diversification for CMP cerium & precision magnets"
+},
+"phase": "Vzácné zeminy mimo Čínu (NdPr, CMP cer) & vysoce čistý křemen (3.1 / 3.2)",
+"phaseEn": "Non-China Rare Earths (NdPr, CMP Cerium) & High-Purity Silica (3.1 / 3.2)",
+"seg": "3.1",
+"sector": {
+"cs": "06 Materiály",
+"en": "06 Materials"
+},
+"seg2": "3.2, 2.4.1",
+"share": 18,
+"choke": {
+"cs": "Největší zdroj vzácných zemin mimo Čínu (cer pro CMP, NdPr magnety)",
+"en": "World's largest non-Chinese rare-earth source (cerium for CMP, NdPr magnets)"
+},
+"actors": "Lynas Rare Earths (Mt Weld / Kalgoorlie) · Iluka Resources · Australian High-Purity Silica Producers",
+"actorsEn": "Lynas Rare Earths (Mt Weld / Kalgoorlie) · Iluka Resources · Australian High-Purity Silica Producers",
+"inputs": {
+"cs": [
+"Světové ložisko vzácných zemin Mt Weld a vysoce čisté křemenné písky Západní Austrálie",
+"Loužicí závod Kalgoorlie napojený na malajsijskou (Kuantan) a japonskou rafinaci",
+"Odběrové rámce kritických minerálů AUKUS / Japonsko (JOGMEC) / EU"
+],
+"en": [
+"World-class Mt Weld rare-earth deposit and high-purity Western Australian silica sands",
+"Kalgoorlie cracking/leaching facility linked to Malaysian (Kuantan) and Japanese refining",
+"AUKUS / Japan (JOGMEC) / EU critical-minerals off-take frameworks"
+]
+},
+"outputs": {
+"cs": [
+"Oxidy ceru (CeO₂) nezbytné pro japonské CMP lešticí suspenze 300mm waferů",
+"Neodym-praseodym (NdPr) pro vysoce přesné lineární motory litografických stolů",
+"Diverzifikace vysoce čistého křemene/oxidu křemičitého pro západní a japonské waferové řetězce"
+],
+"en": [
+"Cerium oxides (CeO₂) essential for Japanese 300mm wafer CMP polishing slurries",
+"Neodymium-praseodymium (NdPr) for high-precision linear motors in lithography stages",
+"High-purity silica/quartz diversification supporting Western and Japanese wafer chains"
+]
+},
+"lead": 16,
+"util": 85,
+"lat": -31.95,
+"lon": 115.86,
+"equip": {
+"cs": "Těžba vzácných zemin Mt Weld a zpracování v Kalgoorlie napojené na Japonsko & Malajsii",
+"en": "Mt Weld rare-earth mining and Kalgoorlie processing linked to Japan & Malaysia"
+},
+"desc": {
+"cs": "Západní Austrálie (Perth / Kalgoorlie / Mt Weld) je hlavní západní protiváhou čínské dominance v kritických minerálech: dodává vzácné zeminy mimo Čínu pro CMP leštění waferů (oxid ceru) a magnety přesných litografických aktuátorů.",
+"en": "Western Australia (Perth / Kalgoorlie / Mt Weld) is the primary Western counterweight to China’s critical-mineral dominance, supplying non-Chinese rare earths for wafer CMP polishing slurries (cerium oxide) and precision lithography actuator magnets."
+}
+},
+{
+"id": "kulim",
+"n": {
+"cs": "Kulim Hi-Tech Park · 200mm SiC výkonový fab & ABF substráty",
+"en": "Kulim Hi-Tech Park · 200mm SiC Power Fab & ABF Substrates"
+},
+"city": "Kulim",
+"cityEn": "Kulim",
+"country": "Malajsie",
+"a2": "MY",
+"region": {
+"cs": "Jihovýchodní Asie",
+"en": "South-East Asia"
+},
+"eu": false,
+"cat": {
+"cs": "Klíčový výkonový fab & substráty",
+"en": "Key Power Fab & Substrates"
+},
+"chipsact": {
+"cs": "Malajsijská národní polovodičová strategie (NSS) · EU–Malajsie SiC & substráty",
+"en": "Malaysia National Semiconductor Strategy (NSS) · EU–Malaysia SiC & Substrates"
+},
+"invest": {
+"cs": "7+ mld. € (Infineon Kulim 3 5 mld. € + AT&S 1,7 mld. € + Intel)",
+"en": "€7B+ (Infineon Kulim 3 €5B + AT&S €1.7B + Intel)"
+},
+"phase": "200mm SiC/GaN výkonový fab & ABF substráty",
+"phaseEn": "200mm SiC/GaN Power Fab & ABF Substrates",
+"seg": "4.4",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "3.1, 4.2, 5.2, 6.1, 6.3",
+"share": 14,
+"choke": {
+"cs": "Největší 200mm SiC fab světa a ABF substráty AT&S mimo Evropu",
+"en": "World's largest 200 mm SiC fab and AT&S ABF substrates outside Europe"
+},
+"actors": "Infineon Kulim 3 (200mm SiC) · AT&S Kulim (IC Substrates) · Intel Pelican · SilTerra · Ferrotec",
+"actorsEn": "Infineon Kulim 3 (200mm SiC) · AT&S Kulim (IC Substrates) · Intel Pelican · SilTerra · Ferrotec",
+"inputs": {
+"cs": [
+"200mm SiC/GaN krystaly & epitaxe",
+"Procesní IP ABF substrátů (AT&S Vídeň)",
+"Speciální DUV & leptací linky"
+],
+"en": [
+"200mm SiC/GaN boules & epitaxy",
+"ABF substrate process IP (AT&S Vienna)",
+"Specialty DUV & etch lines"
+]
+},
+"outputs": {
+"cs": [
+"200mm SiC/GaN výkonové wafery pro EV & 800V AI datacentra",
+"Velkoformátové ABF IC substráty pro AMD/AI servery",
+"200mm CMOS/MEMS wafery"
+],
+"en": [
+"200mm SiC/GaN power wafers for EVs & 800V AI DCs",
+"Large-body ABF IC substrates for AMD/AI servers",
+"200mm CMOS/MEMS wafers"
+]
+},
+"lead": 14,
+"util": 90,
+"lat": 5.42,
+"lon": 100.57,
+"equip": {
+"cs": "Čisté prostory 200mm SiC Infineon Kulim 3 & linky špičkových ABF substrátů AT&S",
+"en": "Infineon Kulim 3 200mm SiC power cleanrooms & AT&S high-end ABF substrate lines"
+},
+"desc": {
+"cs": "Přední front-end výkonový a substrátový uzel jihovýchodní Asie. Infineon zde staví největší 200mm SiC výkonový fab světa (propojený s Villachem a Drážďany) vedle vlajkového závodu rakouské AT&S na ABF substráty pro AI procesory mimo Čínu.",
+"en": "Southeast Asia’s premier front-end power and IC substrate hub. Infineon is building the world’s largest 200mm SiC power fab here (paired with Villach and Dresden), alongside Austrian AT&S’s flagship non-China ABF substrate plant for AI processors."
+}
+},
+{
+"id": "kuala-lumpur",
+"n": {
+"cs": "Kuala Lumpur & Klang Valley · Analog/MCU test & IC Design Park",
+"en": "Kuala Lumpur & Klang Valley · Analog/MCU Test & IC Design Park"
+},
+"city": "Kuala Lumpur",
+"cityEn": "Kuala Lumpur",
+"country": "Malajsie",
+"a2": "MY",
+"region": {
+"cs": "Jihovýchodní Asie",
+"en": "South-East Asia"
+},
+"eu": false,
+"cat": {
+"cs": "Klíčové OSAT & uzel návrhu IC",
+"en": "Key OSAT & IC Design Hub"
+},
+"chipsact": {
+"cs": "Malajsijská NSS · Selangor IC Design Park (Puchong)",
+"en": "Malaysia NSS · Selangor IC Design Park (Puchong)"
+},
+"invest": {
+"cs": "14,6 mld. RM (~3 mld. €) expanze TI + 25 mld. RM národní polovodičová strategie",
+"en": "RM 14.6B (~€3B) TI expansion + RM 25B National Semiconductor Strategy"
+},
+"phase": "Velkoobjemové analogové OSAT, test & návrh IC",
+"phaseEn": "High-Volume Analog OSAT, Test & IC Design",
+"seg": "5.3",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "5.1, 1.3, 6.1, 6.4, 7.3",
+"share": 9,
+"choke": {
+"cs": "Velkoobjemový test NXP/TI a vstup Malajsie do návrhu IC",
+"en": "High-volume NXP/TI test and Malaysia’s entry into IC design"
+},
+"actors": "Texas Instruments KL (Ulu Klang) · NXP Malaysia (Petaling Jaya) · Selangor IC Design Park (Arm/SkyeChip) · Western Digital · MIMOS",
+"actorsEn": "Texas Instruments KL (Ulu Klang) · NXP Malaysia (Petaling Jaya) · Selangor IC Design Park (Arm/SkyeChip) · Western Digital · MIMOS",
+"inputs": {
+"cs": [
+"Analogové & embedded wafery (TI, NXP)",
+"ATE testovací systémy (Advantest/Teradyne)",
+"EDA nástroje & IP ARM/RISC-V"
+],
+"en": [
+"Analog & embedded wafers (TI, NXP)",
+"ATE test systems (Advantest/Teradyne)",
+"EDA tools & ARM/RISC-V IP"
+]
+},
+"outputs": {
+"cs": [
+"Otestovaný křemík automobilových radarů & MCU NXP",
+"Analogové & napájecí IC TI pro automotive/průmysl",
+"Domácí malajsijské návrhy ASIC/SoC (NSS)"
+],
+"en": [
+"Tested NXP automotive radar & MCU silicon",
+"TI analog & power-management ICs for auto/industrial",
+"Domestic Malaysian ASIC/SoC designs (NSS)"
+]
+},
+"lead": 9,
+"util": 88,
+"lat": 3.14,
+"lon": 101.69,
+"equip": {
+"cs": "Vysokokapacitní automatizované testovací haly NXP/TI & Selangor IC Design Park",
+"en": "High-throughput NXP/TI automated test floors & Selangor IC Design Park"
+},
+"desc": {
+"cs": "Koridor Klang Valley spojuje velkoobjemové back-end kampusy Texas Instruments (Ulu Klang) a NXP Semiconductors (Petaling Jaya) se Selangor IC Design Park v Puchongu, který posouvá Malajsii v hodnotovém řetězci k front-end návrhu IC.",
+"en": "The Klang Valley corridor combines high-volume Texas Instruments (Ulu Klang) and NXP Semiconductors (Petaling Jaya) back-end campuses with the Selangor IC Design Park in Puchong, moving Malaysia up the value chain into front-end IC design."
+}
+},
+{
+"id": "seremban",
+"n": {
+"cs": "Seremban · Automobilové diskrétní OSAT Nexperia & onsemi",
+"en": "Seremban · Nexperia & onsemi Automotive Discrete OSAT"
+},
+"city": "Seremban",
+"cityEn": "Seremban",
+"country": "Malajsie",
+"a2": "MY",
+"region": {
+"cs": "Jihovýchodní Asie",
+"en": "South-East Asia"
+},
+"eu": false,
+"cat": {
+"cs": "Kritické automobilové OSAT",
+"en": "Critical Automotive OSAT"
+},
+"chipsact": {
+"cs": "Uzel odolnosti Nexperia mimo Čínu & back-end SiC/výkonových čipů onsemi",
+"en": "Nexperia Non-China Resilience Hub & onsemi SiC/Power Back-End"
+},
+"invest": {
+"cs": "Hlavní back-end uzel Nexperia & onsemi mimo Čínu (Site 1 & 2)",
+"en": "Primary non-China back-end hub for Nexperia & onsemi (Site 1 & 2)"
+},
+"phase": "Pouzdření diskrétních MOSFET, ESD diod & SiC (AEC-Q101)",
+"phaseEn": "Discrete MOSFET, ESD Diode & SiC Packaging (AEC-Q101)",
+"seg": "5.1",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "5.3, 4.4, 6.1, 6.2",
+"share": 10,
+"choke": {
+"cs": "Hlavní back-end Nexperia a onsemi mimo Čínu – pojistný ventil Evropy",
+"en": "Nexperia's and onsemi's main non-China back-end – Europe's overflow valve"
+},
+"actors": "Nexperia Malaysia (Seremban) · onsemi Seremban (Site 1 & 2) · Senawang Auto OSAT Ecosystem",
+"actorsEn": "Nexperia Malaysia (Seremban) · onsemi Seremban (Site 1 & 2) · Senawang Auto OSAT Ecosystem",
+"inputs": {
+"cs": [
+"200mm MOSFET wafery Nexperia (Hamburk, Manchester)",
+"České SiC & výkonové wafery onsemi (Rožnov)",
+"Měděné leadframy & AEC-Q101 zalévací hmoty"
+],
+"en": [
+"Nexperia 200mm MOSFET wafers (Hamburg, Manchester)",
+"Czech onsemi SiC & power wafers (Rožnov)",
+"Copper leadframes & AEC-Q101 mold compounds"
+]
+},
+"outputs": {
+"cs": [
+"Miliardy automobilových LFPAK MOSFETů, diod & ESD součástek",
+"Zapouzdřené SiC/IGBT výkonové moduly onsemi pro EV",
+"Certifikované SMD kotouče pro evropské Tier-1 (Bosch, Continental)"
+],
+"en": [
+"Billions of automotive LFPAK MOSFETs, diodes & ESD parts",
+"Packaged onsemi SiC/IGBT power modules for EVs",
+"Certified SMD reels for EU Tier-1s (Bosch, Continental)"
+]
+},
+"lead": 8,
+"util": 92,
+"lat": 2.73,
+"lon": 101.94,
+"equip": {
+"cs": "Velkoobjemová montáž automobilových diskrétních součástek Nexperia & SiC testovací linky onsemi",
+"en": "High-volume Nexperia automotive discrete assembly & onsemi SiC test lines"
+},
+"desc": {
+"cs": "Strategický back-end uzel Negeri Sembilan s vlajkovým závodem Nexperia na pouzdření diskrétních součástek mimo Čínu a dvěma velkými kampusy onsemi přímo navazujícími na český Rožnov pod Radhoštěm. Při výpadku Dongguanu slouží jako klíčový pojistný ventil Evropy.",
+"en": "Strategic Negeri Sembilan back-end hub housing Nexperia’s flagship non-China discrete packaging plant alongside two major onsemi campuses directly downstream of Czech Rožnov pod Radhoštěm. Acts as Europe’s vital overflow valve during a Dongguan disruption."
+}
+},
+{
+"id": "melaka",
+"n": {
+"cs": "Melaka & Muar · Evropský back-end uzel (Infineon & STMicroelectronics)",
+"en": "Melaka & Muar · European Back-End Hub (Infineon & STMicroelectronics)"
+},
+"city": "Melaka",
+"cityEn": "Melaka",
+"country": "Malajsie",
+"a2": "MY",
+"region": {
+"cs": "Jihovýchodní Asie",
+"en": "South-East Asia"
+},
+"eu": false,
+"cat": {
+"cs": "Klíčové evropské back-end OSAT",
+"en": "Key European Back-End OSAT"
+},
+"chipsact": {
+"cs": "Globální back-end kotva Infineonu & uzel STMicroelectronics Muar",
+"en": "Infineon Global Back-End Anchor & STMicroelectronics Muar Hub"
+},
+"invest": {
+"cs": "Největší back-end závod Infineonu na světě + vlajkový STMicro (Muar) & TI Melaka",
+"en": "Infineon’s largest global back-end plant + flagship STMicro (Muar) & TI Melaka"
+},
+"phase": "Velkoobjemové pouzdření automobilových MCU, výkonových čipů & SiC",
+"phaseEn": "High-Volume Automotive MCU, Power & SiC Packaging",
+"seg": "5.1",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "5.3, 4.4, 4.5, 6.1",
+"share": 11,
+"choke": {
+"cs": "Největší back-end závod Infineonu a pouzdření evropských waferů z Drážďan, Villachu a Katánie",
+"en": "Infineon's largest back-end plant and packaging of European wafers from Dresden, Villach and Catania"
+},
+"actors": "Infineon Melaka (Batu Berendam) · STMicroelectronics Muar · Texas Instruments Melaka · Dominant Opto Technologies",
+"actorsEn": "Infineon Melaka (Batu Berendam) · STMicroelectronics Muar · Texas Instruments Melaka · Dominant Opto Technologies",
+"inputs": {
+"cs": [
+"300mm Smart Power & MCU wafery (Drážďany, Villach)",
+"200mm SiC & FD-SOI wafery (Kulim, Katánie, Crolles)",
+"Výkonové substráty & burn-in testovací patice"
+],
+"en": [
+"300mm Smart Power & MCU wafers (Dresden, Villach)",
+"200mm SiC & FD-SOI wafers (Kulim, Catania, Crolles)",
+"Power substrates & burn-in test sockets"
+]
+},
+"outputs": {
+"cs": [
+"Zapouzdřené automobilové mikrokontroléry AURIX/Stellar",
+"IGBT & SiC výkonové moduly pro evropské EV",
+"Automobilová optoelektronika & LED moduly"
+],
+"en": [
+"Packaged AURIX/Stellar automotive microcontrollers",
+"IGBT & SiC power modules for European EVs",
+"Automotive optoelectronics & LED modules"
+]
+},
+"lead": 9,
+"util": 91,
+"lat": 2.2,
+"lon": 102.25,
+"equip": {
+"cs": "Mega back-end závod Infineon Batu Berendam & automobilové linky STMicro Muar",
+"en": "Infineon Batu Berendam mega back-end plant & STMicro Muar automotive lines"
+},
+"desc": {
+"cs": "Jižní koridor Melaka–Muar soustřeďuje největší back-end závod Infineonu na světě a vlajkový automobilový pouzdřicí závod STMicroelectronics. Jakýkoli výpadek zde okamžitě zablokuje čipy vyrobené v Drážďanech, Villachu, Katánii a Crolles.",
+"en": "The southern Melaka–Muar corridor concentrates Infineon’s largest worldwide back-end facility and STMicroelectronics’ flagship automotive packaging plant. Any disruption here immediately bottlenecks chips fabricated in Dresden, Villach, Catania, and Crolles."
+}
+},
+{
+"id": "penang",
+"n": {
+"cs": "Koridor pouzdření a testování Penang („Silicon Valley Východu“)",
+"en": "Penang Packaging & Test Corridor (Silicon Valley of the East)"
+},
+"city": "Penang",
+"cityEn": "Penang",
+"country": "Malajsie",
+"a2": "MY",
+"region": {
+"cs": "Jihovýchodní Asie",
+"en": "South-East Asia"
+},
+"eu": false,
+"cat": {
+"cs": "Klíčové OSAT centrum",
+"en": "Key OSAT hub"
+},
+"chipsact": {
+"cs": "—",
+"en": "—"
+},
+"invest": {
+"cs": "—",
+"en": "—"
+},
+"phase": "Pouzdření a testování (OSAT)",
+"phaseEn": "Assembly, Packaging & Test (OSAT)",
+"seg": "5.1",
+"sector": {
+"cs": "07 Výroba a pouzdření",
+"en": "07 Manufacturing & packaging"
+},
+"seg2": "5.2, 5.3, 2.3, 6.6",
+"share": 13,
+"choke": {
+"cs": "Hlavní asijský OSAT uzel",
+"en": "Main Asian OSAT hub"
+},
+"actors": "Intel Penang (Pelican) · ASE Group · TF AMD · Amkor · Lam Research Penang · Inari Amertron",
+"actorsEn": "Intel Penang (Pelican) · ASE Group · TF AMD · Amkor · Lam Research Penang · Inari Amertron",
+"inputs": {
+"cs": [
+"Zpracované wafery",
+"ABF substráty (Kulim/Vídeň)",
+"Pouzdřicí stroje (Besi)"
+],
+"en": [
+"Processed wafers",
+"ABF substrates (Kulim/Vienna)",
+"Bonding tools (Besi)"
+]
+},
+"outputs": {
+"cs": [
+"Zapouzdřené CPU/GPU",
+"Otestované chiplety & RF moduly"
+],
+"en": [
+"Packaged CPUs/GPUs",
+"Tested chiplets & RF modules"
+]
+},
+"lead": 8,
+"util": 89,
+"lat": 5.41,
+"lon": 100.33,
+"equip": {
+"cs": "Automatizované linky pokročilého pouzdření, testovací handlery a optická kontrola pouzder",
+"en": "Automated advanced packaging lines, test handlers, and optical package inspection"
+},
+"desc": {
+"cs": "Vlajkový klastr Bayan Lepas („Silicon Valley Východu“) specializovaný na pokročilé pouzdření (EMIB/Foveros), montáž zařízení Lam Research a finální elektrické/tepelné testování čipů pro globální OEM.",
+"en": "Flagship Bayan Lepas cluster (\"Silicon Valley of the East\") specializing in advanced packaging (EMIB/Foveros), Lam Research equipment assembly, and final electrical/thermal chip testing for global OEMs."
+}
+}
+],
+"arcs": [
+{
+"id": "arc-villach-kulim",
+"from": "villach",
+"to": "kulim",
+"cargo": {
+"cs": "Transfer 200mm SiC/GaN procesu & Virtual Fab pro Infineon Kulim 3",
+"en": "200mm SiC/GaN process & Virtual Fab transfer for Infineon Kulim 3"
+},
+"phase": "foundry",
+"days": 4.0,
+"crit": "kritická"
+},
+{
+"id": "arc-vienna-kulim",
+"from": "vienna",
+"to": "kulim",
+"cargo": {
+"cs": "Technologie špičkových ABF IC substrátů AT&S pro AI procesory & servery",
+"en": "AT&S high-end ABF IC substrate technology for AI processors & servers"
+},
+"phase": "materials",
+"days": 6.0,
+"crit": "kritická"
+},
+{
+"id": "arc-kulim-penang",
+"from": "kulim",
+"to": "penang",
+"cargo": {
+"cs": "ABF IC substráty AT&S & 200mm wafery pro pokročilé OSAT pouzdření",
+"en": "AT&S ABF IC substrates & 200mm wafers for advanced OSAT packaging"
+},
+"phase": "materials",
+"days": 1.0,
+"crit": "kritická"
+},
+{
+"id": "arc-kulim-melaka",
+"from": "kulim",
+"to": "melaka",
+"cargo": {
+"cs": "200mm SiC & výkonové wafery Infineon z Kulimu do back-end OSAT v Melace",
+"en": "Infineon 200mm SiC & power wafers from Kulim to Melaka back-end OSAT"
+},
+"phase": "foundry",
+"days": 2.0,
+"crit": "kritická"
+},
+{
+"id": "arc-dresden-melaka",
+"from": "dresden",
+"to": "melaka",
+"cargo": {
+"cs": "300mm Smart Power & automobilové MCU wafery Infineon k montáži & testu",
+"en": "Infineon 300mm Smart Power & automotive MCU wafers for assembly & test"
+},
+"phase": "foundry",
+"days": 5.0,
+"crit": "kritická"
+},
+{
+"id": "arc-roznov-seremban",
+"from": "roznov",
+"to": "seremban",
+"cargo": {
+"cs": "České SiC & výkonové wafery onsemi do automobilového OSAT v Serembanu",
+"en": "Czech onsemi SiC & power wafers to Seremban automotive OSAT"
+},
+"phase": "materials",
+"days": 6.0,
+"crit": "kritická"
+},
+{
+"id": "arc-manchester-seremban",
+"from": "manchester",
+"to": "seremban",
+"cargo": {
+"cs": "Automobilové MOSFET wafery Nexperia do OSAT v Serembanu mimo Čínu",
+"en": "Nexperia automotive MOSFET wafers to non-China Seremban OSAT"
+},
+"phase": "foundry",
+"days": 6.0,
+"crit": "kritická"
+},
+{
+"id": "arc-seremban-munich",
+"from": "seremban",
+"to": "munich",
+"cargo": {
+"cs": "AEC-Q101 otestované diskrétní MOSFETy & SiC moduly (Nexperia, onsemi) pro evropské Tier-1",
+"en": "AEC-Q101 tested discrete MOSFETs & SiC modules (Nexperia, onsemi) for EU Tier-1s"
+},
+"phase": "osat",
+"days": 8.0,
+"crit": "kritická"
+},
+{
+"id": "arc-melaka-wolfsburg",
+"from": "melaka",
+"to": "wolfsburg",
+"cargo": {
+"cs": "Zapouzdřené automobilové SiC měniče & MCU (Infineon, STMicro) pro evropské OEM",
+"en": "Packaged automotive SiC inverters & MCUs (Infineon, STMicro) for EU OEMs"
+},
+"phase": "osat",
+"days": 9.0,
+"crit": "kritická"
+},
+{
+"id": "arc-kuala-lumpur-munich",
+"from": "kuala-lumpur",
+"to": "munich",
+"cargo": {
+"cs": "Otestované automobilové radary/MCU (NXP) & analogové IC (TI) pro evropskou distribuci",
+"en": "Tested automotive radar/MCU (NXP) & analog ICs (TI) for EU distribution"
+},
+"phase": "osat",
+"days": 7.0,
+"crit": "vysoká"
+},
+{
+"id": "arc-haag-zurich-veldhoven",
+"from": "haag-zurich",
+"to": "veldhoven",
+"cargo": {
+"cs": "UHV vakuové ventily VAT Group (~75 % světového podílu) pro EUV skenery ASML",
+"en": "VAT Group UHV vacuum valves (~75% world share) for ASML EUV scanners"
+},
+"phase": "equipment",
+"days": 2.0,
+"crit": "kritická"
+},
+{
+"id": "arc-haag-zurich-fremont",
+"from": "haag-zurich",
+"to": "fremont",
+"cargo": {
+"cs": "Švýcarské UHV ventily VAT, RF přizpůsobovací členy Comet & senzory pro stroje Applied/Lam",
+"en": "Swiss VAT UHV valves, Comet RF matchboxes & sensors for Applied/Lam tools"
+},
+"phase": "equipment",
+"days": 4.0,
+"crit": "kritická"
+},
+{
+"id": "arc-san-diego-veldhoven",
+"from": "san-diego",
+"to": "veldhoven",
+"cargo": {
+"cs": "100 % světových 13,5nm EUV plazmových světelných zdrojů Cymer pro skenery ASML",
+"en": "100% of global 13.5nm Cymer EUV plasma light sources for ASML scanners"
+},
+"phase": "equipment",
+"days": 4.0,
+"crit": "kritická"
+},
+{
+"id": "arc-san-diego-tainan-kaohsiung",
+"from": "san-diego",
+"to": "tainan-kaohsiung",
+"cargo": {
+"cs": "Tape-outy 3nm/4nm SoC Snapdragon & 5G modemů Qualcomm do TSMC Fab 18",
+"en": "Qualcomm 3nm/4nm Snapdragon SoC & 5G modem tape-outs to TSMC Fab 18"
+},
+"phase": "design",
+"days": 1.0,
+"crit": "kritická"
+},
+{
+"id": "arc-spruce-pine-tokyo",
+"from": "spruce-pine",
+"to": "tokyo",
+"cargo": {
+"cs": "Ultračistý křemen HPQ (85 % světového podílu) pro 300mm kelímky Shin-Etsu & SUMCO",
+"en": "Ultra-high-purity HPQ quartz (85% world share) for Shin-Etsu & SUMCO 300mm crucibles"
+},
+"phase": "materials",
+"days": 18.0,
+"crit": "kritická"
+},
+{
+"id": "arc-spruce-pine-dresden",
+"from": "spruce-pine",
+"to": "dresden",
+"cargo": {
+"cs": "Křemenný písek HPQ pro evropské tažení 300mm monokrystalických křemíkových ingotů",
+"en": "HPQ quartz sand for European 300mm monocrystalline silicon ingot pulling"
+},
+"phase": "materials",
+"days": 14.0,
+"crit": "kritická"
+},
+{
+"id": "arc-kristiansand-tokyo",
+"from": "kristiansand",
+"to": "tokyo",
+"cargo": {
+"cs": "Norský nízkouhlíkový čistý křemík & křemen Elkem pro elektronický polykřemík",
+"en": "Norwegian low-carbon Elkem pure silicon & quartz for electronic polysilicon"
+},
+"phase": "materials",
+"days": 22.0,
+"crit": "vysoká"
+},
+{
+"id": "arc-kristiansand-darmstadt",
+"from": "kristiansand",
+"to": "darmstadt",
+"cargo": {
+"cs": "Severská surovina čistého křemíku pro evropské chemické a waferové řetězce",
+"en": "Nordic pure silicon feedstock for European chemical and wafer chains"
+},
+"phase": "materials",
+"days": 5.0,
+"crit": "vysoká"
+},
+{
+"id": "arc-nanning-kunming-roznov",
+"from": "nanning-kunming",
+"to": "roznov",
+"cargo": {
+"cs": "Rafinované gallium, germanium & speciální prekurzory pro WBG a RF wafery",
+"en": "Refined Gallium, Germanium & specialty precursors for WBG and RF wafers"
+},
+"phase": "materials",
+"days": 19.0,
+"crit": "kritická"
+},
+{
+"id": "arc-nanning-kunming-tokyo",
+"from": "nanning-kunming",
+"to": "tokyo",
+"cargo": {
+"cs": "Rafinované Ga/Ge a vzácné zeminy pro japonské GaN/GaAs wafery & lasery",
+"en": "Refined Ga/Ge and rare earths for Japanese GaN/GaAs wafers & lasers"
+},
+"phase": "materials",
+"days": 10.0,
+"crit": "kritická"
+},
+{
+"id": "arc-perth-tokyo",
+"from": "perth",
+"to": "tokyo",
+"cargo": {
+"cs": "Oxidy vzácných zemin mimo Čínu (cer pro CMP suspenze, NdPr magnety) ze Západní Austrálie",
+"en": "Non-China rare earth oxides (cerium for CMP slurries, NdPr magnets) from WA"
+},
+"phase": "materials",
+"days": 14.0,
+"crit": "vysoká"
+},
+{
+"id": "arc-perth-kulim",
+"from": "perth",
+"to": "kulim",
+"cargo": {
+"cs": "Australské vzácné zeminy & vysoce čistý křemen do malajsijského řetězce",
+"en": "Australian rare-earth & high-purity silica feedstock into Malaysia chain"
+},
+"phase": "materials",
+"days": 11.0,
+"crit": "vysoká"
+},
+{
+"id": "arc-nagoya-gifu-hsinchu",
+"from": "nagoya-gifu",
+"to": "hsinchu",
+"cargo": {
+"cs": "Velkoformátové ABF IC substráty (Ibiden, Shinko, Ajinomoto) pro TSMC CoWoS AI GPU",
+"en": "Large-body ABF IC substrates (Ibiden, Shinko, Ajinomoto) for TSMC CoWoS AI GPUs"
+},
+"phase": "materials",
+"days": 3.0,
+"crit": "kritická"
+},
+{
+"id": "arc-nagoya-gifu-tainan-kaohsiung",
+"from": "nagoya-gifu",
+"to": "tainan-kaohsiung",
+"cargo": {
+"cs": "Vícevrstvé ABF substráty pro ASE Kao-siung & 3nm AI/HPC pouzdra",
+"en": "Multi-layer ABF substrates for ASE Kaohsiung & 3nm AI/HPC packages"
+},
+"phase": "materials",
+"days": 3.0,
+"crit": "kritická"
+},
+{
+"id": "arc-veldhoven-tainan-kaohsiung",
+"from": "veldhoven",
+"to": "tainan-kaohsiung",
+"cargo": {
+"cs": "EUV skenery ASML pro GigaFaby TSMC Fab 18 (3nm) & Fab 22 (2nm)",
+"en": "ASML EUV scanners for TSMC Fab 18 (3nm) & Fab 22 (2nm) GigaFabs"
+},
+"phase": "equipment",
+"days": 5.0,
+"crit": "kritická"
+},
+{
+"id": "arc-veldhoven-hillsboro-portland",
+"from": "veldhoven",
+"to": "hillsboro-portland",
+"cargo": {
+"cs": "První komerční High-NA 0,55 NA EUV skenery pro Intel D1X (18A / 14A)",
+"en": "First commercial High-NA 0.55 NA EUV scanners for Intel D1X (18A / 14A)"
+},
+"phase": "equipment",
+"days": 5.0,
+"crit": "kritická"
+},
+{
+"id": "arc-veldhoven-albany-malta",
+"from": "veldhoven",
+"to": "albany-malta",
+"cargo": {
+"cs": "Výzkumný High-NA EUV skener pro americké centrum NY CREATES / NSTC",
+"en": "Research High-NA EUV scanner for US NY CREATES / NSTC center"
+},
+"phase": "equipment",
+"days": 5.0,
+"crit": "vysoká"
+},
+{
+"id": "arc-veldhoven-hiroshima-yokkaichi",
+"from": "veldhoven",
+"to": "hiroshima-yokkaichi",
+"cargo": {
+"cs": "EUV skenery ASML pro Micron Fab 15 Hirošima (1-gamma DRAM & HBM4)",
+"en": "ASML EUV scanners for Micron Fab 15 Hiroshima (1-gamma DRAM & HBM4)"
+},
+"phase": "equipment",
+"days": 5.0,
+"crit": "kritická"
+},
+{
+"id": "arc-hiroshima-yokkaichi-tainan-kaohsiung",
+"from": "hiroshima-yokkaichi",
+"to": "tainan-kaohsiung",
+"cargo": {
+"cs": "Japonské EUV DRAM/HBM3E čipy Micron & NAND Kioxia pro AI/mobilní integraci",
+"en": "Japanese Micron EUV DRAM/HBM3E dies & Kioxia NAND for AI/mobile integration"
+},
+"phase": "foundry",
+"days": 4.0,
+"crit": "kritická"
+},
+{
+"id": "arc-hillsboro-portland-phoenix",
+"from": "hillsboro-portland",
+"to": "phoenix",
+"cargo": {
+"cs": "Transfer receptu procesu Intel 18A (RibbonFET/PowerVia) do objemových fabů v Arizoně",
+"en": "Intel 18A (RibbonFET/PowerVia) process recipe transfer to Arizona volume fabs"
+},
+"phase": "foundry",
+"days": 2.0,
+"crit": "kritická"
+},
+{
+"id": "arc-albany-malta-detroit",
+"from": "albany-malta",
+"to": "detroit",
+"cargo": {
+"cs": "12nm automobilové IC GlobalFoundries Fab 8 & 200mm SiC Wolfspeed pro americké OEM",
+"en": "GlobalFoundries Fab 8 12nm automotive ICs & Wolfspeed 200mm SiC for US OEMs"
+},
+"phase": "foundry",
+"days": 2.0,
+"crit": "kritická"
+},
+{
+"id": "arc-albany-malta-bromont-ottawa",
+"from": "albany-malta",
+"to": "bromont-ottawa",
+"cargo": {
+"cs": "Severoamerické 300mm wafery pro flip-chip pouzdření & test v IBM Bromont",
+"en": "North American 300mm wafers for flip-chip packaging & test at IBM Bromont"
+},
+"phase": "foundry",
+"days": 1.0,
+"crit": "vysoká"
+},
+{
+"id": "arc-bromont-ottawa-ashburn",
+"from": "bromont-ottawa",
+"to": "ashburn",
+"cargo": {
+"cs": "Severoamerické zapouzdřené serverové moduly & optické transceivery pro AI cloudy",
+"en": "North American packaged server modules & optical transceivers for AI clouds"
+},
+"phase": "osat",
+"days": 2.0,
+"crit": "vysoká"
+},
+{
+"id": "arc-tainan-kaohsiung-guadalajara",
+"from": "tainan-kaohsiung",
+"to": "guadalajara",
+"cargo": {
+"cs": "3nm AI GPU & moduly ASE pro montáž racků GB200 ve Foxconn Guadalajara",
+"en": "3nm AI GPUs & ASE modules for Foxconn Guadalajara GB200 rack assembly"
+},
+"phase": "osat",
+"days": 6.0,
+"crit": "kritická"
+},
+{
+"id": "arc-guadalajara-ashburn",
+"from": "guadalajara",
+"to": "ashburn",
+"cargo": {
+"cs": "Kapalinou chlazené AI racky NVIDIA GB200 NVL72 na klíč do datacenter US-East",
+"en": "Turnkey liquid-cooled NVIDIA GB200 NVL72 AI racks to US-East data centers"
+},
+"phase": "osat",
+"days": 3.0,
+"crit": "kritická"
+},
+{
+"id": "arc-phoenix-san-jose-cr",
+"from": "phoenix",
+"to": "san-jose-cr",
+"cargo": {
+"cs": "Wafery serverových CPU Intel z Arizony do OSAT v Kostarice na západní polokouli",
+"en": "Intel server CPU wafers from Arizona to Costa Rica Western-hemisphere OSAT"
+},
+"phase": "foundry",
+"days": 4.0,
+"crit": "vysoká"
+},
+{
+"id": "arc-san-jose-cr-austin",
+"from": "san-jose-cr",
+"to": "austin",
+"cargo": {
+"cs": "Otestované serverové procesory Intel Xeon pro americké cloudy a podnikové OEM",
+"en": "Tested Intel Xeon server processors for US clouds and enterprise OEMs"
+},
+"phase": "osat",
+"days": 3.0,
+"crit": "vysoká"
+},
+{
+"id": "arc-haifa-tel-aviv-silicon-valley",
+"from": "haifa-tel-aviv",
+"to": "silicon-valley",
+"cargo": {
+"cs": "Architektury NVIDIA Mellanox InfiniBand / NVLink & ADAS IP Mobileye",
+"en": "NVIDIA Mellanox InfiniBand / NVLink architectures & Mobileye ADAS IP"
+},
+"phase": "design",
+"days": 2.0,
+"crit": "kritická"
+},
+{
+"id": "arc-haifa-tel-aviv-ashburn",
+"from": "haifa-tel-aviv",
+"to": "ashburn",
+"cargo": {
+"cs": "Vysokorychlostní switchové ASIC Quantum InfiniBand & Spectrum-X pro AI superclustery",
+"en": "Quantum InfiniBand & Spectrum-X high-speed switch ASICs for AI superclusters"
+},
+"phase": "design",
+"days": 3.0,
+"crit": "kritická"
+},
+{
+"id": "arc-bengaluru-silicon-valley",
+"from": "bengaluru",
+"to": "silicon-valley",
+"cargo": {
+"cs": "Globální RTL návrh, fyzická verifikace & inženýrství AI SoC (~20 % světového podílu)",
+"en": "Global RTL design, physical verification & AI SoC engineering (~20% world share)"
+},
+"phase": "design",
+"days": 1.0,
+"crit": "kritická"
+},
+{
+"id": "arc-bengaluru-dholera-sanand",
+"from": "bengaluru",
+"to": "dholera-sanand",
+"cargo": {
+"cs": "Indické VLSI návrhové & testovací inženýrství pro náběh fabu a ATMP v Gudžarátu",
+"en": "Indian VLSI design & test engineering feeding Gujarat fab and ATMP ramp"
+},
+"phase": "design",
+"days": 2.0,
+"crit": "vysoká"
+},
+{
+"id": "arc-boise-dholera-sanand",
+"from": "boise",
+"to": "dholera-sanand",
+"cargo": {
+"cs": "Wafery DRAM/NAND Micron & technologický transfer do ATMP závodu Sanand v Gudžarátu",
+"en": "Micron DRAM/NAND wafers & tech transfer to Sanand Gujarat ATMP site"
+},
+"phase": "foundry",
+"days": 6.0,
+"crit": "vysoká"
+},
+{
+"id": "arc-hsinchu-hcmc-hanoi",
+"from": "hsinchu",
+"to": "hcmc-hanoi",
+"cargo": {
+"cs": "Wafery & chiplety do megazávodů Intel Products Vietnam a Amkor Bac Ninh",
+"en": "Wafers & chiplets to Intel Products Vietnam and Amkor Bac Ninh megasites"
+},
+"phase": "foundry",
+"days": 4.0,
+"crit": "kritická"
+},
+{
+"id": "arc-hcmc-hanoi-austin",
+"from": "hcmc-hanoi",
+"to": "austin",
+"cargo": {
+"cs": "Otestované klientské CPU Intel & pokročilé SiP moduly z vietnamských mega-OSAT",
+"en": "Tested Intel client CPUs & advanced SiP modules from Vietnam mega-OSATs"
+},
+"phase": "osat",
+"days": 7.0,
+"crit": "kritická"
+},
+{
+"id": "arc-dresden-manila-cebu",
+"from": "dresden",
+"to": "manila-cebu",
+"cargo": {
+"cs": "Evropské automobilové & analogové wafery do velkoobjemových filipínských OSAT",
+"en": "European automotive & analog wafers to high-volume Philippine OSAT sites"
+},
+"phase": "foundry",
+"days": 6.0,
+"crit": "kritická"
+},
+{
+"id": "arc-manila-cebu-detroit",
+"from": "manila-cebu",
+"to": "detroit",
+"cargo": {
+"cs": "Zapouzdřené analogové, výkonové & AEC-Q101 čipy (ADI, TI, ST, Nexperia) pro americké Tier-1",
+"en": "Packaged analog, power & AEC-Q101 chips (ADI, TI, ST, Nexperia) for US Tier-1s"
+},
+"phase": "osat",
+"days": 9.0,
+"crit": "kritická"
+},
+{
+"id": "arc-villach-ayutthaya-bangkok",
+"from": "villach",
+"to": "ayutthaya-bangkok",
+"cargo": {
+"cs": "Výkonové MOSFET/IGBT čipy Infineon do thajského back-end závodu výkonových modulů",
+"en": "Infineon power MOSFET/IGBT dies to Thailand power-module back-end plant"
+},
+"phase": "foundry",
+"days": 6.0,
+"crit": "vysoká"
+},
+{
+"id": "arc-ayutthaya-bangkok-munich",
+"from": "ayutthaya-bangkok",
+"to": "munich",
+"cargo": {
+"cs": "Zapouzdřené EV/průmyslové výkonové moduly & analogové IC pro evropskou distribuci",
+"en": "Packaged EV/industrial power modules & analog ICs for European distribution"
+},
+"phase": "osat",
+"days": 10.0,
+"crit": "vysoká"
+},
+{
+"id": "arc-shanghai-chengdu-chongqing",
+"from": "shanghai",
+"to": "chengdu-chongqing",
+"cargo": {
+"cs": "Toky waferů & sečuánský polykřemík do OSAT koridoru západní Číny",
+"en": "Wafer flows & Sichuan polysilicon into Western China OSAT corridor"
+},
+"phase": "foundry",
+"days": 3.0,
+"crit": "vysoká"
+},
+{
+"id": "arc-chengdu-chongqing-dongguan",
+"from": "chengdu-chongqing",
+"to": "dongguan",
+"cargo": {
+"cs": "Zapouzdřené klientské CPU, analogové IC & NAND do jihočínského montážního uzlu",
+"en": "Packaged client CPUs, analog ICs & NAND into Southern China assembly hub"
+},
+"phase": "osat",
+"days": 3.0,
+"crit": "vysoká"
+},
+{
+"id": "arc-crolles-kirkop",
+"from": "crolles",
+"to": "kirkop",
+"cargo": {
+"cs": "FD-SOI automobilové MCU & MEMS wafery STMicroelectronics do OSAT na Maltě (EU)",
+"en": "STMicroelectronics FD-SOI automotive MCU & MEMS wafers to Malta EU OSAT"
+},
+"phase": "foundry",
+"days": 2.0,
+"crit": "kritická"
+},
+{
+"id": "arc-kirkop-paris",
+"from": "kirkop",
+"to": "paris",
+"cargo": {
+"cs": "V EU zapouzdřené automobilové MCU & MEMS senzory pro Valeo a Stellantis",
+"en": "EU-packaged automotive MCUs & MEMS sensors for Valeo and Stellantis"
+},
+"phase": "osat",
+"days": 3.0,
+"crit": "kritická"
+},
+{
+"id": "arc-dresden-porto",
+"from": "dresden",
+"to": "porto",
+"cargo": {
+"cs": "300mm automobilové radarové & RF wafery pro EU FOWLP pouzdření v Amkor Portugalsko",
+"en": "300mm automotive radar & RF wafers for EU FOWLP packaging at Amkor Portugal"
+},
+"phase": "foundry",
+"days": 3.0,
+"crit": "kritická"
+},
+{
+"id": "arc-porto-wolfsburg",
+"from": "porto",
+"to": "wolfsburg",
+"cargo": {
+"cs": "V EU zapouzdřené FOWLP 77GHz radarové & ADAS IC pro německé automobilové OEM",
+"en": "EU-packaged FOWLP 77 GHz radar & ADAS ICs for German automotive OEMs"
+},
+"phase": "osat",
+"days": 3.0,
+"crit": "kritická"
+},
+{
+"id": "arc-barcelona-valencia-leuven-imec",
+"from": "barcelona-valencia",
+"to": "leuven-imec",
+"cargo": {
+"cs": "Evropské RISC-V HPC návrhy & křemíkové fotonické PIC PIXEurope pro pilotní linky EU",
+"en": "European RISC-V HPC designs & PIXEurope silicon photonics PICs for EU pilot lines"
+},
+"phase": "design",
+"days": 2.0,
+"crit": "vysoká"
+},
+{
+"id": "arc-singapore-penang",
+"from": "singapore",
+"to": "penang",
+"cargo": {
+"cs": "300mm wafery Siltronic & wafery GlobalFoundries/UMC Singapur do malajsijských OSAT",
+"en": "Siltronic 300mm wafers & GlobalFoundries/UMC Singapore wafers to Malaysia OSATs"
+},
+"phase": "foundry",
+"days": 2.0,
+"crit": "kritická"
+},
+{
+"id": "arc-singapore-munich",
+"from": "singapore",
+"to": "munich",
+"cargo": {
+"cs": "Automobilové & RF wafery/IC ze singapurského APAC uzlu do evropské Tier-1 distribuce",
+"en": "Automotive & RF wafers/ICs from Singapore APAC hub to European Tier-1 distribution"
+},
+"phase": "foundry",
+"days": 8.0,
+"crit": "vysoká"
+}
+],
+"scenarios": [
+{
+"id": "malaysia-outage",
+"short": {
+"cs": "Výpadek Malajsie",
+"en": "Malaysia outage"
+},
+"name": {
+"cs": "Výpadek malajsijského koridoru: Melaka & Muar, Seremban, Kuala Lumpur & Kulim",
+"en": "Malaysia corridor outage: Melaka & Muar, Seremban, Kuala Lumpur & Kulim"
+},
+"severity": {
+"cs": "Kritický výpadek OSAT, SiC & ABF",
+"en": "Critical OSAT, SiC & ABF disruption"
+},
+"lead": 35.0,
+"cap": 57.0,
+"disrupted": [
+"Kulim",
+"Kuala Lumpur",
+"Seremban",
+"Melaka"
+],
+"strained": [
+"Penang",
+"Mnichov",
+"Wolfsburg",
+"Budapešť",
+"Paříž"
+],
+"disruptedEn": [
+"Kulim",
+"Kuala Lumpur",
+"Seremban",
+"Melaka"
+],
+"strainedEn": [
+"Penang",
+"Munich",
+"Wolfsburg",
+"Budapest",
+"Paris"
+],
+"desc": {
+"cs": "Současný výpadek polovodičového koridoru poloostrovní Malajsie – Melaka & Muar (Infineon, STMicro), Seremban (Nexperia, onsemi), Kuala Lumpur & Klang Valley (NXP, TI) a Kulim (Infineon 200mm SiC, ABF substráty AT&S) – zastaví back-end pouzdření evropských waferů z Drážďan, Villachu a Rožnova a odřízne ABF substráty a SiC výkonový křemík pro evropský automotive a AI servery (CNSC 5.1, 5.3, 4.4, 3.1, 6.1).",
+"en": "A simultaneous disruption across Peninsular Malaysia’s semiconductor corridor – Melaka & Muar (Infineon, STMicro), Seremban (Nexperia, onsemi), Kuala Lumpur & Klang Valley (NXP, TI) and Kulim (Infineon 200 mm SiC, AT&S ABF substrates) – halts back-end packaging for European wafers from Dresden, Villach and Rožnov while cutting off ABF substrates and SiC power silicon for EU automotive and AI servers (CNSC 5.1, 5.3, 4.4, 3.1, 6.1)."
+},
+"insight": {
+"cs": "Evropa vyrábí špičkové automobilové a výkonové wafery v Drážďanech, Villachu, Katánii a Rožnově, ale u finálního pouzdření a testu (Melaka, Seremban, KL) a 200mm SiC/ABF kapacity (Kulim) silně závisí na Malajsii. Zastavení koridoru zastaví evropské automobilky během 2–4 týdnů.",
+"en": "Europe fabricates world-class automotive and power wafers in Dresden, Villach, Catania and Rožnov, yet relies heavily on Malaysia for final packaging and test (Melaka, Seremban, KL) and 200 mm SiC/ABF capacity (Kulim). A corridor halt stalls EU automakers within 2–4 weeks."
+}
+}
+]
+}

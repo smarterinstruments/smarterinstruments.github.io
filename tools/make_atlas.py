@@ -1,4 +1,5 @@
-# Silicon Atlas critical nodes → data/atlas.json (nodes, arcs, scenarios). Source: data/atlas_src.xlsx (CNSC workbook, Silicon Atlas export)
+# Silicon Atlas critical nodes → data/atlas.json (nodes, arcs, scenarios). Sources: data/atlas_src.xlsx (CNSC workbook, Silicon Atlas export of 29 Nov 2026, 43 nodes)
+# + data/atlas_live_2026-12-07.json (live Atlas of 7 Dec 2026: 28 more nodes, 57 more routes, Malaysia scenario) + data/atlas_cand_src.json (candidates from the GR datasets)
 import json, openpyxl, pathlib, re
 HERE = pathlib.Path(__file__).parent
 wb = openpyxl.load_workbook(HERE / 'data/atlas_src.xlsx', data_only=True)
@@ -53,19 +54,21 @@ for a in arcs: a['st'] = 'atlas'
 for z in scen: z['st'] = 'atlas'
 N_ATLAS = (len(nodes), len(arcs), len(scen))
 
-# ---- 1. CNSC extension (Malaysia, 5 Dec 2026): data/atlas_ext_my.json – same record format as atlas.json; "penang" replaces the Atlas node,
-#         the other five are new; lead / util / days are model parameters to be set by the Atlas owner (file note) --------------------------------
-EXT = json.loads((HERE / 'data/atlas_ext_my.json').read_text(encoding='utf-8'))
-for n in EXT['nodes']:
-    n['st'] = 'cnsc'; n.setdefault('cityEn', city_en(n['city'])); n.setdefault('actorsEn', city_en(n['actors']))
-    nodes = [x for x in nodes if x['id'] != n['id']] + [n]
+# ---- 1. Live Silicon Atlas, 7 Dec 2026 (71 nodes · 119 routes · 12 scenarios): data/atlas_live_2026-12-07.json from tools/make_atlas_live.py –
+#         the 28 nodes added since the workbook (+ Penang updated), the 57 new routes and the Malaysia scenario; all status "atlas" (the Atlas owner
+#         adopted the CNSC Malaysia extension of 5 Dec 2026 and the candidates Bengaluru, Sanand, HCMC, Tel Aviv, Malta, Porto) ---------------------------
+LIVE = json.loads((HERE / 'data/atlas_live_2026-12-07.json').read_text(encoding='utf-8'))
+for n in LIVE['nodes']:
+    n['st'] = 'atlas'; nodes = [x for x in nodes if x['id'] != n['id']] + [n]
 _pairs = {(a['from'], a['to']) for a in arcs}
-for a in EXT['arcs']:
-    if (a['from'], a['to']) in _pairs: continue
-    a['st'] = 'cnsc'; arcs.append(a); _pairs.add((a['from'], a['to']))
-for z in EXT['scenarios']:
-    z['st'] = 'cnsc'; z.setdefault('disruptedEn', [city_en(x) for x in z['disrupted']]); z.setdefault('strainedEn', [city_en(x) for x in z['strained']]); scen.append(z)
-N_EXT = (len(EXT['nodes']), len(EXT['arcs']), len(EXT['scenarios']))
+for a in LIVE['arcs']:
+    assert (a['from'], a['to']) not in _pairs, a['id']
+    a['st'] = 'atlas'; arcs.append(a); _pairs.add((a['from'], a['to']))
+for z in LIVE['scenarios']:
+    z['st'] = 'atlas'; scen.append(z)
+N_LIVE = (len(LIVE['nodes']), len(LIVE['arcs']), len(LIVE['scenarios']))
+# status "cnsc" (CNSC extension prepared for import into the Atlas) stays in the data model for the next extension round; no node carries it at present
+CAND_COVERED = {'in-bengaluru': 'bengaluru', 'in-sanand': 'dholera-sanand', 'vn-ho-ci-minovo-mesto': 'hcmc-hanoi', 'il-tel-aviv': 'haifa-tel-aviv', 'mt-malta': 'kirkop', 'pt-maia': 'porto'}   # candidates of 6 Dec now covered by a live node
 
 # ---- 2. Candidate nodes and routes derived from the GR datasets (tools/make_atlas_candidates.py, 6 Dec 2026): data/atlas_cand_src.json –
 #         rows in the atlas_src.xlsx column order; no share / lead / utilisation (not estimated), coordinates = city ----------------------------------
@@ -91,7 +94,7 @@ ids = {n['id'] for n in nodes}
 cand_nodes = []
 for r in CAND['nodes']:
     fx = CAND_FIX.get(S(r[0]), {}); country = fx.get('country', S(r[4])); region = fx.get('region', S(r[5]))
-    if S(r[0]) in ids: continue   # a city that became a confirmed node since the candidate run is not listed twice
+    if S(r[0]) in ids or S(r[0]) in CAND_COVERED: continue   # a city that became a confirmed node since the candidate run is not listed twice
     ch = S(r[14]).replace(' ()', '')
     cand_nodes.append({'id': S(r[0]), 'n': {'cs': S(r[1]), 'en': city_en(S(r[2]))}, 'city': S(r[3]), 'country': country, 'a2': A2.get(country, '??'), 'region': {'cs': region, 'en': REG_EN.get(region, region)}, 'eu': region in EU_REG,
         'cat': {'cs': S(r[6]), 'en': cat_en(S(r[6]))}, 'chipsact': {'cs': '—', 'en': '—'}, 'invest': {'cs': '—', 'en': '—'}, 'phase': S(r[9]), 'seg': S(r[10]), 'sector': {'cs': S(r[11]), 'en': SEC_EN.get(S(r[11]), S(r[11]))}, 'seg2': S(r[12]),
@@ -102,20 +105,24 @@ nodes += cand_nodes
 ids = {n['id'] for n in nodes}
 cand_arcs = []
 for r in CAND['arcs']:
-    if (S(r[1]), S(r[6])) in _pairs or S(r[1]) not in ids or S(r[6]) not in ids: continue
-    cand_arcs.append({'id': S(r[0]), 'from': S(r[1]), 'to': S(r[6]), 'cargo': {'cs': S(r[11]), 'en': S(r[12])}, 'phase': S(r[13]), 'days': None, 'crit': 'kandidát', 'note': {'cs': S(r[15]), 'en': crit_en(S(r[15]))}, 'st': 'cand'})
-    _pairs.add((S(r[1]), S(r[6])))
+    f, t = CAND_COVERED.get(S(r[1]), S(r[1])), CAND_COVERED.get(S(r[6]), S(r[6]))   # candidate routes of an adopted city attach to its live node
+    if f == t or (f, t) in _pairs or f not in ids or t not in ids: continue
+    cand_arcs.append({'id': f'cand-{f}-{t}', 'from': f, 'to': t, 'cargo': {'cs': S(r[11]), 'en': S(r[12])}, 'phase': S(r[13]), 'days': None, 'crit': 'kandidát', 'note': {'cs': S(r[15]), 'en': crit_en(S(r[15]))}, 'st': 'cand'})
+    _pairs.add((f, t))
 arcs += cand_arcs
-# candidate-route counts per node (confirmed inN / outN stay the Atlas figures)
+# route counts and lists per node from the merged route list (confirmed routes; candidate routes counted separately)
+_byid = {n['id']: n for n in nodes}
 for n in nodes:
+    _in = [a for a in arcs if a['st'] != 'cand' and a['to'] == n['id']]; _out = [a for a in arcs if a['st'] != 'cand' and a['from'] == n['id']]
+    n['inN'] = len(_in); n['outN'] = len(_out)
+    n['inList'] = [f"{_byid[a['from']]['city']} ({a['cargo']['cs']})" for a in _in]; n['outList'] = [f"{_byid[a['to']]['city']} ({a['cargo']['cs']})" for a in _out]
     n['inC'] = sum(1 for a in arcs if a['st'] == 'cand' and a['to'] == n['id']); n['outC'] = sum(1 for a in arcs if a['st'] == 'cand' and a['from'] == n['id'])
-    if n['st'] != 'atlas': n['inN'] = sum(1 for a in arcs if a['st'] != 'cand' and a['to'] == n['id']); n['outN'] = sum(1 for a in arcs if a['st'] != 'cand' and a['from'] == n['id'])   # extension / candidates: counts from the route list itself
 bad = [a['id'] for a in arcs if a['from'] not in ids or a['to'] not in ids]
 assert not bad, bad
 assert not [n['id'] for n in nodes if n['lat'] is None or n['lon'] is None], 'node without coordinates'
 cnt = {s: sum(1 for n in nodes if n['st'] == s) for s in ('atlas', 'cnsc', 'cand')}
-out = {'read': '2026-11-29', 'src': 'Silicon Atlas (CNSC) – critical nodes & routes workbook, 29 Nov 2026', 'url': 'https://silicon-atlas.ai.studio/',
-       'ext': {'read': EXT.get('read'), 'src': EXT.get('src'), 'note': EXT.get('note'), 'n': N_EXT}, 'cand': {'read': CAND.get('read'), 'src': 'CNSC – candidate nodes and routes derived from the GR country datasets (tools/make_atlas_candidates.py)', 'n': (len(cand_nodes), len(cand_arcs))},
+out = {'read': LIVE['read'], 'src': LIVE['src'], 'url': 'https://silicon-atlas.ai.studio/', 'workbook': {'read': '2026-11-29', 'src': 'Silicon Atlas (CNSC) – critical nodes & routes workbook, 29 Nov 2026', 'n': N_ATLAS},
+       'live': {'read': LIVE['read'], 'src': LIVE['src'], 'note': LIVE.get('note'), 'n': N_LIVE}, 'cand': {'read': CAND.get('read'), 'src': 'CNSC – candidate nodes and routes derived from the GR country datasets (tools/make_atlas_candidates.py)', 'n': (len(cand_nodes), len(cand_arcs))},
        'counts': cnt, 'nodes': nodes, 'arcs': arcs, 'scenarios': scen}
 (HERE / 'data/atlas.json').write_text(json.dumps(out, ensure_ascii=False), encoding='utf-8')
 print('nodes', len(nodes), cnt, 'arcs', len(arcs), {s: sum(1 for a in arcs if a['st'] == s) for s in ('atlas', 'cnsc', 'cand')}, 'scenarios', len(scen), 'unknown a2', [n['id'] for n in nodes if n['a2']=='??'])
