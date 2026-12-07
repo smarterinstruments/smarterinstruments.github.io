@@ -267,6 +267,8 @@ p.sub{display:none}p.sub.on{display:block}
 @media(max-width:700px){#h1t{white-space:normal!important}.eyebrow{flex-wrap:wrap;letter-spacing:.12em}}
 .lede-sub{font-size:13px;color:var(--muted);margin:2px 0 0}
 </style><!-- Privacy-friendly analytics by Plausible (cookieless, no personal data; hash-based routing for the tabs) --><script async src="https://plausible.io/js/pa-ZWrC68SuBChDyMBrNjrDv.js"></script><script>window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};plausible.init({hashBasedRouting:true})</script></head><body>
+<script>/* one colour scheme for the whole radar family (hub, country and regional radars on smarterinstruments.github.io share this browser storage): ?theme=light|dark is saved, else the saved choice, else dark like the hub */
+try{var _tq=new URLSearchParams(location.search).get('theme'),_th=_tq||localStorage.getItem('gr-theme');if(_th!=='light'&&_th!=='dark')_th='dark';document.documentElement.setAttribute('data-theme',_th);if(_tq==='light'||_tq==='dark')localStorage.setItem('gr-theme',_tq);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
 <title>Semiconductor Value Chain Radar – Slovenia preview</title>
 <meta name="description" content="Weekly radar of what the members of the Czech National Semiconductor Cluster publish: products, investments, projects, events, partnerships and awards.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -305,6 +307,7 @@ h1,h2,h3,h4{font-family:"Space Grotesk",Inter,sans-serif;text-wrap:balance;lette
 .lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--panel)}
 .lang button{font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;letter-spacing:.08em;padding:5px 11px;border:0;background:transparent;color:var(--muted);cursor:pointer}
 .lang button.on{background:var(--blue);color:#fff}
+.lang button.thm{font-family:inherit;font-size:14px;padding:3px 10px 4px;line-height:1;border-left:1px solid var(--line)}.lang button.thm:hover{color:var(--blue)}
 .hero{padding:18px 0 4px;display:grid;grid-template-columns:1fr auto;gap:12px 32px;align-items:end}
 .eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);display:flex;align-items:center;gap:10px;margin-bottom:8px}
 .eyebrow::before{content:"";width:30px;height:2px;background:var(--blue)}
@@ -882,8 +885,9 @@ function renderStatic() {
   document.documentElement.lang = LANG === 'zh' ? 'zh-TW' : LANG;
   const t = T();
   $('strip').innerHTML = `<span><b>${esc(D.meta.org)}</b></span><span>${esc(t.radar)}</span><span>${esc(t.edition)} ${esc(D.meta.edition)} · ${esc(fmt(today))}</span><span class="sp"></span>
-    <span class="lang" role="group" aria-label="Language">${[["en", "EN"], ["cs", "CZ"]].map(([l,lb]) => `<button id="b-${l}" class="${LANG===l?'on':''}">${lb}</button>`).join('')}</span>`;
+    <span class="lang" role="group" aria-label="Language">${[["en", "EN"], ["cs", "CZ"]].map(([l,lb]) => `<button id="b-${l}" class="${LANG===l?'on':''}">${lb}</button>`).join('')}<button id="b-theme" class="thm" title="${esc(({cs:'světlý / tmavý režim – volba platí pro všechny radary rodiny',en:'light / dark – the choice applies to all radars of the family',de:'Hell / Dunkel – die Wahl gilt für alle Radare der Familie',nl:'licht / donker – geldt voor alle radars',zh:'淺色 / 深色 – 適用於所有雷達'})[LANG]||'light / dark')}">◐</button></span>`;
   ["en", "cs"].forEach(l => { $('b-' + l).onclick = () => setLang(l); });
+  $('b-theme').onclick = () => { const h = document.documentElement; const n = h.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'; h.setAttribute('data-theme', n); try { localStorage.setItem('gr-theme', n); } catch (e) {} };   // shared key gr-theme: hub and every radar read it
   $('eyebrow').textContent = 'Czech National Semiconductor Cluster · ' + ({cs:'týdenní radar',en:'weekly radar',de:'wöchentlicher Radar',nl:'wekelijkse radar',zh:'每週雷達'})[LANG];
   $('h1t').textContent = L(D.meta.title);
   $('alphaTag').textContent = 'alpha';
