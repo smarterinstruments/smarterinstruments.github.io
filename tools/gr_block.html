@@ -269,7 +269,7 @@ function rCalls(){ const t=gt(), c=t.ca; const el=document.getElementById('gt-ca
   wireView(el); el.querySelector('#caProg').onchange=e=>{caProg=e.target.value; rCalls();}; el.querySelector('#caKind').onchange=e=>{caKind=e.target.value; rCalls();}; el.querySelector('#caPast').onchange=e=>{caPast=e.target.checked; rCalls();};
 }
 // Organisations: cross-radar index (tools/make_orgs_index.py → orgs_index.json, loaded on first use), filters by taxonomy code / radar / text, CSV export
-let OGI=null, ogLoading=false, ogCode='all', ogRegion='all', ogText='', ogActive=false, ogSort='n', ogVal=false, ogAdded=[], ogFte='all';
+let OGI=null, ogLoading=false, ogCode=(m=>m?decodeURIComponent(m[1]):'all')(location.hash.match(/[&#]oc=([^&]*)/)), ogRegion='all', ogText='', ogActive=false, ogSort='n', ogVal=false, ogAdded=[], ogFte='all';
 const FTE_BANDS=[['<10',0,9],['10-49',10,49],['50-249',50,249],['250-999',250,999],['1000-4999',1000,4999],['5000+',5000,Infinity]];
 const fteBand=n=>{ if(n==null) return ''; const b=FTE_BANDS.find(([k,a,z])=>n>=a&&n<=z); return b?b[0]:''; };
 const fteMatch=(o,f)=>f==='all'?true:f==='known'?o.fte!=null:f==='none'?o.fte==null:fteBand(o.fte)===f;
@@ -554,7 +554,7 @@ window.grRender = function(){ renderNav(); if(gtab!=='map'){ const el=document.g
 const _setView = setView; setView = function(v){ _setView(v); if(gtab!=='map') grRender(); };
 document.getElementById('lang').addEventListener('click', () => { renderNav(); if(gtab!=='map') grRender(); });
 { const aud=document.getElementById('aud'); if(aud) aud.addEventListener('click', e => { const b=e.target.closest('button[data-role]'); if(!b) return; e.preventDefault(); setRole(b.dataset.role, true); }); }
-window.addEventListener('hashchange', () => { const m=location.hash.match(/tab=([a-z]+)/); const k=m?m[1]:'map'; if(TABS.includes(k)&&k!==gtab){ gtab=k; grRender(); } });
+window.addEventListener('hashchange', () => { const m=location.hash.match(/tab=([a-z]+)/); const k=m?m[1]:'map'; const oc=location.hash.match(/[&#]oc=([^&]*)/); if(oc){ ogCode=decodeURIComponent(oc[1]); ogRegion='all'; ogText=''; } if(TABS.includes(k)&&(k!==gtab||oc)){ gtab=k; grRender(); if(oc) window.scrollTo({top:0}); } });   // #tab=orgs&oc=<code> = deep link from the taxonomy legend and from documents
 if(grRole && typeof renderTexts==='function') renderTexts();
 grRender();
 })();

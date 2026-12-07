@@ -57,6 +57,9 @@ for st, codes in STAGES:
         sn += w
     stages.append({'id': st, 'name': STAGE_T[st], 'n': sn})
 unclassified = sum(1 for o in orgs if o.get('code') not in {c for _, cs in STAGES for c in cs})
+# full taxonomy legend for the hub (every code of CNSC v1.2 in phase order, with names – also codes without organisations)
+codes_all = [{'code': c, 'stage': st, 'name': {k: (oi['codes'].get(c) or {}).get(k, c) for k in ('cs', 'en', 'de')}, 'eu': ce.get(c, 0), 'world': cw.get(c, 0)}
+             for st, cs in STAGES for c in cs]
 
 # ---- capacities by kind and new capacity ----
 items = [i for i in cap['items'] if i.get('rid') in pub]
@@ -75,7 +78,7 @@ out = {'read': datetime.date.today().isoformat(),
        'orgs': {'eu': eu_n, 'world': world_n, 'euWeight': round(eu_weight, 4), 'unclassified': unclassified},
        'facilities': {'eu': sum(1 for i in items if i['a2'] in EU27), 'world': len(items)},
        'cap': {'kinds': kinds, 'newByKind': newk},
-       'tax': {'stages': stages, 'rows': rows}}
+       'tax': {'stages': stages, 'rows': rows, 'codes': codes_all}}
 json.dump(out, open(DATA / 'eu_summary.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('eu_summary: radars EU %d / non-EU %d · orgs EU %d of %d (%.1f %%) · facilities EU %d of %d · codes %d' % (
     len(eu_radars), len(non_eu_radars), eu_n, world_n, 100 * eu_weight, out['facilities']['eu'], out['facilities']['world'], len(rows)))
