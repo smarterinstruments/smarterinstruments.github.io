@@ -98,6 +98,20 @@ for _o in ogi['orgs']:
     if not e and _o['r'] == 'DE-BY' and _city(_o) in BAVARIAN_CITIES: e = 'DE2'
     if e: _o['esra'] = e
 print('ESRA region set for', sum(1 for o in ogi['orgs'] if o.get('esra')), 'organisations')
+# ---- capacities per organisation (7 Dec 2026): facilities of the capacity layer (tools/make_capacities.py) joined by radar + organisation id –
+# ck = kinds (fab · osat · test · wafer · research), cn = facilities, cnw = at least one new facility (announced · construction · ramp).
+# The Organisations tab filters on them (#tab=orgs&ok=<kind>); the Pillar I points of the hub ('hub-*') have no organisation record and stay out.
+_capi = json.loads((DATA / 'capacities_src.json').read_text(encoding='utf-8'))['items']
+_byo = {(o['r'], o['id']): o for o in ogi['orgs']}
+_capn = 0
+for _it in _capi:
+    _pre = 'cap-' + _it['rid'].lower() + '-'
+    _o = _byo.get((_it['rid'], _it['id'][len(_pre):])) if _it['id'].startswith(_pre) else None
+    if not _o: continue
+    _o.setdefault('ck', []); _o['cn'] = _o.get('cn', 0) + 1; _capn += 1
+    if _it['kind'] not in _o['ck']: _o['ck'].append(_it['kind'])
+    if _it['status'] in ('announced', 'construction', 'ramp'): _o['cnw'] = 1
+print('capacities joined:', _capn, 'facilities on', sum(1 for o in ogi['orgs'] if o.get('ck')), 'organisations')
 (HUB / 'orgs_index.json').write_text(json.dumps(ogi, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 FTE_N = sum(1 for o in ogi['orgs'] if o.get('fte') is not None)
 gr['regions'] = json.loads((DATA / 'regions.json').read_text(encoding='utf-8'))   # ESRA regional footprint (tools/make_regions.py)

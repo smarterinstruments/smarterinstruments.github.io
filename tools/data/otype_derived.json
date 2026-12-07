@@ -1,6 +1,6 @@
 {
 "note": "Organisation types derived for radars without a stated type (rule per record, for partner validation); the public index carries otype + otypeD=1 only",
-"read": "2026-12-02",
+"read": "2026-12-07",
 "regions": {
 "DE-SN": [
 {
