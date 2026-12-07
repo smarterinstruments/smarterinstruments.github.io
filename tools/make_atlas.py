@@ -48,9 +48,74 @@ for z in scen:
 for z in scen:
     e = EN['scenarios'].get(z['id'], {})
     for k in ('short', 'name', 'severity', 'desc', 'insight'): z[k] = {'cs': z[k], 'en': e.get(k, z[k])}
+for n in nodes: n['st'] = 'atlas'            # st = status: atlas (in the Silicon Atlas workbook) · cnsc (CNSC extension, ready for import) · cand (candidate derived from the GR datasets)
+for a in arcs: a['st'] = 'atlas'
+for z in scen: z['st'] = 'atlas'
+N_ATLAS = (len(nodes), len(arcs), len(scen))
+
+# ---- 1. CNSC extension (Malaysia, 5 Dec 2026): data/atlas_ext_my.json – same record format as atlas.json; "penang" replaces the Atlas node,
+#         the other five are new; lead / util / days are model parameters to be set by the Atlas owner (file note) --------------------------------
+EXT = json.loads((HERE / 'data/atlas_ext_my.json').read_text(encoding='utf-8'))
+for n in EXT['nodes']:
+    n['st'] = 'cnsc'; n.setdefault('cityEn', city_en(n['city'])); n.setdefault('actorsEn', city_en(n['actors']))
+    nodes = [x for x in nodes if x['id'] != n['id']] + [n]
+_pairs = {(a['from'], a['to']) for a in arcs}
+for a in EXT['arcs']:
+    if (a['from'], a['to']) in _pairs: continue
+    a['st'] = 'cnsc'; arcs.append(a); _pairs.add((a['from'], a['to']))
+for z in EXT['scenarios']:
+    z['st'] = 'cnsc'; z.setdefault('disruptedEn', [city_en(x) for x in z['disrupted']]); z.setdefault('strainedEn', [city_en(x) for x in z['strained']]); scen.append(z)
+N_EXT = (len(EXT['nodes']), len(EXT['arcs']), len(EXT['scenarios']))
+
+# ---- 2. Candidate nodes and routes derived from the GR datasets (tools/make_atlas_candidates.py, 6 Dec 2026): data/atlas_cand_src.json –
+#         rows in the atlas_src.xlsx column order; no share / lead / utilisation (not estimated), coordinates = city ----------------------------------
+CAND = json.loads((HERE / 'data/atlas_cand_src.json').read_text(encoding='utf-8'))
+A2.update({'Indie': 'IN', 'Izrael': 'IL', 'Polsko': 'PL', 'Portugalsko': 'PT', 'Slovensko': 'SK', 'Vietnam': 'VN', 'Španělsko': 'ES', 'Norsko': 'NO', 'Malta': 'MT', 'MT': 'MT',
+           'Estonsko': 'EE', 'Rumunsko': 'RO', 'Litva': 'LT', 'Slovinsko': 'SI', 'Thajsko': 'TH', 'Filipíny': 'PH', 'Kanada': 'CA', 'Švýcarsko': 'CH', 'Dánsko': 'DK', 'Lotyšsko': 'LV', 'Lucembursko': 'LU', 'Řecko': 'GR'})
+CAND_FIX = {'lt-vilnius': {'lat': 54.69, 'lon': 25.28}, 'mt-malta': {'country': 'Malta', 'region': 'Evropa'}}   # GeoNames city centre / country fields missing in the generator table
+REG_EN = {'Blízký východ': 'Middle East', 'Jižní Asie': 'South Asia', 'Evropa': 'Europe', 'Východní Asie': 'East Asia', 'Jihovýchodní Asie': 'South-East Asia', 'Severní Amerika': 'North America'}
+SEC_EN = {'01 Návrh čipů': '01 Chip design', '03 Zařízení a subsystémy': '03 Equipment & subsystems', '05 Materiály': '05 Materials', '07 Výroba a pouzdření': '07 Manufacturing & packaging', '02 Software': '02 Software', '04 Metrologie': '04 Metrology', '06 Materiály': '06 Materials', '08 Distribuce': '08 Distribution', '09 Aplikace': '09 Applications', '10 Výzkum a politika': '10 R&D & policy'}
+CITY_EN.update({'Ho Či Minovo Město': 'Ho Chi Minh City', 'Mnichov': 'Munich', 'Soul': 'Seoul', 'Tokio': 'Tokyo', 'Šanghaj': 'Shanghai'})
+def cat_en(s):   # "Kandidát A – skóre 48.8, 38 org., 5 velkých provozů (≥500 zam.)"
+    m = re.match(r'Kandidát (\w) – skóre ([\d.]+), (\d+) org\., (\d+) velkých provozů', s)
+    return f'Candidate {m[1]} – score {m[2]}, {m[3]} orgs, {m[4]} large sites (≥500 staff)' if m else s
+def choke_en(s):   # "Kandidát A: 38 organizací, 7 firem v kritických segmentech, 5 provozů ≥500 zam. (…), 20 poboček zahraničních skupin, 17 událostí v radaru"
+    m = re.match(r'Kandidát (\w): (\d+) organizací, (\d+) firem v kritických segmentech, (\d+) provozů ≥500 zam\.(?: \((.*)\))?, (\d+) poboček zahraničních skupin, (\d+) událostí v radaru$', s, re.S)
+    if not m: return s
+    big = f' ({m[5]})' if (m[5] or '').strip() else ''
+    return f'Candidate {m[1]}: {m[2]} organisations, {m[3]} firms in critical segments, {m[4]} sites ≥500 staff{big}, {m[6]} branches of foreign groups, {m[7]} events in the radar'
+def crit_en(s):   # "kandidát (7 provozů, max. váha 2.5)"
+    m = re.match(r'kandidát \((\d+) provozů, max\. váha ([\d.]+)\)', s)
+    return f'candidate ({m[1]} sites, max. weight {m[2]})' if m else s
 ids = {n['id'] for n in nodes}
+cand_nodes = []
+for r in CAND['nodes']:
+    fx = CAND_FIX.get(S(r[0]), {}); country = fx.get('country', S(r[4])); region = fx.get('region', S(r[5]))
+    if S(r[0]) in ids: continue   # a city that became a confirmed node since the candidate run is not listed twice
+    ch = S(r[14]).replace(' ()', '')
+    cand_nodes.append({'id': S(r[0]), 'n': {'cs': S(r[1]), 'en': city_en(S(r[2]))}, 'city': S(r[3]), 'country': country, 'a2': A2.get(country, '??'), 'region': {'cs': region, 'en': REG_EN.get(region, region)}, 'eu': region in EU_REG,
+        'cat': {'cs': S(r[6]), 'en': cat_en(S(r[6]))}, 'chipsact': {'cs': '—', 'en': '—'}, 'invest': {'cs': '—', 'en': '—'}, 'phase': S(r[9]), 'seg': S(r[10]), 'sector': {'cs': S(r[11]), 'en': SEC_EN.get(S(r[11]), S(r[11]))}, 'seg2': S(r[12]),
+        'share': None, 'choke': {'cs': ch, 'en': choke_en(ch)}, 'actors': S(r[15]), 'inputs': {'cs': split(r[16]), 'en': split(r[16])}, 'outputs': {'cs': split(r[17]), 'en': split(r[17])},
+        'inN': int(N(r[18]) or 0), 'inList': split(r[19]), 'outN': int(N(r[20]) or 0), 'outList': split(r[21]), 'lead': None, 'util': None, 'lat': fx.get('lat', N(r[24])), 'lon': fx.get('lon', N(r[25])),
+        'equip': {'cs': S(r[27]), 'en': S(r[27])}, 'desc': {'cs': S(r[28]), 'en': S(r[29])}, 'st': 'cand', 'cityEn': city_en(S(r[3])), 'actorsEn': city_en(S(r[15]))})
+nodes += cand_nodes
+ids = {n['id'] for n in nodes}
+cand_arcs = []
+for r in CAND['arcs']:
+    if (S(r[1]), S(r[6])) in _pairs or S(r[1]) not in ids or S(r[6]) not in ids: continue
+    cand_arcs.append({'id': S(r[0]), 'from': S(r[1]), 'to': S(r[6]), 'cargo': {'cs': S(r[11]), 'en': S(r[12])}, 'phase': S(r[13]), 'days': None, 'crit': 'kandidát', 'note': {'cs': S(r[15]), 'en': crit_en(S(r[15]))}, 'st': 'cand'})
+    _pairs.add((S(r[1]), S(r[6])))
+arcs += cand_arcs
+# candidate-route counts per node (confirmed inN / outN stay the Atlas figures)
+for n in nodes:
+    n['inC'] = sum(1 for a in arcs if a['st'] == 'cand' and a['to'] == n['id']); n['outC'] = sum(1 for a in arcs if a['st'] == 'cand' and a['from'] == n['id'])
+    if n['st'] != 'atlas': n['inN'] = sum(1 for a in arcs if a['st'] != 'cand' and a['to'] == n['id']); n['outN'] = sum(1 for a in arcs if a['st'] != 'cand' and a['from'] == n['id'])   # extension / candidates: counts from the route list itself
 bad = [a['id'] for a in arcs if a['from'] not in ids or a['to'] not in ids]
 assert not bad, bad
-out = {'read': '2026-11-29', 'src': 'Silicon Atlas (CNSC) – critical nodes & routes workbook, 29 Nov 2026', 'url': 'https://silicon-atlas.ai.studio/', 'nodes': nodes, 'arcs': arcs, 'scenarios': scen}
+assert not [n['id'] for n in nodes if n['lat'] is None or n['lon'] is None], 'node without coordinates'
+cnt = {s: sum(1 for n in nodes if n['st'] == s) for s in ('atlas', 'cnsc', 'cand')}
+out = {'read': '2026-11-29', 'src': 'Silicon Atlas (CNSC) – critical nodes & routes workbook, 29 Nov 2026', 'url': 'https://silicon-atlas.ai.studio/',
+       'ext': {'read': EXT.get('read'), 'src': EXT.get('src'), 'note': EXT.get('note'), 'n': N_EXT}, 'cand': {'read': CAND.get('read'), 'src': 'CNSC – candidate nodes and routes derived from the GR country datasets (tools/make_atlas_candidates.py)', 'n': (len(cand_nodes), len(cand_arcs))},
+       'counts': cnt, 'nodes': nodes, 'arcs': arcs, 'scenarios': scen}
 (HERE / 'data/atlas.json').write_text(json.dumps(out, ensure_ascii=False), encoding='utf-8')
-print('nodes', len(nodes), 'arcs', len(arcs), 'scenarios', len(scen), 'unknown a2', [n['id'] for n in nodes if n['a2']=='??'])
+print('nodes', len(nodes), cnt, 'arcs', len(arcs), {s: sum(1 for a in arcs if a['st'] == s) for s in ('atlas', 'cnsc', 'cand')}, 'scenarios', len(scen), 'unknown a2', [n['id'] for n in nodes if n['a2']=='??'])

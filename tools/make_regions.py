@@ -81,6 +81,7 @@ def main():
     for r in esra['regions']:
         rr = rings(r['d']); lay = {k: [] for k in LAYERS}
         for q in pts:
+            if q['l'] == 'cn' and q.get('st') == 'cand': continue   # candidate critical nodes (from the GR datasets) are not part of a region's Chips Act footprint until the Atlas owner confirms them
             if q['l'] in lay and q.get('x') is not None and in_region(q['x'], q['y'], rr):
                 if not any(z['n'] == q['n'] and z['city'] == (q.get('city') or '') for z in lay[q['l']]): lay[q['l']].append(pt_rec(q))
         regions.append({'id': r['id'], 'a2': r['a2'], 'name': {'cs': ESRA_CS.get(r['id'], r['name']), 'en': r['name'], 'de': ESRA_DE.get(r['id'], r['name'])}, 'nuts': r.get('nuts') or '',

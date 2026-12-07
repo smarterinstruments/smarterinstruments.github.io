@@ -30,10 +30,11 @@ const atlas = JSON.parse(fs.readFileSync('data/atlas.json'));
 atlas.nodes.forEach(n => {
   const [x, y] = proj([n.lon, n.lat]); const [wx, wy] = wproj([n.lon, n.lat]);
   const off = x < 0 || x > W || y < 0 || y > H;
-  const links = atlas.arcs.filter(a => a.from === n.id || a.to === n.id).map(a => a.from === n.id ? a.to : a.from);
-  out.push({ l: 'cn', id: 'cn-' + n.id, nid: n.id, n: n.n.en, nc: n.n.cs, host: n.cat.en, hostc: n.cat.cs, city: n.cityEn || n.city, cityc: n.city, a2: n.a2, lat: n.lat, lon: n.lon, x: +x.toFixed(1), y: +y.toFixed(1), wx: +wx.toFixed(1), wy: +wy.toFixed(1), off, share: n.share, choke: n.choke.en, chokec: n.choke.cs, inN: n.inN, outN: n.outN, lead: n.lead, util: n.util, eu: n.eu, links: [...new Set(links)], u: atlas.url });
+  const mine = atlas.arcs.filter(a => a.from === n.id || a.to === n.id);   // st: atlas | cnsc (CNSC extension) | cand (candidate from the GR datasets, 6 Dec 2026)
+  const links = mine.filter(a => a.st !== 'cand').map(a => a.from === n.id ? a.to : a.from), clinks = mine.filter(a => a.st === 'cand').map(a => a.from === n.id ? a.to : a.from);
+  out.push({ l: 'cn', id: 'cn-' + n.id, nid: n.id, st: n.st, n: n.n.en, nc: n.n.cs, host: n.cat.en, hostc: n.cat.cs, city: n.cityEn || n.city, cityc: n.city, a2: n.a2, lat: n.lat, lon: n.lon, x: +x.toFixed(1), y: +y.toFixed(1), wx: +wx.toFixed(1), wy: +wy.toFixed(1), off, share: n.share, choke: n.choke.en, chokec: n.choke.cs, inN: n.inN, outN: n.outN, inC: n.inC || 0, outC: n.outC || 0, lead: n.lead, util: n.util, eu: n.eu, links: [...new Set(links)], clinks: [...new Set(clinks)].filter(i => !links.includes(i)), u: atlas.url });
 });
-src.layers.cn = { en: 'Critical nodes of the global value chain (Silicon Atlas)', cs: 'Kritické uzly globálního řetězce (Silicon Atlas)', de: 'Kritische Knoten der globalen Wertschöpfungskette (Silicon Atlas)', src: atlas.src, world: true };
+src.layers.cn = { en: 'Critical nodes of the global value chain (Silicon Atlas + candidates from the radars)', cs: 'Kritické uzly globálního řetězce (Silicon Atlas + kandidáti z radarů)', de: 'Kritische Knoten der globalen Wertschöpfungskette (Silicon Atlas + Kandidaten aus den Radaren)', src: atlas.src, world: true, counts: atlas.counts };
 // IPCEI participants (data/ipcei.json, public lists only): layer 'ipcei', Europe view, optional (off by default); one marker per city with the organisations listed in the tooltip
 const ipcei = JSON.parse(fs.readFileSync('data/ipcei.json'));
 const PSHORT = { ME: 'ME 2018', MECT: 'ME/CT 2023', AST: 'AST' };

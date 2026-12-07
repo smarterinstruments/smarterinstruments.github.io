@@ -3072,6 +3072,17 @@
   [
    "CORDIS – EU research results (EIC project fact sheets)",
    "https://cordis.europa.eu/"
+  ],
+  [
+   "Silicon Atlas (CNSC) – outage simulation of the global semiconductor supply chain (critical nodes, routes, scenarios)",
+   "https://silicon-atlas.ai.studio/"
+  ],
+  [
+   {
+    "cs": "Kandidátské kritické uzly – odvozeno z GR datasetů zemí (koncentrace organizací v kritických segmentech, síť skupin matka → pobočka), 6. 12. 2026; podíl, lhůta a vytížení se neodhadují; ke schválení vlastníkem Atlasu",
+    "en": "Candidate critical nodes – derived from the GR country datasets (concentration of organisations in critical segments, group network parent → branch), 6 Dec 2026; share, lead time and utilisation not estimated; pending the Atlas owner's approval"
+   },
+   ""
   ]
  ],
  "eufund": [

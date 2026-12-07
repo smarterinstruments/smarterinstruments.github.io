@@ -137,8 +137,9 @@ for _o in _eu_orgs:
 def _nd(n):
     return {'id': n['id'], 'n': n['n'], 'a2': n['a2'], 'eu': n['a2'] in EU27, 'share': n.get('share'), 'lead': n.get('lead'), 'util': n.get('util'), 'choke': n.get('choke'), 'cat': n.get('cat'), 'city': n.get('city'), 'cityEn': n.get('cityEn')}
 _bt = []
-for _code in sorted({n['seg'] for n in gr['atlas']['nodes']}, key=lambda c: [int(x) if x.isdigit() else 99 for x in c.split('.')]):
-    _ns = [n for n in gr['atlas']['nodes'] if n['seg'] == _code]
+_atl = [n for n in gr['atlas']['nodes'] if n.get('st', 'atlas') != 'cand']   # bottleneck signal: Atlas nodes + CNSC extension only – candidates from the radars carry no share
+for _code in sorted({n['seg'] for n in _atl}, key=lambda c: [int(x) if x.isdigit() else 99 for x in c.split('.')]):
+    _ns = [n for n in _atl if n['seg'] == _code]
     _non = sorted([n for n in _ns if n['a2'] not in EU27], key=lambda n: -(n.get('share') or 0))
     _eu = sorted([n for n in _ns if n['a2'] in EU27], key=lambda n: -(n.get('share') or 0))
     _dom = _non[0] if _non else None
@@ -160,7 +161,7 @@ for _code, _i in sorted(_ix.items(), key=lambda kv: kv[1]['n']):
     _fp = round(_i['foreign'] / _i['typed'] * 100) if _i['typed'] else None
     if _i['n'] < 20 or (_fp or 0) >= 50:
         _thin.append({'code': _code, 'n': _i['n'], 'countries': len(_i['cc']), 'foreign': _i['foreign'], 'typed': _i['typed'], 'foreignPct': _fp, 'fte': _i['fte']})
-_euChoke = sorted([_nd(n) for n in gr['atlas']['nodes'] if (n.get('share') or 0) >= 30 and (n['a2'] in EU27 or n['a2'] in ('GB', 'CH', 'NO'))], key=lambda n: -(n['share'] or 0))
+_euChoke = sorted([_nd(n) for n in _atl if (n.get('share') or 0) >= 30 and (n['a2'] in EU27 or n['a2'] in ('GB', 'CH', 'NO'))], key=lambda n: -(n['share'] or 0))
 _sria = json.loads((DATA / 'sria_coverage.json').read_text(encoding='utf-8'))
 _flag_of = {r['code']: r['flag'] for r in _bt}
 _thin_codes = {t['code'] for t in _thin}
@@ -195,6 +196,7 @@ ipc = gr['ipcei']; nIp = len({q['id'] for q in ipc.get('participants', [])}); nS
 su = gr['startups']; nEic = sum(1 for s in su if s.get('eic'))
 evs = gr['events']; evMax = max(e.get('d', '') for e in evs)[:4]
 L3 = lambda cs, en, de=None: {'cs': cs, 'en': en, 'de': de or en}
+_ac = gr['atlas'].get('counts') or {}
 HOWTO = [
  {'layer': L3('Regionální radary – karty a KPI lišta', 'Regional radars – cards and KPI strip', 'Regionale Radare – Karten und KPI-Leiste'),
   'period': L3(f"edice {' · '.join(eds)}; {len(coll)} zemí ve sběru dat", f"editions {' · '.join(eds)}; {len(coll)} countries in data collection", f"Ausgaben {' · '.join(eds)}; {len(coll)} Länder in der Datenerhebung"),
@@ -224,10 +226,10 @@ HOWTO = [
   'period': L3(f"{capS.get('kinds',{}).get('fab',0)} fab · {capS.get('kinds',{}).get('osat',0)} OSAT · {capS.get('kinds',{}).get('wafer',0)} wafery · {capS.get('kinds',{}).get('research',0)} výzkum; stav z datovaných zpráv: {capN} nových (oznámeno · stavba · náběh)", f"{capS.get('kinds',{}).get('fab',0)} fab · {capS.get('kinds',{}).get('osat',0)} OSAT · {capS.get('kinds',{}).get('wafer',0)} wafers · {capS.get('kinds',{}).get('research',0)} research; status from dated news: {capN} new (announced · construction · ramp)", f"{capS.get('kinds',{}).get('fab',0)} Fab · {capS.get('kinds',{}).get('osat',0)} OSAT · {capS.get('kinds',{}).get('wafer',0)} Wafer · {capS.get('kinds',{}).get('research',0)} Forschung; Status aus datierten Meldungen: {capN} neue (angekündigt · Bau · Hochlauf)"),
   'src': L3('Datasety veřejných radarů (profily organizací, datované veřejné zprávy); poloha = areál podle veřejné adresy, jinak střed města (GeoNames); nic se neodhaduje', 'Datasets of the public radars (organisation profiles, dated public news); position = site from the public address, otherwise the city centre (GeoNames); nothing is estimated', 'Datensätze der öffentlichen Radare (Organisationsprofile, datierte öffentliche Meldungen); Position = Areal laut öffentlicher Adresse, sonst Stadtmitte (GeoNames); nichts wird geschätzt'),
   'read': pts['layers'].get('cap', {}).get('read')},
- {'layer': L3(f"Kritické uzly globálního řetězce ({nP.get('cn',0)}) a scénáře „Co kdyby?“", f"Critical nodes of the global chain ({nP.get('cn',0)}) and what-if scenarios", f"Kritische Knoten der globalen Kette ({nP.get('cn',0)}) und Was-wäre-wenn-Szenarien"),
-  'period': L3('model 2026', 'model 2026', 'Modell 2026'),
-  'src': L3('Silicon Atlas (CNSC) – sešit kritických uzlů a tras', 'Silicon Atlas (CNSC) – critical nodes & routes workbook', 'Silicon Atlas (CNSC) – Arbeitsmappe kritische Knoten und Routen'),
-  'read': _rd('atlas.json')},
+ {'layer': L3(f"Kritické uzly globálního řetězce ({_ac.get('atlas',0)} Silicon Atlas + {_ac.get('cnsc',0)} rozšíření CNSC + {_ac.get('cand',0)} kandidátů) a scénáře „Co kdyby?“", f"Critical nodes of the global chain ({_ac.get('atlas',0)} Silicon Atlas + {_ac.get('cnsc',0)} CNSC extension + {_ac.get('cand',0)} candidates) and what-if scenarios", f"Kritische Knoten der globalen Kette ({_ac.get('atlas',0)} Silicon Atlas + {_ac.get('cnsc',0)} CNSC-Erweiterung + {_ac.get('cand',0)} Kandidaten) und Was-wäre-wenn-Szenarien"),
+  'period': L3('model 2026; rozšíření 5. 12. 2026; kandidáti z datasetů 6. 12. 2026', 'model 2026; extension 5 Dec 2026; candidates from the datasets 6 Dec 2026', 'Modell 2026; Erweiterung 5.12.2026; Kandidaten aus den Datensätzen 6.12.2026'),
+  'src': L3('Silicon Atlas (CNSC) – sešit kritických uzlů a tras; rozšíření CNSC z veřejných zdrojů (Malajsie); kandidáti = města s koncentrací organizací v kritických segmentech GR datasetů (podíl, lhůta, vytížení se neodhadují)', 'Silicon Atlas (CNSC) – critical nodes & routes workbook; CNSC extension from public sources (Malaysia); candidates = cities with a concentration of organisations in critical segments of the GR datasets (share, lead time, utilisation not estimated)', 'Silicon Atlas (CNSC) – Arbeitsmappe kritische Knoten und Routen; CNSC-Erweiterung aus öffentlichen Quellen (Malaysia); Kandidaten = Städte mit einer Konzentration von Organisationen in kritischen Segmenten der GR-Datensätze (Anteil, Lieferzeit, Auslastung nicht geschätzt)'),
+  'read': (gr['atlas'].get('cand') or {}).get('read') or _rd('atlas.json')},
  {'layer': L3('Trh a investice EU (záložka Investice)', 'Market and EU investment (Investment tab)', 'Markt und EU-Investitionen (Tab Investitionen)'),
   'period': L3('trh 2025 (finální) + výhled 2026; Chips Act 1.0, Chips JU, IPCEI', 'market 2025 (final) + 2026 outlook; Chips Act 1.0, Chips JU, IPCEI', 'Markt 2025 (final) + Ausblick 2026; Chips Act 1.0, Chips JU, IPCEI'),
   'src': L3('WSTS, Gartner, SEMI; Komise a Chips JU (u každé dlaždice odkaz)', 'WSTS, Gartner, SEMI; Commission and Chips JU (link on every tile)', 'WSTS, Gartner, SEMI; Kommission und Chips JU (Link auf jeder Kachel)'),
