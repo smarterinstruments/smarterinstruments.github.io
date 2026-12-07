@@ -45,8 +45,14 @@ idx['brand'] = BRAND
 
 T = (HUB / 'tools' / 'template.html').read_text(encoding='utf-8')
 def J(o): return json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
-for tok, f in [('/*__WORLD__*/', 'world.json'), ('/*__EUROPE__*/', 'europe.json'), ('/*__ESRA__*/', 'esra.json'), ('/*__POINTS__*/', 'points.json')]:
+for tok, f in [('/*__WORLD__*/', 'world.json'), ('/*__EUROPE__*/', 'europe.json'), ('/*__ESRA__*/', 'esra.json')]:
     assert T.count(tok) == 1, tok; T = T.replace(tok, J(json.loads((DATA / f).read_text(encoding='utf-8'))))
+# markers → organisation cards in the radars (tools/match_cards.py): p.card / p.q, pilot-line sites, IPCEI participants, actors of critical nodes
+import match_cards
+_pts = json.loads((DATA / 'points.json').read_text(encoding='utf-8'))
+_cardStats = match_cards.apply(_pts, json.loads((DATA / 'orgs_index.json').read_text(encoding='utf-8'))['orgs'], idx['regions'], json.loads((DATA / 'atlas.json').read_text(encoding='utf-8'))['nodes'])
+print('cards:', ' '.join(f'{k}={v}' for k, v in sorted(_cardStats.items())))
+assert T.count('/*__POINTS__*/') == 1; T = T.replace('/*__POINTS__*/', J(_pts))
 assert T.count('/*__INDEX__*/') == 1; T = T.replace('/*__INDEX__*/', J(idx))
 
 # GR tabs (overview, event calendar, main players, SVC start-ups, top movers, sources) – block from tools/gr_block.html, data from tools/data/gr_data.json

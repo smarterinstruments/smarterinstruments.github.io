@@ -1457,6 +1457,8 @@ const MAPG=[
 let MAPSEL=null;
 function segName(m){ return String(L({cs:m.cs,en:m.en,de:m.de})).replace(/^[^ ]+ /,'').split('. ')[0].replace(/\.$/,''); }
 function goMember(id){ showTab('members'); const el=document.getElementById('member-'+id); if(!el) return; el.scrollIntoView({behavior:'smooth',block:'center'}); document.querySelectorAll('.card.hl').forEach(c=>c.classList.remove('hl')); el.classList.add('hl'); setTimeout(()=>el.classList.remove('hl'),4000); }
+// deep link #member-<id> (from the hub map or a shared link): open the card once search, language and the first render have settled, and again on every hash change
+(function(){ function go(){ const h=(location.hash||'').slice(1); if(!h.startsWith('member-')) return; setTimeout(()=>goMember(decodeURIComponent(h.slice(7))), 400); } window.addEventListener('load', go); window.addEventListener('hashchange', go); })();
 function renderMap(){
   const t=MAPT[LANG]||MAPT.en; $('mapH').textContent=t.h; $('mapSub').textContent=t.sub;
   const byCode={}; D.members.forEach(m=>{(byCode[m.code]=byCode[m.code]||[]).push(m)});
