@@ -40,7 +40,7 @@ for r in IDX['regions']:
         if not st and not c:
             miss.append((r['id'], f['id'], f.get('city'))); continue
         it = {'id': 'cap-%s-%s' % (r['id'].lower(), f['id']), 'rid': r['id'], 'a2': r['a2'],   # organisation id (#member-<id> deep link) = id without the 'cap-<rid>-' prefix
-              'n': short.get(f['id']) or f['name'], 'city': (c['name'] if c else re.sub(r'\s*\([A-Z]{2}\)$', '', f.get('city') or '')),
+              'n': short.get(f['id']) or f['name'], '_full': f['name'], 'city': (c['name'] if c else re.sub(r'\s*\([A-Z]{2}\)$', '', f.get('city') or '')),
               'lat': round(st['lat'] if st else c['lat'], 4), 'lon': round(st['lon'] if st else c['lon'], 4),
               'kind': f['kind'] if f['kind'] in KINDS else 'fab', 'status': f['status'] if f['status'] in STATUS else 'operating',
               'date': f.get('date') or None, 'tech': (f.get('tech') or [])[:3],
@@ -71,6 +71,12 @@ out = {'read': datetime.date.today().isoformat(), 'n': len(items), 'stats': stat
        'layer': {'en': 'Capacities – fabs · OSAT · test · wafers · research (from the radars, optional)',
                  'cs': 'Kapacity – faby · OSAT · test · wafery · výzkum (z radarů, volitelné)',
                  'de': 'Kapazitäten – Fabs · OSAT · Test · Wafer · Forschung (aus den Radaren, optional)'}}
+# several institutes of one body (TU Dresden …) share a short name inside one radar and city: keep the full name only for those, the tooltip lists them by it
+from collections import Counter
+_dups = Counter((it['rid'], it['city'], it['n']) for it in items)
+for it in items:
+    full = it.pop('_full', None)
+    if _dups[(it['rid'], it['city'], it['n'])] > 1 and full and full != it['n']: it['full'] = full
 json.dump(out, open(os.path.join(HERE, 'data', 'capacities_src.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('capacities', len(items), stats['kinds'], stats['status'], 'sites', stats['sites'])
 print('per radar', per)
