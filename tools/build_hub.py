@@ -262,6 +262,8 @@ HOWTO = [
   'read': gr['meta']['updated']},
 ]
 assert T.count('/*__HOWTO__*/') == 1; T = T.replace('/*__HOWTO__*/', J(HOWTO))
+_eus = json.loads((HUB / 'tools' / 'data' / 'eu_summary.json').read_text(encoding='utf-8'))   # tools/make_eu_summary.py (EU-27 vs the tracked world)
+assert T.count('/*__EUSUM__*/') == 1; T = T.replace('/*__EUSUM__*/', J(_eus))
 for anchor, ins, before in [('</head>', seg('GR_CSS'), True), ('</header>', seg('GR_NAV'), False),
                             ('<section class="strip" id="strip"></section>', '<div class="gtab on" id="gt-map">\n<nav class="jump" id="jump"></nav>\n', True),
                             ('<footer id="foot"></footer>', '</div>\n' + seg('GR_SECTIONS'), True), ('</body>', js, True)]:
