@@ -201,6 +201,10 @@
   [
    "Owner-source research, final delivery 8 Dec 2026 (Drive _____RADAR/Capacity/Capacity.xlsx docs 4-6 and B9-B32; B13-B16 missing from the file): owner pages, filings and dated releases per row",
    ""
+  ],
+  [
+   "Owner-source research B13-B16, 8 Dec 2026 (Capacity.xlsx Sheet17: Analog Devices, Skyworks, Qorvo, VIS)",
+   ""
   ]
  ],
  "groups": {
@@ -378,7 +382,7 @@
     "DE-BY:nxp-semiconductors-germany-gmbh-pobocka"
    ],
    "hq_a2": "NL",
-   "note": "Hamburg is an R&D centre (the former fab went to Nexperia in 2017) – no line; VSMC Singapore (40 % NXP) not counted; Chandler fab sold to Nokia (closing 1Q 2029), products transferring to Nijmegen (PCN 202608012A)"
+   "note": "Hamburg is an R&D centre (the former fab went to Nexperia in 2017) – no line; VSMC Singapore (40 % NXP, 60 % VIS) counted under VIS; Chandler fab sold to Nokia (closing 1Q 2029), products transferring to Nijmegen (PCN 202608012A)"
   },
   "Bosch": {
    "name": "Bosch",
@@ -764,6 +768,48 @@
    "year": 2026,
    "orgs": [],
    "note": "Research institute pilot line (SiGe BiCMOS), cleanroom 1 500 m² (owner page); no Brandenburg radar – group-level line"
+  },
+  "Analog Devices": {
+   "name": "Analog Devices",
+   "hq": "US",
+   "hq_a2": "US",
+   "model": "IDM",
+   "src": "https://www.sec.gov/Archives/edgar/data/6281/000000628125000153/adi-20251101.htm",
+   "year": 2026,
+   "orgs": [
+    "US:analog-devices-inc-adi",
+    "IE:analog-devices-international-adi-limeric"
+   ],
+   "nofab": [
+    "DE-BY:analog-devices-gmbh-nemecka-centrala",
+    "MY:analog-devices-adi-penang"
+   ],
+   "note": "Form 10-K FY2025: four internal wafer fabs (Wilmington, Camas, Beaverton, Limerick), wafer sort & test in the Philippines and Thailand; Penang (assembly, sort, test) sold in May 2026 (ESG Report 2025) – not counted; Chelmsford = assembly & test per the ESG footprint map; more than half of wafers from foundries; Asia as group-level lines"
+  },
+  "Skyworks": {
+   "name": "Skyworks Solutions (incl. Qorvo from 5 Oct 2026)",
+   "hq": "US",
+   "hq_a2": "US",
+   "model": "IDM",
+   "src": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "year": 2026,
+   "orgs": [
+    "US:skyworks-solutions-inc",
+    "US:qorvo-inc"
+   ],
+   "note": "Form 10-K FY2026 (after the Qorvo combination of 5 Oct 2026): fabs Newbury Park, Woburn (closure planned, consolidation into Newbury Park), Osaka (filter wafer processing), Hillsboro and Richardson (ex-Qorvo); packaging & test Mexicali, Singapore (sublease to 7/2030), Nuremberg (ex-Qorvo); sold or closed and not counted: Greensboro NC fab (sold 4Q FY2026), Apopka, Costa Rica, Beijing and Dezhou"
+  },
+  "VIS": {
+   "name": "Vanguard International Semiconductor (VIS)",
+   "hq": "TW",
+   "hq_a2": "TW",
+   "model": "foundry",
+   "src": "https://www.vis.com.tw/en/tech_manufacturing_fab",
+   "year": 2026,
+   "orgs": [
+    "TW:vanguard-international-semiconductor-cor"
+   ],
+   "note": "Owner fab-capacity page: five 8-inch fabs (four in Taiwan, one in Singapore), 3.30 million 8-inch wafers in 2026; VSMC Tampines (JV 60 % VIS / 40 % NXP, 300 mm): grand opening 28 Sep 2026, risk production, volume production from 1Q 2027, 44 000 wafers/month by 2029 – counted here (majority owner), not under NXP"
   }
  },
  "lines": [
@@ -6774,6 +6820,324 @@
    "oecd": "in-production",
    "src": "https://www.ihp-microelectronics.com/about-us/cleanroom",
    "model": "research"
+  },
+  {
+   "org": "US:analog-devices-inc-adi",
+   "grp": "Analog Devices",
+   "line": "Wilmington wafer fab",
+   "kind": "fab",
+   "city": "Wilmington",
+   "a2": "US",
+   "lat": 42.56,
+   "lon": -71.17,
+   "place": "Wilmington, Massachusetts",
+   "oecd": "in-production",
+   "src": "https://www.sec.gov/Archives/edgar/data/6281/000000628125000153/adi-20251101.htm",
+   "model": "IDM",
+   "chip": "analog"
+  },
+  {
+   "org": "US:analog-devices-inc-adi",
+   "grp": "Analog Devices",
+   "line": "Camas wafer fab",
+   "kind": "fab",
+   "city": "Camas",
+   "a2": "US",
+   "lat": 45.59,
+   "lon": -122.42,
+   "place": "Camas, Washington",
+   "oecd": "in-production",
+   "src": "https://www.sec.gov/Archives/edgar/data/6281/000000628125000153/adi-20251101.htm",
+   "model": "IDM",
+   "chip": "analog"
+  },
+  {
+   "org": "US:analog-devices-inc-adi",
+   "grp": "Analog Devices",
+   "line": "Beaverton wafer fab",
+   "kind": "fab",
+   "city": "Beaverton",
+   "a2": "US",
+   "lat": 45.49,
+   "lon": -122.8,
+   "place": "Beaverton, Oregon",
+   "oecd": "in-production",
+   "src": "https://www.sec.gov/Archives/edgar/data/6281/000000628125000153/adi-20251101.htm",
+   "model": "IDM",
+   "chip": "analog"
+  },
+  {
+   "org": "US:analog-devices-inc-adi",
+   "grp": "Analog Devices",
+   "line": "Chelmsford assembly & test",
+   "kind": "osat",
+   "city": "Chelmsford",
+   "a2": "US",
+   "lat": 42.6,
+   "lon": -71.37,
+   "place": "Chelmsford, Massachusetts",
+   "oecd": "in-production",
+   "src": "https://www.analog.com/media/en/company-csr/2025-esg-report.pdf",
+   "model": "IDM"
+  },
+  {
+   "org": "IE:analog-devices-international-adi-limeric",
+   "grp": "Analog Devices",
+   "line": "Limerick wafer fab",
+   "kind": "fab",
+   "city": "Limerick",
+   "a2": "IE",
+   "lat": 52.64,
+   "lon": -8.66,
+   "place": "Raheen Business Park",
+   "oecd": "in-production",
+   "src": "https://www.sec.gov/Archives/edgar/data/6281/000000628125000153/adi-20251101.htm",
+   "model": "IDM",
+   "chip": "analog"
+  },
+  {
+   "org": "GRP:Analog Devices",
+   "grp": "Analog Devices",
+   "line": "Cavite wafer sort & test",
+   "kind": "test",
+   "city": "General Trias",
+   "a2": "PH",
+   "lat": 14.39,
+   "lon": 120.88,
+   "place": "Gateway Business Park, Cavite",
+   "oecd": "in-production",
+   "src": "https://www.sec.gov/Archives/edgar/data/6281/000000628125000153/adi-20251101.htm",
+   "model": "IDM"
+  },
+  {
+   "org": "GRP:Analog Devices",
+   "grp": "Analog Devices",
+   "line": "Chonburi wafer sort & test",
+   "kind": "test",
+   "city": "Chonburi",
+   "a2": "TH",
+   "lat": 13.32,
+   "lon": 101.1,
+   "place": "Amata City Chonburi",
+   "oecd": "in-production",
+   "src": "https://www.sec.gov/Archives/edgar/data/6281/000000628125000153/adi-20251101.htm",
+   "model": "IDM"
+  },
+  {
+   "org": "US:skyworks-solutions-inc",
+   "grp": "Skyworks",
+   "line": "Newbury Park wafer fab",
+   "kind": "fab",
+   "city": "Newbury Park",
+   "a2": "US",
+   "lat": 34.18,
+   "lon": -118.91,
+   "place": "Newbury Park, California",
+   "oecd": "in-production",
+   "src": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "model": "IDM",
+   "chip": "analog"
+  },
+  {
+   "org": "US:skyworks-solutions-inc",
+   "grp": "Skyworks",
+   "line": "Woburn wafer fab (closure planned, consolidation into Newbury Park)",
+   "kind": "fab",
+   "city": "Woburn",
+   "a2": "US",
+   "lat": 42.48,
+   "lon": -71.15,
+   "place": "Woburn, Massachusetts",
+   "oecd": "in-production",
+   "src": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "model": "IDM",
+   "chip": "analog"
+  },
+  {
+   "org": "GRP:Skyworks",
+   "grp": "Skyworks",
+   "line": "Osaka wafer processing (SAW/TC-SAW/BAW filters)",
+   "kind": "fab",
+   "city": "Osaka",
+   "a2": "JP",
+   "lat": 34.69,
+   "lon": 135.5,
+   "place": "Osaka",
+   "oecd": "in-production",
+   "src": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "model": "IDM",
+   "chip": "others"
+  },
+  {
+   "org": "GRP:Skyworks",
+   "grp": "Skyworks",
+   "line": "Mexicali packaging, assembly & test",
+   "kind": "osat",
+   "city": "Mexicali",
+   "a2": "MX",
+   "lat": 32.62,
+   "lon": -115.45,
+   "place": "Mexicali, Baja California",
+   "oecd": "in-production",
+   "src": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "model": "IDM"
+  },
+  {
+   "org": "GRP:Skyworks",
+   "grp": "Skyworks",
+   "line": "Singapore packaging, assembly & test (filters)",
+   "kind": "osat",
+   "city": "Singapore",
+   "a2": "SG",
+   "lat": 1.35,
+   "lon": 103.82,
+   "place": "Singapore",
+   "oecd": "in-production",
+   "src": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "model": "IDM"
+  },
+  {
+   "org": "US:qorvo-inc",
+   "grp": "Skyworks",
+   "line": "Hillsboro wafer fab (ex-Qorvo)",
+   "kind": "fab",
+   "city": "Hillsboro",
+   "a2": "US",
+   "lat": 45.52,
+   "lon": -122.99,
+   "place": "Hillsboro, Oregon",
+   "oecd": "in-production",
+   "src": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "model": "IDM",
+   "chip": "analog"
+  },
+  {
+   "org": "US:qorvo-inc",
+   "grp": "Skyworks",
+   "line": "Richardson wafer fab (ex-Qorvo; BAW, RF GaN, GaAs)",
+   "kind": "fab",
+   "city": "Richardson",
+   "a2": "US",
+   "lat": 32.95,
+   "lon": -96.73,
+   "place": "Richardson, Texas",
+   "oecd": "in-production",
+   "src": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "model": "IDM",
+   "chip": "analog"
+  },
+  {
+   "org": "GRP:Skyworks",
+   "grp": "Skyworks",
+   "line": "Nuremberg packaging & test (ex-Qorvo)",
+   "kind": "osat",
+   "city": "Nuremberg",
+   "a2": "DE",
+   "lat": 49.45,
+   "lon": 11.08,
+   "place": "Nuremberg",
+   "oecd": "in-production",
+   "src": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "model": "IDM"
+  },
+  {
+   "org": "TW:vanguard-international-semiconductor-cor",
+   "grp": "VIS",
+   "line": "Fab 1 Hsinchu",
+   "kind": "fab",
+   "city": "Hsinchu",
+   "a2": "TW",
+   "lat": 24.7785,
+   "lon": 121.0121,
+   "place": "Hsinchu Science Park",
+   "oecd": "in-production",
+   "src": "https://www.vis.com.tw/en/tech_manufacturing_fab",
+   "wafer": 200,
+   "model": "foundry",
+   "chip": "analog"
+  },
+  {
+   "org": "TW:vanguard-international-semiconductor-cor",
+   "grp": "VIS",
+   "line": "Fab 2 Hsinchu",
+   "kind": "fab",
+   "city": "Hsinchu",
+   "a2": "TW",
+   "lat": 24.7785,
+   "lon": 121.0121,
+   "place": "Hsinchu Science Park",
+   "oecd": "in-production",
+   "src": "https://www.vis.com.tw/en/tech_manufacturing_fab",
+   "wafer": 200,
+   "model": "foundry",
+   "chip": "analog"
+  },
+  {
+   "org": "TW:vanguard-international-semiconductor-cor",
+   "grp": "VIS",
+   "line": "Fab 3 Taoyuan (Luzhu)",
+   "kind": "fab",
+   "city": "Taoyuan",
+   "a2": "TW",
+   "lat": 25.05,
+   "lon": 121.29,
+   "place": "Luzhu, Taoyuan",
+   "oecd": "in-production",
+   "src": "https://www.vis.com.tw/en/tech_manufacturing_fab",
+   "wafer": 200,
+   "model": "foundry",
+   "chip": "analog"
+  },
+  {
+   "org": "TW:vanguard-international-semiconductor-cor",
+   "grp": "VIS",
+   "line": "Fab 5 Hsinchu",
+   "kind": "fab",
+   "city": "Hsinchu",
+   "a2": "TW",
+   "lat": 24.7785,
+   "lon": 121.0121,
+   "place": "Hsinchu Science Park",
+   "oecd": "in-production",
+   "src": "https://www.vis.com.tw/en/tech_manufacturing_fab",
+   "wafer": 200,
+   "model": "foundry",
+   "chip": "analog",
+   "year": 2023
+  },
+  {
+   "org": "GRP:VIS",
+   "grp": "VIS",
+   "line": "Fab VS1 Singapore (ex-Fab 3E)",
+   "kind": "fab",
+   "city": "Singapore",
+   "a2": "SG",
+   "lat": 1.37,
+   "lon": 103.94,
+   "place": "Tampines",
+   "oecd": "in-production",
+   "src": "https://www.vis.com.tw/en/tech_manufacturing_fab",
+   "wafer": 200,
+   "model": "foundry",
+   "chip": "analog"
+  },
+  {
+   "org": "GRP:VIS",
+   "grp": "VIS",
+   "line": "VSMC Tampines 300 mm fab (JV with NXP; risk production 9/2026, volume 1Q 2027)",
+   "kind": "fab",
+   "city": "Singapore",
+   "a2": "SG",
+   "lat": 1.37,
+   "lon": 103.94,
+   "place": "Tampines",
+   "oecd": "in-production",
+   "src": "https://www.nxp.com/company/about-nxp/newsroom/NW-VSMC-V4",
+   "wafer": 300,
+   "node": "130–40 nm",
+   "model": "foundry",
+   "chip": "analog",
+   "year": 2027
   }
  ],
  "grp_names": {
@@ -6810,6 +7174,9 @@
   "ams-OSRAM": "ams OSRAM",
   "Elmos": "Elmos Semiconductor",
   "IHP": "IHP Leibniz-Institut",
-  "Micron": "Micron Technology"
+  "Micron": "Micron Technology",
+  "Analog Devices": "Analog Devices",
+  "Skyworks": "Skyworks Solutions (incl. Qorvo)",
+  "VIS": "Vanguard International Semiconductor"
  }
 }
