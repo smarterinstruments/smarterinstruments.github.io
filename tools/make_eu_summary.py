@@ -82,6 +82,11 @@ fab_lines = {'eu': sum(1 for i in fabs if i['a2'] in EU27), 'world': len(fabs),
              'lines': {'eu': sum(1 for i in lines if i['a2'] in EU27), 'world': len(lines)},
              'resolvedOrgs': len({(i['rid'], i.get('oid')) for i in lines}), 'groups': sorted(fl['groups']),
              'byWafer': {str(w): sum(1 for i in lines if i.get('wafer') == w) for w in (300, 200, 150)},
+             'byStatus': {st: sum(1 for i in lines if i.get('oecd') == st) for st in ('in-production', 'under construction', 'planned')},
+             # coverage note (8 Dec 2026): no EU share of the world is derived from this layer – the world side is incomplete until every
+             # owner's list is in and the KR / SG radars exist; 'pending' lists what each group's public list still holds outside the radars
+             'coverage': {'complete': sorted(g for g, gd in fl['groups'].items() if not gd.get('pending')),
+                          'pending': {g: gd['pending'] for g, gd in fl['groups'].items() if gd.get('pending')}},
              'oecdRef': {'n': 1433, 'what': 'front-end fabs in the OECD Semiconductor Production Database (incl. 145 R&D / pilot lines; SEMI World Fab Watch Q3 2025 + TechInsights)',
                          'date': '2025-12-01', 'url': 'https://www.oecd.org/en/publications/the-chip-landscape_02dbd028-en.html'}}
 out = {'read': datetime.date.today().isoformat(),

@@ -18,7 +18,7 @@ def city_key(c):
     k = re.sub(r'\s*\([A-Z]{2}\)$', '', c or '').split('(')[0].strip().lower()
     return ALIAS.get(k, k)
 
-items, miss, per = [], [], {}
+items, miss, per, ORG = [], [], {}, {}
 for r in IDX['regions']:
     if not r.get('public') or r.get('status') not in ('preview', 'live', 'pilot'):
         continue
@@ -32,6 +32,7 @@ for r in IDX['regions']:
     if os.path.exists(rp):
         for m in json.load(open(rp, encoding='utf-8')).get('members', []):
             short[m['id']] = m.get('short') or m.get('n')
+            ORG[(r['id'], m['id'])] = (short[m['id']], r['a2'], m.get('url'))   # for fab lines of organisations whose profile derived no facility
     cities = {city_key(c['name']): c for c in G.get('cities', [])}
     sites = G.get('sites') or {}
     n = 0
@@ -77,12 +78,22 @@ by_org = {}
 for ln in FL['lines']:
     by_org.setdefault(ln['org'], []).append(ln)
 resolved, n_lines = 0, 0
+for g, gd in FL['groups'].items():          # 'nofab': the owner's public list has no fab at this organisation (office, design centre) – drop the derived facility
+    for ok in gd.get('nofab', []):
+        rid, oid = ok.split(':', 1)
+        for b in [it for it in items if it['rid'] == rid and it['id'] == 'cap-%s-%s' % (rid.lower(), oid)]:
+            items.remove(b); print('fab_lines: derived facility dropped (not on the owner\'s list)', ok)
 for ok, lines in by_org.items():
     rid, oid = ok.split(':', 1)
     base = [it for it in items if it['rid'] == rid and it['id'] == 'cap-%s-%s' % (rid.lower(), oid)]
-    if not base:
-        print('fab_lines: organisation not in the capacity layer', ok); continue
-    b = base[0]; items.remove(b); resolved += 1
+    if base:
+        b = base[0]; items.remove(b)
+    elif (rid, oid) in ORG:   # organisation coded as design / HQ in its radar, but the owner's list places fabs at it
+        nm, a2, url = ORG[(rid, oid)]; b = {'id': 'cap-%s-%s' % (rid.lower(), oid), 'rid': rid, 'a2': a2, 'n': nm, 'u': url}
+        print('fab_lines: organisation had no derived facility - lines attached from the owner list', ok)
+    else:
+        print('fab_lines: organisation not in the radar', ok); continue
+    resolved += 1
     for ln in lines:
         slug = re.sub(r'[^a-z0-9]+', '-', ln['line'].lower()).strip('-')
         tech = ([('%d mm' % ln['wafer']) if ln.get('wafer') else None, ln.get('node'), ln.get('model')])
