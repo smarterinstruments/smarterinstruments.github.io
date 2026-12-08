@@ -113,7 +113,12 @@ for _it in _capi:
     _o.setdefault('ck', []); _o['cn'] = _o.get('cn', 0) + 1; _capn += 1
     if _it['kind'] not in _o['ck']: _o['ck'].append(_it['kind'])
     if _it['status'] in ('announced', 'construction', 'ramp'): _o['cnw'] = 1
-    if _it.get('line'): _o['cl'] = _o.get('cl', 0) + 1   # cl = fab lines listed one by one (OECD sense)
+    if _it.get('line'):   # cl = fab lines listed one by one (OECD sense); fl = the lines themselves for the expandable list in the Organisations tab (8 Dec 2026)
+        _o['cl'] = _o.get('cl', 0) + 1
+        _ln = {'l': _it['line'], 'c': _it['city'], 'a2': _it['a2'], 'k': _it['kind'], 'st': _it.get('oecd') or ''}
+        for _k, _v in (('w', _it.get('wafer')), ('nd', _it.get('node')), ('u', _it.get('u'))):
+            if _v: _ln[_k] = _v
+        _o.setdefault('fl', []).append(_ln)
 for (_r, _i), _o in _byo.items():
     if (_r + ':' + _i) in _grp: _o['grp'] = _grp[_r + ':' + _i]
 print('capacities joined:', _capn, 'facilities on', sum(1 for o in ogi['orgs'] if o.get('ck')), 'organisations;', sum(1 for o in ogi['orgs'] if o.get('cl')), 'with fab lines,', sum(1 for o in ogi['orgs'] if o.get('grp')), 'in groups')
