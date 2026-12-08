@@ -104,14 +104,19 @@ print('ESRA region set for', sum(1 for o in ogi['orgs'] if o.get('esra')), 'orga
 _capi = json.loads((DATA / 'capacities_src.json').read_text(encoding='utf-8'))['items']
 _byo = {(o['r'], o['id']): o for o in ogi['orgs']}
 _capn = 0
+_fl = json.loads((DATA / 'fab_lines.json').read_text(encoding='utf-8'))
+_grp = {ok: g for g, gd in _fl['groups'].items() for ok in gd['orgs']}   # organisation → group (fab lines in the OECD sense, 8 Dec 2026)
 for _it in _capi:
     _pre = 'cap-' + _it['rid'].lower() + '-'
-    _o = _byo.get((_it['rid'], _it['id'][len(_pre):])) if _it['id'].startswith(_pre) else None
+    _o = _byo.get((_it['rid'], _it.get('oid') or _it['id'][len(_pre):])) if _it['id'].startswith(_pre) else None   # oid = owning organisation of a fab line
     if not _o: continue
     _o.setdefault('ck', []); _o['cn'] = _o.get('cn', 0) + 1; _capn += 1
     if _it['kind'] not in _o['ck']: _o['ck'].append(_it['kind'])
     if _it['status'] in ('announced', 'construction', 'ramp'): _o['cnw'] = 1
-print('capacities joined:', _capn, 'facilities on', sum(1 for o in ogi['orgs'] if o.get('ck')), 'organisations')
+    if _it.get('line'): _o['cl'] = _o.get('cl', 0) + 1   # cl = fab lines listed one by one (OECD sense)
+for (_r, _i), _o in _byo.items():
+    if (_r + ':' + _i) in _grp: _o['grp'] = _grp[_r + ':' + _i]
+print('capacities joined:', _capn, 'facilities on', sum(1 for o in ogi['orgs'] if o.get('ck')), 'organisations;', sum(1 for o in ogi['orgs'] if o.get('cl')), 'with fab lines,', sum(1 for o in ogi['orgs'] if o.get('grp')), 'in groups')
 (HUB / 'orgs_index.json').write_text(json.dumps(ogi, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 FTE_N = sum(1 for o in ogi['orgs'] if o.get('fte') is not None)
 gr['regions'] = json.loads((DATA / 'regions.json').read_text(encoding='utf-8'))   # ESRA regional footprint (tools/make_regions.py)

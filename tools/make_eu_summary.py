@@ -73,11 +73,22 @@ for k in KINDS:   # new capacity per kind (for the tooltip)
     sel = [i for i in items if i['kind'] == k and i['status'] in NEW]
     newk.append({'kind': k, 'eu': sum(1 for i in sel if i['a2'] in EU27), 'world': len(sel)})
 
+# ---- fabs counted the OECD way (8 Dec 2026): one record per fab line where the owner lists its fabs one by one (data/fab_lines.json),
+# the single derived facility elsewhere (lower bound); the hub's own FOAK / pilot-line points are left out so a site is not counted twice.
+fabs = [i for i in items if i['kind'] == 'fab' and not i.get('hub')]
+lines = [i for i in fabs if i.get('line')]
+fl = json.load(open(DATA / 'fab_lines.json', encoding='utf-8'))
+fab_lines = {'eu': sum(1 for i in fabs if i['a2'] in EU27), 'world': len(fabs),
+             'lines': {'eu': sum(1 for i in lines if i['a2'] in EU27), 'world': len(lines)},
+             'resolvedOrgs': len({(i['rid'], i.get('oid')) for i in lines}), 'groups': sorted(fl['groups']),
+             'byWafer': {str(w): sum(1 for i in lines if i.get('wafer') == w) for w in (300, 200, 150)},
+             'oecdRef': {'n': 1433, 'what': 'front-end fabs in the OECD Semiconductor Production Database (incl. 145 R&D / pilot lines; SEMI World Fab Watch Q3 2025 + TechInsights)',
+                         'date': '2025-12-01', 'url': 'https://www.oecd.org/en/publications/the-chip-landscape_02dbd028-en.html'}}
 out = {'read': datetime.date.today().isoformat(),
        'radars': {'eu': eu_radars, 'nonEu': non_eu_radars},
        'orgs': {'eu': eu_n, 'world': world_n, 'euWeight': round(eu_weight, 4), 'unclassified': unclassified},
        'facilities': {'eu': sum(1 for i in items if i['a2'] in EU27), 'world': len(items)},
-       'cap': {'kinds': kinds, 'newByKind': newk},
+       'cap': {'kinds': kinds, 'newByKind': newk, 'fabLines': fab_lines},
        'tax': {'stages': stages, 'rows': rows, 'codes': codes_all}}
 json.dump(out, open(DATA / 'eu_summary.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('eu_summary: radars EU %d / non-EU %d · orgs EU %d of %d (%.1f %%) · facilities EU %d of %d · codes %d' % (

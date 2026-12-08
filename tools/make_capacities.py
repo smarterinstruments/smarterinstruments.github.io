@@ -63,9 +63,49 @@ for it in items:
     if it['id'].startswith('cap-%s-hub-' % it['rid'].lower()):
         it['hub'] = True
 
+# Fab lines in the OECD sense (data/fab_lines.json): where an organisation's fabs are listed one by one from the owner's public
+# facility list (TSMC: 21 fabs + 6 advanced-backend fabs), those lines replace the single facility derived from the radar profile –
+# one record per fab with wafer size, node (where the owner states it), business model and OECD status. Organisations without
+# lines keep their derived facility, so the fab count stays a lower bound. Lines abroad (a2 ≠ radar country) are placed at their
+# own site and counted for that country; the card link still goes to the owning organisation's radar card.
+FL = json.load(open(os.path.join(HERE, 'data', 'fab_lines.json'), encoding='utf-8'))
+OECD_ST = {'in-production': 'operating', 'under construction': 'construction', 'planned': 'announced'}
+GRP = {}
+for g, gd in FL['groups'].items():
+    for ok in gd['orgs']: GRP[ok] = g
+by_org = {}
+for ln in FL['lines']:
+    by_org.setdefault(ln['org'], []).append(ln)
+resolved, n_lines = 0, 0
+for ok, lines in by_org.items():
+    rid, oid = ok.split(':', 1)
+    base = [it for it in items if it['rid'] == rid and it['id'] == 'cap-%s-%s' % (rid.lower(), oid)]
+    if not base:
+        print('fab_lines: organisation not in the capacity layer', ok); continue
+    b = base[0]; items.remove(b); resolved += 1
+    for ln in lines:
+        slug = re.sub(r'[^a-z0-9]+', '-', ln['line'].lower()).strip('-')
+        tech = ([('%d mm' % ln['wafer']) if ln.get('wafer') else None, ln.get('node'), ln.get('model')])
+        it = {'id': '%s-%s' % (b['id'], slug), 'oid': oid, 'rid': rid, 'a2': ln.get('a2') or b['a2'], 'n': '%s · %s' % (b['n'], ln['line']), 'line': ln['line'],
+              'city': ln['city'], 'lat': ln['lat'], 'lon': ln['lon'], 'place': ln.get('place') or '', 'conf': 'park',
+              'kind': ln['kind'], 'status': OECD_ST.get(ln['oecd'], 'operating'), 'oecd': ln['oecd'],
+              'tech': [x for x in tech if x], 'u': ln.get('src') or b.get('u'), 'grp': ln.get('grp') or GRP.get(ok)}
+        for k in ('wafer', 'node', 'model', 'chip', 'year', 'wspm'):
+            if ln.get(k) is not None: it[k] = ln[k]
+        if ln.get('abroad'): it['abroad'] = True
+        if b.get('date') and ln['oecd'] != 'in-production': it['date'] = b['date']
+        if b.get('t') and ln['oecd'] != 'in-production': it['t'] = b['t']
+        items.append(it); n_lines += 1
+for it in items:   # group membership also on facilities that have no line record (e.g. a design centre of the group)
+    g = GRP.get('%s:%s' % (it['rid'], it['id'].split('cap-%s-' % it['rid'].lower(), 1)[-1]))
+    if g and not it.get('grp'): it['grp'] = g
+print('fab_lines: %d organisations resolved into %d lines (groups: %s)' % (resolved, n_lines, ', '.join(FL['groups'])))
+
 stats = {'kinds': {k: sum(1 for i in items if i['kind'] == k) for k in KINDS},
          'status': {s: sum(1 for i in items if i['status'] == s) for s in STATUS}, 'radars': per, 'n': len(items),
-         'sites': sum(1 for i in items if i.get('place') is not None)}
+         'sites': sum(1 for i in items if i.get('place') is not None),
+         'lines': {'n': n_lines, 'orgs': resolved, 'groups': {g: sum(1 for i in items if i.get('grp') == g and i.get('line')) for g in FL['groups']},
+                   'fab': sum(1 for i in items if i.get('line') and i['kind'] == 'fab'), 'osat': sum(1 for i in items if i.get('line') and i['kind'] == 'osat')}}
 out = {'read': datetime.date.today().isoformat(), 'n': len(items), 'stats': stats, 'items': items,
        'src': 'facilities.json of each public radar (CNSC research data: organisation profiles, dated public news; positions = site from the public address or the city centre per GeoNames)',
        'layer': {'en': 'Capacities – fabs · OSAT · test · wafers · research (from the radars, optional)',
