@@ -51,6 +51,18 @@ for tok, f in [('/*__WORLD__*/', 'world.json'), ('/*__EUROPE__*/', 'europe.json'
 import match_cards
 _pts = json.loads((DATA / 'points.json').read_text(encoding='utf-8'))
 _cardStats = match_cards.apply(_pts, json.loads((DATA / 'orgs_index.json').read_text(encoding='utf-8'))['orgs'], idx['regions'], json.loads((DATA / 'atlas.json').read_text(encoding='utf-8'))['nodes'])
+# FOAK markers → owner group (8 Dec 2026, workflow "from the map straight to the whole network"): a FOAK point gets grp when a capacity
+# line of a group sits in the same city and carries the FOAK's first name token (ESMC → TSMC, Infineon Dresden → Infineon, …)
+def _nrm(s): return re.sub(r'[^a-z0-9]+', '', (s or '').lower())
+_capp = [q for q in _pts['points'] if q.get('l') == 'cap' and q.get('grp')]
+for _p in _pts['points']:
+    if _p.get('l') != 'foak': continue
+    _tok = _nrm(re.split(r'[\s–-]+', (_p.get('n') or '').strip())[0])
+    if len(_tok) < 3: continue
+    for _q in _capp:
+        if _q.get('a2') == _p.get('a2') and _nrm(_q.get('city')) == _nrm(_p.get('city')) and _tok in _nrm(_q.get('n')):
+            _p['grp'] = _q['grp']; break
+print('FOAK → group:', {q['id']: q['grp'] for q in _pts['points'] if q.get('l') == 'foak' and q.get('grp')})
 print('cards:', ' '.join(f'{k}={v}' for k, v in sorted(_cardStats.items())))
 assert T.count('/*__POINTS__*/') == 1; T = T.replace('/*__POINTS__*/', J(_pts))
 assert T.count('/*__INDEX__*/') == 1; T = T.replace('/*__INDEX__*/', J(idx))

@@ -110,6 +110,20 @@ for ok, lines in by_org.items():
         if b.get('date') and ln['oecd'] != 'in-production': it['date'] = b['date']
         if b.get('t') and ln['oecd'] != 'in-production': it['t'] = b['t']
         items.append(it); n_lines += 1
+# FOAK sites of the hub (Pillar II points, 'hub' items) that an owner group now lists as a line of its own (ESMC Dresden = TSMC line,
+# Infineon Smart Power Fab, ams-OSRAM Premstaetten, ST Catania): keep the line, drop the hub duplicate so the site is one record (8 Dec 2026)
+def _norm(s): return re.sub(r'[^a-z0-9]+', '', (s or '').lower())
+_dup = set()
+for it in items:
+    if not (it.get('hub') and 'foak' in (it.get('prog') or [])): continue
+    tok = _norm(re.split(r'[\s–-]+', it['n'].strip())[0])
+    if len(tok) < 3: continue
+    for ln in items:
+        if ln.get('line') and ln.get('grp') and ln['a2'] == it['a2'] and _norm(ln.get('city')) == _norm(it.get('city')) and tok in _norm(ln['n']):
+            _dup.add(it['id']); break
+if _dup:
+    print('fab_lines: hub FOAK duplicates dropped (line of the owner group exists):', sorted(_dup))
+    items = [i for i in items if i['id'] not in _dup]
 for it in items:   # group membership also on facilities that have no line record (e.g. a design centre of the group)
     g = GRP.get('%s:%s' % (it['rid'], it['id'].split('cap-%s-' % it['rid'].lower(), 1)[-1]))
     if g and not it.get('grp'): it['grp'] = g
