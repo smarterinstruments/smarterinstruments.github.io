@@ -86,7 +86,10 @@ for g, gd in FL['groups'].items():          # 'nofab': the owner's public list h
 for ok, lines in by_org.items():
     rid, oid = ok.split(':', 1)
     base = [it for it in items if it['rid'] == rid and it['id'] == 'cap-%s-%s' % (rid.lower(), oid)]
-    if base:
+    if rid == 'GRP':   # group-level line: site in a country without a radar organisation of the group (KR, SG, TH, HU, …); map + OECD counts only
+        gd = FL['groups'][oid]; slug = re.sub(r'[^a-z0-9]+', '-', oid.lower()).strip('-')
+        b = {'id': 'cap-grp-%s' % slug, 'rid': 'GRP', 'a2': gd.get('hq_a2') or '', 'n': FL.get('grp_names', {}).get(oid, gd.get('name') or oid), 'u': gd.get('src')}
+    elif base:
         b = base[0]; items.remove(b)
     elif (rid, oid) in ORG:   # organisation coded as design / HQ in its radar, but the owner's list places fabs at it
         nm, a2, url = ORG[(rid, oid)]; b = {'id': 'cap-%s-%s' % (rid.lower(), oid), 'rid': rid, 'a2': a2, 'n': nm, 'u': url}
@@ -97,7 +100,7 @@ for ok, lines in by_org.items():
     for ln in lines:
         slug = re.sub(r'[^a-z0-9]+', '-', ln['line'].lower()).strip('-')
         tech = ([('%d mm' % ln['wafer']) if ln.get('wafer') else None, ln.get('node'), ln.get('model')])
-        it = {'id': '%s-%s' % (b['id'], slug), 'oid': oid, 'rid': rid, 'a2': ln.get('a2') or b['a2'], 'n': '%s · %s' % (b['n'], ln['line']), 'line': ln['line'],
+        it = {'id': '%s-%s' % (b['id'], slug), 'oid': (re.sub(r'[^a-z0-9]+', '-', oid.lower()).strip('-') if rid == 'GRP' else oid), 'rid': rid, 'a2': ln.get('a2') or b['a2'], 'n': '%s · %s' % (b['n'], ln['line']), 'line': ln['line'],
               'city': ln['city'], 'lat': ln['lat'], 'lon': ln['lon'], 'place': ln.get('place') or '', 'conf': 'park',
               'kind': ln['kind'], 'status': OECD_ST.get(ln['oecd'], 'operating'), 'oecd': ln['oecd'],
               'tech': [x for x in tech if x], 'u': ln.get('src') or b.get('u'), 'grp': ln.get('grp') or GRP.get(ok)}

@@ -62,7 +62,7 @@ codes_all = [{'code': c, 'stage': st, 'name': {k: (oi['codes'].get(c) or {}).get
              for st, cs in STAGES for c in cs]
 
 # ---- capacities by kind and new capacity ----
-items = [i for i in cap['items'] if i.get('rid') in pub]
+items = [i for i in cap['items'] if i.get('rid') in pub or i.get('rid') == 'GRP']   # GRP = group-level fab lines (owner's list, country without a radar organisation)
 kinds = []
 for k in KINDS + ['new', 'all']:
     sel = [i for i in items if (i['kind'] == k if k in KINDS else (i['status'] in NEW if k == 'new' else True))]
