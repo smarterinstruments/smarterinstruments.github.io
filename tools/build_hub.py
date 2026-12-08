@@ -122,6 +122,26 @@ for _it in _capi:
 for (_r, _i), _o in _byo.items():
     if (_r + ':' + _i) in _grp: _o['grp'] = _grp[_r + ':' + _i]
 print('capacities joined:', _capn, 'facilities on', sum(1 for o in ogi['orgs'] if o.get('ck')), 'organisations;', sum(1 for o in ogi['orgs'] if o.get('cl')), 'with fab lines,', sum(1 for o in ogi['orgs'] if o.get('grp')), 'in groups')
+# ---- groups view (8 Dec 2026, "pohled po skupinách"): every group of fab_lines.json with ALL its lines, including the group-level lines
+# (GRP:<group>) that have no organisation in the radars and therefore no row in the Organisations list – the only text view of the whole layer.
+_ST = {'in-production': 0, 'under construction': 1, 'planned': 2}; _KO = {'fab': 0, 'osat': 1, 'test': 2, 'wafer': 3, 'research': 4}
+ogi['groups'] = []
+for _g, _gd in _fl['groups'].items():
+    _ls = []
+    for _ln in _fl['lines']:
+        if _ln.get('grp') != _g: continue
+        _rid, _oid = _ln['org'].split(':', 1)
+        _e = {'l': _ln['line'], 'c': _ln['city'], 'a2': _ln['a2'], 'k': _ln['kind'], 'st': _ln['oecd']}
+        for _k, _v in (('w', _ln.get('wafer')), ('nd', _ln.get('node')), ('u', _ln.get('src')), ('y', _ln.get('year'))):
+            if _v: _e[_k] = _v
+        if _rid != 'GRP' and (_rid, _oid) in _byo: _e['o'] = _rid + '/' + _oid
+        _ls.append(_e)
+    _ls.sort(key=lambda e: (_ST.get(e['st'], 9), _KO.get(e['k'], 9), e['a2'], e['c'], e['l']))
+    _orgs = [{'r': _r, 'id': _i, 'n': _byo[(_r, _i)]['n']} for _r, _i in (ok.split(':', 1) for ok in _gd.get('orgs', [])) if (_r, _i) in _byo]
+    ogi['groups'].append({'g': _g, 'n': _fl.get('grp_names', {}).get(_g) or _gd.get('name') or _g, 'hq': _gd.get('hq_a2') or _gd.get('hq') or '', 'model': _gd.get('model') or '',
+                          'src': _gd.get('src') or '', 'year': _gd.get('year'), 'note': _gd.get('note') or '', 'orgs': _orgs, 'nofab': len(_gd.get('nofab') or []), 'lines': _ls})
+ogi['groups'].sort(key=lambda x: (-len(x['lines']), x['n']))
+print('groups view:', len(ogi['groups']), 'groups,', sum(len(x['lines']) for x in ogi['groups']), 'lines,', sum(1 for x in ogi['groups'] for e in x['lines'] if not e.get('o')), 'without a radar organisation')
 (HUB / 'orgs_index.json').write_text(json.dumps(ogi, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 FTE_N = sum(1 for o in ogi['orgs'] if o.get('fte') is not None)
 gr['regions'] = json.loads((DATA / 'regions.json').read_text(encoding='utf-8'))   # ESRA regional footprint (tools/make_regions.py)

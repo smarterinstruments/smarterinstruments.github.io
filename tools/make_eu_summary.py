@@ -63,14 +63,18 @@ codes_all = [{'code': c, 'stage': st, 'name': {k: (oi['codes'].get(c) or {}).get
 
 # ---- capacities by kind and new capacity ----
 items = [i for i in cap['items'] if i.get('rid') in pub or i.get('rid') == 'GRP']   # GRP = group-level fab lines (owner's list, country without a radar organisation)
+# row order on the hub (8 Dec 2026, "rozdělení na front-end a back-end"): front-end = fab, back-end = osat + test as one aggregate row
+# with osat and test under it, then wafers, research, new capacity, all facilities
+KSEL = {'be': lambda i: i['kind'] in ('osat', 'test'), 'new': lambda i: i['status'] in NEW, 'all': lambda i: True}
+ROWS = ['fab', 'be', 'osat', 'test', 'wafer', 'research', 'new', 'all']
 kinds = []
-for k in KINDS + ['new', 'all']:
-    sel = [i for i in items if (i['kind'] == k if k in KINDS else (i['status'] in NEW if k == 'new' else True))]
+for k in ROWS:
+    sel = [i for i in items if (i['kind'] == k if k in KINDS else KSEL[k](i))]
     e = sum(1 for i in sel if i['a2'] in EU27); w = len(sel)
     kinds.append({'kind': k, 'eu': e, 'world': w, 'euShare': round(e / w, 4) if w else None})
 newk = []
-for k in KINDS:   # new capacity per kind (for the tooltip)
-    sel = [i for i in items if i['kind'] == k and i['status'] in NEW]
+for k in KINDS + ['be']:   # new capacity per kind (for the tooltip)
+    sel = [i for i in items if (i['kind'] == k if k in KINDS else KSEL[k](i)) and i['status'] in NEW]
     newk.append({'kind': k, 'eu': sum(1 for i in sel if i['a2'] in EU27), 'world': len(sel)})
 
 # ---- fabs counted the OECD way (8 Dec 2026): one record per fab line where the owner lists its fabs one by one (data/fab_lines.json),
@@ -89,6 +93,13 @@ fab_lines = {'eu': sum(1 for i in fabs if i['a2'] in EU27), 'world': len(fabs),
                           'pending': {g: gd['pending'] for g, gd in fl['groups'].items() if gd.get('pending')}},
              'oecdRef': {'n': 1433, 'what': 'front-end fabs in the OECD Semiconductor Production Database (incl. 145 R&D / pilot lines; SEMI World Fab Watch Q3 2025 + TechInsights)',
                          'date': '2025-12-01', 'url': 'https://www.oecd.org/en/publications/the-chip-landscape_02dbd028-en.html'}}
+# back-end lines the OECD way (8 Dec 2026, section C of the owner research): OSAT and test lines listed one by one by the owner – counts only,
+# no EU share for the same reason as the fabs (only owners with a public plant list are covered)
+be = [i for i in items if i.get('line') and i['kind'] in ('osat', 'test') and not i.get('hub')]
+fab_lines['beLines'] = {'eu': sum(1 for i in be if i['a2'] in EU27), 'world': len(be),
+                        'byKind': {k: sum(1 for i in be if i['kind'] == k) for k in ('osat', 'test')},
+                        'byStatus': {st: sum(1 for i in be if i.get('oecd') == st) for st in ('in-production', 'under construction', 'planned')},
+                        'groups': sorted({i.get('grp') for i in be if i.get('grp')})}
 out = {'read': datetime.date.today().isoformat(),
        'radars': {'eu': eu_radars, 'nonEu': non_eu_radars},
        'orgs': {'eu': eu_n, 'world': world_n, 'euWeight': round(eu_weight, 4), 'unclassified': unclassified},
